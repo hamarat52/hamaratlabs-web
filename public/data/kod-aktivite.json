@@ -5940,6 +5940,15 @@
     "lines": 2
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "a93b113633",
+    "date": "2026-10-21T20:33:41+03:00",
+    "subject": "feat(wingwire): gerçek APK indirme butonu v0.1.0 + public/downloads",
+    "score": 83,
+    "is_merge": false,
+    "lines": 36
+  },
+  {
     "repo": "wingwire-android",
     "hash": "22dd2da26f",
     "date": "2026-10-21T20:45:54+03:00",
@@ -5949,6 +5958,114 @@
     "lines": 4
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "6ec1614972",
+    "date": "2026-10-21T20:47:50+03:00",
+    "subject": "fix(wingwire): APK'yı release varyantına geçir (v0.1.1) — debug ön-doldurma/log yok",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "35896525e8",
+    "date": "2026-10-21T21:51:45+03:00",
+    "subject": "feat(sesver): /sesver bağımsız ürün sayfası — krem/turuncu kimlik, canlı dalga, kelime kelime TTS demosu, scroll ile klon dalgası, lisans/rıza notu",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1141
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "981043b16b",
+    "date": "2026-10-21T22:20:35+03:00",
+    "subject": "feat(wingwire): Apple tarzı immersive ürün sayfası — scroll anlatımı, küre sahnesi, reduced-motion",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1880
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "1e819fc77f",
+    "date": "2026-10-21T22:31:25+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-21) - tam 186 kayıtlık backfill",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1676
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d16daf7965",
+    "date": "2026-10-21T22:34:43+03:00",
+    "subject": "feat(aktivite): zoom'a göre detay açan kod aktivite haritası (/aktivite)",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1126
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b4f8d0d43a",
+    "date": "2026-10-21T22:36:58+03:00",
+    "subject": "feat(uretiyorum): Mini Metro tarzı Gelişim Haritası — gerçek commit istasyonları, 45° hatlar, sabit legend",
+    "score": 93,
+    "is_merge": false,
+    "lines": 754
+  },
+  {
+    "repo": "sesver",
+    "hash": "23d01acee5",
+    "date": "2026-10-21T22:45:51+03:00",
+    "subject": "feat(guncelleme): açılışta arka planda 'Yeni sürüm var' bildirimi (GitHub releases/latest, yalnız GET, ≤3 sn) (WebDev)",
+    "score": 91,
+    "is_merge": false,
+    "lines": 418
+  },
+  {
+    "repo": "sesver",
+    "hash": "b1897b3947",
+    "date": "2026-10-21T22:45:51+03:00",
+    "subject": "feat(baslatici): kurulum işaretine requirements.txt SHA-256 özeti; değişince yalnız paket eşitleme, CUDA torch korunur (WebDev)",
+    "score": 89,
+    "is_merge": false,
+    "lines": 241
+  },
+  {
+    "repo": "sesver",
+    "hash": "cea45da5ab",
+    "date": "2026-10-21T22:45:51+03:00",
+    "subject": "feat(surum): tek kaynak VERSION + surum.py; installer ve CI VERSION'dan okur, tag≠VERSION ise CI hata verir (WebDev)",
+    "score": 84,
+    "is_merge": false,
+    "lines": 58
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "e5309d33c0",
+    "date": "2026-10-21T22:54:39+03:00",
+    "subject": "Merge branch 'feature/aktivite-haritasi'",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8b776743f7",
+    "date": "2026-10-21T22:54:39+03:00",
+    "subject": "Merge branch 'feature/gelisim-haritasi'",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d28591a9fc",
+    "date": "2026-10-21T22:58:37+03:00",
+    "subject": "fix(flexcarousel): WebGL yokken sayfanın boş kalmasını engelle — CSS yedek galeri + error boundary",
+    "score": 63,
+    "is_merge": false,
+    "lines": 189
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "87fe989aaf",
     "date": "2026-10-21T23:00:23+03:00",
@@ -5956,6 +6073,60 @@
     "score": 91,
     "is_merge": false,
     "lines": 448
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "50a2e28606",
+    "date": "2026-10-21T23:33:24+03:00",
+    "subject": "fix(sesver): kartta /sesver landing sayfasına giden ziyaret linki eksikti",
+    "score": 51,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "47db7ef748",
+    "date": "2026-10-21T23:36:44+03:00",
+    "subject": "fix(uretiyorum): Gelişim Haritası açıklama kutusu varsayılan kapalı, tıkla-aç",
+    "score": 58,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3ddfd52d77",
+    "date": "2026-10-21T23:50:10+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-21)",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "e5e873e2e0",
+    "date": "2026-10-22T00:04:33+03:00",
+    "subject": "Merge branch 'feature/sesver-landing'",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "12857469bc",
+    "date": "2026-10-22T00:57:44+03:00",
+    "subject": "feat(uretiyorum): Nostaljik Dikenler oyun prototipi eklendi (statik p5.js, /oyunlar)",
+    "score": 90,
+    "is_merge": false,
+    "lines": 317
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "eec019b10e",
+    "date": "2026-10-22T08:50:28+03:00",
+    "subject": "feat(sesver): 3 ses demosu bağlandı (TTS, kaynak, klon) — Yusuf dinleyip onayladı",
+    "score": 79,
+    "is_merge": false,
+    "lines": 11
   },
   {
     "repo": "nostaljik-dikenler",
@@ -5983,6 +6154,42 @@
     "score": 86,
     "is_merge": false,
     "lines": 106
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ffaac08ce2",
+    "date": "2026-10-22T10:31:50+03:00",
+    "subject": "feat(seo): build'de otomatik sitemap.xml üret, robots.txt'e referans ekle",
+    "score": 84,
+    "is_merge": false,
+    "lines": 60
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "f2995333c3",
+    "date": "2026-10-22T10:53:54+03:00",
+    "subject": "feat(seo): og:image/twitter:card ekle (1200x630, build'de otomatik üretiliyor)",
+    "score": 83,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "84527681c9",
+    "date": "2026-10-22T10:55:10+03:00",
+    "subject": "feat(seo): Organization JSON-LD yapısal veri ekle",
+    "score": 79,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a97f33216f",
+    "date": "2026-10-22T11:00:24+03:00",
+    "subject": "Merge branch 'fix/flexcarousel-webgl-guard'",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   },
   {
     "repo": "nostaljik-dikenler",
@@ -6066,6 +6273,60 @@
     "lines": 3
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "d11aa1236b",
+    "date": "2026-10-22T16:44:14+03:00",
+    "subject": "fix(sesver): footer'daki düz 'hamaratlabs' metni yerine gerçek logo SVG'si",
+    "score": 54,
+    "is_merge": false,
+    "lines": 13
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "fa5352984b",
+    "date": "2026-10-22T16:57:31+03:00",
+    "subject": "fix(sesver): 'Neden yerel' bölümünü ürün sayfası düzenine taşı",
+    "score": 66,
+    "is_merge": false,
+    "lines": 469
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "49153248bf",
+    "date": "2026-10-22T16:58:24+03:00",
+    "subject": "Merge branch 'fix/sesver-neden-yerel-ux'",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "daf87ff974",
+    "date": "2026-10-22T17:22:21+03:00",
+    "subject": "feat(sesver): TtsDemo'yu 3 gerçek ses örneğiyle seçilebilir yap",
+    "score": 86,
+    "is_merge": false,
+    "lines": 87
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "c9640971dd",
+    "date": "2026-10-22T17:23:20+03:00",
+    "subject": "fix(sesver): WAV->MP3 etiket düzeltmesi, kullanılmayan eski tts-demo.mp3 silindi",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "9c7793c2a2",
+    "date": "2026-10-22T18:16:55+03:00",
+    "subject": "feat(sesver): /sesver landing sayfasına 11 dil desteği (masaüstü uygulamasıyla aynı diller)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1211
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "844a398827",
     "date": "2026-10-22T19:02:48+03:00",
@@ -6084,6 +6345,15 @@
     "lines": 119
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "0a9ad7011c",
+    "date": "2026-10-22T19:11:54+03:00",
+    "subject": "feat(oyun): Nostaljik Dikenler güncellemesi - Faz 1-8 (renk/ilerleyen mekanik/platform atlama/çoklu şerit) + mobil dokunmatik kontroller",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2195
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "6e40dd7a25",
     "date": "2026-10-22T20:19:07+03:00",
@@ -6091,6 +6361,15 @@
     "score": 92,
     "is_merge": false,
     "lines": 516
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8d74ebb82c",
+    "date": "2026-10-22T20:19:48+03:00",
+    "subject": "feat(oyun): Nostaljik Dikenler Faz 9 - Aegis Kalkanı + Nitro Boost eşyaları (plan tamamlandı)",
+    "score": 91,
+    "is_merge": false,
+    "lines": 447
   },
   {
     "repo": "wingwire-android",
@@ -6109,6 +6388,15 @@
     "score": 60,
     "is_merge": false,
     "lines": 1687
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "11a0056cc5",
+    "date": "2026-10-22T22:17:51+03:00",
+    "subject": "chore: iç görev brief'lerini ve tasarım kanıt klasörünü repodan çıkar",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2948
   },
   {
     "repo": "sesver",
@@ -6174,6 +6462,15 @@
     "lines": 2
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "0310e7dbdc",
+    "date": "2026-10-22T23:00:22+03:00",
+    "subject": "feat: oyunun ismi 'Düşen Top' oldu (önceki çalışma adı: Nostaljik Dikenler), durum beta'ya güncellendi",
+    "score": 78,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "73e3dbf25c",
     "date": "2026-10-22T23:43:45+03:00",
@@ -6181,6 +6478,24 @@
     "score": 91,
     "is_merge": false,
     "lines": 425
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a009881684",
+    "date": "2026-10-22T23:44:37+03:00",
+    "subject": "feat(oyun): Düşen Top Faz 10 - lav damlası, güçlü iniş sesi, skor bazlı tema",
+    "score": 89,
+    "is_merge": false,
+    "lines": 242
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "74a085c9e7",
+    "date": "2026-10-22T23:50:11+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-22)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3447
   },
   {
     "repo": "wingwire-android",
@@ -6219,6 +6534,15 @@
     "lines": 227
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "f0c2c64157",
+    "date": "2026-10-23T07:47:54+03:00",
+    "subject": "feat(düşen-top): Faz 11 - atlanan platformda altın parıltı şeridi + kademeli punch puan pop efekti",
+    "score": 86,
+    "is_merge": false,
+    "lines": 103
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "d72d482393",
     "date": "2026-10-23T08:22:42+03:00",
@@ -6235,6 +6559,15 @@
     "score": 88,
     "is_merge": false,
     "lines": 170
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d91cc268c9",
+    "date": "2026-10-23T08:43:38+03:00",
+    "subject": "feat(düşen-top): Faz 12-13 - atlanan platform piksel patlamasıyla dağılıyor, iniş sesine vurma hissi eklendi",
+    "score": 87,
+    "is_merge": false,
+    "lines": 139
   },
   {
     "repo": "wingwire-android",
@@ -6372,6 +6705,15 @@
     "lines": 72
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "dd7d0b3dd0",
+    "date": "2026-10-23T15:27:38+03:00",
+    "subject": "feat(düşen-top): Faz 14 - platform gerçekten yok oluyor, 5 belirgin tema, topun izi (kullanıcı test etti, onaylandı)",
+    "score": 88,
+    "is_merge": false,
+    "lines": 164
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "55db9cbbd0",
     "date": "2026-10-23T15:28:10+03:00",
@@ -6379,6 +6721,15 @@
     "score": 83,
     "is_merge": false,
     "lines": 41
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "300d51b118",
+    "date": "2026-10-23T15:50:46+03:00",
+    "subject": "feat(ogretici): Öğretici/Nasıl Yaptık bölümü + ilk yazı: motion video hattı",
+    "score": 92,
+    "is_merge": false,
+    "lines": 647
   },
   {
     "repo": "nostaljik-dikenler",
@@ -6442,6 +6793,15 @@
     "score": 52,
     "is_merge": false,
     "lines": 124
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "7bb5c69876",
+    "date": "2026-10-23T23:50:10+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-23)",
+    "score": 53,
+    "is_merge": false,
+    "lines": 180
   },
   {
     "repo": "wingwire-android",
@@ -6804,6 +7164,15 @@
     "lines": 1729
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "f320a42867",
+    "date": "2026-10-24T23:50:09+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-24)",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
     "repo": "sesver",
     "hash": "989f6f3d48",
     "date": "2026-10-24T23:57:18+03:00",
@@ -7164,6 +7533,15 @@
     "lines": 69
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "a278f8e17e",
+    "date": "2026-10-25T12:51:38+03:00",
+    "subject": "zburada-onizleme: marka renk paleti (sarı/mavi baskın) + orijinal Z logosu",
+    "score": 50,
+    "is_merge": false,
+    "lines": 69
+  },
+  {
     "repo": "wingwire-android",
     "hash": "e084d23f8a",
     "date": "2026-10-25T14:37:38+03:00",
@@ -7282,7 +7660,25 @@
   },
   {
     "repo": "hamaratlabs-web",
+    "hash": "55f547c327",
+    "date": "2026-10-25T16:48:25+03:00",
+    "subject": "zBurada V2 'Saha Defteri' editoryal tema ekle (public/zburada-onizleme-v2)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 5398
+  },
+  {
+    "repo": "hamaratlabs-web",
     "hash": "635bdc4da8",
+    "date": "2026-10-25T17:33:17+03:00",
+    "subject": "zBurada V2: test/simülasyon sayfalarını editoryal dergi diline uyarla",
+    "score": 48,
+    "is_merge": false,
+    "lines": 40
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "843c3d817d",
     "date": "2026-10-25T17:33:17+03:00",
     "subject": "zBurada V2: test/simülasyon sayfalarını editoryal dergi diline uyarla",
     "score": 48,
@@ -7308,6 +7704,15 @@
     "lines": 114
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "053fbfcc19",
+    "date": "2026-10-25T17:46:01+03:00",
+    "subject": "zburada V2: mobil kenar bosluk, footer kontrast, orijinal logo duzeltmesi",
+    "score": 51,
+    "is_merge": false,
+    "lines": 114
+  },
+  {
     "repo": "wingwire-android",
     "hash": "86e1cf9792",
     "date": "2026-10-25T18:08:30+03:00",
@@ -7326,6 +7731,15 @@
     "lines": 108
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "f7917a8dba",
+    "date": "2026-10-25T20:43:46+03:00",
+    "subject": "feat(düşen-top): Faz 15-19'u canlıya al — sprite tabanlı pixel art, 5 tema müzik+tempo senkronu, orantılı platform patlaması, karo varyantı/kenar vurgusu (kullanıcı onayladı)",
+    "score": 91,
+    "is_merge": false,
+    "lines": 472
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "d620dacd7f",
     "date": "2026-10-25T21:29:51+03:00",
@@ -7335,6 +7749,15 @@
     "lines": 274
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "c30a32ec49",
+    "date": "2026-10-25T21:30:25+03:00",
+    "subject": "fix(düşen-top): platform karo kontrastını canlıya al — gerçek piksel ölçümü ile doğrulanmış",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
     "repo": "nostaljik-dikenler",
     "hash": "2488907e9c",
     "date": "2026-10-25T22:13:58+03:00",
@@ -7342,6 +7765,24 @@
     "score": 57,
     "is_merge": false,
     "lines": 616
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4a8eee44d9",
+    "date": "2026-10-25T22:21:16+03:00",
+    "subject": "feat(düşen-top): liquid glass ikonu ekle — top/diken glyph'i",
+    "score": 80,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3a5ececa76",
+    "date": "2026-10-25T22:30:19+03:00",
+    "subject": "fix(düşen-top): ikonu canavar yüzü okunumundan kurtar",
+    "score": 56,
+    "is_merge": false,
+    "lines": 26
   },
   {
     "repo": "nostaljik-dikenler",
@@ -7360,6 +7801,15 @@
     "score": 61,
     "is_merge": false,
     "lines": 107
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "47a6e4a6cd",
+    "date": "2026-10-25T23:50:10+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-25)",
+    "score": 52,
+    "is_merge": false,
+    "lines": 144
   },
   {
     "repo": "kitabe",
@@ -7497,6 +7947,15 @@
     "lines": 40
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "82a4cd02ec",
+    "date": "2026-10-26T14:12:48+03:00",
+    "subject": "feat(data): Kitabe 'geliştirmede' aşamasına geçti, IvD'ye Safari eklendi",
+    "score": 79,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
     "repo": "kitabe",
     "hash": "a5e7c32de4",
     "date": "2026-10-26T15:37:19+03:00",
@@ -7522,6 +7981,15 @@
     "score": 82,
     "is_merge": false,
     "lines": 32
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "15b6bd532c",
+    "date": "2026-10-26T15:43:05+03:00",
+    "subject": "feat(dev-stage): test sürümünden gerçek ekran görüntüleri",
+    "score": 84,
+    "is_merge": false,
+    "lines": 60
   },
   {
     "repo": "kitabe-wt-eser-kitabeleri",
@@ -7558,6 +8026,24 @@
     "score": 95,
     "is_merge": false,
     "lines": 1292
+  },
+  {
+    "repo": "sesver",
+    "hash": "7a71992f11",
+    "date": "2026-10-26T23:46:57+03:00",
+    "subject": "fix: port yarışı — demo.launch OSError'da 7860..7864 sırayla denenir",
+    "score": 63,
+    "is_merge": false,
+    "lines": 172
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8494f4b0e5",
+    "date": "2026-10-26T23:50:51+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-26)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 252
   },
   {
     "repo": "income-vs-desires",
@@ -7720,6 +8206,15 @@
     "score": 51,
     "is_merge": false,
     "lines": 104
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5d18fbd918",
+    "date": "2026-10-27T23:50:39+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-27)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 90
   },
   {
     "repo": "wingwire-app-web",
@@ -9585,6 +10080,87 @@
     "lines": 2
   },
   {
+    "repo": "sesver",
+    "hash": "9b2ac6519a",
+    "date": "2026-10-28T17:07:58+03:00",
+    "subject": "feat(macos): MACOS_BASLAT.command kendi klasörünün karantina işaretini temizler",
+    "score": 80,
+    "is_merge": false,
+    "lines": 15
+  },
+  {
+    "repo": "sesver",
+    "hash": "cd62a80fd1",
+    "date": "2026-10-28T17:07:58+03:00",
+    "subject": "feat(macos): SesVer.app iki mod (DMG payload eşitleme + ZIP) ve translocation mesajı",
+    "score": 87,
+    "is_merge": false,
+    "lines": 130
+  },
+  {
+    "repo": "sesver",
+    "hash": "6a135c45a0",
+    "date": "2026-10-28T17:08:39+03:00",
+    "subject": "chore(macos): hardened runtime entitlements (bilerek boş) ve dist/, windows/Output/ gitignore",
+    "score": 47,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "sesver",
+    "hash": "8534127658",
+    "date": "2026-10-28T17:09:34+03:00",
+    "subject": "docs(mac): tek ilk açılış yolu MACOS_BASLAT.command; macOS 15+ 'Yine de Aç' adımları, App Translocation hatası, ölçülmüş indirme/disk/süre tablosu; pencere (pywebview) davranışı (PM)",
+    "score": 36,
+    "is_merge": false,
+    "lines": 86
+  },
+  {
+    "repo": "sesver",
+    "hash": "0187b12cd4",
+    "date": "2026-10-28T17:09:55+03:00",
+    "subject": "feat(macos): release_mac.sh — tek komutla payload, imza, DMG, notarize ve doğrulama",
+    "score": 90,
+    "is_merge": false,
+    "lines": 322
+  },
+  {
+    "repo": "sesver",
+    "hash": "8fbdd98c05",
+    "date": "2026-10-28T17:10:53+03:00",
+    "subject": "fix(macos): release_mac.sh doğrulama çıktısında runtime bayrağı, --xml entitlements, KAPI'da takım ipucu",
+    "score": 56,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "sesver",
+    "hash": "9a5833e020",
+    "date": "2026-10-28T17:12:29+03:00",
+    "subject": "docs(macos): yayın hattı belgesi — iki mod, translocation gerekçesi, KAPI, doğrulama, entitlement'lar, kullanıcı talimatı taslağı, kaldırma",
+    "score": 38,
+    "is_merge": false,
+    "lines": 161
+  },
+  {
+    "repo": "sesver",
+    "hash": "daf55aefb6",
+    "date": "2026-10-28T17:24:36+03:00",
+    "subject": "docs(macos): DMG kullanıcı talimatına ölçülmüş süre/boyut (PM, 28.10 ölçümü)",
+    "score": 27,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "sesver",
+    "hash": "99ef19acca",
+    "date": "2026-10-28T17:24:37+03:00",
+    "subject": "Merge release/mac-win-docs: README/AI_KURULUM Mac ilk açılış yolu (PM)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
     "repo": "income-vs-desires-wt-chrome",
     "hash": "b174d684f5",
     "date": "2026-10-28T17:26:57+03:00",
@@ -9801,6 +10377,42 @@
     "lines": 3
   },
   {
+    "repo": "sesver",
+    "hash": "4a0143ee89",
+    "date": "2026-10-28T21:07:42+03:00",
+    "subject": "fix(lisans): arayüz rozeti ve AI_KURULUM MIT lisansına güncellendi",
+    "score": 56,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "sesver",
+    "hash": "092d8a8f5b",
+    "date": "2026-10-28T21:11:21+03:00",
+    "subject": "Merge fix/lisans-rozeti: arayüz lisans rozeti MIT",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "0872afbb85",
+    "date": "2026-10-28T21:21:04+03:00",
+    "subject": "feat(i18n): ilk açılışta arayüz sistem dilinde açılır (desteklenmiyorsa İngilizce)",
+    "score": 89,
+    "is_merge": false,
+    "lines": 212
+  },
+  {
+    "repo": "sesver",
+    "hash": "88ff00fd6d",
+    "date": "2026-10-28T21:36:14+03:00",
+    "subject": "feat(macos): başlatıcı pencereleri TR/EN + Intel Mac uyarısı",
+    "score": 92,
+    "is_merge": false,
+    "lines": 576
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "f86850865a",
     "date": "2026-10-28T21:48:49+03:00",
@@ -9814,6 +10426,15 @@
     "hash": "508ee32e1b",
     "date": "2026-10-28T21:52:06+03:00",
     "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "edfb607923",
+    "date": "2026-10-28T21:57:41+03:00",
+    "subject": "Merge feature/ilk-acilis-dili: ilk açılış sistem dili + macOS pencereleri TR/EN + Intel uyarısı",
     "score": 50,
     "is_merge": true,
     "lines": 0
@@ -9916,6 +10537,15 @@
     "score": 57,
     "is_merge": false,
     "lines": 627
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3f7df9e01d",
+    "date": "2026-10-28T23:51:08+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-28)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2151
   },
   {
     "repo": "income-vs-desires-wt-chrome",
@@ -12726,6 +13356,15 @@
     "lines": 37202
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "f5acc31833",
+    "date": "2026-10-29T15:26:19+03:00",
+    "subject": "data: kod-aktivite.json ekle (worktree kaldırmadan önce)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1676
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "56e47d9f7f",
     "date": "2026-10-29T15:42:26+03:00",
@@ -12825,10 +13464,28 @@
     "lines": 0
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "784506c865",
+    "date": "2026-10-29T16:13:55+03:00",
+    "subject": "feat(uretiyorum): WingWire Web'i iç kullanım aracı olarak listeye ekle",
+    "score": 84,
+    "is_merge": false,
+    "lines": 58
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "c25a8704a2",
     "date": "2026-10-29T16:18:25+03:00",
     "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ca9b6f6de2",
+    "date": "2026-10-29T16:19:09+03:00",
+    "subject": "merge: WingWire Web — iç kullanım aracı olarak Üretiyorum listesine (Yusuf onayı, 29 Eki)",
     "score": 50,
     "is_merge": true,
     "lines": 0
@@ -13039,6 +13696,15 @@
     "score": 52,
     "is_merge": false,
     "lines": 125
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3d7d72607c",
+    "date": "2026-10-29T18:40:27+03:00",
+    "subject": "feat(skills): herkese açık /skills araç kataloğu (541 kayıt; arama, filtre, sıralama, deneme detayı; sitemap)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 13421
   },
   {
     "repo": "wingwire-app-web",
@@ -13311,6 +13977,15 @@
     "lines": 0
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "cd06dd8d99",
+    "date": "2026-10-29T20:16:34+03:00",
+    "subject": "kitabe: gizlilik politikası sayfaları (/kitabe/gizlilik, /kitabe/privacy) — Play/App Store için",
+    "score": 50,
+    "is_merge": false,
+    "lines": 72
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "6956f971bd",
     "date": "2026-10-29T20:19:35+03:00",
@@ -13374,6 +14049,15 @@
     "lines": 144
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "6c43a3dec7",
+    "date": "2026-10-29T21:00:34+03:00",
+    "subject": "kitabe: destek sayfaları (/kitabe/destek, /kitabe/support), App Store destek adresi",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "a0e972cef8",
     "date": "2026-10-29T21:00:56+03:00",
@@ -13390,6 +14074,15 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d14cab8fd4",
+    "date": "2026-10-29T22:07:48+03:00",
+    "subject": "data(skills): herkese açık metinlerden iç notlar temizlendi",
+    "score": 55,
+    "is_merge": false,
+    "lines": 320
   },
   {
     "repo": "wingwire-app-web",
@@ -13453,6 +14146,15 @@
     "score": 58,
     "is_merge": false,
     "lines": 43
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b99d58e845",
+    "date": "2026-10-29T23:50:33+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-10-29)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 11012
   },
   {
     "repo": "wingwire-app-web",
@@ -13581,6 +14283,24 @@
     "lines": 0
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "aca1850791",
+    "date": "2026-10-30T01:12:25+03:00",
+    "subject": "kitabe: kapalı test ve TestFlight durumu, güncel sayılar; LOG güncellendi (SesVer, IvD)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "9c18fe7ff4",
+    "date": "2026-10-30T01:14:16+03:00",
+    "subject": "feat(tiktok-app): TikTok uygulaması için tanıtım, gizlilik ve şartlar sayfaları",
+    "score": 86,
+    "is_merge": false,
+    "lines": 104
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "0714cf4902",
     "date": "2026-10-30T01:47:37+03:00",
@@ -13671,6 +14391,132 @@
     "lines": 0
   },
   {
+    "repo": "wingwire-android",
+    "hash": "837bd89bdf",
+    "date": "2026-10-30T03:58:52+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 674
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "47b7f30a61",
+    "date": "2026-10-30T03:59:30+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 288
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "02f50802f8",
+    "date": "2026-10-30T04:12:56+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 389
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "5d3ae23cbb",
+    "date": "2026-10-30T04:34:43+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "91d2473de8",
+    "date": "2026-10-30T04:34:43+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 838
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1ed450859e",
+    "date": "2026-10-30T04:48:27+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 137
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0696d887f0",
+    "date": "2026-10-30T04:49:39+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": false,
+    "lines": 74
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "ef253e8c07",
+    "date": "2026-10-30T05:04:15+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1461
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "399ab8cefa",
+    "date": "2026-10-30T05:37:01+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 92
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "caf3e938df",
+    "date": "2026-10-30T05:37:09+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 823
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "04543b2e11",
+    "date": "2026-10-30T05:37:14+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 474
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "930e0b66e5",
+    "date": "2026-10-30T05:45:05+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3c8578f509",
+    "date": "2026-10-30T05:52:11+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9651e19ee4",
+    "date": "2026-10-30T06:49:41+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 155
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "783291aa84",
     "date": "2026-10-30T07:19:32+03:00",
@@ -13678,6 +14524,15 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "20c49e2b7a",
+    "date": "2026-10-30T07:36:05+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1316
   },
   {
     "repo": "wingwire-app-web",
@@ -13725,6 +14580,15 @@
     "lines": 152
   },
   {
+    "repo": "wingwire-android",
+    "hash": "d0d1cf58d6",
+    "date": "2026-10-30T08:04:28+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1172
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "024003346a",
     "date": "2026-10-30T08:12:11+03:00",
@@ -13732,6 +14596,15 @@
     "score": 52,
     "is_merge": false,
     "lines": 138
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "8ea297470b",
+    "date": "2026-10-30T08:22:56+03:00",
+    "subject": "",
+    "score": 87,
+    "is_merge": false,
+    "lines": 142
   },
   {
     "repo": "wingwire-app-web",
@@ -13752,6 +14625,24 @@
     "lines": 0
   },
   {
+    "repo": "wingwire-android",
+    "hash": "32dc388029",
+    "date": "2026-10-30T08:43:05+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 836
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "e95744742e",
+    "date": "2026-10-30T08:45:27+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 62
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "1d872343ac",
     "date": "2026-10-30T09:11:52+03:00",
@@ -13761,6 +14652,42 @@
     "lines": 0
   },
   {
+    "repo": "wingwire-android",
+    "hash": "c6542a2923",
+    "date": "2026-10-30T09:22:22+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 49
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1574677e8a",
+    "date": "2026-10-30T09:22:39+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b0ec3c23f6",
+    "date": "2026-10-30T09:29:11+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3a8b39df8f",
+    "date": "2026-10-30T09:29:11+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "79000b7aab",
     "date": "2026-10-30T09:39:49+03:00",
@@ -13768,6 +14695,15 @@
     "score": 91,
     "is_merge": false,
     "lines": 375
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "be709c8782",
+    "date": "2026-10-30T09:41:07+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 601
   },
   {
     "repo": "wingwire-app-web",
@@ -13788,6 +14724,24 @@
     "lines": 0
   },
   {
+    "repo": "wingwire-android",
+    "hash": "f55c7281ec",
+    "date": "2026-10-30T10:01:24+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 314
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "2f832f2134",
+    "date": "2026-10-30T10:01:24+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 312
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "12ae22ed05",
     "date": "2026-10-30T10:07:49+03:00",
@@ -13795,6 +14749,15 @@
     "score": 60,
     "is_merge": false,
     "lines": 4555
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "555b8d6a9b",
+    "date": "2026-10-30T10:12:06+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 781
   },
   {
     "repo": "veri-duzeni",
@@ -13957,6 +14920,15 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0a69e70ebe",
+    "date": "2026-10-30T10:48:30+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 825
   },
   {
     "repo": "wingwire-app-web",
@@ -14220,6 +15192,15 @@
     "lines": 0
   },
   {
+    "repo": "wingwire-android",
+    "hash": "9745ff94d7",
+    "date": "2026-10-30T11:47:31+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 421
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "cb68dcdc10",
     "date": "2026-10-30T11:51:21+03:00",
@@ -14355,6 +15336,51 @@
     "lines": 473
   },
   {
+    "repo": "wingwire-android",
+    "hash": "5a337cd0a6",
+    "date": "2026-10-30T12:16:44+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 792
+  },
+  {
+    "repo": "sesver",
+    "hash": "848fd5e4e5",
+    "date": "2026-10-30T12:20:13+03:00",
+    "subject": "test: hata raporu birim testleri (maskeleme, mailto, sınıflandırma, günlük döndürme, gizlilik, Windows mock)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 393
+  },
+  {
+    "repo": "sesver",
+    "hash": "942fd79ac1",
+    "date": "2026-10-30T12:20:13+03:00",
+    "subject": "chore(baslatici): kurulum hatalarında sesver_log.txt'nin gönderileceği adres satırı",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "sesver",
+    "hash": "83828e9cb8",
+    "date": "2026-10-30T12:20:13+03:00",
+    "subject": "feat(arayuz): üretim hatasında gerçek hata türü + 'Hata raporu gönder'; Ayarlar'da Sorun bildir",
+    "score": 92,
+    "is_merge": false,
+    "lines": 586
+  },
+  {
+    "repo": "sesver",
+    "hash": "82283b9ce2",
+    "date": "2026-10-30T12:20:13+03:00",
+    "subject": "feat(hata-raporu): yerel hata raporu modülü (maskeleme, mailto, sınıflandırma, günlük döndürme)",
+    "score": 93,
+    "is_merge": false,
+    "lines": 677
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "0c7dcd1cd8",
     "date": "2026-10-30T12:24:10+03:00",
@@ -14371,6 +15397,15 @@
     "score": 56,
     "is_merge": false,
     "lines": 485
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "487187f58b",
+    "date": "2026-10-30T12:31:55+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 47
   },
   {
     "repo": "wingwire-app-web",
@@ -14391,6 +15426,51 @@
     "lines": 0
   },
   {
+    "repo": "wingwire-android",
+    "hash": "86b05a94b9",
+    "date": "2026-10-30T12:39:19+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 50
+  },
+  {
+    "repo": "sesver",
+    "hash": "18ddea4781",
+    "date": "2026-10-30T12:56:01+03:00",
+    "subject": "fix(hata-raporu): başlatma hatasında tür adı iki kez yazılmasın",
+    "score": 61,
+    "is_merge": false,
+    "lines": 108
+  },
+  {
+    "repo": "sesver",
+    "hash": "d596734a23",
+    "date": "2026-10-30T12:56:53+03:00",
+    "subject": "chore(hata-raporu): rapor alıcısı hermes.agent.hamarat@gmail.com",
+    "score": 46,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "36f7edf2cb",
+    "date": "2026-10-30T13:03:01+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 247
+  },
+  {
+    "repo": "sesver",
+    "hash": "3edea9e464",
+    "date": "2026-10-30T13:25:35+03:00",
+    "subject": "Merge branch 'feature/hata-raporu-eposta' into release/1.2.0",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "473a3550be",
     "date": "2026-10-30T13:26:27+03:00",
@@ -14400,6 +15480,15 @@
     "lines": 3518
   },
   {
+    "repo": "sesver",
+    "hash": "46f5e2e5a6",
+    "date": "2026-10-30T13:28:26+03:00",
+    "subject": "Merge branch 'fix/port-race-rtx50' into release/1.2.0",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "ef60c79e20",
     "date": "2026-10-30T13:28:59+03:00",
@@ -14407,6 +15496,24 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "4f5b1e6473",
+    "date": "2026-10-30T13:31:14+03:00",
+    "subject": "Merge branch 'feature/guncelleme-altyapisi' into release/1.2.0",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "15ed0fdc69",
+    "date": "2026-10-30T13:32:40+03:00",
+    "subject": "chore(surum): VERSION=1.2.0; release_mac.sh sürümü VERSION'dan okur, hata raporu VERSION'ı kullanır",
+    "score": 50,
+    "is_merge": false,
+    "lines": 74
   },
   {
     "repo": "wingwire-app-web",
@@ -14427,6 +15534,24 @@
     "lines": 0
   },
   {
+    "repo": "sesver",
+    "hash": "39254c19f5",
+    "date": "2026-10-30T13:37:22+03:00",
+    "subject": "feat(guncelleme): bildirim 11 dilde; Ayarlar'da 'Açılışta güncellemeleri denetle' (varsayılan açık)",
+    "score": 90,
+    "is_merge": false,
+    "lines": 326
+  },
+  {
+    "repo": "sesver",
+    "hash": "00a3235299",
+    "date": "2026-10-30T13:41:36+03:00",
+    "subject": "fix(rtx-gpu): Blackwell/RTX50 icin dogru CUDA etiketi + gercek cekirdek testi + calisma aninda CPU'ya tek seferlik dusus",
+    "score": 65,
+    "is_merge": false,
+    "lines": 291
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "387ad2ce2c",
     "date": "2026-10-30T13:46:01+03:00",
@@ -14443,6 +15568,15 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "f61a2b060d",
+    "date": "2026-10-30T13:49:46+03:00",
+    "subject": "feat(hizli-mod): ⚡ Hızlı Mod sekmesi (EMA Lightning) — indir/iptal/SHA-256, üret (hız, seed, SRT), kaldır",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2720
   },
   {
     "repo": "wingwire-app-web",
@@ -14463,6 +15597,15 @@
     "lines": 0
   },
   {
+    "repo": "sesver",
+    "hash": "4beb30e476",
+    "date": "2026-10-30T14:05:43+03:00",
+    "subject": "fix(hizli-mod): seed alanı boş bırakılabilir (gr.Number boşken 0 gönderiyordu); kurulum durumu boşken kutu çizmez",
+    "score": 55,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "46a539dc73",
     "date": "2026-10-30T14:10:00+03:00",
@@ -14470,6 +15613,15 @@
     "score": 43,
     "is_merge": false,
     "lines": 8
+  },
+  {
+    "repo": "sesver",
+    "hash": "18514fd967",
+    "date": "2026-10-30T14:10:26+03:00",
+    "subject": "Merge branch 'fix/rtx-gpu-saglamlik' into release/1.2.0",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   },
   {
     "repo": "wingwire-app-web",
@@ -14488,6 +15640,78 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "00a1fababb",
+    "date": "2026-10-30T14:21:37+03:00",
+    "subject": "fix(rtx-gpu): Blackwell surucu 570-579 icin cu128 (cu126 cekirdek yok)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 80
+  },
+  {
+    "repo": "sesver",
+    "hash": "7b0b76deed",
+    "date": "2026-10-30T14:21:49+03:00",
+    "subject": "fix(windows-baslat): esitle yolunda gercek cekirdek testi + GPU-duzeltme isareti v2",
+    "score": 58,
+    "is_merge": false,
+    "lines": 36
+  },
+  {
+    "repo": "sesver",
+    "hash": "7250d3bab3",
+    "date": "2026-10-30T14:21:54+03:00",
+    "subject": "docs(ai-kurulum): 10b maddesi cu128/surucu 570 esigiyle guncellendi",
+    "score": 25,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "sesver",
+    "hash": "c5f1e4cfcb",
+    "date": "2026-10-30T14:57:11+03:00",
+    "subject": "docs(windows): kurulum sihirbazindaki ilerleme sayfasi, sure ve hata durumu",
+    "score": 28,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "sesver",
+    "hash": "397ebf6196",
+    "date": "2026-10-30T14:57:11+03:00",
+    "subject": "ci(windows-installer): sihirbaz ilk kurulum akisini sina",
+    "score": 53,
+    "is_merge": false,
+    "lines": 181
+  },
+  {
+    "repo": "sesver",
+    "hash": "ba0f3e98d7",
+    "date": "2026-10-30T14:57:11+03:00",
+    "subject": "feat(windows-kurulum): ilk kurulum sihirbazin icinde, konsol penceresi yok",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1149
+  },
+  {
+    "repo": "sesver",
+    "hash": "86c92b30ee",
+    "date": "2026-10-30T16:01:10+03:00",
+    "subject": "fix(windows): ISPP satır başındaki #13#10'u yönerge sanıyordu (SesVer.iss:530, CI derleme hatası)",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "sesver",
+    "hash": "667f335db4",
+    "date": "2026-10-30T16:04:11+03:00",
+    "subject": "fix(windows): kernel32 BOOL dönüşleri Boolean (SesVer.iss:693 Type mismatch, CI)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 5
   },
   {
     "repo": "wingwire-app-web",
@@ -14535,6 +15759,33 @@
     "lines": 423
   },
   {
+    "repo": "sesver",
+    "hash": "5a5faa1947",
+    "date": "2026-10-30T17:41:10+03:00",
+    "subject": "ci(windows): ORTAMKUR askida teshisi (4 dk durum yoksa surec agaci + kurulum_* dosyalari), Inno gunlugune baslatici donus kodu",
+    "score": 46,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "sesver",
+    "hash": "ce705eb200",
+    "date": "2026-10-30T17:52:43+03:00",
+    "subject": "fix(windows-kurulum): ilk kurulum torunu Inno cikti borusunu devralmasin (>nul 2>&1); 180 sn sinyal yoksa sihirbaz beklemeyi keser; CI teshis deneyi",
+    "score": 60,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "sesver",
+    "hash": "6aa93094fb",
+    "date": "2026-10-30T18:01:26+03:00",
+    "subject": "ci(windows): teshis deneyi adimi kaldirildi (kok neden 41075564237'de kanitlandi); iss yorumu kanitla guncellendi",
+    "score": 49,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "596a37bc9c",
     "date": "2026-10-31T07:31:19+03:00",
@@ -14542,6 +15793,15 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "9d9d49c938",
+    "date": "2026-11-01T12:02:09+03:00",
+    "subject": "sesver 1.1.0 ve income-vs-desires dövizli giderler; IvD sayfasına gerçek ekran görüntüleri",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
   },
   {
     "repo": "wingwire-app-web",
@@ -14650,5 +15910,3956 @@
     "score": 57,
     "is_merge": false,
     "lines": 496
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ae53bee1e0",
+    "date": "2026-11-01T20:15:52+03:00",
+    "subject": "titimer: /titimer tanıtım sayfası, Kitabe gibi geliştirme şablonu, gizlilik ve destek sayfaları",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1461
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "23066d0556",
+    "date": "2026-11-01T23:50:03+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-01)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1332
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "cbce0ca395",
+    "date": "2026-11-02T03:47:50+03:00",
+    "subject": "site(gece): WingWire Web Oluştur/Ses Stüdyosu/telefon eşleştirme, SesVer 11 dilli arayüz; LOG",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0f6ab61569",
+    "date": "2026-11-02T09:11:30+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1605
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d41eace2ed",
+    "date": "2026-11-02T09:11:30+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 574
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "de3b5f1cd2",
+    "date": "2026-11-02T09:11:30+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 890
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "f63d25461e",
+    "date": "2026-11-02T09:11:30+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 373
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "76b8cd683f",
+    "date": "2026-11-02T09:12:18+03:00",
+    "subject": "kitabe: kanıtsız 'kapalı test / TestFlight' ifadesi düzeltildi; mağaza paketi hazır, Play'e ilk yükleme sırada",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a3858daf43",
+    "date": "2026-11-02T09:19:25+03:00",
+    "subject": "Merge branch 'feature/skills-sayfasi'",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "93565933ea",
+    "date": "2026-11-02T20:42:22+03:00",
+    "subject": "ci: Cloudflare Pages'e de yayınla (göç denemesi, GitHub Pages hâlâ birincil)",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8cf83645bc",
+    "date": "2026-11-02T20:46:35+03:00",
+    "subject": "Merge pull request #2 from hamarat52/cloudflare-pages-migration",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "53fb4467f1",
+    "date": "2026-11-02T23:20:01+03:00",
+    "subject": "Merge branch 'site/gece' into birlesim/2026-11-02",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b443b9f465",
+    "date": "2026-11-02T23:20:01+03:00",
+    "subject": "Merge branch 'feature/ogretici-motion-video' into birlesim/2026-11-02",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "1711818f60",
+    "date": "2026-11-02T23:20:23+03:00",
+    "subject": "Merge feature/aktivite-haritasi (kod-aktivite.json: daha yeni günlük veri korundu)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "0999377004",
+    "date": "2026-11-02T23:20:23+03:00",
+    "subject": "Merge feature/immersive-product-pages (zBurada V2 çakışmasında canlı main sürümü korundu; dal sürümü geçmişte)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "b3bdd50628",
+    "date": "2026-11-02T23:34:54+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 278
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4447ee6423",
+    "date": "2026-11-02T23:42:54+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 685
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1518b3c3a5",
+    "date": "2026-11-02T23:49:19+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 786
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "eca54181a8",
+    "date": "2026-11-02T23:56:53+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6650c52009",
+    "date": "2026-11-03T00:00:06+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 346
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "986b31946e",
+    "date": "2026-11-03T00:03:17+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1d08bd4eaa",
+    "date": "2026-11-03T00:11:55+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8fbfe7062d",
+    "date": "2026-11-03T00:16:18+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 55
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0db68fa18b",
+    "date": "2026-11-03T00:38:44+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2424
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fad312e458",
+    "date": "2026-11-03T00:56:48+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1588
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "24b70dab69",
+    "date": "2026-11-03T00:56:53+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 236
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "95dc80c193",
+    "date": "2026-11-03T01:58:35+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 226
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "46f9b83fab",
+    "date": "2026-11-03T01:58:35+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2156
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5c9d4e602e",
+    "date": "2026-11-03T02:03:06+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "8045fbf248",
+    "date": "2026-11-03T02:31:12+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "387820d94c",
+    "date": "2026-11-03T02:59:10+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f46bcad040",
+    "date": "2026-11-03T02:59:10+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "92601d1a85",
+    "date": "2026-11-03T02:59:23+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cab7e28f05",
+    "date": "2026-11-03T03:09:18+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6f642db0de",
+    "date": "2026-11-03T03:14:28+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "423d948f90",
+    "date": "2026-11-03T03:34:13+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 61
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f6051e08ba",
+    "date": "2026-11-03T03:39:30+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e4c70df139",
+    "date": "2026-11-03T03:41:45+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "a58f04f575",
+    "date": "2026-11-03T03:45:23+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 287
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "012e772183",
+    "date": "2026-11-03T03:45:23+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1245
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "8545772e9b",
+    "date": "2026-11-03T03:53:41+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 96
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2ff6859d0d",
+    "date": "2026-11-03T04:00:10+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 535
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4866f45c6b",
+    "date": "2026-11-03T04:00:14+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 149
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "67b7fbb1ad",
+    "date": "2026-11-03T04:02:27+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7bc8504639",
+    "date": "2026-11-03T04:09:18+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "5fa6ca6ffd",
+    "date": "2026-11-03T04:22:48+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 476
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "479546d944",
+    "date": "2026-11-03T04:26:45+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 656
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "98eba494c6",
+    "date": "2026-11-03T04:28:28+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "22b3bdcd0b",
+    "date": "2026-11-03T08:01:28+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 746
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "db7a4192c2",
+    "date": "2026-11-03T08:03:13+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "817ee5dbcc",
+    "date": "2026-11-03T08:13:00+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1392
+  },
+  {
+    "repo": "veri-duzeni",
+    "hash": "25f72078c3",
+    "date": "2026-11-03T08:15:00+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 150
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3ff60bab49",
+    "date": "2026-11-03T08:21:05+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 1170
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8601a870c2",
+    "date": "2026-11-03T08:36:35+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1945
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d2890f41bc",
+    "date": "2026-11-03T08:39:59+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b8257ba723",
+    "date": "2026-11-03T08:45:24+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fa63236739",
+    "date": "2026-11-03T08:50:59+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 484
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "31c9eccd59",
+    "date": "2026-11-03T09:08:08+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1489
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8eefe7eb10",
+    "date": "2026-11-03T09:12:11+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "dee4a1bc63",
+    "date": "2026-11-03T09:15:25+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "440d9a888c",
+    "date": "2026-11-03T09:29:08+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 349
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7599f88d50",
+    "date": "2026-11-03T09:40:57+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1279
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fb73249d3d",
+    "date": "2026-11-03T10:02:36+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 67
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "162092c9d3",
+    "date": "2026-11-03T10:02:36+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 637
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "06587ac722",
+    "date": "2026-11-03T10:02:36+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 167
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5c0bdaf39c",
+    "date": "2026-11-03T10:40:55+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8895ff0a40",
+    "date": "2026-11-03T10:40:55+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 566
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9765623ace",
+    "date": "2026-11-03T10:40:55+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "80a9a85e6d",
+    "date": "2026-11-03T10:48:04+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "69d972019b",
+    "date": "2026-11-03T10:59:19+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 205
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4610e2fa47",
+    "date": "2026-11-03T11:09:13+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1309
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3cf957d3fb",
+    "date": "2026-11-03T11:20:45+03:00",
+    "subject": "",
+    "score": 81,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5aace3afb0",
+    "date": "2026-11-03T11:20:45+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 586
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f0dbc29955",
+    "date": "2026-11-03T11:20:45+03:00",
+    "subject": "",
+    "score": 81,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "937c7224bd",
+    "date": "2026-11-03T11:20:45+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 586
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "79ab723984",
+    "date": "2026-11-03T11:24:30+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 378
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "deabfe5780",
+    "date": "2026-11-03T11:24:59+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 187
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "dec88af6ce",
+    "date": "2026-11-03T11:24:59+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 210
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ced8aba70f",
+    "date": "2026-11-03T11:24:59+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 187
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2b68b9f51f",
+    "date": "2026-11-03T11:24:59+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 210
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4768b02697",
+    "date": "2026-11-03T11:27:52+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1629
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "89fc1a79b0",
+    "date": "2026-11-03T11:34:16+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 183
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b2df7c7565",
+    "date": "2026-11-03T11:35:30+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 696
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bece40530d",
+    "date": "2026-11-03T11:35:53+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "abc1752960",
+    "date": "2026-11-03T11:37:21+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d024b23c9d",
+    "date": "2026-11-03T11:37:21+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "436ec114a2",
+    "date": "2026-11-03T11:40:54+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1073
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d1353c834b",
+    "date": "2026-11-03T11:42:28+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "779a9116ef",
+    "date": "2026-11-03T11:42:55+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "feb6244e37",
+    "date": "2026-11-03T11:42:55+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4489be02cd",
+    "date": "2026-11-03T11:45:18+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 243
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "109b2d4d85",
+    "date": "2026-11-03T11:47:05+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a0e27086b3",
+    "date": "2026-11-03T12:17:59+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 915
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "957e0ea2b7",
+    "date": "2026-11-03T12:18:02+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 27
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0949050c85",
+    "date": "2026-11-03T12:18:02+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 80
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fcd7793ddd",
+    "date": "2026-11-03T12:29:44+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 369
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f83a707ac0",
+    "date": "2026-11-03T13:04:04+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "69c8409fca",
+    "date": "2026-11-03T13:04:04+03:00",
+    "subject": "",
+    "score": 83,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "86ef8963fc",
+    "date": "2026-11-03T13:04:04+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 59
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5402984677",
+    "date": "2026-11-03T13:04:13+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7a2201885c",
+    "date": "2026-11-03T13:04:51+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 335
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d35b0f1fb3",
+    "date": "2026-11-03T13:05:50+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 27
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6e90ea0630",
+    "date": "2026-11-03T13:07:14+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3c06f5b0d0",
+    "date": "2026-11-03T13:08:37+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 106
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bdbd761f80",
+    "date": "2026-11-03T13:13:03+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 173
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "352479de3e",
+    "date": "2026-11-03T13:16:00+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 91
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "971e03fc62",
+    "date": "2026-11-03T13:16:28+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 31
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6a795be252",
+    "date": "2026-11-03T13:23:35+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 50
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "69781e868c",
+    "date": "2026-11-03T13:41:09+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 207
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2d6703367a",
+    "date": "2026-11-03T13:56:30+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 36
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0f8a52b765",
+    "date": "2026-11-03T14:13:59+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 89
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "63adb8cdb6",
+    "date": "2026-11-03T14:13:59+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 20
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5d48d7775a",
+    "date": "2026-11-03T14:19:20+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "14c2837e73",
+    "date": "2026-11-03T15:54:31+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c740451463",
+    "date": "2026-11-03T16:06:50+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bdcf011f74",
+    "date": "2026-11-03T16:14:08+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 107
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a822f25cb7",
+    "date": "2026-11-03T16:15:11+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 61
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2c8cb3302c",
+    "date": "2026-11-03T16:23:14+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b86ef1caff",
+    "date": "2026-11-03T16:32:47+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 311
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b446206b82",
+    "date": "2026-11-03T16:34:30+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 212
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5f6716a7c1",
+    "date": "2026-11-03T16:39:38+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 524
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fbfd7c89df",
+    "date": "2026-11-03T16:40:29+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": false,
+    "lines": 65
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "99411ca448",
+    "date": "2026-11-03T16:47:38+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 312
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fbb5b62841",
+    "date": "2026-11-03T16:47:38+03:00",
+    "subject": "",
+    "score": 79,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9c71249eba",
+    "date": "2026-11-03T16:47:38+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8dfa6150e0",
+    "date": "2026-11-03T16:56:48+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "256d7c382a",
+    "date": "2026-11-03T18:15:44+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 67
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "df48bbb3d5",
+    "date": "2026-11-03T18:19:23+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 349
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0a5b3887bc",
+    "date": "2026-11-03T18:27:37+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1967
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "defb4d4c7b",
+    "date": "2026-11-03T18:27:58+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1014
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d08542feab",
+    "date": "2026-11-03T18:33:56+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 994
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0a6fadf2ba",
+    "date": "2026-11-03T18:37:45+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 778
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2e596fc304",
+    "date": "2026-11-03T18:39:59+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 397
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3f195edd81",
+    "date": "2026-11-03T18:48:05+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 523
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1f9f08bd12",
+    "date": "2026-11-03T18:48:06+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ef78c1efa6",
+    "date": "2026-11-03T18:50:25+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e8c97ed7c9",
+    "date": "2026-11-03T18:56:40+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f72bc36856",
+    "date": "2026-11-03T18:57:55+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7915b6c736",
+    "date": "2026-11-03T19:03:11+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 95
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "991070d560",
+    "date": "2026-11-03T19:03:59+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "22b8b87374",
+    "date": "2026-11-03T19:14:01+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 92
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5dc6a223f2",
+    "date": "2026-11-03T19:16:22+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d7171ab504",
+    "date": "2026-11-03T19:17:52+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 48
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be2fcc7f41",
+    "date": "2026-11-03T19:18:54+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c9a563f132",
+    "date": "2026-11-03T19:20:37+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d7f9756850",
+    "date": "2026-11-03T19:27:35+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 61
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f53555b920",
+    "date": "2026-11-03T19:27:35+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "56a4da6bf7",
+    "date": "2026-11-03T19:27:35+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 257
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d38b766ebf",
+    "date": "2026-11-03T19:31:27+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "61df22466a",
+    "date": "2026-11-03T19:32:24+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d8c38490aa",
+    "date": "2026-11-03T19:36:20+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 98
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2ef55a41a5",
+    "date": "2026-11-03T19:37:37+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 62
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6c1aec2246",
+    "date": "2026-11-03T19:45:09+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ef3eaa44ee",
+    "date": "2026-11-03T21:35:53+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 183
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "eb56da3c3a",
+    "date": "2026-11-03T21:36:10+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d422c17424",
+    "date": "2026-11-03T21:39:22+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "61c94e8620",
+    "date": "2026-11-03T21:39:22+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 192
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c4437fa68c",
+    "date": "2026-11-03T21:47:16+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8d9433515e",
+    "date": "2026-11-03T21:47:23+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fd343f2530",
+    "date": "2026-11-03T22:03:37+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 15
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ff325f245b",
+    "date": "2026-11-03T22:07:17+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 104
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7ce8ac23da",
+    "date": "2026-11-03T22:07:30+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 15
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d3ef117266",
+    "date": "2026-11-03T22:10:10+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 23
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a2e5a2cf2c",
+    "date": "2026-11-03T22:10:10+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 20
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c2b4b66999",
+    "date": "2026-11-03T22:10:10+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "086ee14bca",
+    "date": "2026-11-03T22:10:24+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 226
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6f992a35c2",
+    "date": "2026-11-03T22:19:54+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 23
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7a224826ba",
+    "date": "2026-11-03T22:20:16+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3c1ce06491",
+    "date": "2026-11-03T22:20:16+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8d79873923",
+    "date": "2026-11-03T22:24:56+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f479a909dc",
+    "date": "2026-11-03T22:31:23+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0f7cd43498",
+    "date": "2026-11-03T22:31:23+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "52aedcaa32",
+    "date": "2026-11-04T08:35:54+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1285
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b3f4e81627",
+    "date": "2026-11-04T08:40:52+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 441
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7f6c5171d2",
+    "date": "2026-11-04T08:49:57+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 300
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "70c1d84533",
+    "date": "2026-11-04T08:49:57+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 109
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "96a478d003",
+    "date": "2026-11-04T08:55:10+03:00",
+    "subject": "",
+    "score": 38,
+    "is_merge": false,
+    "lines": 159
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9479bacb7c",
+    "date": "2026-11-04T09:04:36+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 53
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0fa5b11cc5",
+    "date": "2026-11-04T09:05:57+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 90
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "323b170e7e",
+    "date": "2026-11-04T09:06:44+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0fd5907162",
+    "date": "2026-11-04T09:07:42+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c21462e27d",
+    "date": "2026-11-04T09:10:40+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 184
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ae9416436e",
+    "date": "2026-11-04T09:14:04+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 187
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e312aa3029",
+    "date": "2026-11-04T09:20:56+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b5768960bd",
+    "date": "2026-11-04T09:27:10+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f3cf265b94",
+    "date": "2026-11-04T09:27:10+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d7310c55a7",
+    "date": "2026-11-04T09:58:37+03:00",
+    "subject": "",
+    "score": 38,
+    "is_merge": false,
+    "lines": 188
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3bb613f963",
+    "date": "2026-11-04T10:12:02+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2114
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "360726cbfa",
+    "date": "2026-11-04T10:20:46+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1015
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "773e07f992",
+    "date": "2026-11-04T10:33:17+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 283
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f124fa6cc1",
+    "date": "2026-11-04T10:33:17+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 74
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ccc53be217",
+    "date": "2026-11-04T10:41:40+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "96af6f7c8a",
+    "date": "2026-11-04T10:42:50+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 60
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "95ef3be37d",
+    "date": "2026-11-04T10:52:33+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "773d5d999e",
+    "date": "2026-11-04T10:53:26+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bd038bb39d",
+    "date": "2026-11-04T10:54:27+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 58
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be6c1ed76b",
+    "date": "2026-11-04T10:54:59+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 31
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bb59d4c003",
+    "date": "2026-11-04T11:04:27+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "62b67e120f",
+    "date": "2026-11-04T11:04:35+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "81dd48c870",
+    "date": "2026-11-04T14:52:54+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7f58f56a2b",
+    "date": "2026-11-04T22:25:34+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d837a2a40f",
+    "date": "2026-11-04T22:31:11+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 380
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "484a959c1a",
+    "date": "2026-11-04T22:34:55+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "f8955e2a3e",
+    "date": "2026-11-05T10:12:44+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 738
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "d2242f9f58",
+    "date": "2026-11-05T10:14:50+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 229
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "9b8aa575cc",
+    "date": "2026-11-05T10:15:56+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 51
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "234d46c9d3",
+    "date": "2026-11-05T10:25:46+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 472
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "f02f0a3462",
+    "date": "2026-11-05T10:29:32+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 149
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "7ce1a8ca7b",
+    "date": "2026-11-05T10:32:49+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 82
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "19feca78af",
+    "date": "2026-11-05T10:34:02+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 122
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "ee4e9d43b2",
+    "date": "2026-11-05T10:36:07+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "b1cb6addb1",
+    "date": "2026-11-05T10:36:14+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 2210
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "36f77414f5",
+    "date": "2026-11-05T10:47:27+03:00",
+    "subject": "",
+    "score": 27,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "abea3879f2",
+    "date": "2026-11-05T10:50:45+03:00",
+    "subject": "",
+    "score": 25,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "8de229b983",
+    "date": "2026-11-05T10:51:46+03:00",
+    "subject": "",
+    "score": 26,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "3a4250a14b",
+    "date": "2026-11-05T10:57:17+03:00",
+    "subject": "",
+    "score": 24,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "d065d6d4f4",
+    "date": "2026-11-05T11:08:55+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "283f454c0d",
+    "date": "2026-11-05T11:36:21+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 149
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ac729c3daa",
+    "date": "2026-11-05T11:36:21+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 796
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5d6787bc4f",
+    "date": "2026-11-05T11:45:51+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 95
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "762937f563",
+    "date": "2026-11-05T11:49:01+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0f1b50b5be",
+    "date": "2026-11-05T12:15:50+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 82
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a6fd6c0ce0",
+    "date": "2026-11-05T12:18:30+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 112
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d6b55619fe",
+    "date": "2026-11-05T12:21:15+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 93
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7829179a3a",
+    "date": "2026-11-05T12:22:11+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e750d1e7ec",
+    "date": "2026-11-05T12:23:34+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 52
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "3a46b07864",
+    "date": "2026-11-05T13:40:21+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "880bbf2e16",
+    "date": "2026-11-05T13:40:38+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "eee9d17889",
+    "date": "2026-11-05T13:41:59+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b9d62f5775",
+    "date": "2026-11-05T13:42:31+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "72681a8cae",
+    "date": "2026-11-05T13:42:31+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "016522e035",
+    "date": "2026-11-05T13:51:16+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "69f0643efb",
+    "date": "2026-11-05T14:45:59+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 752
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "5fae98cc6d",
+    "date": "2026-11-05T15:03:58+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 359
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "6023d4b7ee",
+    "date": "2026-11-05T15:03:58+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 221
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "06004609bb",
+    "date": "2026-11-05T15:03:58+03:00",
+    "subject": "",
+    "score": 84,
+    "is_merge": false,
+    "lines": 50
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "4cb9725a6e",
+    "date": "2026-11-05T15:03:58+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 331
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "cfee5cf9a1",
+    "date": "2026-11-05T15:03:58+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 781
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "791eadd828",
+    "date": "2026-11-05T15:08:14+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1419
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "c96e7fe072",
+    "date": "2026-11-05T15:13:12+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "e4436981f3",
+    "date": "2026-11-05T15:13:13+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "b77c51a7af",
+    "date": "2026-11-05T15:24:05+03:00",
+    "subject": "",
+    "score": 38,
+    "is_merge": false,
+    "lines": 154
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "f43b5d3b5c",
+    "date": "2026-11-05T15:24:05+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 564
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "40afefa756",
+    "date": "2026-11-05T15:24:05+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 357
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "c120246d0b",
+    "date": "2026-11-05T15:24:05+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 538
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "88b19923d1",
+    "date": "2026-11-05T16:07:55+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 849
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "14ca861e0d",
+    "date": "2026-11-05T16:08:04+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1407
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "a2a66b11fc",
+    "date": "2026-11-05T16:08:04+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 466
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "eeefd24a12",
+    "date": "2026-11-05T18:35:10+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 80
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3e28f0f2c7",
+    "date": "2026-11-05T18:52:31+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7d1e33e3cf",
+    "date": "2026-11-05T18:52:31+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1946
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "340ce2ae21",
+    "date": "2026-11-05T19:06:30+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "fdd83d8e0b",
+    "date": "2026-11-05T19:14:28+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 101
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "17fa909abf",
+    "date": "2026-11-05T20:08:00+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 220
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "830dc03cd5",
+    "date": "2026-11-05T20:15:29+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d2d376b763",
+    "date": "2026-11-05T20:34:33+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1168
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "cf6e9f5004",
+    "date": "2026-11-05T20:39:02+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 251
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "654ecf779b",
+    "date": "2026-11-05T20:42:06+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 330
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3dae23d909",
+    "date": "2026-11-05T21:06:21+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d6990ef925",
+    "date": "2026-11-05T21:09:37+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 241
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d1df60b7eb",
+    "date": "2026-11-06T00:14:50+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 1036
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6894f86960",
+    "date": "2026-11-06T00:14:50+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 165
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0df923f13c",
+    "date": "2026-11-06T00:14:50+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1140
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f326545069",
+    "date": "2026-11-06T00:21:59+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "fc2f5d663c",
+    "date": "2026-11-06T00:27:47+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3173
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "416426bcb9",
+    "date": "2026-11-06T00:39:36+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 178
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "adcd29b07c",
+    "date": "2026-11-06T00:47:12+03:00",
+    "subject": "",
+    "score": 87,
+    "is_merge": false,
+    "lines": 121
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f9f5335bd3",
+    "date": "2026-11-06T00:50:03+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "58daea8ae1",
+    "date": "2026-11-06T00:55:09+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "701f758faa",
+    "date": "2026-11-06T00:55:10+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 352
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e55f2c0b70",
+    "date": "2026-11-06T01:01:02+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d17d1be3d0",
+    "date": "2026-11-06T01:04:04+03:00",
+    "subject": "",
+    "score": 81,
+    "is_merge": false,
+    "lines": 22
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c2ec17ad26",
+    "date": "2026-11-06T01:09:22+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "071ddefab3",
+    "date": "2026-11-06T01:15:37+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 665
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "975022c09d",
+    "date": "2026-11-06T01:26:18+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 62
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8c7ff3eda2",
+    "date": "2026-11-06T01:36:15+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 211
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fc238cf136",
+    "date": "2026-11-06T01:38:25+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a2b3a83c35",
+    "date": "2026-11-06T01:54:42+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 548
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "39b1618337",
+    "date": "2026-11-06T02:02:49+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 161
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6b9b2a42cb",
+    "date": "2026-11-06T02:11:48+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 71
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "efb654859e",
+    "date": "2026-11-06T11:27:11+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a9f244084e",
+    "date": "2026-11-06T11:28:04+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "b6007ccc4b",
+    "date": "2026-11-06T12:53:58+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "5818e7f60b",
+    "date": "2026-11-06T13:14:40+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "056b1f54be",
+    "date": "2026-11-06T14:11:18+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 2290
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ca2d654744",
+    "date": "2026-11-06T14:23:17+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 411
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "579104cbfd",
+    "date": "2026-11-06T14:25:52+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8a96279d47",
+    "date": "2026-11-06T15:06:41+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 355
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "91508d1db3",
+    "date": "2026-11-06T15:28:01+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0ec3f04707",
+    "date": "2026-11-06T15:28:01+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 393
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d496f9d9ec",
+    "date": "2026-11-06T15:34:05+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 375
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "56594748d7",
+    "date": "2026-11-06T15:40:08+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9ba537a034",
+    "date": "2026-11-06T15:51:10+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9cabb0bd9e",
+    "date": "2026-11-06T15:53:07+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a8be431b84",
+    "date": "2026-11-06T15:54:29+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2a7fb09c75",
+    "date": "2026-11-06T16:07:35+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 627
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "07c3f38dbb",
+    "date": "2026-11-06T16:07:44+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 107
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "2dbe370d80",
+    "date": "2026-11-06T16:08:35+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a10327cc3f",
+    "date": "2026-11-06T16:09:24+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 69
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6d44a3c369",
+    "date": "2026-11-06T16:10:31+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3487134627",
+    "date": "2026-11-06T16:11:26+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 85
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "43973ea08a",
+    "date": "2026-11-06T16:14:56+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 75
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "50786013e6",
+    "date": "2026-11-06T16:20:38+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 174
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cf0245f57e",
+    "date": "2026-11-06T16:21:22+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "99deea1fa5",
+    "date": "2026-11-06T16:24:11+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 568
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "379e5779e5",
+    "date": "2026-11-06T16:26:12+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "906ec4b543",
+    "date": "2026-11-06T16:28:21+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 418
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "49362c5a8c",
+    "date": "2026-11-06T16:28:47+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6e80051f90",
+    "date": "2026-11-06T16:29:34+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 316
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "50c71c110b",
+    "date": "2026-11-06T16:33:05+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 363
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "d2b084e44c",
+    "date": "2026-11-06T16:34:12+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 47
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "3b7e5a63f0",
+    "date": "2026-11-06T16:44:03+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 569
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "7d145ecd6a",
+    "date": "2026-11-06T16:44:31+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 57
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "2467b11a90",
+    "date": "2026-11-06T16:44:31+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 27
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "f100b4edb8",
+    "date": "2026-11-06T16:45:40+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8344506e17",
+    "date": "2026-11-06T16:52:30+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 179
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "524c7502f8",
+    "date": "2026-11-06T16:52:32+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "bcb2741147",
+    "date": "2026-11-06T16:52:32+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 165
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "95a8269c67",
+    "date": "2026-11-06T16:52:32+03:00",
+    "subject": "",
+    "score": 71,
+    "is_merge": false,
+    "lines": 390
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4914671eae",
+    "date": "2026-11-06T16:52:38+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4f15fd35c1",
+    "date": "2026-11-06T16:52:46+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 150
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "a7c5f8c85a",
+    "date": "2026-11-06T17:07:42+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 250
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "ae6dcea86d",
+    "date": "2026-11-06T17:11:05+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fb30f6da4f",
+    "date": "2026-11-06T17:14:38+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "3e594f15ba",
+    "date": "2026-11-06T17:17:52+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 287
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "a9de1f58bb",
+    "date": "2026-11-06T17:21:59+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 414
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "5ae7b057fb",
+    "date": "2026-11-06T17:32:55+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 455
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "e068ceff2b",
+    "date": "2026-11-06T17:37:36+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 162
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "319b7355b4",
+    "date": "2026-11-06T18:00:02+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 940
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "60d9f7545b",
+    "date": "2026-11-06T18:02:17+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 229
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "9d9b680b63",
+    "date": "2026-11-06T18:02:49+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 449
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "e8e580e1f1",
+    "date": "2026-11-06T18:25:37+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 37
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "be25ae1aea",
+    "date": "2026-11-06T18:25:37+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 121
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "3fdcf2c5d2",
+    "date": "2026-11-06T18:30:52+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "8f87706ee0",
+    "date": "2026-11-06T18:30:52+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "nostaljik-dikenler",
+    "hash": "fb9a7e3489",
+    "date": "2026-11-06T18:31:47+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 1597
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b8479c8ec7",
+    "date": "2026-11-06T18:38:30+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9078653294",
+    "date": "2026-11-06T18:38:43+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 22
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "f39c53472e",
+    "date": "2026-11-06T18:38:53+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "e65bec3e90",
+    "date": "2026-11-06T18:38:53+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 191
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a51c9c3789",
+    "date": "2026-11-06T18:39:05+03:00",
+    "subject": "",
+    "score": 71,
+    "is_merge": false,
+    "lines": 372
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "35d8cb1fab",
+    "date": "2026-11-06T18:45:46+03:00",
+    "subject": "",
+    "score": 75,
+    "is_merge": false,
+    "lines": 57175
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6ab58e4fa2",
+    "date": "2026-11-06T21:42:21+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3486
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bd27b73b2c",
+    "date": "2026-11-06T21:42:58+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ecdeaeb266",
+    "date": "2026-11-06T21:46:17+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 114
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "fe7ffdbaec",
+    "date": "2026-11-06T21:48:33+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 295
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "301e1b769f",
+    "date": "2026-11-06T21:55:11+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "45a58d1cce",
+    "date": "2026-11-06T22:02:32+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e6fd84bb52",
+    "date": "2026-11-06T22:04:39+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 330
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "c0686d764d",
+    "date": "2026-11-06T22:14:21+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 326
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "89db7f47da",
+    "date": "2026-11-06T22:25:20+03:00",
+    "subject": "",
+    "score": 69,
+    "is_merge": false,
+    "lines": 244
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1c2b48f95a",
+    "date": "2026-11-06T22:33:01+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 150
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "5b756dced4",
+    "date": "2026-11-06T22:43:02+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 187
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6e5ca84830",
+    "date": "2026-11-06T22:43:28+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 161
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "142cfe348e",
+    "date": "2026-11-06T22:43:49+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cb6cb674da",
+    "date": "2026-11-06T22:46:09+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "71a313a99c",
+    "date": "2026-11-06T22:46:36+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "2737a028b4",
+    "date": "2026-11-06T23:06:15+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3ce40609c5",
+    "date": "2026-11-06T23:17:40+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "ffef866e47",
+    "date": "2026-11-06T23:31:02+03:00",
+    "subject": "",
+    "score": 38,
+    "is_merge": false,
+    "lines": 203
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6b2915142a",
+    "date": "2026-11-06T23:32:19+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 1123
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "52e4a2e186",
+    "date": "2026-11-06T23:32:19+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2795
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5f0e4cff39",
+    "date": "2026-11-06T23:32:19+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 77
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9c7e3b3d62",
+    "date": "2026-11-06T23:32:20+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 352
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1234e784eb",
+    "date": "2026-11-06T23:32:30+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "420259fabf",
+    "date": "2026-11-06T23:35:55+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0a817884a2",
+    "date": "2026-11-06T23:40:51+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d08d5eba55",
+    "date": "2026-11-06T23:50:06+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 643
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7b65255b6c",
+    "date": "2026-11-06T23:52:03+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 301
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "302c3ec41b",
+    "date": "2026-11-06T23:52:04+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 120
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4ed1234bfb",
+    "date": "2026-11-06T23:54:25+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "50020f4549",
+    "date": "2026-11-06T23:54:57+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 354
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d749fd559f",
+    "date": "2026-11-06T23:55:27+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "17f4d6f237",
+    "date": "2026-11-07T00:01:51+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a0e8343e17",
+    "date": "2026-11-07T00:03:44+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5c8fa5f6a0",
+    "date": "2026-11-07T00:17:54+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 172
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2a63b06c6a",
+    "date": "2026-11-07T00:18:25+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cb9d8989a6",
+    "date": "2026-11-07T00:19:52+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "7a8b3e4356",
+    "date": "2026-11-07T10:58:40+03:00",
+    "subject": "fix(gizlilik): gonderilmesi istenen gunlukler ev klasoru yolu tasimaz (bulgu 1)",
+    "score": 66,
+    "is_merge": false,
+    "lines": 449
+  },
+  {
+    "repo": "sesver",
+    "hash": "deb7bd87ea",
+    "date": "2026-11-07T11:00:14+03:00",
+    "subject": "fix(gizlilik): uretim metni diskteki gunluge hic yazilmaz; eski surum gunlugu rapora girmez (bulgu 2)",
+    "score": 61,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "sesver",
+    "hash": "974d368bbc",
+    "date": "2026-11-07T11:01:52+03:00",
+    "subject": "fix(hizli-mod): EMA agirliklari her yuklemede SHA-256 ile dogrulanir, dogrulanan bayt yuklenir (bulgu 3)",
+    "score": 61,
+    "is_merge": false,
+    "lines": 114
+  },
+  {
+    "repo": "sesver",
+    "hash": "ab23298cfb",
+    "date": "2026-11-07T11:03:06+03:00",
+    "subject": "fix(masaustu): rapor js_api'si yalniz baslatma hatasi ekraninda calisir (bulgu 4)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "sesver",
+    "hash": "00a62b53d4",
+    "date": "2026-11-07T11:03:46+03:00",
+    "subject": "ci(guvenlik): butun action'lar commit SHA'sina sabit, surum yorumlu (bulgu 5)",
+    "score": 50,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "sesver",
+    "hash": "85219bdaa2",
+    "date": "2026-11-07T11:05:14+03:00",
+    "subject": "test(hijyen): depoda gelistiricinin yerel ev klasoru yolu yok (bulgu 7)",
+    "score": 50,
+    "is_merge": false,
+    "lines": 76
+  },
+  {
+    "repo": "sesver",
+    "hash": "03dc085f2b",
+    "date": "2026-11-07T11:10:17+03:00",
+    "subject": "docs(signpath): Code signing policy ve gizlilik politikasi; kurulum .exe dosya ozellikleri",
+    "score": 38,
+    "is_merge": false,
+    "lines": 198
+  },
+  {
+    "repo": "sesver",
+    "hash": "b755344ef1",
+    "date": "2026-11-07T11:12:31+03:00",
+    "subject": "chore(surum): 1.2.1",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "sesver",
+    "hash": "8ae788eb2f",
+    "date": "2026-11-07T11:12:31+03:00",
+    "subject": "docs(readme): bakim rolu satirinda marka yazimi HamaratLabs kuralina uyar",
+    "score": 24,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "bfc0e9c67a",
+    "date": "2026-11-07T11:24:38+03:00",
+    "subject": "",
+    "score": 76,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "sesver",
+    "hash": "69499dcf51",
+    "date": "2026-11-07T11:28:06+03:00",
+    "subject": "feat(kuyruk): TXT/CSV toplu ice aktarma onizlemesi (UTF-8/BOM/UTF-16/Windows-1254, , ; sekme, TR/EN baslik) + ornek dosyalar ve testler",
+    "score": 92,
+    "is_merge": false,
+    "lines": 513
+  },
+  {
+    "repo": "sesver",
+    "hash": "018a51f3b4",
+    "date": "2026-11-07T11:28:06+03:00",
+    "subject": "feat(kuyruk): kalici uretim kuyrugu cekirdegi, uzun metin bolme/birlestirme, uyku engeli (arayuze bagli degil) + testler",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2479
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8d4cf86874",
+    "date": "2026-11-07T11:28:12+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 931
+  },
+  {
+    "repo": "sesver",
+    "hash": "a49f2308a2",
+    "date": "2026-11-07T11:36:21+03:00",
+    "subject": "fix(marka): kurulum .exe telif satirinda HamaratLabs yazimi; depoda Hamaratlabs kalmaz",
+    "score": 56,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
+    "repo": "sesver",
+    "hash": "18f88c6003",
+    "date": "2026-11-07T11:46:32+03:00",
+    "subject": "fix(kurulum): maskesiz gunluk hic gosterilmez, gunluk UTF-8; kurulumda gizlilik ozeti ve guncelleme secenegi",
+    "score": 69,
+    "is_merge": false,
+    "lines": 879
+  },
+  {
+    "repo": "sesver",
+    "hash": "4748076c48",
+    "date": "2026-11-07T11:49:03+03:00",
+    "subject": "fix(gunluk): satir sonu olmayan uzun cikti maskelenmeden once kesilmez (bulgu C)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
+    "repo": "sesver",
+    "hash": "b5c9dc80f5",
+    "date": "2026-11-07T11:50:13+03:00",
+    "subject": "docs(gizlilik): basvuru asamasi baglami, indirme CDN'leri, kurulumdaki guncelleme secenegi (bulgu D, E)",
+    "score": 33,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "sesver",
+    "hash": "7ac5ef22ad",
+    "date": "2026-11-07T11:52:35+03:00",
+    "subject": "ci(kurulum): hata yolu testi; paylasilabilir gunluk maskeli, guncelleme secenegi ayarlar.json'a yansir",
+    "score": 51,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "sesver",
+    "hash": "9e04aab6fa",
+    "date": "2026-11-07T11:58:08+03:00",
+    "subject": "docs(kurulum): kurulum adimlari gizlilik sayfasini anlatir; Gunlugu ac yoksa yalniz adim istenir",
+    "score": 26,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "baecd06026",
+    "date": "2026-11-07T12:15:04+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cbe6e66f39",
+    "date": "2026-11-07T12:16:22+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2222
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ec10cda3d8",
+    "date": "2026-11-07T12:17:58+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "5a107376aa",
+    "date": "2026-11-07T12:24:15+03:00",
+    "subject": "fix(ci): kurulum .exe surum bilgisindeki Inno bosluk yer tutuculari imzadan once kirpilir; denetim tam esitlik",
+    "score": 67,
+    "is_merge": false,
+    "lines": 573
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b12fe428f3",
+    "date": "2026-11-07T12:26:54+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 82
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "af338c91d9",
+    "date": "2026-11-07T12:32:46+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 243
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "14001235ab",
+    "date": "2026-11-07T12:33:05+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 92
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6960be22f4",
+    "date": "2026-11-07T12:33:05+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 77
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "92f5152cc3",
+    "date": "2026-11-07T12:33:05+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 427
+  },
+  {
+    "repo": "sesver",
+    "hash": "687908028c",
+    "date": "2026-11-07T12:35:31+03:00",
+    "subject": "fix(kurulum): gizlilik ozeti README tablosundaki tum baglantilari sayar (bulgu F)",
+    "score": 61,
+    "is_merge": false,
+    "lines": 87
+  },
+  {
+    "repo": "sesver",
+    "hash": "065ca7105e",
+    "date": "2026-11-07T12:35:44+03:00",
+    "subject": "fix(ayarlar): beklenmedik bicimdeki ayarlar.json yerinde duzenlenmez, bozugu once yedeklenir (bulgu G)",
+    "score": 66,
+    "is_merge": false,
+    "lines": 392
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2978a12177",
+    "date": "2026-11-07T12:39:21+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 145
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cedb15f363",
+    "date": "2026-11-07T12:42:29+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 130
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "f74d749ad9",
+    "date": "2026-11-07T12:42:47+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6a93ae7091",
+    "date": "2026-11-07T12:44:18+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4726c0d3a6",
+    "date": "2026-11-07T12:49:54+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "528da285d6",
+    "date": "2026-11-07T12:53:28+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "9afe37cb18",
+    "date": "2026-11-07T13:04:33+03:00",
+    "subject": "feat(kuyruk): uretim kuyrugu arayuze baglandi (taslak A + D)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3410
+  },
+  {
+    "repo": "sesver",
+    "hash": "91daed0a60",
+    "date": "2026-11-07T14:01:15+03:00",
+    "subject": "fix(ayarlar): 'Acilista guncellemeleri denetle' cagrilabilir deger yerine sabit deger + Ayarlar acilinca yenileme",
+    "score": 55,
+    "is_merge": false,
+    "lines": 15
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6022960f29",
+    "date": "2026-11-07T14:17:11+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "dd2a011eaf",
+    "date": "2026-11-07T14:17:11+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "638db7e2b6",
+    "date": "2026-11-07T14:17:11+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 56
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "92c9c18821",
+    "date": "2026-11-07T14:17:11+03:00",
+    "subject": "",
+    "score": 23,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "065774f356",
+    "date": "2026-11-07T14:17:19+03:00",
+    "subject": "",
+    "score": 76,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9892af7976",
+    "date": "2026-11-07T14:30:44+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 72
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a194000f7d",
+    "date": "2026-11-07T14:30:44+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 193
+  },
+  {
+    "repo": "sesver",
+    "hash": "a49cfb48c9",
+    "date": "2026-11-07T14:56:12+03:00",
+    "subject": "fix(kuyruk-arayuz): eylem cubugunda aciklama daralmasin; 390 px'te liste dugmeleri ayri satirda",
+    "score": 52,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7a2fef4f40",
+    "date": "2026-11-07T15:04:49+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fa7d55d68a",
+    "date": "2026-11-07T15:10:07+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1499a1d620",
+    "date": "2026-11-07T15:12:36+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 151
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "40b368361b",
+    "date": "2026-11-07T15:12:36+03:00",
+    "subject": "",
+    "score": 20,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "bddb6a8b04",
+    "date": "2026-11-07T15:15:05+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "45c1d16698",
+    "date": "2026-11-07T20:08:56+03:00",
+    "subject": "Merge main (v1.2.1) into release/1.3.0",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "sesver",
+    "hash": "12a56ac7e5",
+    "date": "2026-11-07T20:09:03+03:00",
+    "subject": "chore(surum): 1.3.0",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "sesver",
+    "hash": "2cef61eebc",
+    "date": "2026-11-07T20:12:33+03:00",
+    "subject": "test(guncelleme): eski/yeni surum kabul testi VERSION'dan bagimsiz",
+    "score": 47,
+    "is_merge": false,
+    "lines": 32
+  },
+  {
+    "repo": "sesver",
+    "hash": "f4179096f2",
+    "date": "2026-11-07T20:15:01+03:00",
+    "subject": "fix(kuyruk): parca ve referans metni modelden once maskeye girer (guvenlik A)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 47
+  },
+  {
+    "repo": "sesver",
+    "hash": "ecee7fd537",
+    "date": "2026-11-07T20:17:23+03:00",
+    "subject": "fix(kuyruk): kuyruk.json kimlik ve yollari yuklemede denetlenir (guvenlik B)",
+    "score": 62,
+    "is_merge": false,
+    "lines": 130
+  },
+  {
+    "repo": "sesver",
+    "hash": "a50ae9e71d",
+    "date": "2026-11-07T20:19:54+03:00",
+    "subject": "fix(ice-aktarma): uzun CSV hucresi anlasilir hata, boyut okumadan once (guvenlik C)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "160a7fe8d1",
+    "date": "2026-11-08T11:37:37+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 368
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2498b11b27",
+    "date": "2026-11-08T11:37:37+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 178
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "58c866e1b1",
+    "date": "2026-11-08T11:37:37+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2181
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "19f8f3e022",
+    "date": "2026-11-08T11:41:50+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   }
 ]
