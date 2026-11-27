@@ -32,7 +32,7 @@ export const FEATURED = [
     name: 'SesVer',
     stage: 'beta',
     lead: 'Ücretsiz, yerel ve açık kaynak Türkçe ses üretimi ve klonlama. Yazdığını kendi bilgisayarında sese çevirir.',
-    points: ['Hazır Türkçe sesler', 'Tarif ederek yeni ses tasarla', 'Kendi sesini klonla', 'Uzun metinler için üretim kuyruğu, TXT/CSV ile toplu aktarma', 'Bilgisayarında çalışır, buluta gönderilmez', 'NVIDIA ve AMD ekran kartıyla hızlanır', 'Arayüz Türkçe dahil 11 dilde', 'Ücretsiz ve açık kaynak'],
+    points: ['Hazır Türkçe sesler', 'Tarif ederek yeni ses tasarla', 'Kendi sesini klonla, referansı mikrofonla kaydet', 'Uzun metinler için üretim kuyruğu, TXT/CSV ile toplu aktarma', 'Bilgisayarında çalışır, buluta gönderilmez', 'NVIDIA ve AMD ekran kartıyla hızlanır', 'Arayüz Türkçe dahil 11 dilde', 'Ücretsiz ve açık kaynak'],
     platform: 'macOS · WINDOWS',
     download: 'https://github.com/hamarat52/sesver',
     downloadLabel: "GitHub'dan indir",
@@ -64,7 +64,7 @@ export const APPS = [
     internal: true,
     short: 'Ajan ekibini tarayıcıdan yönet',
     lead: "Hermes ajanlarımı tarayıcıdan yöneten panel: kendi Mac'imde çalışır, yalnız özel ağım (tailnet) üzerinden erişilir.",
-    points: ['Ajanlarla sohbet ve gruplar', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli'],
+    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli'],
     platform: 'WEB · İÇ KULLANIM'
   },
   {
@@ -179,6 +179,11 @@ export const APPS = [
 
 export const LOG = [
   {
+    // sesver v1.4.2 (GitHub sürümü 2026-11-26), CHANGELOG 1.4.1 + 1.4.2. Mac DMG sürüm notuna göre hâlâ 1.4.0.
+    tag: 'KASIM 2026 · SESVER',
+    text: "SesVer 1.4.2 yayında. Ses Oluştur ve Ses Klonlama'da referans ses doğrudan mikrofonla kaydedilebiliyor, kayıt yalnız bilgisayarda kalıyor. Aday kartlarında seed ve üretim süresi görünüyor, tek bir aday yeniden üretilebiliyor. Ayarlar'da «Güncellemeleri şimdi denetle» düğmesi var. Mac kurulum dosyası şimdilik 1.4.0, Mac 1.4.2 Apple onayını bekliyor."
+  },
+  {
     tag: 'KASIM 2026 · SESVER',
     text: 'SesVer 1.4.0 yayında. Uzun metinler üretim kuyruğuyla sırayla seslendiriliyor, TXT ve CSV dosyalarından toplu aktarma var. Açılışta tıklayınca geçilen kısa bir karşılama ekranı geliyor, çalışma alanı daha geniş. Ürün sayfasında kısa bir tanıtım videosu var.'
   },
@@ -192,7 +197,7 @@ export const LOG = [
   },
   {
     tag: 'KASIM 2026 · WINGWIRE',
-    text: "Android uygulamasına 8 ana ekran widget'ı geldi. 0.3.3 ile alt menüde hangi bölümlerin duracağı seçilebiliyor. 0.3.4'te Diğer menüsü alt barın sonuna taşındı, uygulama içi güncelleme eklendi. 0.3.5 ile web'deki Yapılacaklar listesi telefona geldi: hızlı ekleme ve düzenleme. 0.3.6 ile 0.3.10 arasında alt bar sadeleşti: en çok dört öğe var, «Diğer»e basınca bar yukarı doğru açılıyor. 0.3.11'de Ayarlar yenilendi: üstte dört hızlı karo (Koyu tema, Servisler, Bağlantı, Anahtarlar), altında gruplanmış liste. 0.3.13 ile medya indirirken kalite seçiliyor, dosya doğrudan Galeriye kaydediliyor, ilerleme bildirimde görünüyor. 0.3.16 ile sohbetteki ataç düğmesi galeri ızgarası ve dosya sekmesi olan bir ekleme sayfası açıyor. 0.3.17'de Santral'a yüzen bir sesli buton geldi: basılı tutup konuşuluyor, beklerken yıldız akışı oynuyor. 0.3.20 ile videolar Reels tarzı tam ekran izleniyor: çift dokunuşla 10 sn ileri ya da geri, basılı tutunca 2 kat hız. 0.3.21'de Santral alt çubuğun içine yerleşti."
+    text: "Android uygulamasına 8 ana ekran widget'ı geldi. 0.3.3 ile alt menüde hangi bölümlerin duracağı seçilebiliyor. 0.3.4'te Diğer menüsü alt barın sonuna taşındı, uygulama içi güncelleme eklendi. 0.3.5 ile web'deki Yapılacaklar listesi telefona geldi: hızlı ekleme ve düzenleme. 0.3.6 ile 0.3.10 arasında alt bar sadeleşti: en çok dört öğe var, «Diğer»e basınca bar yukarı doğru açılıyor. 0.3.11'de Ayarlar yenilendi: üstte dört hızlı karo (Koyu tema, Servisler, Bağlantı, Anahtarlar), altında gruplanmış liste. 0.3.13 ile medya indirirken kalite seçiliyor, dosya doğrudan Galeriye kaydediliyor, ilerleme bildirimde görünüyor. 0.3.16 ile sohbetteki ataç düğmesi galeri ızgarası ve dosya sekmesi olan bir ekleme sayfası açıyor. 0.3.17'de Santral'a yüzen bir sesli buton geldi: basılı tutup konuşuluyor, beklerken yıldız akışı oynuyor. 0.3.20 ile videolar Reels tarzı tam ekran izleniyor: çift dokunuşla 10 sn ileri ya da geri, basılı tutunca 2 kat hız. 0.3.21'de Santral alt çubuğun içine yerleşti. 0.3.33'te Santral konuşurken tepki veriyor: yıldızlar ve buton mavi yanıyor, 2 sn ses gelmezse «Sesin gelmiyor» uyarısı çıkıyor. 0.3.35 ile bir model cevap veremeyince sıradaki modele geçiliyor; sohbette cevabın hangi modelden geldiği görünüyor, yedeğe düşülünce uyarı çıkıyor. 0.3.36'da Ajan akışı geldi: hangi ajanın hangisini başlattığı ve şu an neyin çalıştığı Şerit ya da Ağaç görünümünde, dallar açılıp kapanıyor."
   },
   {
     tag: 'KASIM 2026 · KİTABE',
@@ -200,7 +205,7 @@ export const LOG = [
   },
   {
     tag: 'KASIM 2026 · WINGWIRE WEB',
-    text: 'Yapılacaklar modülü eklendi: ay ve hafta takvimi, sağ panelden hızlı ekleme, sohbetten /me ile görev. Paylaşımlar takviminde gönderiye tıklayınca önizleme açılıyor, yayınlanan gönderinin linki görünüyor. Görsel, video ve seslendirmeli video tek bir Oluştur ekranından üretiliyor; Ses Stüdyosu eklendi. Ayarlar telefonla aynı düzene geçti: dört hızlı karo ve gruplar. Galerideki İndir menüsünden kalite seçiliyor.'
+    text: 'Yapılacaklar modülü eklendi: ay ve hafta takvimi, sağ panelden hızlı ekleme, sohbetten /me ile görev. Paylaşımlar takviminde gönderiye tıklayınca önizleme açılıyor, yayınlanan gönderinin linki görünüyor. Görsel, video ve seslendirmeli video tek bir Oluştur ekranından üretiliyor; Ses Stüdyosu eklendi. Ayarlar telefonla aynı düzene geçti: dört hızlı karo ve gruplar. Galerideki İndir menüsünden kalite seçiliyor. Panelde Ajan akışı var: hangi ajanın hangisini başlattığı Şerit ya da Ağaç görünümünde; Genel bakışta «Sen yokken» kartı, sol panelde «N ajan çalışıyor · M seni bekliyor» hapı. Sohbette bir model cevap veremeyince yedek modele geçiliyor ve bu görünüyor.'
   },
   {
     tag: 'EKİM 2026 · KİTABE',
