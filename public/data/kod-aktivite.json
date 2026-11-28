@@ -36799,5 +36799,59 @@
     "score": 40,
     "is_merge": false,
     "lines": 3
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "e5748eef88",
+    "date": "2026-11-28T12:11:38+03:00",
+    "subject": "feat(ajanlar): Ajan akışı telefona uygun — Önce durum (Seni bekliyor → Çalışıyor → Bitti), Bitti «Son | Profil» kümesi, kısa iş katlama; Şerit/Ağaç ve zaman ekseni kaldırıldı",
+    "score": 95,
+    "is_merge": false,
+    "lines": 4606
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "10b772ca14",
+    "date": "2026-11-28T12:28:43+03:00",
+    "subject": "docs(qa): akis-mobil emülatör görüntüleri (açık + koyu, 24) ve 44 ajanlı ağaçta kare ölçümü; çekim betiği yeni düzene geçti",
+    "score": 33,
+    "is_merge": false,
+    "lines": 171
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7ce7afceda",
+    "date": "2026-11-28T12:28:43+03:00",
+    "subject": "fix(ajanlar): Ajan akışı satırlarında ≈ $0,00 ve küme içinde tekrar eden profil adı yazılmaz; ölçülemeyen küme «ölçülmez»; alt çubuk liste sonunda son bölümü seçer",
+    "score": 58,
+    "is_merge": false,
+    "lines": 37
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0729c6de4a",
+    "date": "2026-11-28T12:30:43+03:00",
+    "subject": "docs(qa): akis-mobil RAPOR — telefon düzeni (konsept A + profil kümesi), testler, görüntüler, kare ölçümü",
+    "score": 34,
+    "is_merge": false,
+    "lines": 225
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "85e34187d1",
+    "date": "2026-11-28T12:33:39+03:00",
+    "subject": "chore(release): 0.3.37 (versionCode 42) — Ajan akışı telefona uygun: önce seni bekleyenler, sonra çalışanlar ve bitenler; bitenler profile göre toplanabilir",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1922a9791f",
+    "date": "2026-11-28T12:33:39+03:00",
+    "subject": "docs(qa): akis-mobil siberguvenlik (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 54
   }
 ]
