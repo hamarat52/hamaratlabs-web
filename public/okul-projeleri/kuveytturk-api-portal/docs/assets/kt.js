@@ -273,7 +273,7 @@
     pal.className = 'pal'; pal.hidden = true;
     pal.innerHTML =
       '<div class="pal-box" role="dialog" aria-modal="true" aria-label="' + (en() ? 'Search the docs' : 'Dokümanlarda ara') + '">' +
-      '<div class="pal-in"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>' +
+      '<div class="pal-in"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>' +
       '<input type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="' + (en() ? 'Search pages and endpoints' : 'Sayfa ya da uç nokta ara') + '">' +
       '<button type="button" class="pal-x">Esc</button></div>' +
       '<ul class="pal-res" id="pal-list" role="listbox" aria-label="' + (en() ? 'Results' : 'Sonuçlar') + '"></ul>' +

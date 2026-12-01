@@ -1021,7 +1021,11 @@ button.btn { border: 0; font: inherit; cursor: pointer; }
 .fcards > li.aktif .fc-ui { opacity: 1; }
 .fcards > li.aktif:not(:last-child)::after { background: var(--green-2); color: #fff; }
 
-/* Kurulum: net varsayılan (yapay zekâ), elle kurulum ikincil bağlantı */
+/* Kurulum (Ek 5): tek hiyerarşi. Başlık + tek cümle kartla aynı 980 px kapsayıcıda, aynı sol hizada */
+.kur-bas { max-width: 980px; margin: 0 auto; }
+.kur-bas h2 { margin: 0; font-family: var(--display); font-weight: 600; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.05; letter-spacing: -.03em; max-width: 20ch; text-wrap: balance; }
+.kur-bas p { margin: 14px 0 0; font-size: 18px; line-height: 1.5; color: var(--ink-2); max-width: 58ch; }
+.setup-win .win-body > .prompt:first-child { margin-top: 0; }
 .setup .setup-win { margin-top: 36px; box-shadow: 0 0 0 2px var(--green-2), 0 30px 60px -36px rgba(0,104,83,.4); }
 .setup-win .win-bar b { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 /* Talimatı kopyala (Ek 3): talimat kutusunun başlık çubuğunda sağ üstte, dolu ve belirgin (koyu çubukta açık yeşil + koyu metin) */
@@ -1121,8 +1125,9 @@ button.kopya-ust.kopyalandi { background: #a6e2bb; }
 }
 @media (max-width: 760px) { .demo-tekrar { right: 14px; top: 12px; } }
 
-/* ---------- "Asistan hazırlar, son onay sizde": üç kart sırayla oynar, araç sütunları eşlik eder (m17) ---------- */
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* ---------- "Asistan hazırlar, son onay sizde": üç kart sırayla oynar, araç sütunları eşlik eder (m17) ----------
+   Metin HTML'de bir kez (.tam) durur; yazı katmanı (.yaz) ve gizleme JS'in satır içi stilleriyle gelir (Ek 5):
+   CSS hiç yüklenmese de kartta metin tek kez görünür. */
 .how h2 { max-width: 20ch; }
 .how-yan { display: flex; align-items: center; gap: 12px; }
 .how-tekrar { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border: 0; border-radius: 999px; background: #fff; box-shadow: 0 0 0 1px var(--line); cursor: pointer; font-size: 13px; font-weight: 500; color: var(--ink-2); }
@@ -1131,9 +1136,6 @@ button.kopya-ust.kopyalandi { background: #a6e2bb; }
 .how-sahne > li { position: relative; transition: box-shadow .3s ease-out, opacity .3s ease-out; }
 .how-sahne .n { transition: background-color .25s ease-out, color .25s ease-out; }
 .how-sahne .yazilir { position: relative; }
-.how-sahne .yazilir .yaz { display: none; }
-.how-sahne.oyun .yazilir .tam { visibility: hidden; }
-.how-sahne.oyun .yazilir .yaz { display: block; position: absolute; inset: 0; padding: inherit; }
 .how-sahne .say { margin-top: auto; align-self: stretch; max-width: none; text-align: left; font-family: var(--ui); font-size: 15.5px; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--ink); background: var(--bg); border-radius: 14px 14px 14px 4px; padding: 11px 14px; }
 .how-sahne .line { margin-top: auto; }
 .how-sahne .sonuc { display: block; min-height: 1.4em; font-size: 13px; font-weight: 500; color: var(--green-2); }
@@ -1174,11 +1176,17 @@ button.kopya-ust.kopyalandi { background: #a6e2bb; }
 .deste { position: relative; width: min(100%, 400px); height: 300px; }
 .dk { --i: 0; position: absolute; left: 0; right: 0; bottom: 0; height: 250px; display: flex; flex-direction: column; gap: 12px; padding: 20px 22px; border-radius: 20px; background: #fff; box-shadow: 0 1px 0 rgba(11,26,21,.04), 0 calc(8px + var(--i) * -2px) calc(30px - var(--i) * 6px) -14px rgba(11,26,21,calc(.32 - var(--i) * .06));
   transform: translateY(calc(var(--i) * -20px)) scale(calc(1 - var(--i) * .055)); transform-origin: 50% 0; z-index: calc(10 - var(--i)); opacity: calc(1 - var(--i) * .12);
-  transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .35s ease-out, box-shadow .45s ease-out; }
+  transition: transform .32s cubic-bezier(.2,.7,.2,1), opacity .32s ease-out, box-shadow .32s ease-out; }
 .dk[data-i="0"] { --i: 0; } .dk[data-i="1"] { --i: 1; } .dk[data-i="2"] { --i: 2; } .dk[data-i="3"] { --i: 3; opacity: 0; }
-.dk.cikan { transform: translateY(34px) scale(.97); opacity: 0; z-index: 11; transition: transform .32s ease-in, opacity .26s ease-in; }
-.dk[data-i="1"] > *:not(header), .dk[data-i="2"] > *:not(header), .dk[data-i="3"] > *:not(header) { opacity: .0; transition: opacity .25s ease-out; }
-.dk[data-i="0"] > * { opacity: 1; transition: opacity .3s ease-out .12s; }
+/* Çıkan kart yukarı-arkaya kayar ve solar; aynı 320 ms'de sıradaki öne gelir (Ek 5) */
+.dk.cikan { transform: translateY(-72px) scale(.88); opacity: 0; z-index: 11; transition: transform .32s cubic-bezier(.4,0,.2,1), opacity .32s ease-in; }
+.dk[data-i="1"] > *:not(header), .dk[data-i="2"] > *:not(header), .dk[data-i="3"] > *:not(header) { opacity: .0; transition: opacity .2s ease-out; }
+.dk[data-i="0"] > * { opacity: 1; transition: opacity .25s ease-out .08s; }
+/* Reduced motion: kartlar aynı yerde, yalnız opaklıkla geçiş (6 sn aralık, ortak.js) */
+.deste.sakin .dk { transform: none; opacity: 0; }
+.deste.sakin .dk[data-i="0"] { opacity: 1; }
+.deste.sakin .dk > * { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .deste.sakin .dk { transition: opacity .6s ease !important; } }
 .dk header { display: flex; align-items: center; gap: 10px; font-size: 15px; }
 .dk header b { font-weight: 600; color: var(--ink); }
 .dk-ic { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: #eef5f0; color: var(--green-2); }

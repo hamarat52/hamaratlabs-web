@@ -126,3 +126,15 @@ figure.q-kart figcaption .src a { color: var(--ink-3, #59665f); text-underline-o
 /* Küçük dipnot: kaynak ikonu + iç notlar */
 .dipnot-satir { display: flex; align-items: flex-start; gap: 8px; margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-3, #59665f); }
 .dipnot-satir .kaynak { flex: none; margin-top: -3px; }
+
+/* ---------- Koyu kod/talimat kutularında koyu kaydırma çubuğu (Ek 5, madde 6) ----------
+   Yalnız koyu zeminli kaydırılabilir kutular; açık zeminli kutular sistem çubuğunda kalır.
+   Chrome/Edge/Firefox scrollbar-color'u, Safari ::-webkit-scrollbar'ı kullanır. */
+.prompt pre, .prompt-box pre, .code-card pre, pre.snip, .console pre {
+  color-scheme: dark; scrollbar-color: #4b6a5e transparent; scrollbar-width: thin; }
+.prompt pre:hover, .prompt-box pre:hover, .code-card pre:hover, pre.snip:hover, .console pre:hover { scrollbar-color: #6b8b7e transparent; }
+.prompt pre::-webkit-scrollbar, .prompt-box pre::-webkit-scrollbar, .code-card pre::-webkit-scrollbar, pre.snip::-webkit-scrollbar, .console pre::-webkit-scrollbar { width: 8px; height: 8px; }
+.prompt pre::-webkit-scrollbar-track, .prompt-box pre::-webkit-scrollbar-track, .code-card pre::-webkit-scrollbar-track, pre.snip::-webkit-scrollbar-track, .console pre::-webkit-scrollbar-track,
+.prompt pre::-webkit-scrollbar-corner, .prompt-box pre::-webkit-scrollbar-corner, .code-card pre::-webkit-scrollbar-corner, pre.snip::-webkit-scrollbar-corner, .console pre::-webkit-scrollbar-corner { background: transparent; }
+.prompt pre::-webkit-scrollbar-thumb, .prompt-box pre::-webkit-scrollbar-thumb, .code-card pre::-webkit-scrollbar-thumb, pre.snip::-webkit-scrollbar-thumb, .console pre::-webkit-scrollbar-thumb { background: #4b6a5e; border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }
+.prompt pre::-webkit-scrollbar-thumb:hover, .prompt-box pre::-webkit-scrollbar-thumb:hover, .code-card pre::-webkit-scrollbar-thumb:hover, pre.snip::-webkit-scrollbar-thumb:hover, .console pre::-webkit-scrollbar-thumb:hover { background-color: #6b8b7e; }

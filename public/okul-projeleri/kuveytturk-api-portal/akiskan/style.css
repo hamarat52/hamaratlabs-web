@@ -204,10 +204,7 @@ code, .ep, pre { font-family: var(--mono); }
 
 /* Kapanış */
 .close { padding: 0 0 120px; }
-.close-in { position: relative; overflow: hidden; isolation: isolate; border-radius: 32px; background: radial-gradient(60% 100% at 0% 100%, rgba(0,104,83,.55), transparent 70%), var(--green); color: #f6f1e6; padding: 110px 64px; text-align: center; max-width: 1160px; }
-/* Fareyi izleyen yumuşak ışık (yalnız hover + pointer: fine); dokunmatikte sabit, hafif ışık */
-.close-in::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 0%), rgba(217,192,138,.34), rgba(217,192,138,0) 70%); opacity: .6; transition: opacity .3s ease-out; }
-@media (hover: hover) and (pointer: fine) { .close-in::before { opacity: 0; } .close-in.isik-on::before { opacity: 1; } }
+.close-in { position: relative; overflow: hidden; border-radius: 32px; background: radial-gradient(70% 120% at 100% 0%, rgba(180,154,91,.35), transparent 60%), radial-gradient(60% 100% at 0% 100%, rgba(0,104,83,.55), transparent 70%), var(--green); color: #f6f1e6; padding: 110px 64px; text-align: center; max-width: 1160px; }
 .close h2 { margin: 0 auto; font-weight: 500; font-size: clamp(34px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -.04em; max-width: 14ch; }
 .close .hero-cta { justify-content: center; margin-top: 40px; }
 
@@ -863,15 +860,16 @@ button.btn { border: 0; font: inherit; cursor: pointer; }
 .flow4 > li.aktif > p { color: var(--ink-2); }
 .flow4 > li.aktif .f-art { opacity: 1; }
 
-/* Kurulum: net varsayılan (yapay zekâ), elle kurulum ikincil bağlantı */
-.path-ai { margin-top: 44px; padding: 30px 32px 30px; box-shadow: 0 0 0 2px var(--green-2), 0 30px 60px -40px rgba(0,104,83,.45); }
-.ai-panel.path-ai { margin-top: 44px; }
-.path-top { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; align-items: center; }
-.path-top .door-art { height: 132px; border-radius: 16px; padding: 22px 22px 0; overflow: hidden; }
+/* Kurulum (Ek 5): tek hiyerarşi. Başlık + tek cümle kartla aynı 980 px kapsayıcıda, aynı sol hizada;
+   kartta yalnız "Önerilen" + "Konsept" etiketleri ve talimat kutusu */
+.kur-bas { max-width: 980px; margin: 0 auto; }
+.kur-bas h2 { max-width: 18ch; }
+.kur-bas p { margin: 16px 0 0; font-size: 19px; line-height: 1.5; color: var(--ink-2); max-width: 56ch; }
+.path-ai { margin-top: 40px; padding: 30px 32px 30px; box-shadow: 0 0 0 2px var(--green-2), 0 30px 60px -40px rgba(0,104,83,.45); }
+.ai-panel.path-ai { margin-top: 40px; }
 .path-rec { margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--green-2); }
-.path-txt h3 { margin: 8px 0 0; font-weight: 500; font-size: 28px; line-height: 1.15; letter-spacing: -.03em; }
-.path-txt > p:not(.path-rec) { margin: 8px 0 0; color: var(--ink-2); font-size: 16.5px; max-width: 54ch; }
 .path-ai .prompt, .path-ai .prompt-box { margin-top: 24px; }
+.path-ai > .path-rec + .prompt, .path-ai > .path-rec + .p-head { margin-top: 16px; }
 .path-ai .prompt pre, .path-ai .prompt-box pre { max-height: 320px; overflow: auto; }
 /* Talimatı kopyala (Ek 3): talimat kutusunun başlık çubuğunda sağ üstte, dolu ve belirgin.
    Koyu çubukta açık yeşil dolgu + koyu metin; açık zeminde (.kopya-acik) kurumsal yeşil + beyaz metin. */
@@ -914,9 +912,7 @@ button.kopya-ust.kopya-acik.kopyalandi { background: var(--green-2); }
   .p-grup .logos { flex-wrap: wrap; gap: 10px 22px; }
   .partners-fact { margin-left: 0; }
   .path-ai { padding: 22px 18px; }
-  .path-top { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .path-top .door-art { display: none; }
-  .path-txt h3 { font-size: 24px; }
+  .kur-bas p { font-size: 17px; }
   .flow4.sira-hazir > li .f-top::after { display: none; }
 }
 
