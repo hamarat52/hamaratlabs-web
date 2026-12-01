@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../ortak/ortak.css">
 </head>
 <body class="page-vaka">
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -37,7 +38,7 @@
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
       <a class="nav-signin" href="../hesap/giris.html" data-en="Sign in">Giriş yap</a>
-      <a class="btn btn-sm btn-dark" href="../kurulum/" data-en="Sandbox">Test ortamı</a>
+      <a class="btn btn-sm btn-dark" href="../kurulum/" data-en="Test environment">Test ortamı</a>
     </div>
     <details class="m-menu">
       <summary aria-label="Menü"><span></span><span></span></summary>
@@ -174,10 +175,10 @@
   </section>
 
   <section class="close" id="iletisim" aria-labelledby="son-baslik">
-    <div class="wrap close-in">
+    <div class="wrap close-in" data-isik>
       <h2 id="son-baslik" data-en="Building something similar?">Benzer bir şey mi kuruyorsunuz?</h2>
       <div class="hero-cta">
-        <a class="btn btn-cream" href="../kurulum/"><span data-en="Get a test key">Test anahtarı alın</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></a>
+        <a class="btn btn-cream" href="../kurulum/"><span data-en="Open a test environment">Test ortamını açın</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></a>
         <a class="btn btn-line-light" href="#" data-en="Talk to sales">Satış ekibiyle görüşün</a>
       </div>
     </div>
@@ -200,6 +201,7 @@
   </div>
 </footer>
 
+<script src="../ortak/ortak.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

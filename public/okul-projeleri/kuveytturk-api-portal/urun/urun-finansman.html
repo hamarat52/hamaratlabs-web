@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../ortak/ortak.css">
 </head>
 <body class="page-urun">
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -59,8 +60,8 @@
       <h1 id="urun-baslik" data-en-html="Instalment financing at checkout,&lt;br&gt;&lt;span&gt;approved on the shopper’s phone.&lt;/span&gt;">Sepette taksitli finansman,<br><span>onay müşterinin telefonunda.</span></h1>
       <p class="hero-sub" data-en="Shoppers finish their purchase without hitting a card limit. The application starts on your checkout and is approved in KT Mobile.">Müşteriniz kart limitine takılmadan alışverişini tamamlar. Başvuru ödeme sayfanızda başlar, onay KT Mobil’de biter.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="#iletisim" data-en="Talk to partnerships">İş birliği için görüşelim</a>
-        <a class="btn btn-quiet" href="../kurulum/" data-en="Get a test key">Test anahtarı alın</a>
+        <a class="btn btn-primary" href="#iletisim" data-en="Talk to partnerships" data-gorusme aria-haspopup="dialog">İş birliği için görüşelim</a>
+        <a class="btn btn-quiet" href="../kurulum/" data-en="Open a test environment">Test ortamını açın</a>
       </div>
     </div>
 
@@ -112,8 +113,8 @@
     <div class="wrap">
       <h2 class="t" id="nasil-h" data-en="How it works">Nasıl çalışır</h2>
       <p class="lead" data-en="The shopper never leaves your checkout to apply, and never visits a branch.">Müşteri başvuru için ödeme sayfanızdan ayrılmaz, şubeye hiç gitmez.</p>
-      <ol class="fcards">
-        <li>
+      <ol class="fcards" data-sira>
+        <li data-sira-adim>
           <div class="fc-ui" aria-hidden="true">
             <div class="mini-co"><div class="r"><span data-en="Basket">Sepet</span><b>4.800,00 ₺</b></div><div class="fl" data-en="Phone number">Telefon numarası</div><div class="fl" data-en="ID number">T.C. kimlik no</div><div class="bt" data-en="See offers">Teklifleri gör</div></div>
           </div>
@@ -122,7 +123,7 @@
           <p data-en="Enters phone and national ID number at checkout and sees Kuveyt Türk’s offers.">Sepette telefon ve T.C. kimlik numarasını girer, Kuveyt Türk’ün tekliflerini görür.</p>
           <code class="api">E-commerce Pre-Approved Monthly Payments</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="fc-ui" aria-hidden="true">
             <div class="mini-co"><span data-en="Choose a term">Vade seçin</span><div class="tm"><span>3</span><span class="on">6</span><span>12</span></div><div class="bt" data-en="Apply">Başvur</div></div>
           </div>
@@ -131,7 +132,7 @@
           <p data-en="Picks a suitable term and applies.">Uygun vadeyi seçer ve başvurur.</p>
           <code class="api">E-commerce Lendings</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="fc-ui dk" aria-hidden="true">
             <div class="mini-ph"><small>KT Mobil</small><span class="okc">✓</span><b data-en="Contract approved">Sözleşme onaylandı</b></div>
           </div>
@@ -139,7 +140,7 @@
           <h3 data-en="Approval">Onay</h3>
           <p data-en="In the app, reviews and approves the summary (amount, profit share rate, instalments, plan) and the contract.">Uygulamada tutar, kâr payı oranı, taksit ve ödeme planını içeren özeti ve sözleşmeyi onaylar.</p>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="fc-ui" aria-hidden="true">
             <ul class="mini-calls"><li><span class="st"></span><code data-en="Financing approved">Finansman onaylandı</code></li><li><span class="st"></span><code data-en="Order complete">Sipariş tamamlandı</code></li></ul>
           </div>
@@ -306,8 +307,8 @@ curl <span class="s">"$BASE_URL/v1/loans/$PROJECT_NUMBER/installments"</span> \
       <div class="close-text">
         <h2 id="son-baslik" data-en="Let’s talk about financing at your checkout.">Sepetinize finansman eklemeyi konuşalım.</h2>
         <div class="cta">
-          <a class="btn btn-primary" href="#" data-en="Talk to partnerships">İş birliği için görüşelim</a>
-          <a class="btn btn-quiet" href="../kurulum/" data-en="Get a test key">Test anahtarı alın</a>
+          <a class="btn btn-primary" href="#iletisim" data-en="Talk to partnerships" data-gorusme aria-haspopup="dialog">İş birliği için görüşelim</a>
+          <a class="btn btn-quiet" href="../kurulum/" data-en="Open a test environment">Test ortamını açın</a>
         </div>
       </div>
     </div>
@@ -330,6 +331,7 @@ curl <span class="s">"$BASE_URL/v1/loans/$PROJECT_NUMBER/installments"</span> \
   </div>
 </footer>
 
+<script src="../ortak/ortak.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
