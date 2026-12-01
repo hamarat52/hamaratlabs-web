@@ -417,9 +417,6 @@ html[lang="en"] [data-l="tr"], html:not([lang="en"]) [data-l="en"] { display: no
 .u-tabs button[aria-selected="true"] { color: var(--green-2); font-weight: 500; box-shadow: inset 0 -2px 0 var(--green-2); }
 .p-head { margin-top: 26px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .p-head b { font-weight: 500; font-size: 15.5px; }
-.btn-copy { display: inline-flex; align-items: center; gap: 8px; border: 0; cursor: pointer; font-family: var(--mono); font-size: 13px; padding: 7px 12px; border-radius: 9px; background: var(--cream-2); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
-.btn-copy:hover { background: var(--cream-3); }
-.btn-copy svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; }
 .prompt-box { margin-top: 12px; border-radius: 16px; background: #0f241d; color: #e9e3d4; }
 .prompt-box pre { margin: 0; padding: 22px 24px; max-height: 340px; overflow: auto; font-size: 13.5px; line-height: 1.75; white-space: pre-wrap; }
 .prompt-box .pt-cmd { color: #d9c08a; }
@@ -876,10 +873,29 @@ button.btn { border: 0; font: inherit; cursor: pointer; }
 .path-txt > p:not(.path-rec) { margin: 8px 0 0; color: var(--ink-2); font-size: 16.5px; max-width: 54ch; }
 .path-ai .prompt, .path-ai .prompt-box { margin-top: 24px; }
 .path-ai .prompt pre, .path-ai .prompt-box pre { max-height: 320px; overflow: auto; }
-.btn.copy-big { width: 100%; justify-content: center; margin-top: 12px; height: 56px; border-radius: 16px; font-size: 16.5px; }
-.btn.copy-big svg { width: 17px; height: 17px; stroke-width: 1.6; }
-.btn.copy-big:hover svg { transform: none; }
-.btn.copy-big.kopyalandi { background: var(--green-2); }
+/* Talimatı kopyala (Ek 3): talimat kutusunun başlık çubuğunda sağ üstte, dolu ve belirgin.
+   Koyu çubukta açık yeşil dolgu + koyu metin; açık zeminde (.kopya-acik) kurumsal yeşil + beyaz metin. */
+button.kopya-ust { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 38px; padding: 0 16px; border: 0; border-radius: 10px; background: #d3f1dc; color: var(--green); font: 600 14px/1 var(--font); letter-spacing: 0; white-space: nowrap; cursor: pointer; box-shadow: 0 6px 16px -8px rgba(0,0,0,.55); transition: background-color .15s ease; }
+button.kopya-ust svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+button.kopya-ust:hover { background: #fff; }
+button.kopya-ust:focus-visible { outline: 2px solid #d3f1dc; outline-offset: 2px; }
+button.kopya-ust.kopyalandi { background: #a6e2bb; }
+button.kopya-ust.kopya-acik { background: var(--green); color: #fff; box-shadow: none; }
+button.kopya-ust.kopya-acik:hover { background: #0a2f24; }
+button.kopya-ust.kopya-acik:focus-visible { outline-color: var(--green-2); }
+button.kopya-ust.kopya-acik.kopyalandi { background: var(--green-2); }
+.prompt-bar:has(.kopya-ust) { gap: 12px; min-height: 54px; padding: 8px 8px 8px 18px; }
+.pb-baslik { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.pb-sag { flex: none; display: inline-flex; align-items: center; gap: 10px; }
+.prompt-bar .concept { color: #ecdcb0; background: rgba(236,220,176,.1); box-shadow: inset 0 0 0 1px rgba(236,220,176,.35); }
+.path-ai .p-head { margin-top: 24px; }
+.path-ai .p-head + .prompt-box { margin-top: 12px; }
+@media (max-width: 760px) { .prompt-bar .pb-ek { display: none; } }
+/* 390 px: "Konsept" etiketi + düğme çubuğa ancak başlıksız sığar; etiket solda, düğme sağda kalır */
+@media (max-width: 480px) {
+  .prompt-bar:has(.concept) .pb-baslik { display: none; }
+  .prompt-bar:has(.concept) .pb-sag { flex: 1; justify-content: space-between; }
+}
 .tool-works { margin: 10px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-3); }
 .path-alt { margin: 26px auto 0; max-width: 980px; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 14px; font-size: 14.5px; color: var(--ink-3); text-align: center; }
 .path-alt a { font-weight: 500; font-size: 16px; color: var(--green-2); text-decoration: none; }

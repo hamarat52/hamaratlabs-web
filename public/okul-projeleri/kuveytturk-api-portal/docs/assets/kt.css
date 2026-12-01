@@ -113,6 +113,17 @@ kbd { display: inline-flex; align-items: center; height: 22px; padding: 0 6px; b
 .cb-copy { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border: 0; border-radius: 6px; background: none; color: var(--code-dim); font-size: 13px; cursor: pointer; }
 .cb-copy:hover { color: var(--code-ink); background: rgba(255, 255, 255, .07); }
 .cb-copy svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+/* Talimatı kopyala (Ek 3): talimat kutusunun başlık çubuğunda sağ üstte, dolu ve belirgin.
+   Koyu çubukta açık yeşil dolgu + koyu metin; açık zeminde (.kopya-acik) kurumsal yeşil + beyaz metin. */
+button.kopya-ust { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 38px; padding: 0 16px; border: 0; border-radius: var(--r); background: #d3f1dc; color: var(--green); font: 600 14px/1 var(--font); letter-spacing: 0; white-space: nowrap; cursor: pointer; box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .55); transition: background-color .15s var(--ease); }
+button.kopya-ust svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+button.kopya-ust:hover { background: #fff; }
+button.kopya-ust:focus-visible { outline: 2px solid #d3f1dc; outline-offset: 2px; }
+button.kopya-ust.kopyalandi { background: #a6e2bb; }
+button.kopya-ust.kopya-acik { background: var(--green); color: #fff; box-shadow: none; }
+button.kopya-ust.kopya-acik:hover { background: var(--green-hover); }
+button.kopya-ust.kopya-acik:focus-visible { outline-color: var(--green-2); }
+button.kopya-ust.kopya-acik.kopyalandi { background: var(--green-2); }
 .cb pre { margin: 0; padding: 16px 18px; overflow-x: auto; font-size: 13.2px; line-height: 1.65; tab-size: 2; }
 .cb pre code { background: none; padding: 0; box-shadow: none; font-size: inherit; }
 .cb .c { color: var(--code-dim); }

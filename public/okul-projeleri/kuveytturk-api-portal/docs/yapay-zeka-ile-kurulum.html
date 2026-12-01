@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/kt.css?v=20261201b">
-<link rel="stylesheet" href="assets/docs.css?v=20261201b">
+<link rel="stylesheet" href="assets/kt.css?v=20261201c">
+<link rel="stylesheet" href="assets/docs.css?v=20261201c">
 </head>
 <body class="docs" data-md="yapay-zeka-ile-kurulum.md">
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -110,7 +110,7 @@
 <h2 id="talimat-h" data-en-html="Setup prompt&lt;a class=&quot;hlink&quot; href=&quot;#talimat-h&quot; aria-label=&quot;Link&quot;&gt;#&lt;/a&gt;">Kurulum talimatı<a class="hlink" href="#talimat-h" aria-label="Bağlantı">#</a></h2>
 <p data-en-html="Copy the prompt and paste it into your AI tool. The tool adds the MCP server its own way; the steps and rules are the same everywhere.">Talimatı kopyalayıp yapay zekâ aracınıza yapıştırın. Araç, MCP sunucusunu kendi yöntemiyle ekler; adımlar ve kurallar her araçta aynıdır.</p>
 <div class="cb talimat">
-  <div class="cb-bar"><span class="cb-title" data-en="Setup prompt · the same for every tool">Kurulum talimatı · her araç için aynı</span></div>
+  <div class="cb-bar"><span class="cb-title"><span data-en="Setup prompt">Kurulum talimatı</span><span class="pb-ek" data-en=" · the same for every tool"> · her araç için aynı</span></span><button type="button" class="copy kopya-ust" data-copy="#talimat"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label" data-en="Copy prompt">Talimatı kopyala</span></button></div>
 <pre id="talimat" tabindex="0"><span class="c"><span data-l="tr"># Kuveyt Türk API Market · kurulum talimatı (MCP paket adı konsept)</span><span data-l="en"># Kuveyt Türk API Market · setup prompt (MCP package name is a concept)</span></span>
 <span data-l="tr">Kuveyt Türk API Market test ortamında kurulum yapmama yardım et.
 
@@ -162,7 +162,6 @@ Rules
 - Never log national ID numbers or card details.
 - Save these rules to your tool's project rules file (for example CLAUDE.md, AGENTS.md or .cursor/rules).</span></pre>
 </div>
-<button type="button" class="btn btn-primary copy talimat-kopyala" data-copy="#talimat"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label" data-en="Copy prompt">Talimatı kopyala</span></button>
 <p class="tool-note" data-en="Works with Claude Code, Cursor, Codex and ChatGPT.">Claude Code, Cursor, Codex ve ChatGPT ile çalışır.</p>
 <h2 id="sinirlar" data-en-html="The assistant&#x27;s limits&lt;a class=&quot;hlink&quot; href=&quot;#sinirlar&quot; aria-label=&quot;Link&quot;&gt;#&lt;/a&gt;">Asistanın sınırları<a class="hlink" href="#sinirlar" aria-label="Bağlantı">#</a></h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th data-en-html="Level">Seviye</th><th data-en-html="Scope">Kapsam</th><th data-en-html="Endpoints">Uç noktalar</th><th data-en-html="Default">Varsayılan</th></tr></thead><tbody><tr><td data-en-html="Read">Okuma</td><td data-en-html="Rates, branches, test customers, consented test account">Kur, şube, test müşterileri, izinli test hesabı</td><td><code>GET /v1/fx/rates</code>, <code>GET /v1/data/testcustomers</code>, <code>GET /v3/accounts/{suffix}/transactions</code></td><td data-en-html="On">Açık</td></tr><tr><td data-en-html="Sandbox write">Test ortamında yazma</td><td data-en-html="Test payment token and query">Test ödeme token'ı ve sorgusu</td><td><code>POST /v1/vpos/digitalPaymentGetToken</code>, <code>POST /v1/vpos/digitalPaymentQuery</code></td><td data-en-html="You turn it on">Siz açarsınız</td></tr><tr><td data-en-html="Human approval in production">Canlıda insan onayı</td><td data-en-html="Refunds and money movement">İade ve para hareketi</td><td><code>POST /v1/vpos/digitalPaymentDoRefund</code></td><td data-en-html="Your approval every time">Her seferinde onayınız</td></tr></tbody></table></div>
@@ -249,7 +248,7 @@ Rules
 </ul></nav>
   </div>
 </div>
-<script src="assets/arama.js?v=20261201b"></script>
-<script src="assets/kt.js?v=20261201b"></script>
+<script src="assets/arama.js?v=20261201c"></script>
+<script src="assets/kt.js?v=20261201c"></script>
 </body>
 </html>

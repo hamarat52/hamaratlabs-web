@@ -99,12 +99,17 @@
 .sum dd[data-bos] { color: var(--ink-3); }
 .sum .sum-genis { grid-column: 1 / -1; }
 .ob-prompt { padding: 18px; border-radius: 16px; background: var(--white); box-shadow: 0 0 0 2px var(--green-2); }
-.ob-prompt-h { margin: 0 0 12px; display: grid; gap: 2px; }
-.ob-prompt-h b { font-size: 17px; font-weight: 600; }
-.ob-prompt-h span { font-size: 14px; color: var(--ink-2); }
+/* Başlık solda, "Talimatı kopyala" sağ üstte (Ek 3); dar ekranda açıklama başlık + düğmenin altına iner */
+.ob-prompt-ust { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "b k" "s k"; align-items: center; gap: 2px 16px; margin: 0 0 12px; }
+.ob-prompt-h { display: contents; }
+.ob-prompt-h b { grid-area: b; font-size: 17px; font-weight: 600; }
+.ob-prompt-h span { grid-area: s; font-size: 14px; color: var(--ink-2); }
+.ob-prompt-ust .kopya-ust { grid-area: k; }
 .ob-prompt pre { margin: 0; padding: 14px 16px; max-height: 220px; overflow: auto; border-radius: 10px; background: var(--code-bg); color: var(--code-ink); font-size: 12.8px; line-height: 1.6; white-space: pre-wrap; }
-.btn.ob-kopyala { width: 100%; min-height: 52px; margin-top: 12px; font-size: 16px; border-radius: 12px; white-space: normal; }
-.btn.ob-kopyala.kopyalandi { background: var(--green-2); }
+@media (max-width: 560px) {
+  .ob-prompt-ust { grid-template-areas: "b k" "s s"; row-gap: 8px; column-gap: 12px; }
+  .ob-prompt-h b { font-size: 16px; line-height: 1.3; }
+}
 .ob-araclar { margin: 10px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-3); }
 .ob-ikincil { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin: 18px 0 0; font-size: 14.5px; }
 .ob-ikincil a { display: inline-flex; align-items: center; gap: 6px; color: var(--green-2); text-underline-offset: 3px; }
@@ -127,7 +132,7 @@
   .wz-step[data-step="5"] .sum { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 20px; padding: 14px 18px; margin-bottom: 18px; }
   .wz-step[data-step="5"] .sum .sum-genis { grid-column: span 2; }
   .wz-step[data-step="5"] .ob-prompt { padding: 16px; }
-  .wz-step[data-step="5"] .ob-prompt pre { max-height: clamp(96px, calc(100svh - 750px), 220px); }
+  .wz-step[data-step="5"] .ob-prompt pre { max-height: clamp(96px, calc(100svh - 690px), 220px); }
   .wz-step[data-step="5"] .ob-ikincil { margin-top: 12px; }
   .wz-step[data-step="5"] { padding-bottom: 16px; }
 }
