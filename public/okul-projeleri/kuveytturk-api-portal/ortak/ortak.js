@@ -30,6 +30,9 @@
   }
   window.KTO = { girince: girince, gorunurluk: gorunurluk, reduce: reduce, T: T };
 
+  /* ---------- Alıntı kartları: data-kart-renk → --kart-renk (kenarlık, logo zemini, tırnak) ---------- */
+  $$('[data-kart-renk]').forEach(function (k) { k.style.setProperty('--kart-renk', k.dataset.kartRenk); });
+
   /* ---------- Sıralı adımlar ---------- */
   $$('[data-sira]').forEach(function (kap) {
     var adimlar = $$('[data-sira-adim]', kap);

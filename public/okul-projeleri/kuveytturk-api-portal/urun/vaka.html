@@ -139,19 +139,21 @@
     <div class="wrap map-in">
       <div class="map-text">
         <h2 id="harita-h" data-en="Five steps, three APIs.">Beş adım, üç API.</h2>
-        <p data-en="The portal’s framing: give shoppers a way to pay for their basket with the bank’s financing, besides a card or cash, without sending them to a branch. Per the portal, it takes minutes, 24/7.">Portaldaki çerçeve: sepeti kart ya da nakit dışında bankanın finansmanıyla ödeme seçeneği; müşteriyi şubeye göndermeden. Portal metnine göre akış 7/24, dakikalar içinde tamamlanır.</p>
-        <p class="src"><span data-en="Source:">Kaynak:</span> <a href="https://developer.kuveytturk.com.tr/productdetail/financing" target="_blank" rel="noopener">developer.kuveytturk.com.tr/productdetail/financing</a></p>
-        <div class="q-ex" style="margin-top:24px"><p data-en="“On large baskets, shoppers whose card limit wasn’t enough left at the payment step. Bank financing needed a branch and paperwork, so it couldn’t be offered in the basket.”">“Yüksek tutarlı sepetlerde kart limiti yetmeyen müşteri ödeme adımında ayrılıyordu. Banka finansmanı şube ve evrak gerektirdiği için sepete bağlanamıyordu.”</p><em class="ex" data-en="Sample text · the problem">Örnek metin · sorun</em></div>
+        <p data-en="Shoppers pick Kuveyt Türk financing at checkout and approve it in KT Mobile. No branch, 24/7.">Müşteri sepette Kuveyt Türk finansmanını seçer, KT Mobil’de onaylar. Şube yok, 7/24.</p>
+        <p class="sorun-etiket"><span class="se-lbl" data-en="Problem">Sorun</span><span data-en="Shoppers without enough card limit left at checkout.">Kart limiti yetmeyen müşteri ödemede ayrılıyordu.</span><em class="ex" data-en="Sample">Örnek</em></p>
       </div>
+      <div class="map-sag">
       <div class="win map-win">
-        <div class="win-bar"><b data-en="Flow ↔ API">Akış ↔ API</b><span class="muted" data-en="mapping to be verified">eşleme doğrulanacak</span></div>
-        <ol class="map-rows">
-          <li><span class="n">1</span><div><b data-en="Basket">Sepet</b><p data-en="Shopper moves to the payment page.">Müşteri ödeme sayfasına geçer.</p></div><code>—</code></li>
-          <li><span class="n">2</span><div><b data-en="Financing offer">Finansman teklifi</b><p data-en="Phone and ID number; offers are shown.">Telefon ve kimlik; teklifler gösterilir.</p></div><code>E-commerce Pre-Approved Monthly Payments</code></li>
-          <li><span class="n">3</span><div><b data-en="Term and application">Vade ve başvuru</b><p data-en="Shopper picks a term and applies.">Müşteri vadeyi seçer, başvurur.</p></div><code>E-commerce Lendings</code></li>
-          <li><span class="n">4</span><div><b data-en="Summary in KT Mobile">KT Mobil’de özet</b><p data-en="Amount, profit share rate, instalments and plan.">Tutar, kâr payı oranı, taksitler ve plan.</p></div><code>—</code></li>
-          <li><span class="n">5</span><div><b data-en="Contract approval">Sözleşme onayı</b><p data-en="Contracts approved; application complete.">Sözleşmeler onaylanır, başvuru tamamlanır.</p></div><code>E-commerce Get Lending Information</code></li>
+        <div class="win-bar"><b data-en="Flow ↔ API">Akış ↔ API</b></div>
+        <ol class="map-rows" data-sira="650">
+          <li data-sira-adim><span class="n">1</span><div><b data-en="Basket">Sepet</b><p data-en="Shopper goes to payment.">Ödeme sayfasına geçilir.</p></div><code class="api-yok" data-en="No API">API yok</code></li>
+          <li data-sira-adim><span class="n">2</span><div><b data-en="Financing offer">Finansman teklifi</b><p data-en="Phone and ID; offers appear.">Telefon ve kimlik; teklifler gelir.</p></div><code>E-commerce Pre-Approved Monthly Payments</code></li>
+          <li data-sira-adim><span class="n">3</span><div><b data-en="Term and application">Vade ve başvuru</b><p data-en="Pick a term, apply.">Vade seçilir, başvurulur.</p></div><code>E-commerce Lendings</code></li>
+          <li data-sira-adim><span class="n">4</span><div><b data-en="Summary in KT Mobile">KT Mobil’de özet</b><p data-en="Amount, rate and instalment plan.">Tutar, oran ve taksit planı.</p></div><code class="api-yok" data-en="No API">API yok</code></li>
+          <li data-sira-adim><span class="n">5</span><div><b data-en="Contract approval">Sözleşme onayı</b><p data-en="Approved; application complete.">Onaylanır, başvuru biter.</p></div><code>E-commerce Get Lending Information</code></li>
         </ol>
+      </div>
+      <p class="dipnot-satir"><a class="kaynak" href="https://developer.kuveytturk.com.tr/productdetail/financing" target="_blank" rel="noopener" title="Kaynak: Kuveyt Türk geliştirici portalı" aria-label="Kaynak: Kuveyt Türk geliştirici portalı (yeni sekmede)" data-en-label="Source: Kuveyt Türk developer portal (new tab)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5h5l2.5 2.5v8.5h-7.5z"/><path d="M9.5 2.5V5H12M6.5 8h3.5M6.5 10.5h3.5"/></svg></a><span data-en="Flow: Kuveyt Türk developer portal. The step-to-API mapping is derived from portal descriptions and will be verified.">Akış: Kuveyt Türk geliştirici portalı. Adım ile API eşlemesi portal açıklamalarından çıkarıldı, doğrulanacak.</span></p>
       </div>
     </div>
   </section>
@@ -159,13 +161,15 @@
   <!-- Alıntılar -->
   <section class="quotes" aria-label="Alıntılar" data-en-label="Quotes">
     <div class="wrap q-grid">
-      <figure class="q">
+      <figure class="q q-kart" data-kart-renk="#a3471b">
+        <div class="qk-ust"><span class="qk-logo" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M2.5 3.5h2l1.8 9h8.6l1.6-6.5H5.4"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="13.5" cy="16" r="1.2"/></svg><b>EP</b></span><span class="qk-org"><b data-en="E-commerce partner">E-ticaret partneri</b><small data-en="Anonymised partner · financing at checkout">Anonim partner · sepette finansman</small></span><svg class="qk-tirnak" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6.3 4.2 1.6 12.3 0l1.4 3.4C9.3 4.9 7.3 8 7.1 12H13v12zm18 0V14c0-7.7 4.2-12.4 12.3-14l1.4 3.4C27.3 4.9 25.3 8 25.1 12H31v12z"/></svg></div>
         <blockquote data-en="“We gave shoppers whose card limit wasn’t enough a second way to pay, without leaving checkout. Because approval stays in KT Mobile, we didn’t have to build a separate identity check on our side.”">“Kart limiti yetmeyen müşteriye, ödeme sayfasından çıkmadan ikinci bir yol açtık. Onay KT Mobil’de kaldığı için bizim tarafta ayrı bir kimlik doğrulama adımı kurmamız gerekmedi.”</blockquote>
-        <figcaption><span data-en="E-commerce payments team lead · Partner">E-ticaret ödeme ekibi yöneticisi · Partner</span><em class="ex" data-en="Sample quote">Örnek alıntı</em><span class="src" data-en="Not a real statement; to be replaced with the partner’s written, approved quote.">Gerçek bir beyan değildir; Partnerin yazılı ve onaylı alıntısıyla değiştirilecek.</span></figcaption>
+        <figcaption><span class="qk-avatar" aria-hidden="true">EY</span><span class="qk-kisi"><b data-en="E-commerce payments team lead">E-ticaret ödeme ekibi yöneticisi</b><small>Partner</small></span><em class="ex" data-en="Sample quote">Örnek alıntı</em><span class="src" data-en="Not a real statement; to be replaced with the partner’s written, approved quote.">Gerçek bir beyan değildir; partnerin yazılı ve onaylı alıntısıyla değiştirilecek.</span></figcaption>
       </figure>
-      <figure class="q">
+      <figure class="q q-kart" data-kart-renk="#006853">
+        <div class="qk-ust"><span class="qk-logo" aria-hidden="true"><b>KT</b></span><span class="qk-org"><b>Kuveyt Türk</b><small data-en="Bank statement">Banka beyanı</small></span><svg class="qk-tirnak" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6.3 4.2 1.6 12.3 0l1.4 3.4C9.3 4.9 7.3 8 7.1 12H13v12zm18 0V14c0-7.7 4.2-12.4 12.3-14l1.4 3.4C27.3 4.9 25.3 8 25.1 12H31v12z"/></svg></div>
         <blockquote data-en="“Through the 366 APIs we’ve made available with API Market, we have partnered with more than 70 partners.”">“API Market ile kullanıma sunduğumuz 366 API aracılığıyla 70’in üzerinde partnerle iş birliği yaptık.”</blockquote>
-        <figcaption><span data-en="Aslan Demir, Deputy GM for Strategy, Kuveyt Türk">Aslan Demir, Kuveyt Türk Stratejiden Sorumlu Genel Müdür Yardımcısı</span><span class="src"><span data-en="Bank statement, not a partner quote ·">Banka beyanı, partner alıntısı değildir ·</span> <a href="https://www.kuveytturk.com.tr/hakkimizda/kuveyt-turk-hakkinda/bizden-haberler/kuveyt-turk-is-birligine-en-acik-banka-secildi" target="_blank" rel="noopener" data-en="Kuveyt Türk press release, 2024">Kuveyt Türk 2024 bülteni</a></span></figcaption>
+        <figcaption><span class="qk-avatar" aria-hidden="true">AD</span><span class="qk-kisi"><b>Aslan Demir</b><small data-en="Deputy GM for Strategy, Kuveyt Türk">Stratejiden Sorumlu Genel Müdür Yardımcısı</small></span><span class="src"><span data-en="Bank statement, not a partner quote ·">Banka beyanı, partner alıntısı değildir ·</span> <a href="https://www.kuveytturk.com.tr/hakkimizda/kuveyt-turk-hakkinda/bizden-haberler/kuveyt-turk-is-birligine-en-acik-banka-secildi" target="_blank" rel="noopener" data-en="Kuveyt Türk press release, 2024">Kuveyt Türk 2024 bülteni</a></span></figcaption>
       </figure>
     </div>
   </section>
