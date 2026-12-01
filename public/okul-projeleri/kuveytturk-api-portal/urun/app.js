@@ -21,6 +21,7 @@
     });
     $$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     try { localStorage.setItem('kt-lang', lang); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('kt:lang', { detail: lang }));
   }
   $$('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
   var q = new URLSearchParams(location.search).get('lang'), saved = null;
@@ -28,9 +29,10 @@
   if ((q || saved) === 'en') setLang('en');
   var en = function () { return root.lang === 'en'; };
 
-  /* Sahne: [data-seq] öğeleri sırayla görünür */
+  /* Sahne: [data-seq] öğeleri sırayla görünür (hero demosu #demo kendi senaryosunu oynatır) */
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   $$('.stage').forEach(function (stage) {
+    if (stage.querySelector('#demo')) return;
     var seq = $$('[data-seq]', stage);
     if (!seq.length || reduce) { stage.classList.add('played'); return; }
     seq.forEach(function (el, i) { setTimeout(function () { el.classList.add('shown'); }, 500 + i * 420); });
@@ -42,17 +44,150 @@
     var res = card.querySelector('.ap-result');
     var row = card.dataset.target ? document.querySelector(card.dataset.target) : null;
     var pill = row && row.querySelector('.pill');
+    var bas = card.querySelector('.ap-top b');
     function finish(ok) {
       card.classList.add('done');
-      res.textContent = ok ? (en() ? 'Approved. The test refund ran in the sandbox.' : 'Onaylandı. Test iadesi test ortamında çalıştı.')
+      res.textContent = ok ? (en() ? 'Approved. The test refund ran in the test environment.' : 'Onaylandı. Test iadesi test ortamında çalıştı.')
                            : (en() ? 'Cancelled. No call was made.' : 'Vazgeçildi. Çağrı yapılmadı.');
+      if (bas) { if (bas.dataset.ilk === undefined) bas.dataset.ilk = bas.innerHTML; bas.textContent = ok ? (en() ? 'Approved' : 'Onaylandı') : (en() ? 'Cancelled' : 'Vazgeçildi'); }
       if (row) { row.classList.remove('wait'); row.classList.add(ok ? 'ok' : 'no'); }
-      if (pill) pill.textContent = ok ? (en() ? 'Approved' : 'Onaylandı') : (en() ? 'Cancelled' : 'Vazgeçildi');
+      if (pill) { if (pill.dataset.ilk === undefined) pill.dataset.ilk = pill.innerHTML; pill.textContent = ok ? (en() ? 'Approved' : 'Onaylandı') : (en() ? 'Cancelled' : 'Vazgeçildi'); }
     }
+    card.ktSifirla = function () {
+      card.classList.remove('done'); res.textContent = '';
+      if (bas && bas.dataset.ilk !== undefined) { bas.innerHTML = bas.dataset.ilk; delete bas.dataset.ilk; }
+      if (pill && pill.dataset.ilk !== undefined) { pill.innerHTML = pill.dataset.ilk; delete pill.dataset.ilk; }
+      if (row) row.classList.remove('ok', 'no', 'wait');
+    };
     var y = card.querySelector('.ap-yes'), n = card.querySelector('.ap-no');
     if (y) y.addEventListener('click', function () { finish(true); });
     if (n) n.addEventListener('click', function () { finish(false); });
   });
+
+  /* ---- Hero demosu (urun/index): boş sohbet → mesaj yazılır → imleç gönderir → araçlar tek tek ✓ →
+     token sonrası ödeme önizlemesi → iade onay bekler → imleç Onayla'ya basar → kısa bekleme, baştan.
+     Ekrana girince başlar, ekrandan çıkınca durur; reduced motion: son durum. Kullanıcı karta kendisi basarsa demo durur. */
+  var sc = document.getElementById('demo');
+  if (sc) (function () {
+    var stage = sc.closest('.stage');
+    var chat = sc.querySelector('.chat'), comp = sc.querySelector('.composer'), girdi = comp.querySelector('.girdi'), gonder = comp.querySelector('.gonder');
+    var hos = sc.querySelector('.hosgeldin'), pvBos = sc.querySelector('.pv-bos'), imlec = sc.querySelector('.imlec');
+    var card = sc.querySelector('.approve'), yes = card.querySelector('.ap-yes'), no = card.querySelector('.ap-no');
+    var tekrar = stage.querySelector('.demo-tekrar');
+    function D(k) { return sc.querySelector('[data-d="' + k + '"]'); }
+    var zaman = [], gorunur = false, oynuyor = false, durdu = false;
+    function sonra(ms, fn) { zaman.push(setTimeout(fn, ms)); }
+    function temizle() { zaman.forEach(clearTimeout); zaman = []; }
+    function goster(el) { el.classList.add('var'); void el.offsetWidth; el.classList.add('gor'); }
+    function gizle(el) { el.classList.remove('var', 'gor'); }
+    function imlecGit(el, fx, fy) {
+      var s = sc.getBoundingClientRect(), r = el.getBoundingClientRect();
+      imlec.style.setProperty('--x', (r.left - s.left + r.width * (fx == null ? .5 : fx) - 5) + 'px');
+      imlec.style.setProperty('--y', (r.top - s.top + r.height * (fy == null ? .55 : fy) - 3) + 'px');
+    }
+    function tik(el) {
+      imlec.classList.remove('tik'); void imlec.offsetWidth; imlec.classList.add('tik');
+      if (el) { el.classList.add('bas'); setTimeout(function () { el.classList.remove('bas'); }, 160); }
+    }
+    function yukari() {
+      chat.classList.add('bos');
+      comp.style.setProperty('--yukari', '0px');
+      var hedef = hos.offsetTop + hos.offsetHeight + 22;
+      comp.style.setProperty('--yukari', Math.min(0, hedef - comp.offsetTop) + 'px');
+    }
+    function sifirla() {
+      temizle();
+      sc.classList.remove('cikis');
+      $$('.d-adim', sc).forEach(gizle);
+      $$('.call', sc).forEach(function (c) { c.classList.remove('calisiyor', 'ok', 'wait', 'no'); });
+      if (card.ktSifirla) card.ktSifirla();
+      pvBos.classList.remove('git', 'yok');
+      girdi.textContent = ''; comp.classList.remove('yaziyor', 'dolu', 'odak');
+      chat.classList.remove('cikiyor');
+      comp.style.transition = 'none'; yukari(); void comp.offsetWidth; comp.style.transition = '';
+      imlec.classList.remove('gor', 'tik');
+      imlecGit(comp, .82, 1.6);
+    }
+    function sonDurum() {
+      temizle();
+      chat.classList.remove('bos', 'cikiyor');
+      $$('.d-adim', sc).forEach(function (el) { el.classList.add('var', 'gor'); });
+      $$('.call', sc).forEach(function (c) { c.classList.remove('calisiyor', 'wait'); c.classList.add('ok'); });
+      pvBos.classList.add('yok');
+      girdi.textContent = ''; comp.classList.remove('yaziyor', 'dolu', 'odak');
+      yes.click();
+    }
+    function cagri(el, sure, sonu) {
+      goster(el); el.classList.add('calisiyor');
+      sonra(sure, function () { el.classList.remove('calisiyor'); sonu(); });
+    }
+    function oyna() {
+      oynuyor = true; sifirla();
+      var metin = D('mesaj').textContent.trim(), t = 400;
+      sonra(t, function () { imlec.classList.add('gor'); imlecGit(comp, .45, .5); });
+      t += 520;
+      sonra(t, function () { tik(); comp.classList.add('odak', 'yaziyor'); });
+      var hiz = 26;
+      for (var i = 1; i <= metin.length; i++) (function (k) { sonra(t + 150 + k * hiz, function () { girdi.textContent = metin.slice(0, k); }); })(i);
+      t += 150 + metin.length * hiz + 260;
+      sonra(t, function () { comp.classList.remove('yaziyor'); comp.classList.add('dolu'); imlecGit(gonder); });
+      t += 460;
+      sonra(t, function () { tik(gonder); });
+      t += 180;
+      sonra(t, function () {
+        girdi.textContent = ''; comp.classList.remove('dolu', 'odak');
+        chat.classList.add('cikiyor');
+        imlecGit(comp, .8, 2.4);
+      });
+      t += 200;
+      sonra(t, function () { chat.classList.remove('bos', 'cikiyor'); goster(D('mesaj')); });
+      t += 650;
+      sonra(t, function () { goster(D('cevap')); });
+      t += 500;
+      sonra(t, function () { cagri(D('c1'), 600, function () { D('c1').classList.add('ok'); }); });
+      t += 800;
+      sonra(t, function () {
+        cagri(D('c2'), 650, function () {
+          D('c2').classList.add('ok');
+          pvBos.classList.add('git');
+          setTimeout(function () { pvBos.classList.add('yok'); goster(D('odeme')); goster(D('taslak')); }, 220);
+        });
+      });
+      t += 1500;
+      sonra(t, function () { goster(D('c3')); D('c3').classList.add('wait'); });
+      t += 380;
+      sonra(t, function () { goster(card); });
+      t += 700;
+      sonra(t, function () { imlecGit(yes); });
+      t += 520;
+      sonra(t, function () { tik(yes); });
+      t += 170;
+      sonra(t, function () { yes.click(); });
+      t += 2800;
+      sonra(t, function () { sc.classList.add('cikis'); imlec.classList.remove('gor'); });
+      t += 380;
+      sonra(t, function () { oynuyor = false; if (gorunur && !durdu) oyna(); });
+    }
+    /* Kullanıcı karta kendisi basarsa demo o sonuçta durur */
+    [yes, no].forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        if (!e.isTrusted) return;
+        durdu = true; temizle(); oynuyor = false; imlec.classList.remove('gor'); tekrar.hidden = false;
+      });
+    });
+    tekrar.addEventListener('click', function () { durdu = false; tekrar.hidden = true; oyna(); });
+    if (reduce) { sonDurum(); return; }
+    sifirla();
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        gorunur = e.isIntersecting;
+        if (gorunur && !oynuyor && !durdu) oyna();
+        if (!gorunur && oynuyor) { temizle(); oynuyor = false; }
+      });
+    }, { threshold: 0.35 }).observe(sc);
+    document.addEventListener('kt:lang', function () { if (!durdu && oynuyor) oyna(); });
+    window.addEventListener('resize', function () { if (oynuyor || durdu) return; sifirla(); });
+  })();
 
   /* Kurulum kapıları */
   var doors = $$('.door');
@@ -97,7 +232,13 @@
       var t = $$(b.dataset.copy).filter(function (el) { return !el.closest('[hidden]'); })[0];
       if (!t) return;
       var label = b.querySelector('.copy-label') || b;
-      var done = function () { var o = label.innerHTML; label.textContent = en() ? 'Copied' : 'Kopyalandı'; setTimeout(function () { label.innerHTML = o; }, 1600); };
+      var done = function () {
+        if (label.dataset.orj === undefined) label.dataset.orj = label.innerHTML;
+        label.textContent = en() ? 'Copied ✓' : 'Kopyalandı ✓';
+        b.classList.add('kopyalandi');
+        clearTimeout(b._kt);
+        b._kt = setTimeout(function () { label.innerHTML = label.dataset.orj; delete label.dataset.orj; b.classList.remove('kopyalandi'); }, 1800);
+      };
       if (navigator.clipboard) navigator.clipboard.writeText(t.innerText).then(done, done); else done();
     });
   });

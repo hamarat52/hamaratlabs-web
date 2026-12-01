@@ -1,0 +1,90 @@
+/* Kuveyt Türk API Market · ortak bileşenler (akiskan + urun). Renkler sayfanın kendi belirteçlerinden gelir. */
+
+/* ---------- Görüşme penceresi ---------- */
+.gm { --gm-yesil: var(--green, #0e3b2e); --gm-yesil-2: var(--green-2, #006853); --gm-murekkep: var(--ink, #10241d); --gm-m2: var(--ink-2, #39483f); --gm-m3: var(--ink-3, #59665f); --gm-cizgi: rgba(16, 36, 29, .14);
+  position: fixed; inset: 0; z-index: 10050; display: grid; place-items: center; padding: 24px; }
+.gm[hidden] { display: none !important; }
+.gm-arka { position: absolute; inset: 0; background: rgba(10, 26, 20, .48); opacity: 0; transition: opacity .2s ease-out; }
+.gm-kutu { position: relative; width: min(640px, 100%); max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); overflow-y: auto; overscroll-behavior: contain;
+  background: #fbfaf6; color: var(--gm-murekkep); border-radius: 22px; box-shadow: 0 40px 90px -30px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .4);
+  opacity: 0; transform: translateY(18px); transition: opacity .24s ease-out, transform .28s cubic-bezier(.2, .7, .2, 1); }
+.gm.acik .gm-arka { opacity: 1; }
+.gm.acik .gm-kutu { opacity: 1; transform: none; }
+body.gm-acik { overflow: hidden; }
+.gm-x { position: absolute; right: 14px; top: 14px; z-index: 2; width: 40px; height: 40px; border: 0; border-radius: 999px; background: rgba(16, 36, 29, .06); color: var(--gm-murekkep); display: grid; place-items: center; cursor: pointer; }
+.gm-x:hover { background: rgba(16, 36, 29, .11); }
+.gm-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.gm-govde { padding: 30px 32px 6px; }
+.gm-not { margin: 0 0 14px; }
+.gm-not span { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 500; color: var(--gold-ink, #6f5a2b); background: #f3ebd6; box-shadow: inset 0 0 0 1px #dccb9f; }
+.gm h2 { margin: 0; padding-right: 40px; font-size: 26px; line-height: 1.15; font-weight: 600; letter-spacing: -.025em; }
+.gm-alt { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--gm-m2); max-width: 52ch; }
+.gm form { margin: 22px 0 0; }
+.gm-set { margin: 0 0 18px; padding: 0; border: 0; min-width: 0; }
+.gm-set legend { padding: 0; margin-bottom: 10px; font-size: 14px; font-weight: 600; }
+.gm-gunler { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.gm-gunler button { display: grid; justify-items: center; gap: 1px; padding: 10px 4px; border: 1px solid var(--gm-cizgi); border-radius: 14px; background: #fff; cursor: pointer; color: var(--gm-murekkep); transition: border-color .15s ease-out, background-color .15s ease-out, transform .15s ease-out; }
+.gm-gunler button:hover { border-color: rgba(16, 36, 29, .4); }
+.gm-gunler small { font-size: 12px; color: var(--gm-m3); text-transform: capitalize; }
+.gm-gunler b { font-size: 21px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+.gm-gunler button[aria-checked="true"] { background: var(--gm-yesil); border-color: var(--gm-yesil); color: #fff; }
+.gm-gunler button[aria-checked="true"] small { color: #cfe3d6; }
+.gm-gunler button:active, .gm-saatler button:active { transform: scale(.97); }
+.gm-saatler { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.gm-saatler button { display: grid; justify-items: center; align-content: center; min-height: 44px; padding: 6px 4px; border: 1px solid var(--gm-cizgi); border-radius: 12px; background: #fff; cursor: pointer; font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--gm-murekkep); transition: border-color .15s ease-out, background-color .15s ease-out, transform .15s ease-out; }
+.gm-saatler button:hover:not(:disabled) { border-color: rgba(16, 36, 29, .4); }
+.gm-saatler button[aria-checked="true"] { background: var(--gm-yesil); border-color: var(--gm-yesil); color: #fff; }
+.gm-saatler button:disabled { cursor: not-allowed; color: var(--gm-m3); background: transparent; border-style: dashed; text-decoration: line-through; }
+.gm-saatler small { font-size: 11px; text-decoration: none; }
+.gm-alanlar { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+.gm-alan { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }
+.gm-alan.gm-genis { grid-column: 1 / -1; }
+.gm-alan input { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid rgba(16, 36, 29, .22); border-radius: 10px; background: #fff; font: inherit; font-size: 16px; font-weight: 400; color: var(--gm-murekkep); }
+.gm-alan input:focus-visible { outline: 2px solid var(--gm-yesil-2); outline-offset: 0; border-color: var(--gm-yesil-2); }
+.gm-alan input[aria-invalid="true"] { border-color: #8a2c1f; }
+.gm-err { display: block; margin: 0; font-style: normal; font-size: 13px; font-weight: 400; color: #8a2c1f; }
+.gm-err:empty { display: none; }
+.gm-set .gm-err { margin-top: 8px; }
+.gm-alt-sira { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 22px 0 0; padding: 18px 0 22px; border-top: 1px solid var(--gm-cizgi); }
+.gm-ozet { margin: 0; font-size: 14px; color: var(--gm-m3); }
+.gm-ozet.dolu { color: var(--gm-murekkep); font-weight: 500; }
+.gm-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--gm-yesil); color: #fff; font: inherit; font-size: 16px; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color .15s ease-out, transform .12s ease-out; }
+.gm-btn:hover { background: #0a2f24; }
+.gm-btn:active { transform: scale(.98); }
+.gm-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.gm-btn[aria-busy="true"] { opacity: .7; cursor: progress; }
+.gm-tamam { padding: 44px 32px 26px; text-align: center; display: grid; justify-items: center; }
+.gm-tamam:focus { outline: none; }
+.gm-tamam h2 { padding: 0; margin-top: 16px; }
+.gm-tamam .gm-alt { margin-inline: auto; }
+.gm-tamam-zaman { margin: 10px 0 0; font-size: 17px; font-weight: 500; text-transform: none; }
+.gm-tamam .gm-btn { margin-top: 22px; min-width: 160px; }
+.gm-onay svg { width: 64px; height: 64px; fill: none; stroke: var(--gm-yesil-2); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.gm-onay circle { stroke-dasharray: 114; stroke-dashoffset: 114; }
+.gm-onay path { stroke-dasharray: 28; stroke-dashoffset: 28; }
+.gm-bitti .gm-onay circle { animation: gm-ciz .38s ease-out forwards; }
+.gm-bitti .gm-onay path { animation: gm-ciz .26s ease-out .3s forwards; }
+@keyframes gm-ciz { to { stroke-dashoffset: 0; } }
+.gm-diger { margin: 0; padding: 16px 32px 22px; border-top: 1px solid var(--gm-cizgi); background: #f5f1e7; border-radius: 0 0 22px 22px; }
+.gm-diger p { margin: 0 0 8px; font-size: 13.5px; color: var(--gm-m2); }
+.gm-diger ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.gm-diger li { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 500; }
+.gm-diger svg { width: 18px; height: 18px; fill: none; stroke: var(--gm-yesil-2); stroke-width: 1.6; stroke-linejoin: round; }
+.gm-etiket { font-style: normal; display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 500; color: var(--gm-m2); border: 1px dashed rgba(16, 36, 29, .38); }
+@media (max-width: 600px) {
+  .gm { padding: 0; place-items: end stretch; }
+  .gm-kutu { width: 100%; max-height: 94vh; max-height: 94dvh; border-radius: 22px 22px 0 0; }
+  .gm-govde { padding: 24px 18px 4px; }
+  .gm h2 { font-size: 23px; }
+  .gm-gunler, .gm-saatler { gap: 6px; }
+  .gm-gunler b { font-size: 19px; }
+  .gm-saatler { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gm-alanlar { grid-template-columns: minmax(0, 1fr); }
+  .gm-alt-sira .gm-btn { width: 100%; }
+  .gm-diger { padding: 14px 18px 20px; border-radius: 0; }
+  .gm-tamam { padding: 40px 18px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gm-arka, .gm-kutu { transition: none !important; transform: none !important; }
+  .gm-onay circle, .gm-onay path { stroke-dashoffset: 0 !important; animation: none !important; }
+}

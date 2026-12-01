@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../ortak/ortak.css">
 </head>
 <body class="page-urun">
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -60,7 +61,7 @@
       <h1 id="urun-baslik" data-en-html="Take payments on your site.&lt;br&gt;&lt;span&gt;Refund in one step.&lt;/span&gt;">Ödemeyi sitenizde alın,<br><span>iadeyi tek adımda yapın.</span></h1>
       <p class="hero-sub" data-en="Your customer pays by card; you confirm the result from your server and refund when needed.">Müşteriniz kartıyla öder; sonucu sunucunuzdan teyit eder, gerektiğinde iade edersiniz.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="../kurulum/" data-en="Get a test key">Test anahtarı alın</a>
+        <a class="btn btn-primary" href="../kurulum/" data-en="Open a test environment">Test ortamını açın</a>
         <a class="btn btn-quiet" href="#iletisim" data-en="Talk to sales">Satış ekibiyle görüşün</a>
       </div>
     </div>
@@ -113,8 +114,8 @@
     <div class="wrap">
       <h2 class="t" id="nasil-h" data-en="How it works">Nasıl çalışır</h2>
       <p class="lead" data-en="Four steps, from the order to the refund. Three of them run on your server.">Siparişten iadeye dört adım. Üçü sizin sunucunuzda geçer.</p>
-      <ol class="fcards">
-        <li>
+      <ol class="fcards" data-sira>
+        <li data-sira-adim>
           <div class="fc-ui dk" aria-hidden="true">
             <div class="mini-dk"><span><span class="k">POST</span> /v1/vpos/</span><span>digitalPaymentGetToken</span><span class="c">→ 200</span><span><span class="s">"success"</span>: true</span></div>
           </div>
@@ -123,7 +124,7 @@
           <p data-en="Request a payment token for the order from your server.">Sipariş için sunucunuzdan ödeme token’ı alırsınız.</p>
           <code>digitalPaymentGetToken</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="fc-ui" aria-hidden="true">
             <div class="mini-co">
               <div class="r"><span data-en="Total">Toplam</span><b>1.250,00 ₺</b></div>
@@ -135,7 +136,7 @@
           <h3 data-en="The customer pays">Müşteri öder</h3>
           <p data-en="They complete the card payment in Kuveyt Türk’s payment step.">Kuveyt Türk ödeme adımında kartıyla ödemeyi tamamlar.</p>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="fc-ui" aria-hidden="true">
             <ul class="mini-calls"><li><span class="st"></span><code>digitalPaymentQuery</code></li><li><span class="st"></span><code data-en="success: true">success: true</code></li></ul>
           </div>
@@ -144,7 +145,7 @@
           <p data-en="Don’t rely on the browser redirect alone; confirm with a query.">Yalnız tarayıcı yönlendirmesine güvenmeyin; sorguyla doğrulayın.</p>
           <code>digitalPaymentQuery</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="fc-ui" aria-hidden="true">
             <div class="mini-ap-card"><b data-en="Refund request">İade talebi</b><small>digitalPaymentDoRefund</small><span class="mini-ap"><i data-en="Cancel">Vazgeç</i><b data-en="Refund">İade et</b></span></div>
           </div>
@@ -318,7 +319,7 @@ curl -X POST <span class="s">"$BASE_URL/v1/vpos/digitalPaymentGetToken"</span> \
       <div class="close-text">
         <h2 id="son-baslik" data-en="Take your first test payment this week.">İlk test ödemenizi bu hafta alın.</h2>
         <div class="cta">
-          <a class="btn btn-primary" href="../kurulum/" data-en="Get a test key">Test anahtarı alın</a>
+          <a class="btn btn-primary" href="../kurulum/" data-en="Open a test environment">Test ortamını açın</a>
           <a class="btn btn-quiet" href="#" data-en="Talk to sales">Satış ekibiyle görüşün</a>
         </div>
       </div>
@@ -342,6 +343,7 @@ curl -X POST <span class="s">"$BASE_URL/v1/vpos/digitalPaymentGetToken"</span> \
   </div>
 </footer>
 
+<script src="../ortak/ortak.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

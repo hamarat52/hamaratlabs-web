@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../ortak/ortak.css">
 </head>
 <body class="page-urun">
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -37,7 +38,7 @@
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
       <a class="nav-signin" href="../hesap/giris.html" data-en="Sign in">Giriş yap</a>
-      <a class="btn btn-sm btn-dark" href="../kurulum/" data-en="Sandbox">Test ortamı</a>
+      <a class="btn btn-sm btn-dark" href="../kurulum/" data-en="Test environment">Test ortamı</a>
     </div>
     <details class="m-menu">
       <summary aria-label="Menü"><span></span><span></span></summary>
@@ -70,7 +71,7 @@
       <h1 id="urun-baslik" data-en="Account activity with consent, ready to reconcile.">Müşterinizin izniyle hesap hareketleri, mutabakata hazır.</h1>
       <p class="hero-sub" data-en="Read balances, transactions and receipts for as long as your customer allows. No more downloading statements by hand.">Bakiye, hareket ve dekontu müşteriniz izin verdiği sürece okuyun; elle ekstre indirmek gerekmesin.</p>
       <div class="hero-cta">
-        <a class="btn btn-dark" href="../kurulum/"><span data-en="Get a test key">Test anahtarı alın</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></a>
+        <a class="btn btn-dark" href="../kurulum/"><span data-en="Open a test environment">Test ortamını açın</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></a>
         <a class="btn btn-line" href="#iletisim" data-en="Talk to sales">Satış ekibiyle görüşün</a>
       </div>
     </div>
@@ -89,8 +90,8 @@
     <div class="wrap">
       <h2 class="h2" id="nasil-h" data-en="How it works">Nasıl çalışır</h2>
       <p class="lead" data-en="The customer gives consent once; your system reads and reconciles.">Müşteri izni bir kez verir; sisteminiz okur ve eşler.</p>
-      <ol class="flow4">
-        <li>
+      <ol class="flow4" data-sira>
+        <li data-sira-adim>
           <div class="f-top"><span class="f-n">1</span><span class="f-who" data-en="Customer">Müşteri</span></div>
           <div class="f-art g" aria-hidden="true">
             <div class="mini">
@@ -104,7 +105,7 @@
           <p data-en="Signs in on Kuveyt Türk’s screen and allows your app.">Kuveyt Türk ekranında giriş yapar ve uygulamanıza izin verir.</p>
           <code>authorization code</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="f-top"><span class="f-n">2</span><span class="f-who" data-en="Your server">Sunucunuz</span></div>
           <div class="f-art" aria-hidden="true">
             <div class="mini mini-dark">
@@ -117,7 +118,7 @@
           <p data-en="Exchange the code returned to your redirect URI for an access token.">Yönlendirme adresinize dönen kodla access token alırsınız.</p>
           <code>Redirection URI</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="f-top"><span class="f-n">3</span><span class="f-who" data-en="Your server">Sunucunuz</span></div>
           <div class="f-art y" aria-hidden="true">
             <div class="mini">
@@ -132,7 +133,7 @@
           <p data-en="Read account details and transactions for the allowed accounts.">İzin verilen hesapların ayrıntısını ve hareketlerini okursunuz.</p>
           <code>/v3/accounts/{suffix}/transactions</code>
         </li>
-        <li>
+        <li data-sira-adim>
           <div class="f-top"><span class="f-n">4</span><span class="f-who" data-en="Your server">Sunucunuz</span></div>
           <div class="f-art" aria-hidden="true">
             <div class="mini">
@@ -300,10 +301,10 @@ curl <span class="s">"$BASE_URL/v3/accounts/$SUFFIX/transactions"</span> \
   </section>
 
   <section class="close" id="iletisim" aria-labelledby="son-baslik">
-    <div class="wrap close-in">
+    <div class="wrap close-in" data-isik>
       <h2 id="son-baslik" data-en="Read your first test transactions today.">İlk test hareketlerinizi bugün okuyun.</h2>
       <div class="hero-cta">
-        <a class="btn btn-cream" href="../kurulum/"><span data-en="Get a test key">Test anahtarı alın</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></a>
+        <a class="btn btn-cream" href="../kurulum/"><span data-en="Open a test environment">Test ortamını açın</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></a>
         <a class="btn btn-line-light" href="#" data-en="Talk to sales">Satış ekibiyle görüşün</a>
       </div>
     </div>
@@ -326,6 +327,7 @@ curl <span class="s">"$BASE_URL/v3/accounts/$SUFFIX/transactions"</span> \
   </div>
 </footer>
 
+<script src="../ortak/ortak.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

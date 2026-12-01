@@ -22,7 +22,7 @@
     });
     $$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     try { localStorage.setItem('kt-lang', lang); } catch (e) {}
-    if (cmdEl && activeTool) cmdEl.textContent = cmds[activeTool];
+    document.dispatchEvent(new CustomEvent('kt:lang', { detail: lang }));
   }
   $$('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
 
@@ -64,32 +64,19 @@
     });
   });
 
-  /* ---- Ana sayfa: araç sekmeleri kurulum satırını değiştirir ---- */
-  var cmds = {
-    claude: 'claude mcp add kt-mcp -e KT_ENV=sandbox -- npx -y {KT_MCP_PAKETI}',
-    cursor: '# .cursor/mcp.json → "kuveytturk": npx -y {KT_MCP_PAKETI} (KT_ENV=sandbox)',
-    codex: 'codex mcp add kt-mcp --env KT_ENV=sandbox -- npx -y {KT_MCP_PAKETI}',
-    chatgpt: '# ChatGPT → Connectors → kt-mcp (sandbox)'
-  };
-  var cmdEl = document.getElementById('tool-cmd'), activeTool = cmdEl ? 'claude' : null;
-  if (cmdEl) {
-    $$('.tools button[data-tool]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        $$('.tools button[data-tool]').forEach(function (x) { x.setAttribute('aria-selected', String(x === b)); });
-        activeTool = b.dataset.tool;
-        cmdEl.textContent = cmds[activeTool];
-      });
-    });
-    cmdEl.textContent = cmds.claude;
-  }
-
   /* ---- Kopyala: data-copy = görünür hedefin seçicisi ---- */
   $$('.copy[data-copy]').forEach(function (b) {
     b.addEventListener('click', function () {
       var t = $$(b.dataset.copy).filter(function (el) { return !el.closest('[hidden]'); })[0];
       if (!t) return;
       var label = b.querySelector('.copy-label') || b;
-      var done = function () { var o = label.innerHTML; label.textContent = root.lang === 'en' ? 'Copied' : 'Kopyalandı'; setTimeout(function () { label.innerHTML = o; }, 1600); };
+      var done = function () {
+        if (label.dataset.orj === undefined) label.dataset.orj = label.innerHTML;
+        label.textContent = root.lang === 'en' ? 'Copied ✓' : 'Kopyalandı ✓';
+        b.classList.add('kopyalandi');
+        clearTimeout(b._kt);
+        b._kt = setTimeout(function () { label.innerHTML = label.dataset.orj; delete label.dataset.orj; b.classList.remove('kopyalandi'); }, 1800);
+      };
       if (navigator.clipboard) navigator.clipboard.writeText(t.innerText).then(done, done); else done();
     });
   });
