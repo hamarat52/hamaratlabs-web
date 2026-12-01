@@ -290,3 +290,16 @@ main { max-width: 1248px; margin: 0 auto; padding: 0 24px 64px; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Tam videolar */
+.ses-etiket { display: inline-flex; align-items: center; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+.ses-etiket.sesli { background: #e3f1b8; color: #2c4700; }
+.ses-etiket.sessiz { background: #eef1f6; color: #3a4b66; }
+.video-ac { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 600; }
+.kesif > summary { font-size: 17px; }
+.t-video { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+@media (max-width: 560px) {
+  .t-video { grid-template-columns: minmax(0, 1fr); max-width: 420px; }
+}
+.ac-kapa > summary::after { content: "\25BE"; margin-left: auto; padding-left: 12px; color: var(--metin-2); transition: transform .15s; }
+.ac-kapa[open] > summary::after { transform: rotate(180deg); }
