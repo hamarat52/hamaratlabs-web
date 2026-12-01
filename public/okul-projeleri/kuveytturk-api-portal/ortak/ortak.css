@@ -34,7 +34,12 @@ body.gm-acik { overflow: hidden; }
 .gm-saatler button { display: grid; justify-items: center; align-content: center; min-height: 44px; padding: 6px 4px; border: 1px solid var(--gm-cizgi); border-radius: 12px; background: #fff; cursor: pointer; font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--gm-murekkep); transition: border-color .15s ease-out, background-color .15s ease-out, transform .15s ease-out; }
 .gm-saatler button:hover:not(:disabled) { border-color: rgba(16, 36, 29, .4); }
 .gm-saatler button[aria-checked="true"] { background: var(--gm-yesil); border-color: var(--gm-yesil); color: #fff; }
-.gm-saatler button:disabled { cursor: not-allowed; color: var(--gm-m3); background: transparent; border-style: dashed; text-decoration: line-through; }
+.gm-saatler button:disabled { cursor: not-allowed; color: var(--gm-m3); background: transparent; }
+/* Yalnız gerçekten dolu örnek saat üstü çizili; gün seçilmeden saatler soluk ama çizgisiz (Ek 2) */
+.gm-saatler button.dolu { border-style: dashed; text-decoration: line-through; }
+.gm-saatler button.bekle { opacity: .5; }
+/* Odak halkası seçimden ayrı: seçim dolgu, odak dışta ince halka */
+.gm-gunler button:focus-visible, .gm-saatler button:focus-visible { outline: 2px solid var(--gm-yesil-2); outline-offset: 3px; border-radius: 14px; }
 .gm-saatler small { font-size: 11px; text-decoration: none; }
 .gm-alanlar { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
 .gm-alan { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }

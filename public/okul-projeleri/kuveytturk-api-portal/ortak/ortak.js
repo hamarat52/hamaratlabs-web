@@ -170,8 +170,8 @@
   function saatYaz() {
     var gi = secim.gun;
     modal.querySelector('.gm-saatler').innerHTML = SAATLER.map(function (s, i) {
-      var kapali = gi === null || dolu(gi, i), on = secim.saat === i && !kapali;
-      return '<button type="button" role="radio" data-i="' + i + '" aria-checked="' + on + '"' + (kapali ? ' disabled' : '') + (on ? '' : ' tabindex="-1"') + '>' + s + (gi !== null && dolu(gi, i) ? '<small>' + T('dolu', 'taken') + '</small>' : '') + '</button>';
+      var bekle = gi === null, d = !bekle && dolu(gi, i), kapali = bekle || d, on = secim.saat === i && !kapali;
+      return '<button type="button" role="radio" data-i="' + i + '" aria-checked="' + on + '"' + (d ? ' class="dolu"' : bekle ? ' class="bekle"' : '') + (kapali ? ' disabled' : '') + (on ? '' : ' tabindex="-1"') + '>' + s + (d ? '<small>' + T('dolu', 'taken') + '</small>' : '') + '</button>';
     }).join('');
     var ilk = modal.querySelector('.gm-saatler button:not(:disabled)'); if (ilk && secim.saat === null) ilk.tabIndex = 0;
     ozetYaz();
@@ -190,7 +190,7 @@
   function gonder(e) {
     e.preventDefault();
     var f = e.target, ilkHata = null;
-    if (secim.gun === null || secim.saat === null) { modal.querySelector('[data-err="secim"]').textContent = T('Gün ve saat seçin.', 'Pick a day and a time.'); ilkHata = modal.querySelector(secim.gun === null ? '.gm-gunler button' : '.gm-saatler button:not(:disabled)'); }
+    if (secim.gun === null || secim.saat === null) { modal.querySelector('[data-err="secim"]').textContent = secim.gun === null ? T('Gün ve saat seçin.', 'Pick a day and a time.') : T('Bir saat seçin.', 'Pick a time.'); ilkHata = modal.querySelector(secim.gun === null ? '.gm-gunler button' : '.gm-saatler button:not(:disabled)'); }
     [['ad', function (v) { return v.trim().length >= 2; }, ['Adınızı yazın.', 'Enter your name.']],
      ['eposta', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }, ['Geçerli bir e-posta yazın.', 'Enter a valid email.']],
      ['sirket', function (v) { return v.trim().length >= 2; }, ['Şirket adını yazın.', 'Enter your company.']]].forEach(function (k) {
@@ -221,7 +221,8 @@
   function ac(tetik) {
     if (!modal) kur();
     sonOdak = tetik || document.activeElement;
-    secim = { gun: null, saat: null };
+    /* İlk iş günü seçili açılır, saatler hemen seçilebilir (Ek 2) */
+    secim = { gun: 0, saat: null };
     modal.querySelector('form').reset();
     $$('.gm-err', modal).forEach(function (x) { x.textContent = ''; });
     $$('[aria-invalid]', modal).forEach(function (x) { x.removeAttribute('aria-invalid'); });
@@ -232,7 +233,7 @@
     modal.hidden = false;
     document.body.classList.add('gm-acik');
     requestAnimationFrame(function () { requestAnimationFrame(function () { modal.classList.add('acik'); }); });
-    var ilk = modal.querySelector('.gm-gunler button'); if (ilk) ilk.focus({ preventScroll: true });
+    var ilk = modal.querySelector('.gm-gunler [aria-checked="true"]') || modal.querySelector('.gm-gunler button'); if (ilk) ilk.focus({ preventScroll: true });
   }
   function kapat() {
     if (!modal || modal.hidden) return;
