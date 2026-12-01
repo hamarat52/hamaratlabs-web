@@ -66,18 +66,21 @@
 
   /* ---- Hero demosu (urun/index): boş sohbet → mesaj yazılır → imleç gönderir → araçlar tek tek ✓ →
      token sonrası ödeme önizlemesi → iade onay bekler → imleç Onayla'ya basar → kısa bekleme, baştan.
-     Ekrana girince başlar, ekrandan çıkınca durur; reduced motion: son durum. Kullanıcı karta kendisi basarsa demo durur. */
+     Ekrana girince başlar, ekrandan çıkınca durur; reduced motion: son durum. Kullanıcı karta kendisi basarsa demo durur.
+     Durdurma (Ek 6, WCAG 2.2.2): sağ üstteki düğme oynarken "Duraklat" (döngü kaldığı yerde donar, kendiliğinden
+     yeniden başlamaz), duraklatılınca "Oynat" (kaldığı yerden sürer), kullanıcı karta bastıysa "Tekrar oynat". */
   var sc = document.getElementById('demo');
   if (sc) (function () {
     var stage = sc.closest('.stage');
     var chat = sc.querySelector('.chat'), comp = sc.querySelector('.composer'), girdi = comp.querySelector('.girdi'), gonder = comp.querySelector('.gonder');
     var hos = sc.querySelector('.hosgeldin'), pvBos = sc.querySelector('.pv-bos'), imlec = sc.querySelector('.imlec');
     var card = sc.querySelector('.approve'), yes = card.querySelector('.ap-yes'), no = card.querySelector('.ap-no');
-    var tekrar = stage.querySelector('.demo-tekrar');
+    var dugme = stage.querySelector('.demo-tekrar');
+    var KTO = window.KTO, z = KTO.zamanlayici(), durum = KTO.oynatDurum;
     function D(k) { return sc.querySelector('[data-d="' + k + '"]'); }
-    var zaman = [], gorunur = false, oynuyor = false, durdu = false;
-    function sonra(ms, fn) { zaman.push(setTimeout(fn, ms)); }
-    function temizle() { zaman.forEach(clearTimeout); zaman = []; }
+    var gorunur = false, oynuyor = false, durdu = false, duraklatildi = false;
+    function sonra(ms, fn) { z.sonra(ms, fn); }
+    function temizle() { z.temizle(); duraklatildi = false; sc.classList.remove('duraklatildi'); }
     function goster(el) { el.classList.add('var'); void el.offsetWidth; el.classList.add('gor'); }
     function gizle(el) { el.classList.remove('var', 'gor'); }
     function imlecGit(el, fx, fy) {
@@ -87,7 +90,7 @@
     }
     function tik(el) {
       imlec.classList.remove('tik'); void imlec.offsetWidth; imlec.classList.add('tik');
-      if (el) { el.classList.add('bas'); setTimeout(function () { el.classList.remove('bas'); }, 160); }
+      if (el) { el.classList.add('bas'); sonra(160, function () { el.classList.remove('bas'); }); }
     }
     function yukari() {
       chat.classList.add('bos');
@@ -122,7 +125,7 @@
       sonra(sure, function () { el.classList.remove('calisiyor'); sonu(); });
     }
     function oyna() {
-      oynuyor = true; sifirla();
+      oynuyor = true; sifirla(); durum(dugme, 'duraklat');
       var metin = D('mesaj').textContent.trim(), t = 400;
       sonra(t, function () { imlec.hidden = false; void imlec.offsetWidth; imlec.classList.add('gor'); imlecGit(comp, .45, .5); });
       t += 520;
@@ -150,7 +153,7 @@
         cagri(D('c2'), 650, function () {
           D('c2').classList.add('ok');
           pvBos.classList.add('git');
-          setTimeout(function () { pvBos.classList.add('yok'); goster(D('odeme')); goster(D('taslak')); }, 220);
+          sonra(220, function () { pvBos.classList.add('yok'); goster(D('odeme')); goster(D('taslak')); });
         });
       });
       t += 1500;
@@ -164,28 +167,38 @@
       t += 170;
       sonra(t, function () { yes.click(); });
       t += 2800;
-      sonra(t, function () { sc.classList.add('cikis'); imlec.classList.remove('gor'); setTimeout(function () { if (!imlec.classList.contains('gor')) imlec.hidden = true; }, 300); });
+      sonra(t, function () { sc.classList.add('cikis'); imlec.classList.remove('gor'); sonra(300, function () { if (!imlec.classList.contains('gor')) imlec.hidden = true; }); });
       t += 380;
-      sonra(t, function () { oynuyor = false; if (gorunur && !durdu) oyna(); });
+      sonra(t, function () { oynuyor = false; if (gorunur && !durdu) oyna(); else if (reduce) durum(dugme, 'tekrar'); });
     }
     /* Kullanıcı karta kendisi basarsa demo o sonuçta durur */
     [yes, no].forEach(function (b) {
       b.addEventListener('click', function (e) {
         if (!e.isTrusted) return;
-        durdu = true; temizle(); oynuyor = false; imlec.classList.remove('gor'); tekrar.hidden = false;
+        durdu = true; temizle(); oynuyor = false; imlec.classList.remove('gor'); durum(dugme, 'tekrar');
       });
     });
-    tekrar.addEventListener('click', function () { durdu = false; tekrar.hidden = true; oyna(); });
+    function duraklat() { duraklatildi = true; z.duraklat(); sc.classList.add('duraklatildi'); durum(dugme, 'oynat'); }
+    dugme.addEventListener('click', function () {
+      var d = dugme.dataset.durum;
+      if (d === 'duraklat') duraklat();
+      else if (d === 'oynat' && oynuyor) { duraklatildi = false; sc.classList.remove('duraklatildi'); z.devam(); durum(dugme, 'duraklat'); }
+      else { durdu = false; oyna(); }
+    });
     if (reduce) { sonDurum(); return; }
     sifirla();
     new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         gorunur = e.isIntersecting;
-        if (gorunur && !oynuyor && !durdu) oyna();
-        if (!gorunur && oynuyor) { temizle(); oynuyor = false; }
+        if (gorunur && !oynuyor && !durdu && !duraklatildi) oyna();
+        if (!gorunur && oynuyor && !duraklatildi) { temizle(); oynuyor = false; }
       });
     }, { threshold: 0.35 }).observe(sc);
-    document.addEventListener('kt:lang', function () { if (!durdu && oynuyor) oyna(); });
+    /* Dil değişince sahne yeni dille baştan kurulur; kullanıcı duraklattıysa baştan ama duraklatılmış kalır */
+    document.addEventListener('kt:lang', function () {
+      if (durdu || !oynuyor) return;
+      var dur = duraklatildi; oyna(); if (dur) duraklat();
+    });
     window.addEventListener('resize', function () { if (oynuyor || durdu) return; sifirla(); });
   })();
 
