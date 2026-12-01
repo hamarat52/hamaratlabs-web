@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../docs/assets/kt.css?v=20261201d">
-<link rel="stylesheet" href="kurulum.css?v=20261201d">
+<link rel="stylesheet" href="../docs/assets/kt.css?v=20261201e">
+<link rel="stylesheet" href="kurulum.css?v=20261201e">
 </head>
 <body class="wz-page ob-page">
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -26,7 +26,7 @@
       <p class="ob-adim" id="wz-count" aria-live="polite">Adım 1/5</p>
       <div class="ob-sag">
         <div class="lang" role="group" aria-label="Dil / Language"><button type="button" data-lang="tr" aria-pressed="true">TR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-        <a class="ob-cikis" id="wz-cikis" href="../docs/index.html" aria-label="Sihirbazdan çık" data-en-label="Exit the wizard" title="Sihirbazdan çık"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></a>
+        <a class="ob-cikis" id="wz-cikis" href="../docs/index.html" aria-label="Sihirbazdan çık" data-en-label="Exit the wizard" title="Sihirbazdan çık"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></a>
       </div>
     </div>
   </header>
@@ -119,7 +119,7 @@
               <button type="button" class="btn btn-quiet btn-sm" data-kcopy="sec" data-en="Copy"><span class="copy-label">Kopyala</span></button>
             </span>
           </div>
-          <div class="note note-uyari" id="sec-warn"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3 18 17H2z"/><path d="M10 8.5v4M10 14.6v.1"/></svg><div><p data-en-html="&lt;b&gt;The secret will not be shown again.&lt;/b&gt; Store it in a password manager or secrets vault before you continue. Never paste it into code, a chat or a log.">
+          <div class="note note-uyari" id="sec-warn"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3 18 17H2z"/><path d="M10 8.5v4M10 14.6v.1"/></svg><div><p data-en-html="&lt;b&gt;The secret will not be shown again.&lt;/b&gt; Store it in a password manager or secrets vault before you continue. Never paste it into code, a chat or a log.">
             <b>Gizli anahtar bir daha gösterilmeyecek.</b> Devam etmeden önce bir parola yöneticisine ya da gizli anahtar kasasına kaydedin. Koda, sohbete ya da log'a yapıştırmayın.</p></div></div>
           <p class="sec-gone" id="sec-gone" hidden data-en="The secret was shown only when it was created. If you lost it, create a new one (sample).">Gizli anahtar yalnız oluşturulduğunda gösterildi. Kaybettiyseniz yenisini oluşturun (örnek).</p>
           <button type="button" class="btn btn-text" id="regen" hidden data-en="Create a new secret (sample)">Yeni gizli anahtar oluştur (örnek)</button>
@@ -144,7 +144,7 @@
         <div class="seg" role="tablist" aria-label="Ürün" data-en-label="Product" id="urun-sekme"></div>
         <div id="istek"></div>
         <div class="send-row">
-          <button type="button" class="btn btn-primary" id="gonder"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5"/></svg><span data-en="Send request (sample)">İsteği gönder (örnek)</span></button>
+          <button type="button" class="btn btn-primary" id="gonder"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5"/></svg><span data-en="Send request (sample)">İsteği gönder (örnek)</span></button>
           <span class="send-st" id="send-st" aria-live="polite"></span>
         </div>
         <div id="yanit" hidden></div>
@@ -153,7 +153,7 @@
 
       <!-- 5. Bitti: özet burada; tek evrensel talimat; ana eylem sağ altta "Panele git" -->
       <section class="wz-step" data-step="5" aria-labelledby="h-5" hidden>
-        <p class="ob-tamam" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></p>
+        <p class="ob-tamam" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 12.5l4 4 8-9"/></svg></p>
         <h2 id="h-5" tabindex="-1" data-en="Your test environment is ready">Test ortamınız hazır</h2>
         <p class="wz-lead" id="bitti-ozet">Uygulamanız ve test anahtarlarınız hazır.</p>
         <dl class="sum">
@@ -165,31 +165,30 @@
         </dl>
         <div class="ob-prompt">
           <div class="ob-prompt-ust">
-            <p class="ob-prompt-h"><b data-en="Let your AI tool continue">Kurulumu yapay zekâ aracınız sürdürsün</b><span data-en="One prompt for every tool, with the endpoints of the products you picked.">Her araç için tek talimat; seçtiğiniz ürünlerin uç noktalarıyla.</span></p>
-            <button type="button" class="kopya-ust kopya-acik" id="prompt-kopyala"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label" data-en="Copy prompt">Talimatı kopyala</span></button>
+            <p class="ob-prompt-h"><b><span class="baslik-uzun" data-en="Let your AI tool continue">Kurulumu yapay zekâ aracınız sürdürsün</span><span class="baslik-kisa" hidden data-en="Continue with AI">Yapay zekâ ile sürdürün</span></b><span data-en="One prompt for every tool, with the endpoints of the products you picked.">Her araç için tek talimat; seçtiğiniz ürünlerin uç noktalarıyla.</span></p>
+            <button type="button" class="kopya-ust kopya-acik" id="prompt-kopyala"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label" data-en="Copy prompt">Talimatı kopyala</span></button>
           </div>
           <pre id="prompt" tabindex="0"></pre>
           <p class="ob-araclar" data-en="Works with Claude Code, Cursor, Codex and ChatGPT.">Claude Code, Cursor, Codex ve ChatGPT ile çalışır.</p>
         </div>
         <p class="ob-ikincil">
-          <a href="../docs/kuveytturk-api-ai-paketi.zip" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg><span data-en="Download the AI package (.zip)">AI paketini indir (.zip)</span></a>
+          <a href="../docs/kuveytturk-api-ai-paketi.zip" download><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg><span data-en="Download the AI package (.zip)">AI paketini indir (.zip)</span></a>
           <a id="docs-link" href="../docs/index.html" data-en="Open the docs">Dokümanları aç</a>
           <button type="button" class="ob-link" id="sifirla" data-en="Start over">Baştan başla</button>
         </p>
       </section>
 
       <div class="wz-nav">
-        <button type="button" class="btn btn-quiet" id="geri"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg><span data-en="Back">Geri</span></button>
-        <span class="ob-enter" aria-hidden="true" data-en-html="press &lt;kbd&gt;Enter&lt;/kbd&gt;"><kbd>Enter</kbd> tuşuyla</span>
-        <button type="submit" class="btn btn-primary" id="ileri"><span id="ileri-t" data-en="Next">İleri</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>
-        <a class="btn btn-primary" id="panele" href="../hesap/panel.html" hidden><span data-en="Go to dashboard">Panele git</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5"/></svg></a>
+        <button type="button" class="btn btn-quiet" id="geri"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg><span data-en="Back">Geri</span></button>
+        <button type="submit" class="btn btn-primary" id="ileri"><span id="ileri-t" data-en="Next">İleri</span><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>
+        <a class="btn btn-primary" id="panele" href="../hesap/panel.html" hidden><span data-en="Go to dashboard">Panele git</span><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5"/></svg></a>
       </div>
     </form>
-    <p class="demo-note ob-not"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.5v4M8 5v.1"/></svg><span data-en="Sample flow · no real account is created">Örnek akış · gerçek hesap açılmaz</span></p>
+    <p class="demo-note ob-not"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.5v4M8 5v.1"/></svg><span data-en="Sample flow · no real account is created">Örnek akış · gerçek hesap açılmaz</span></p>
   </main>
 </div>
 
-<script src="../docs/assets/kt.js?v=20261201d"></script>
-<script src="sihirbaz.js?v=20261201d"></script>
+<script src="../docs/assets/kt.js?v=20261201e"></script>
+<script src="sihirbaz.js?v=20261201e"></script>
 </body>
 </html>

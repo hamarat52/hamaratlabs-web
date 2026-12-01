@@ -105,7 +105,7 @@
       girdi.textContent = ''; comp.classList.remove('yaziyor', 'dolu', 'odak');
       chat.classList.remove('cikiyor');
       comp.style.transition = 'none'; yukari(); void comp.offsetWidth; comp.style.transition = '';
-      imlec.classList.remove('gor', 'tik');
+      imlec.classList.remove('gor', 'tik'); imlec.hidden = true;
       imlecGit(comp, .82, 1.6);
     }
     function sonDurum() {
@@ -124,7 +124,7 @@
     function oyna() {
       oynuyor = true; sifirla();
       var metin = D('mesaj').textContent.trim(), t = 400;
-      sonra(t, function () { imlec.classList.add('gor'); imlecGit(comp, .45, .5); });
+      sonra(t, function () { imlec.hidden = false; void imlec.offsetWidth; imlec.classList.add('gor'); imlecGit(comp, .45, .5); });
       t += 520;
       sonra(t, function () { tik(); comp.classList.add('odak', 'yaziyor'); });
       var hiz = 26;
@@ -164,7 +164,7 @@
       t += 170;
       sonra(t, function () { yes.click(); });
       t += 2800;
-      sonra(t, function () { sc.classList.add('cikis'); imlec.classList.remove('gor'); });
+      sonra(t, function () { sc.classList.add('cikis'); imlec.classList.remove('gor'); setTimeout(function () { if (!imlec.classList.contains('gor')) imlec.hidden = true; }, 300); });
       t += 380;
       sonra(t, function () { oynuyor = false; if (gorunur && !durdu) oyna(); });
     }
@@ -261,7 +261,7 @@
   var d = document.querySelector('details.m-menu'); if (!d) return;
   var nav = d.querySelector('nav'); if (!nav || document.querySelector('.m-full')) return;
   var full = document.createElement('div'); full.className = 'm-full'; full.setAttribute('role', 'dialog'); full.setAttribute('aria-modal', 'true');
-  full.innerHTML = '<div class="m-full-top"><b>Kuveyt Türk</b><button type="button" class="m-close" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>';
+  full.innerHTML = '<div class="m-full-top"><b>Kuveyt Türk</b><button type="button" class="m-close" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>';
   full.appendChild(nav); document.body.appendChild(full);
   function kapat() { d.open = false; document.body.classList.remove('m-open'); }
   d.addEventListener('toggle', function () { document.body.classList.toggle('m-open', d.open); });

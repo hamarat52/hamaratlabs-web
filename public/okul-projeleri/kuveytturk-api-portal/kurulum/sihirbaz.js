@@ -73,7 +73,6 @@
     $('#geri').hidden = n === 1;
     $('#ileri').hidden = n === 5;
     $('#panele').hidden = n !== 5;
-    $('.ob-enter').hidden = n === 5;
     ileriT.textContent = n === 4 ? T('Bitir', 'Finish') : T('İleri', 'Next');
     $$('.err').forEach(function (e) { e.textContent = ''; });
     $$('[aria-invalid]').forEach(function (e) { e.removeAttribute('aria-invalid'); });
@@ -250,7 +249,7 @@
       '<div class="cb"><p class="cb-head"><span class="m m-' + u.m.toLowerCase() + '">' + u.m + '</span><code>' + esc(u.p) + '</code></p>' +
       '<div class="cb-bar"><div class="cb-tabs" role="tablist" aria-label="' + T('Dil', 'Language') + '">' +
       ['curl', 'node'].map(function (d) { var on = d === kodDil; return '<button type="button" role="tab" data-wzcode="' + d + '" aria-selected="' + on + '"' + (on ? '' : ' tabindex="-1"') + '>' + (d === 'curl' ? 'cURL' : 'Node.js') + '</button>'; }).join('') +
-      '</div><button type="button" class="cb-copy"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label">' + T('Kopyala', 'Copy') + '</span></button></div>' +
+      '</div><button type="button" class="cb-copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label">' + T('Kopyala', 'Copy') + '</span></button></div>' +
       '<pre><code>' + kod(st.aktif, kodDil) + '</code></pre></div>' +
       '<p class="wz-doclink"><a href="../docs/' + u.doc + '">' + esc(T(URUN[st.aktif].tr + ' dokümanı: tüm uç noktalar', URUN[st.aktif].en + ' docs: all endpoints')) + '</a></p>';
     if (st.gonderilen[st.aktif]) yanitGoster(); else { $('#yanit').hidden = true; $('#send-st').textContent = ''; }

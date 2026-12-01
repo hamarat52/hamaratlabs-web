@@ -1,7 +1,6 @@
 /* Kuveyt Türk API Market · iki yönün (akiskan, urun) ortak davranışları.
    - Görüşme penceresi: [data-gorusme] düğmeleri 30 dk online görüşme seçicisini açar (örnek akış, ağ isteği yok).
    - Sıralı adımlar: [data-sira] içindeki [data-sira-adim] öğeleri ekrana girince birer birer .aktif olur, sonuncuda durur.
-   - Fareye duyarlı ışık: [data-isik] kartında imleç konumu --mx/--my değişkenlerine yazılır (yalnız pointer: fine).
    - Ürünler menüsü: Esc ile kapanır.
    Hareket ilkesi: 150-400 ms, ease-out; prefers-reduced-motion: reduce ise son durum animasyonsuz. */
 (function () {
@@ -50,20 +49,6 @@
     }, 0.5);
   });
 
-  /* ---------- Fareye duyarlı ışık ---------- */
-  if (window.matchMedia('(pointer: fine)').matches) {
-    $$('[data-isik]').forEach(function (k) {
-      var raf = 0, x = 0, y = 0;
-      k.addEventListener('pointerenter', function () { k.classList.add('isik-on'); });
-      k.addEventListener('pointerleave', function () { k.classList.remove('isik-on'); });
-      k.addEventListener('pointermove', function (e) {
-        var r = k.getBoundingClientRect(); x = e.clientX - r.left; y = e.clientY - r.top;
-        if (raf) return;
-        raf = requestAnimationFrame(function () { raf = 0; k.style.setProperty('--mx', x + 'px'); k.style.setProperty('--my', y + 'px'); });
-      });
-    });
-  }
-
   /* ---------- Ürünler menüsü: Esc kapatır ---------- */
   $$('.nav-dd').forEach(function (dd) {
     dd.addEventListener('keydown', function (e) {
@@ -99,7 +84,7 @@
     modal.innerHTML =
       '<div class="gm-arka" data-gm-kapat></div>' +
       '<div class="gm-kutu" role="dialog" aria-modal="true" aria-labelledby="gm-baslik" aria-describedby="gm-alt">' +
-        '<button type="button" class="gm-x" data-gm-kapat aria-label=""><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>' +
+        '<button type="button" class="gm-x" data-gm-kapat aria-label=""><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>' +
         '<div class="gm-govde" data-gm-form>' +
           '<p class="gm-not"><span data-t="ornek"></span></p>' +
           '<h2 id="gm-baslik" data-t="baslik"></h2>' +
@@ -112,19 +97,19 @@
               '<label class="gm-alan"><span data-t="eposta"></span><input type="email" name="eposta" autocomplete="email" required><em class="gm-err" data-err="eposta" role="alert"></em></label>' +
               '<label class="gm-alan gm-genis"><span data-t="sirket"></span><input type="text" name="sirket" autocomplete="organization" required><em class="gm-err" data-err="sirket" role="alert"></em></label>' +
             '</div>' +
-            '<div class="gm-alt-sira"><p class="gm-ozet" aria-live="polite"></p><button type="submit" class="gm-btn"><span data-t="planla"></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button></div>' +
+            '<div class="gm-alt-sira"><p class="gm-ozet" aria-live="polite"></p><button type="submit" class="gm-btn"><span data-t="planla"></span><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button></div>' +
           '</form>' +
         '</div>' +
         '<div class="gm-govde gm-tamam" data-gm-tamam hidden tabindex="-1">' +
-          '<span class="gm-onay" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18"/><path d="M12.5 20.5l5 5 10-11"/></svg></span>' +
+          '<span class="gm-onay" aria-hidden="true"><svg viewBox="0 0 40 40" width="64" height="64"><circle cx="20" cy="20" r="18"/><path d="M12.5 20.5l5 5 10-11"/></svg></span>' +
           '<h2 data-t="tamamB"></h2>' +
           '<p class="gm-tamam-zaman"></p>' +
           '<p class="gm-alt" data-t="tamamA"></p>' +
           '<button type="button" class="gm-btn" data-gm-kapat><span data-t="kapat"></span></button>' +
         '</div>' +
         '<div class="gm-diger"><p data-t="diger"></p><ul>' +
-          '<li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="M3 5.5l7 5.5 7-5.5"/></svg><span>apimarket@ornek.kuveytturk</span><em class="gm-etiket" data-t="ornekE"></em></li>' +
-          '<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 2.5h-2a2 2 0 0 0-2 2.2C3.3 11.6 8.4 16.7 15.3 17.5a2 2 0 0 0 2.2-2v-2l-3.6-1.4-1.6 1.6a10 10 0 0 1-5-5l1.6-1.6z"/></svg><span>0850 XXX XX XX</span><em class="gm-etiket" data-t="ornekE"></em></li>' +
+          '<li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="M3 5.5l7 5.5 7-5.5"/></svg><span>apimarket@ornek.kuveytturk</span><em class="gm-etiket" data-t="ornekE"></em></li>' +
+          '<li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M6.5 2.5h-2a2 2 0 0 0-2 2.2C3.3 11.6 8.4 16.7 15.3 17.5a2 2 0 0 0 2.2-2v-2l-3.6-1.4-1.6 1.6a10 10 0 0 1-5-5l1.6-1.6z"/></svg><span>0850 XXX XX XX</span><em class="gm-etiket" data-t="ornekE"></em></li>' +
         '</ul></div>' +
       '</div>';
     document.body.appendChild(modal);
@@ -252,15 +237,31 @@
 
   /* ---------- "Asistan hazırlar, son onay sizde": üç kart sırayla oynar (urun) ----------
      1 Bağlayın: komut satırı yazılır → 2 İsteyin: istek cümlesi yazılır → 3 Onaylayın: imleç Onayla'ya basar.
-     Aynı anda alttaki araç sütunu vurgulanır (Okur → Test işlemi yapar → Onay ister). Ekrana girince bir kez oynar. */
+     Aynı anda alttaki araç sütunu vurgulanır (Okur → Test işlemi yapar → Onay ister). Ekrana girince bir kez oynar.
+     Dayanıklılık (Ek 5): metin HTML'de yalnız .tam'da bir kez durur ve ekran okuyucu onu okur. Yazı katmanı .yaz'ı
+     JS oluşturur; .tam'ı gizlemek ve katmanı konumlamak satır içi stille yapılır, CSS gelmese de metin tek kez görünür.
+     Mini imleç HTML'de hidden; yalnız gösterilirken açılır. */
   $$('.how-sahne').forEach(function (sahne) {
     var bolum = sahne.closest('section') || document;
     var kartlar = $$(':scope > li', sahne), araclar = bolum.querySelector('.how-araclar');
     var sutunlar = araclar ? $$('.tool-col', araclar) : [];
     var tekrar = bolum.querySelector('.how-tekrar'), imlec = sahne.querySelector('.imlec.mini');
-    var zaman = [];
+    var zaman = [], yazilar = [];
     function sonra(ms, fn) { zaman.push(setTimeout(fn, ms)); }
     function sutun(n) { sutunlar.forEach(function (s) { s.classList.toggle('vurgu', s.dataset.a === String(n)); }); }
+    function yaziKatmani() {
+      yazilar = $$('.yazilir', sahne).map(function (kap) {
+        var y = document.createElement('span');
+        y.className = 'yaz'; y.setAttribute('aria-hidden', 'true'); y.hidden = true;
+        y.style.cssText = 'position:absolute;inset:0;padding:inherit';
+        kap.style.position = 'relative'; kap.appendChild(y);
+        return { kap: kap, tam: kap.querySelector('.tam'), yaz: y };
+      });
+    }
+    /* Oyun sırasında .tam saydam (yer tutar, ekran okuyucu okur), görünen metin .yaz'da */
+    function yaziModu(acik) {
+      yazilar.forEach(function (o) { o.yaz.textContent = ''; o.yaz.hidden = !acik; o.tam.style.color = acik ? 'transparent' : ''; o.kap.classList.remove('yaziyor'); });
+    }
     function yaz(kap, t0, hiz) {
       var hedef = kap.querySelector('.yaz'), metin = kap.querySelector('.tam').textContent;
       kap.classList.add('yaziyor'); hedef.textContent = '';
@@ -268,20 +269,23 @@
       sonra(t0 + metin.length * hiz + 120, function () { kap.classList.remove('yaziyor'); });
       return t0 + metin.length * hiz + 120;
     }
+    function imlecGizle() { if (!imlec) return; imlec.classList.remove('gor', 'tik'); imlec.hidden = true; }
     function sifirla() {
       zaman.forEach(clearTimeout); zaman = [];
       sahne.classList.add('hazir', 'oyun'); if (araclar) araclar.classList.add('hazir');
-      kartlar.forEach(function (k) { k.classList.remove('aktif', 'bitti', 'sonuc-var'); var y = k.querySelector('.yaz'); if (y) y.textContent = ''; });
+      kartlar.forEach(function (k) { k.classList.remove('aktif', 'bitti', 'sonuc-var'); });
+      yaziModu(true);
       var ap = sahne.querySelector('.mini-ap'); if (ap) ap.classList.remove('onaylandi');
-      sutun(0); if (imlec) imlec.classList.remove('gor', 'tik');
+      sutun(0); imlecGizle();
       if (tekrar) tekrar.hidden = true;
     }
     function son() {
       zaman.forEach(clearTimeout); zaman = [];
       sahne.classList.remove('hazir', 'oyun'); if (araclar) araclar.classList.remove('hazir');
       kartlar.forEach(function (k) { k.classList.remove('aktif'); k.classList.add('bitti', 'sonuc-var'); });
+      yaziModu(false);
       var ap = sahne.querySelector('.mini-ap'); if (ap) ap.classList.add('onaylandi');
-      sutun(0); if (imlec) imlec.classList.remove('gor');
+      sutun(0); imlecGizle();
     }
     function imlecGit(el) {
       var s = kartlar[2].getBoundingClientRect(), r = el.getBoundingClientRect();
@@ -302,7 +306,11 @@
       var b = k3.querySelector('.mini-ap b'), v = k3.querySelector('.mini-ap i');
       sonra(t, function () {
         k2.classList.remove('aktif'); k2.classList.add('bitti'); k3.classList.add('aktif'); sutun(3);
-        if (imlec) { imlec.style.transition = 'none'; imlecGit(v); imlec.style.setProperty('--y', (parseFloat(imlec.style.getPropertyValue('--y')) + 60) + 'px'); void imlec.offsetWidth; imlec.style.transition = ''; imlec.classList.add('gor'); }
+        if (imlec) {
+          imlec.hidden = false;
+          imlec.style.transition = 'none'; imlecGit(v); imlec.style.setProperty('--y', (parseFloat(imlec.style.getPropertyValue('--y')) + 60) + 'px');
+          void imlec.offsetWidth; imlec.style.transition = ''; imlec.classList.add('gor');
+        }
       });
       t += 450;
       sonra(t, function () { if (imlec) imlecGit(b); });
@@ -317,47 +325,52 @@
       sonra(t, function () {
         k3.classList.remove('aktif'); k3.classList.add('bitti'); sutun(0);
         sahne.classList.remove('hazir', 'oyun'); if (araclar) araclar.classList.remove('hazir');
+        yaziModu(false);
         if (imlec) imlec.classList.remove('gor');
         if (tekrar) tekrar.hidden = false;
       });
+      sonra(t + 300, imlecGizle);
     }
     if (reduce) { son(); return; }
+    yaziKatmani();
     if (tekrar) tekrar.addEventListener('click', oyna);
     sifirla();
     girince(sahne, oyna, 0.5);
   });
 
-  /* ---------- Kapanış kartı destesi (urun): her 3 sn'de öndeki kart arkaya geçer ----------
-     Kartlar düz durur; derinlik ölçek + dikey ofset + gölge. Hover'da ve ekran dışında durur. Reduced motion: sabit deste. */
+  /* ---------- Kapanış kartı destesi (urun): öndeki kart yukarı-arkaya kayarak çıkar, sıradaki öne gelir (320 ms) ----------
+     İlk dönüş bölüm görünür olduktan 1,5 sn sonra, sonra 3 sn'de bir. Fare üstündeyken de döner (Ek 5); yalnız ekran
+     dışında ve sekme gizliyken durur. 2.-4. kartlar HTML'de hidden (CSS gelmese deste dağılmaz), JS açar.
+     Reduced motion: kartlar üst üste, yalnız opaklıkla geçiş, 6 sn aralık. */
   $$('.deste').forEach(function (d) {
     var kartlar = $$('.dk', d), n = kartlar.length;
     if (!n) return;
+    /* Stil dosyası yoksa (kartlar üst üste konumlanmamışsa) deste tek kart olarak kalır, dönmez */
+    if (getComputedStyle(kartlar[0]).position !== 'absolute') return;
+    kartlar.forEach(function (k) { k.hidden = false; });
     var sira = kartlar.map(function (_, i) { return i; });
     function diz() { sira.forEach(function (ki, pos) { kartlar[ki].dataset.i = String(Math.min(pos, 3)); }); }
     diz();
-    if (reduce || n < 2) return;
-    var zam = 0, gorunur = false, ustunde = false, mesgul = false;
+    if (n < 2) return;
+    if (reduce) d.classList.add('sakin');
+    var SURE = reduce ? 600 : 320, ARA = reduce ? 6000 : 3000, ILK = 1500;
+    var ilk = 0, zam = 0, gorunur = false, mesgul = false;
     function dondur() {
       if (mesgul) return; mesgul = true;
       var on = kartlar[sira[0]];
-      on.classList.add('cikan');
+      sira.push(sira.shift());
+      if (!reduce) on.classList.add('cikan');
+      diz();
       setTimeout(function () {
-        sira.push(sira.shift());
-        on.style.transition = 'none';
-        on.classList.remove('cikan');
-        diz();
-        void on.offsetWidth;
-        on.style.transition = '';
+        if (!reduce) { on.style.transition = 'none'; on.classList.remove('cikan'); void on.offsetWidth; on.style.transition = ''; }
         mesgul = false;
-      }, 320);
+      }, SURE);
     }
     function guncelle() {
-      clearInterval(zam); zam = 0;
-      if (gorunur && !ustunde && !document.hidden) zam = setInterval(dondur, 3000);
+      if (!gorunur || document.hidden) { clearTimeout(ilk); clearInterval(zam); ilk = zam = 0; return; }
+      if (ilk || zam) return;
+      ilk = setTimeout(function () { ilk = 0; dondur(); zam = setInterval(dondur, ARA); }, ILK);
     }
-    var alan = d.closest('.deste-kart') || d;
-    alan.addEventListener('pointerenter', function () { ustunde = true; guncelle(); });
-    alan.addEventListener('pointerleave', function () { ustunde = false; guncelle(); });
     document.addEventListener('visibilitychange', guncelle);
     gorunurluk(d, function (g) { gorunur = g; guncelle(); }, 0.3);
   });
