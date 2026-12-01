@@ -179,6 +179,11 @@ export const APPS = [
 
 export const LOG = [
   {
+    // sesver v1.4.3 (GitHub sürümü 2026-11-30, Latest), CHANGELOG 1.4.3. Sürüm notuna göre Mac DMG hâlâ 1.4.0.
+    tag: 'KASIM 2026 · SESVER',
+    text: "SesVer 1.4.3 yayında. Aynı anda tek ses çalıyor: başka bir oynatıcıda oynata basınca önceki ses duruyor. Yeniden üretilen ses eski yerden değil baştan başlıyor. 900-1100 px genişliğindeki küçük pencerede düzen bozulmuyor. Ayarlar'da donanım taranırken kısa bir «Donanım taranıyor…» iletisi çıkıyor. Windows kurulum dosyası 1.4.3, Mac dosyası Apple onayına kadar 1.4.0."
+  },
+  {
     // sesver v1.4.2 (GitHub sürümü 2026-11-26), CHANGELOG 1.4.1 + 1.4.2. Mac DMG sürüm notuna göre hâlâ 1.4.0.
     tag: 'KASIM 2026 · SESVER',
     text: "SesVer 1.4.2 yayında. Ses Oluştur ve Ses Klonlama'da referans ses doğrudan mikrofonla kaydedilebiliyor, kayıt yalnız bilgisayarda kalıyor. Aday kartlarında seed ve üretim süresi görünüyor, tek bir aday yeniden üretilebiliyor. Ayarlar'da «Güncellemeleri şimdi denetle» düğmesi var. Mac kurulum dosyası şimdilik 1.4.0, Mac 1.4.2 Apple onayını bekliyor."
