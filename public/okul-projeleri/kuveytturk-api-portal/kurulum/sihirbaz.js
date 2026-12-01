@@ -59,6 +59,7 @@
     n = Math.max(1, Math.min(n, enUzak()));
     var once = cur;
     cur = n; st.adim = n; save();
+    form.dataset.adim = String(n);
     $$('.wz-step').forEach(function (s) {
       var bu = +s.dataset.step === n;
       s.hidden = !bu;
