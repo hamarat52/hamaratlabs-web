@@ -16,6 +16,15 @@
 /okul-projeleri/fibi/*.pdf
   X-Robots-Tag: noindex
 
+# Fibi Design Book: listelenmemiş inceleme sayfası (yalnız tanıtım footer'ından bağlantı). Arama sonuçlarına girmez;
+# varlıklar betikle yeniden üretildikçe değişir, tarayıcı her açılışta sorsun (değişmediyse 304).
+/okul-projeleri/fibi/design-book/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+
 # KADER tarayıcıda oyna: emülatör ve oyun diski güncellenebilir; tarayıcı her açılışta sorsun (değişmediyse 304).
 # Emülatör sayfası arama sonuçlarına girmez; yalnız aynı kökenden çerçevelenebilir.
 /okul-projeleri/kader/oyna/*
