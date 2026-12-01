@@ -113,7 +113,7 @@
   .ob-prompt-h .baslik-uzun { display: none; }
   .ob-prompt-h .baslik-kisa { display: inline !important; }
 }
-.ob-araclar { margin: 10px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-3); }
+.ob-araclar { margin: 10px 0 0; text-align: left; font-size: 13.5px; color: var(--ink-3); }
 .ob-ikincil { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin: 18px 0 0; font-size: 14.5px; }
 .ob-ikincil a { display: inline-flex; align-items: center; gap: 6px; color: var(--green-2); text-underline-offset: 3px; }
 .ob-ikincil svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; }

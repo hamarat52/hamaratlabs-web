@@ -27,7 +27,41 @@
     if (!('IntersectionObserver' in window)) { fn(true); return; }
     new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: oran || 0.2 }).observe(el);
   }
-  window.KTO = { girince: girince, gorunurluk: gorunurluk, reduce: reduce, T: T };
+  /* ---------- Otomatik hareket için durdurma yolu (WCAG 2.2.2, Ek 6) ----------
+     Duraklatılabilir zamanlayıcı: sonra(ms, fn) adımları duraklat()'ta kalan süreleriyle saklanır,
+     devam()'da kaldığı yerden sürer; temizle() hepsini iptal eder. */
+  function zamanlayici() {
+    var liste = [], durdu = false;
+    function kur(o) { o.bitis = Date.now() + o.kalan; o.id = setTimeout(function () { o.bitti = true; o.fn(); }, o.kalan); }
+    return {
+      sonra: function (ms, fn) { var o = { fn: fn, kalan: ms }; liste.push(o); if (!durdu) kur(o); },
+      temizle: function () { liste.forEach(function (o) { clearTimeout(o.id); }); liste = []; durdu = false; },
+      duraklat: function () {
+        if (durdu) return; durdu = true;
+        var s = Date.now();
+        liste.forEach(function (o) { if (o.bitti) return; clearTimeout(o.id); o.kalan = Math.max(0, o.bitis - s); });
+      },
+      devam: function () { if (!durdu) return; durdu = false; liste.forEach(function (o) { if (!o.bitti) kur(o); }); },
+      durdu: function () { return durdu; }
+    };
+  }
+  /* Oynat/Duraklat düğmesi. durum = düğmenin yapacağı iş: 'duraklat' (oynuyor), 'oynat' (duraklatıldı), 'tekrar' (bitti).
+     Metinli düğmede görünen metin değişir (erişilebilir ad = metin). .ikon düğmede ad sabittir (aria-label),
+     durum aria-pressed ile bildirilir (true = duraklatıldı). */
+  var OYNAT_IKON = {
+    duraklat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg>',
+    oynat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="dolu" d="M5 3.2v9.6L12.6 8z"/></svg>',
+    tekrar: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.6M3 2.5v2.5h2.5"/></svg>'
+  };
+  var OYNAT_METIN = { duraklat: ['Duraklat', 'Pause'], oynat: ['Oynat', 'Play'], tekrar: ['Tekrar oynat', 'Replay'] };
+  function oynatDurum(b, durum) {
+    if (!b) return;
+    b.dataset.durum = durum; b.hidden = false;
+    if (b.classList.contains('ikon')) { b.innerHTML = OYNAT_IKON[durum]; b.setAttribute('aria-pressed', String(durum === 'oynat')); return; }
+    b.innerHTML = OYNAT_IKON[durum] + '<span>' + T(OYNAT_METIN[durum][0], OYNAT_METIN[durum][1]) + '</span>';
+  }
+  document.addEventListener('kt:lang', function () { $$('.oynat-btn[data-durum]').forEach(function (b) { oynatDurum(b, b.dataset.durum); }); });
+  window.KTO = { girince: girince, gorunurluk: gorunurluk, reduce: reduce, T: T, zamanlayici: zamanlayici, oynatDurum: oynatDurum };
 
   /* ---------- Alıntı kartları: data-kart-renk → --kart-renk (kenarlık, logo zemini, tırnak) ---------- */
   $$('[data-kart-renk]').forEach(function (k) { k.style.setProperty('--kart-renk', k.dataset.kartRenk); });
@@ -240,14 +274,16 @@
      Aynı anda alttaki araç sütunu vurgulanır (Okur → Test işlemi yapar → Onay ister). Ekrana girince bir kez oynar.
      Dayanıklılık (Ek 5): metin HTML'de yalnız .tam'da bir kez durur ve ekran okuyucu onu okur. Yazı katmanı .yaz'ı
      JS oluşturur; .tam'ı gizlemek ve katmanı konumlamak satır içi stille yapılır, CSS gelmese de metin tek kez görünür.
-     Mini imleç HTML'de hidden; yalnız gösterilirken açılır. */
+     Mini imleç HTML'de hidden; yalnız gösterilirken açılır.
+     Durdurma (Ek 6): oynarken başlıktaki düğme "Duraklat" (sahne kaldığı yerde donar), duraklatılınca "Oynat"
+     (kaldığı yerden sürer), bitince "Tekrar oynat". Reduced motion: son durum, düğme yok. */
   $$('.how-sahne').forEach(function (sahne) {
     var bolum = sahne.closest('section') || document;
     var kartlar = $$(':scope > li', sahne), araclar = bolum.querySelector('.how-araclar');
     var sutunlar = araclar ? $$('.tool-col', araclar) : [];
-    var tekrar = bolum.querySelector('.how-tekrar'), imlec = sahne.querySelector('.imlec.mini');
-    var zaman = [], yazilar = [];
-    function sonra(ms, fn) { zaman.push(setTimeout(fn, ms)); }
+    var dugme = bolum.querySelector('.how-tekrar'), imlec = sahne.querySelector('.imlec.mini');
+    var z = zamanlayici(), yazilar = [];
+    function sonra(ms, fn) { z.sonra(ms, fn); }
     function sutun(n) { sutunlar.forEach(function (s) { s.classList.toggle('vurgu', s.dataset.a === String(n)); }); }
     function yaziKatmani() {
       yazilar = $$('.yazilir', sahne).map(function (kap) {
@@ -271,16 +307,15 @@
     }
     function imlecGizle() { if (!imlec) return; imlec.classList.remove('gor', 'tik'); imlec.hidden = true; }
     function sifirla() {
-      zaman.forEach(clearTimeout); zaman = [];
+      z.temizle(); sahne.classList.remove('duraklatildi');
       sahne.classList.add('hazir', 'oyun'); if (araclar) araclar.classList.add('hazir');
       kartlar.forEach(function (k) { k.classList.remove('aktif', 'bitti', 'sonuc-var'); });
       yaziModu(true);
       var ap = sahne.querySelector('.mini-ap'); if (ap) ap.classList.remove('onaylandi');
       sutun(0); imlecGizle();
-      if (tekrar) tekrar.hidden = true;
     }
     function son() {
-      zaman.forEach(clearTimeout); zaman = [];
+      z.temizle(); sahne.classList.remove('duraklatildi');
       sahne.classList.remove('hazir', 'oyun'); if (araclar) araclar.classList.remove('hazir');
       kartlar.forEach(function (k) { k.classList.remove('aktif'); k.classList.add('bitti', 'sonuc-var'); });
       yaziModu(false);
@@ -294,6 +329,7 @@
     }
     function oyna() {
       sifirla();
+      oynatDurum(dugme, 'duraklat');
       var t = 300, k1 = kartlar[0], k2 = kartlar[1], k3 = kartlar[2];
       sonra(t, function () { k1.classList.add('aktif'); sutun(1); });
       t = yaz(k1.querySelector('.yazilir'), t + 350, 28);
@@ -317,7 +353,7 @@
       t += 520;
       sonra(t, function () {
         if (imlec) { imlec.classList.remove('tik'); void imlec.offsetWidth; imlec.classList.add('tik'); }
-        b.classList.add('bas'); setTimeout(function () { b.classList.remove('bas'); }, 160);
+        b.classList.add('bas'); sonra(160, function () { b.classList.remove('bas'); });
       });
       t += 220;
       sonra(t, function () { k3.querySelector('.mini-ap').classList.add('onaylandi'); k3.classList.add('sonuc-var'); });
@@ -327,49 +363,63 @@
         sahne.classList.remove('hazir', 'oyun'); if (araclar) araclar.classList.remove('hazir');
         yaziModu(false);
         if (imlec) imlec.classList.remove('gor');
-        if (tekrar) tekrar.hidden = false;
+        oynatDurum(dugme, 'tekrar');
       });
       sonra(t + 300, imlecGizle);
     }
     if (reduce) { son(); return; }
     yaziKatmani();
-    if (tekrar) tekrar.addEventListener('click', oyna);
+    if (dugme) dugme.addEventListener('click', function () {
+      var d = dugme.dataset.durum;
+      if (d === 'duraklat') { z.duraklat(); sahne.classList.add('duraklatildi'); oynatDurum(dugme, 'oynat'); }
+      else if (d === 'oynat') { sahne.classList.remove('duraklatildi'); z.devam(); oynatDurum(dugme, 'duraklat'); }
+      else oyna();
+    });
     sifirla();
     girince(sahne, oyna, 0.5);
   });
 
   /* ---------- Kapanış kartı destesi (urun): öndeki kart yukarı-arkaya kayarak çıkar, sıradaki öne gelir (320 ms) ----------
-     İlk dönüş bölüm görünür olduktan 1,5 sn sonra, sonra 3 sn'de bir. Fare üstündeyken de döner (Ek 5); yalnız ekran
+     İlk dönüş bölüm görünür olduktan 1,5 sn sonra, sonra 3 sn'de bir. Fare üstündeyken de döner (Ek 5); ekran
      dışında ve sekme gizliyken durur. 2.-4. kartlar HTML'de hidden (CSS gelmese deste dağılmaz), JS açar.
-     Reduced motion: kartlar üst üste, yalnız opaklıkla geçiş, 6 sn aralık. */
+     Durdurma (Ek 6, WCAG 2.2.2): "Örnek veri" yanındaki ikon düğmesi (aria-pressed). Kullanıcı duraklattıysa
+     deste o sayfada kendiliğinden yeniden başlamaz. Reduced motion: deste sabit, yalnız ilk kart görünür, düğme yok. */
   $$('.deste').forEach(function (d) {
     var kartlar = $$('.dk', d), n = kartlar.length;
     if (!n) return;
+    kartlar[0].dataset.i = '0';
     /* Stil dosyası yoksa (kartlar üst üste konumlanmamışsa) deste tek kart olarak kalır, dönmez */
-    if (getComputedStyle(kartlar[0]).position !== 'absolute') return;
+    if (reduce || n < 2 || getComputedStyle(kartlar[0]).position !== 'absolute') return;
     kartlar.forEach(function (k) { k.hidden = false; });
     var sira = kartlar.map(function (_, i) { return i; });
     function diz() { sira.forEach(function (ki, pos) { kartlar[ki].dataset.i = String(Math.min(pos, 3)); }); }
     diz();
-    if (n < 2) return;
-    if (reduce) d.classList.add('sakin');
-    var SURE = reduce ? 600 : 320, ARA = reduce ? 6000 : 3000, ILK = 1500;
-    var ilk = 0, zam = 0, gorunur = false, mesgul = false;
+    var SURE = 320, ARA = 3000, ILK = 1500;
+    var ilk = 0, zam = 0, gorunur = false, mesgul = false, kullaniciDurdurdu = false;
+    var dugme = (d.closest('.deste-alan') || d.parentNode).querySelector('.deste-dur');
     function dondur() {
       if (mesgul) return; mesgul = true;
       var on = kartlar[sira[0]];
       sira.push(sira.shift());
-      if (!reduce) on.classList.add('cikan');
+      on.classList.add('cikan');
       diz();
       setTimeout(function () {
-        if (!reduce) { on.style.transition = 'none'; on.classList.remove('cikan'); void on.offsetWidth; on.style.transition = ''; }
+        on.style.transition = 'none'; on.classList.remove('cikan'); void on.offsetWidth; on.style.transition = '';
         mesgul = false;
       }, SURE);
     }
     function guncelle() {
-      if (!gorunur || document.hidden) { clearTimeout(ilk); clearInterval(zam); ilk = zam = 0; return; }
+      if (!gorunur || document.hidden || kullaniciDurdurdu) { clearTimeout(ilk); clearInterval(zam); ilk = zam = 0; return; }
       if (ilk || zam) return;
       ilk = setTimeout(function () { ilk = 0; dondur(); zam = setInterval(dondur, ARA); }, ILK);
+    }
+    if (dugme) {
+      oynatDurum(dugme, 'duraklat');
+      dugme.addEventListener('click', function () {
+        kullaniciDurdurdu = !kullaniciDurdurdu;
+        oynatDurum(dugme, kullaniciDurdurdu ? 'oynat' : 'duraklat');
+        guncelle();
+      });
     }
     document.addEventListener('visibilitychange', guncelle);
     gorunurluk(d, function (g) { gorunur = g; guncelle(); }, 0.3);
