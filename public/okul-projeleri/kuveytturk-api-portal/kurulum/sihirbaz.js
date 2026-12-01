@@ -12,7 +12,7 @@
   function jset(k, v) { KT.store(k, JSON.stringify(v)); }
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var ADIM_AD = [['Hesap', 'Account'], ['Uygulama', 'Application'], ['Test anahtarları', 'Sandbox keys'], ['İlk istek', 'First request'], ['Bitti', 'Done']];
+  var ADIM_AD = [['Hesap', 'Account'], ['Uygulama', 'Application'], ['Test anahtarları', 'Test keys'], ['İlk istek', 'First request'], ['Bitti', 'Done']];
   var URUN = {
     odeme: { tr: 'Ödeme', en: 'Payments', doc: 'odeme.html', m: 'POST', p: '/v1/vpos/digitalPaymentGetToken', body: 'PostDigitalPaymentGetTokenBody', model: '{ /* PostDigitalPaymentGetTokenBodyResponse */ }',
       uc: ['POST /v1/vpos/digitalPaymentGetToken', 'POST /v1/vpos/digitalPaymentQuery', 'POST /v1/vpos/sendDocument', 'POST /v1/vpos/digitalPaymentDoRefund (önce onayımı iste)'] },
@@ -57,21 +57,22 @@
 
   function go(n, odak) {
     n = Math.max(1, Math.min(n, enUzak()));
+    var once = cur;
     cur = n; st.adim = n; save();
-    $$('.wz-step').forEach(function (s) { s.hidden = +s.dataset.step !== n; });
-    var uzak = enUzak();
-    $$('.wz-steps button').forEach(function (b) {
-      var k = +b.dataset.go;
-      b.classList.toggle('done', k < n || (k !== n && ok(k) && k < uzak));
-      if (k === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
-      b.disabled = k > uzak;
+    $$('.wz-step').forEach(function (s) {
+      var bu = +s.dataset.step === n;
+      s.hidden = !bu;
+      s.classList.remove('gir-ileri', 'gir-geri');
+      /* Yönlü geçiş: ileri sağdan, geri soldan gelir (Yusuf, 1 Aralık) */
+      if (bu && once && once !== n && !reduce) { void s.offsetWidth; s.classList.add(n > once ? 'gir-ileri' : 'gir-geri'); }
     });
-    $('#mp-n').textContent = n + '/5';
-    $('#mp-t').textContent = T(ADIM_AD[n - 1][0], ADIM_AD[n - 1][1]);
-    $('#mp-bar').style.width = (n * 20) + '%';
-    $('#wz-count').textContent = T('Adım ' + n + '/5: ' + ADIM_AD[n - 1][0], 'Step ' + n + '/5: ' + ADIM_AD[n - 1][1]);
+    var bar = $('#ob-bar'); bar.style.width = (n * 20) + '%';
+    bar.parentNode.setAttribute('aria-valuenow', String(n));
+    $('#wz-count').innerHTML = T('Adım ', 'Step ') + '<b>' + n + '/5</b><span class="ob-ad"> · ' + esc(T(ADIM_AD[n - 1][0], ADIM_AD[n - 1][1])) + '</span>';
     $('#geri').hidden = n === 1;
     $('#ileri').hidden = n === 5;
+    $('#panele').hidden = n !== 5;
+    $('.ob-enter').hidden = n === 5;
     ileriT.textContent = n === 4 ? T('Bitir', 'Finish') : T('İleri', 'Next');
     $$('.err').forEach(function (e) { e.textContent = ''; });
     $$('[aria-invalid]').forEach(function (e) { e.removeAttribute('aria-invalid'); });
@@ -82,7 +83,11 @@
     if (n === 4) adim4();
     if (n === 5) adim5();
     ozet();
-    if (odak) { var h = $('#h-' + n); h.focus({ preventScroll: true }); if (form.getBoundingClientRect().top < 0) form.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); }
+    if (odak) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      var ilk = n === 2 ? $('#app-ad') : null;
+      if (ilk && !ilk.value) ilk.focus({ preventScroll: true }); else $('#h-' + n).focus({ preventScroll: true });
+    }
   }
 
   function ozet() {
@@ -215,7 +220,7 @@
   function kod(k, dil) {
     var u = URUN[k], post = u.m === 'POST', id = st.anahtar ? maskId(st.anahtar.id) : 'kt_sandbox_••••';
     if (dil === 'curl') {
-      return '<span class="c"># ' + esc(T('Token: ', 'Token: ') + id + T(' ile test kimlik sunucusundan alınır', ' used on the sandbox ID server')) + '</span>\n' +
+      return '<span class="c"># ' + esc(T('Token: ', 'Token: ') + id + T(' ile test kimlik sunucusundan alınır', ' used on the test ID server')) + '</span>\n' +
         'curl' + (post ? ' -X POST' : '') + ' <span class="s">"{BASE_URL}' + u.p + '"</span> \\\n' +
         '  -H <span class="s">"Authorization: Bearer $KT_ACCESS_TOKEN"</span> \\\n' +
         '  -H <span class="s">"Signature: $KT_SIGNATURE"</span>' +
@@ -283,27 +288,65 @@
     }, reduce ? 0 : 700);
   });
 
-  /* ---- 5. Bitti ---- */
+  /* ---- 5. Bitti ----
+     Tek evrensel talimat (docs/yapay-zeka-ile-kurulum ile aynı metin): ajan MCP'yi kendi aracına göre ekler.
+     Altına bu kuruluma özel uygulama ve uç nokta listesi eklenir. */
+  var TALIMAT_TR = [
+    '# Kuveyt Türk API Market · kurulum talimatı (MCP paket adı konsept)',
+    'Kuveyt Türk API Market test ortamında kurulum yapmama yardım et.', '',
+    'Bağlantı',
+    '- Kullandığın araca uygun şekilde {KT_MCP_PAKETI} MCP sunucusunu ekle; ortam değişkeni KT_ENV=sandbox olsun.',
+    '- Aracına MCP sunucusunun nasıl eklendiğini bilmiyorsan aracının belgesine bak; komut uydurma.',
+    '- MCP ekleyemiyorsan (ör. yalnız sohbet arayüzündeysen) her çağrıyı önce bana göster, ben çalıştırayım.', '',
+    'Ortam',
+    '- API ağ geçidi: https://prep-gateway.kuveytturk.com.tr',
+    '- Kimlik sunucusu: https://prep-identity.kuveytturk.com.tr',
+    '- Yalnız test ortamında çalış; canlı anahtar isteme.', '',
+    'Adımlar',
+    '1. Test müşterilerini listele: GET /v1/data/testcustomers',
+    '2. Bağlantıyı doğrula: GET /v1/fx/rates',
+    '3. Test hesabını oku: GET /v2/accounts/{suffix}',
+    '   Hareketleri listele: GET /v3/accounts/{suffix}/transactions',
+    '4. Ödeme akışını hazırla: POST /v1/vpos/digitalPaymentGetToken',
+    '   Sonucu sorgula: POST /v1/vpos/digitalPaymentQuery', '',
+    'Kurallar',
+    '- Her isteği Signature başlığıyla imzala (RSA-SHA256). Özel anahtarı dosyaya ya da sohbete yazma.',
+    '- İadeden (POST /v1/vpos/digitalPaymentDoRefund) ve her para hareketinden önce dur, onayımı iste.',
+    '- T.C. kimlik numarasını ve kart bilgisini loglara yazma.',
+    '- Bu kuralları aracının proje kuralları dosyasına kaydet (ör. CLAUDE.md, AGENTS.md ya da .cursor/rules).'
+  ].join('\n');
+  var TALIMAT_EN = [
+    '# Kuveyt Türk API Market · setup prompt (MCP package name is a concept)',
+    'Help me set up Kuveyt Türk API Market in the sandbox.', '',
+    'Connection',
+    '- Add the {KT_MCP_PAKETI} MCP server the way your tool supports it; set the environment variable KT_ENV=sandbox.',
+    '- If you don\'t know how your tool adds an MCP server, check its documentation; never invent a command.',
+    '- If you can\'t add an MCP server (for example, you only run in a chat window), show me every call first and I\'ll run it.', '',
+    'Environment',
+    '- API gateway: https://prep-gateway.kuveytturk.com.tr',
+    '- ID server: https://prep-identity.kuveytturk.com.tr',
+    '- Work only in the sandbox; never ask for production keys.', '',
+    'Steps',
+    '1. List test customers: GET /v1/data/testcustomers',
+    '2. Check the connection: GET /v1/fx/rates',
+    '3. Read the test account: GET /v2/accounts/{suffix}',
+    '   List transactions: GET /v3/accounts/{suffix}/transactions',
+    '4. Prepare the payment flow: POST /v1/vpos/digitalPaymentGetToken',
+    '   Query the result: POST /v1/vpos/digitalPaymentQuery', '',
+    'Rules',
+    '- Sign every request with the Signature header (RSA-SHA256). Never write the private key to a file or the chat.',
+    '- Stop and ask for my approval before a refund (POST /v1/vpos/digitalPaymentDoRefund) or any money movement.',
+    '- Never log national ID numbers or card details.',
+    '- Save these rules to your tool\'s project rules file (for example CLAUDE.md, AGENTS.md or .cursor/rules).'
+  ].join('\n');
   function prompt() {
     var ad = st.app.ad, urunler = SIRA.filter(function (k) { return st.app.urunler.indexOf(k) > -1; });
-    var tr = '# 1) Kuveyt Türk MCP sunucusunu ekleyin (paket adı konsept)\n' +
-      'claude mcp add kt-mcp -e KT_ENV=sandbox -- npx -y {KT_MCP_PAKETI}\n\n' +
-      '# 2) Bu talimatı yapıştırın\n' +
-      'Kuveyt Türk API Market test ortamında kurulum yapmama yardım et.\n\n' +
-      'Ortam\n- API ağ geçidi: https://prep-gateway.kuveytturk.com.tr\n- Kimlik sunucusu: https://prep-identity.kuveytturk.com.tr\n- Yalnız test ortamında çalış; canlı anahtar isteme.\n\n' +
-      'Adımlar\n1. Test müşterilerini listele: GET /v1/data/testcustomers\n2. Bağlantıyı doğrula: GET /v1/fx/rates\n3. Test hesabını oku: GET /v2/accounts/{suffix}\n   Hareketleri listele: GET /v3/accounts/{suffix}/transactions\n4. Ödeme akışını hazırla: POST /v1/vpos/digitalPaymentGetToken\n   Sonucu sorgula: POST /v1/vpos/digitalPaymentQuery\n\n' +
-      'Kurallar\n- Her isteği Signature başlığıyla imzala (RSA-SHA256). Özel anahtarı dosyaya ya da sohbete yazma.\n- İadeden (POST /v1/vpos/digitalPaymentDoRefund) ve her para hareketinden önce dur, onayımı iste.\n- T.C. kimlik numarasını ve kart bilgisini loglara yazma.\n- Bu kuralları CLAUDE.md dosyasına kaydet.\n\n' +
+    var tr = TALIMAT_TR + '\n\n' +
       'Bu kurulum\n- Uygulama: ' + ad + '\n- Seçilen ürünler: ' + urunler.map(function (k) { return URUN[k].tr; }).join(', ') +
       '\n- Client ID ve secret ortam değişkeninde (KT_CLIENT_ID, KT_CLIENT_SECRET); değerlerini bana sorma, koda yazma.\n\n' +
       'Yalnız şu uç noktaları kullan\n' + urunler.map(function (k) { return URUN[k].tr + '\n' + URUN[k].uc.map(function (x) { return '- ' + x; }).join('\n'); }).join('\n') +
       '\n\nAyrıntı için AI paketini kullan: docs/kuveytturk/AGENTS.md';
-    var en = '# 1) Add the Kuveyt Türk MCP server (package name is a concept)\n' +
-      'claude mcp add kt-mcp -e KT_ENV=sandbox -- npx -y {KT_MCP_PAKETI}\n\n' +
-      '# 2) Paste this prompt\n' +
-      'Help me set up Kuveyt Türk API Market in the sandbox.\n\n' +
-      'Environment\n- API gateway: https://prep-gateway.kuveytturk.com.tr\n- ID server: https://prep-identity.kuveytturk.com.tr\n- Work only in the sandbox; never ask for production keys.\n\n' +
-      'Steps\n1. List test customers: GET /v1/data/testcustomers\n2. Check the connection: GET /v1/fx/rates\n3. Read the test account: GET /v2/accounts/{suffix}\n   List transactions: GET /v3/accounts/{suffix}/transactions\n4. Prepare the payment flow: POST /v1/vpos/digitalPaymentGetToken\n   Query the result: POST /v1/vpos/digitalPaymentQuery\n\n' +
-      'Rules\n- Sign every request with the Signature header (RSA-SHA256). Never write the private key to a file or the chat.\n- Stop and ask for my approval before a refund (POST /v1/vpos/digitalPaymentDoRefund) or any money movement.\n- Never log national ID numbers or card details.\n- Save these rules to CLAUDE.md.\n\n' +
+    var en = TALIMAT_EN + '\n\n' +
       'This setup\n- Application: ' + ad + '\n- Products: ' + urunler.map(function (k) { return URUN[k].en; }).join(', ') +
       '\n- Client ID and secret are in environment variables (KT_CLIENT_ID, KT_CLIENT_SECRET); never ask me for them or write them into code.\n\n' +
       'Use only these endpoints\n' + urunler.map(function (k) { return URUN[k].en + '\n' + URUN[k].uc.map(function (x) { return '- ' + x.replace(' (önce onayımı iste)', ' (ask me first)'); }).join('\n'); }).join('\n') +
@@ -313,8 +356,8 @@
   function adim5() {
     var urunler = SIRA.filter(function (k) { return st.app.urunler.indexOf(k) > -1; });
     $('#bitti-ozet').textContent = T(
-      '“' + st.app.ad + '” için test anahtarları hazır ve ilk örnek istek 200 döndü. Seçilen ürünler: ' + urunler.map(function (k) { return URUN[k].tr; }).join(', ') + '.',
-      'Sandbox keys for “' + st.app.ad + '” are ready and the first sample request returned 200. Products: ' + urunler.map(function (k) { return URUN[k].en; }).join(', ') + '.');
+      '“' + st.app.ad + '” için test anahtarları hazır ve ilk örnek istek 200 döndü.',
+      'Test keys for “' + st.app.ad + '” are ready and the first sample request returned 200.');
     $('#prompt').textContent = prompt();
     $('#docs-link').href = '../docs/' + URUN[urunler[0]].doc;
   }
@@ -363,7 +406,20 @@
     go(cur + 1, true);
   });
   $('#geri').addEventListener('click', function () { go(cur - 1, true); });
-  $$('.wz-steps button').forEach(function (b) { b.addEventListener('click', function () { go(+b.dataset.go, true); }); });
+  /* Enter ile İleri: metin kutusu zaten formu gönderir; seçim kartlarında ve başlıkta da çalışsın */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || e.shiftKey || e.altKey || e.metaKey || e.ctrlKey || e.isComposing || cur === 5) return;
+    var t = e.target;
+    if (t.closest && (t.closest('textarea, button, a, summary, [role=tab], .lang, .gm') || (t.tagName === 'INPUT' && t.type === 'text'))) return;
+    if (t !== document.body && !form.contains(t)) return;
+    e.preventDefault();
+    if (form.requestSubmit) form.requestSubmit($('#ileri')); else $('#ileri').click();
+  });
+  /* Çıkış (×): aynı siteden gelindiyse oraya döner */
+  (function () {
+    var x = $('#wz-cikis'), r = document.referrer;
+    if (r && r.indexOf(location.origin) === 0 && r.indexOf('/kurulum/') === -1) x.href = r;
+  })();
   document.addEventListener('kt:lang', function () { go(cur); });
 
   /* ---- Başlangıç ---- */

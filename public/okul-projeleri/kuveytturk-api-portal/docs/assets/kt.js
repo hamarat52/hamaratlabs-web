@@ -34,9 +34,11 @@
   KT.copyText = copyText;
   function copied(btn) {
     var label = btn.querySelector('.copy-label') || btn;
-    var old = label.innerHTML;
-    label.textContent = en() ? 'Copied' : 'Kopyalandı';
-    setTimeout(function () { label.innerHTML = old; }, 1600);
+    if (label.dataset.orj === undefined) label.dataset.orj = label.innerHTML;
+    label.textContent = en() ? 'Copied ✓' : 'Kopyalandı ✓';
+    btn.classList.add('kopyalandi');
+    clearTimeout(btn._kt);
+    btn._kt = setTimeout(function () { label.innerHTML = label.dataset.orj; delete label.dataset.orj; btn.classList.remove('kopyalandi'); }, 1800);
   }
   KT.copied = copied;
 
