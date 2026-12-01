@@ -12,12 +12,15 @@
   function en() { return root.lang === 'en'; }
   function T(tr, e) { return en() ? e : tr; }
 
-  /* Ekrana girince bir kez çalıştır (oran: görünür kısım eşiği) */
+  /* Ekrana girince bir kez çalıştır (oran: görünür kısım eşiği). Öğe ekrandan uzunsa eşik, ekranın yarısını
+     dolduracak orana düşürülür; yoksa mobilde uzun listeler hiç tetiklenmez. */
   function girince(el, fn, oran) {
     if (!('IntersectionObserver' in window)) { fn(); return; }
+    var esik = oran || 0.45, h = el.getBoundingClientRect().height;
+    if (h > 0) esik = Math.max(0.05, Math.min(esik, (window.innerHeight * 0.5) / h));
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); fn(); } });
-    }, { threshold: oran || 0.45 });
+    }, { threshold: esik });
     io.observe(el);
   }
   /* Görünürlüğü sürekli izle: döngülü sahneler ekrandan çıkınca dursun */
