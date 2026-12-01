@@ -46,8 +46,8 @@
     };
   }
   /* Oynat/Duraklat düğmesi (Ek 7: yalnız ikon). durum = düğmenin yapacağı iş: 'duraklat' (oynuyor, ❚❚),
-     'oynat' (duraklatıldı, ▶), 'tekrar' (bitti, ↻). Görünür metin yok; aria-label ve title durumla değişir,
-     aria-pressed = duraklatıldı mı. */
+     'oynat' (duraklatıldı, ▶), 'tekrar' (bitti, ↻). Görünür metin yok; aria-label ve title durumla değişir.
+     aria-pressed yok: ad zaten durumu söylüyor ("Oynat, basılı" gibi çelişkili okuma olmasın). */
   var OYNAT_IKON = {
     duraklat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="dolu" d="M4 3h2.6v10H4zM9.4 3H12v10H9.4z"/></svg>',
     oynat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="dolu" d="M4.5 2.8v10.4L13 8z"/></svg>',
@@ -60,7 +60,6 @@
     b.dataset.durum = durum; b.hidden = false;
     b.innerHTML = OYNAT_IKON[durum];
     b.setAttribute('aria-label', ad); b.title = ad;
-    b.setAttribute('aria-pressed', String(durum === 'oynat'));
   }
   document.addEventListener('kt:lang', function () { $$('.oynat-btn[data-durum]').forEach(function (b) { oynatDurum(b, b.dataset.durum); }); });
   window.KTO = { girince: girince, gorunurluk: gorunurluk, reduce: reduce, T: T, zamanlayici: zamanlayici, oynatDurum: oynatDurum };
@@ -384,7 +383,7 @@
   /* ---------- Kapanış kartı destesi (urun): öndeki kart yukarı-arkaya kayarak çıkar, sıradaki öne gelir (320 ms) ----------
      İlk dönüş bölüm görünür olduktan 1,5 sn sonra, sonra 3 sn'de bir. Fare üstündeyken de döner (Ek 5); ekran
      dışında ve sekme gizliyken durur. 2.-4. kartlar HTML'de hidden (CSS gelmese deste dağılmaz), JS açar.
-     Durdurma (Ek 6, WCAG 2.2.2): "Örnek veri" yanındaki ikon düğmesi (aria-pressed). Kullanıcı duraklattıysa
+     Durdurma (Ek 6, WCAG 2.2.2): "Örnek veri" yanındaki ikon düğmesi (ad durumla değişir). Kullanıcı duraklattıysa
      deste o sayfada kendiliğinden yeniden başlamaz. Reduced motion: deste sabit, yalnız ilk kart görünür, düğme yok. */
   $$('.deste').forEach(function (d) {
     var kartlar = $$('.dk', d), n = kartlar.length;
