@@ -121,30 +121,35 @@
     <div class="wrap map-in">
       <div class="map-text">
         <h2 id="harita-h" data-en="Four steps, real endpoints.">Dört adım, gerçek uç noktalar.</h2>
-        <p data-en="Consent once, then automatic: the app reads new transactions at regular intervals and matches them to invoices.">Bir kez izin, sonra kendiliğinden: yazılım yeni hareketleri düzenli aralıklarla okur ve faturalarla eşler.</p>
-        <div class="q-ex" style="margin-top:24px"><p data-en="“Our customers downloaded a statement from the bank every morning and uploaded it to our app by hand. Reconciliation took close to an hour a day.”">“Müşterilerimiz her sabah bankadan ekstre indirip yazılımımıza elle yüklüyordu. Mutabakat günde bir saate yaklaşıyordu.”</p><em class="ex" data-en="Sample text · the problem">Örnek metin · sorun</em></div>
+        <p data-en="Consent is given once. Then the app reads new transactions and matches them to invoices by itself.">Bir kez izin verilir. Sonra yazılım yeni hareketleri kendisi okur ve faturalarla eşler.</p>
+        <p class="sorun-etiket"><span class="se-lbl" data-en="Problem">Sorun</span><span data-en="Statements were downloaded and uploaded by hand every morning.">Ekstre her sabah elle indirilip yükleniyordu.</span><em class="ex" data-en="Sample">Örnek</em></p>
       </div>
+      <div class="map-sag">
       <div class="win map-win">
-        <div class="win-bar"><b data-en="Flow ↔ API">Akış ↔ API</b><span class="muted" data-en="Swagger endpoints">Swagger uç noktaları</span></div>
-        <ol class="map-rows">
-          <li><span class="n">1</span><div><b data-en="Consent">İzin</b><p data-en="The SME signs in on Kuveyt Türk’s screen and allows the app.">KOBİ, Kuveyt Türk ekranında giriş yapar ve yazılıma izin verir.</p></div><code>authorization code</code></li>
-          <li><span class="n">2</span><div><b data-en="Account">Hesap</b><p data-en="Details of the allowed account.">İzin verilen hesabın ayrıntısı.</p></div><code>GET /v2/accounts/{suffix}</code></li>
-          <li><span class="n">3</span><div><b data-en="Transactions">Hareketler</b><p data-en="New transactions, at regular intervals.">Yeni hareketler, düzenli aralıklarla.</p></div><code>GET /v3/accounts/{suffix}/transactions</code></li>
-          <li><span class="n">4</span><div><b data-en="Receipt and matching">Dekont ve eşleme</b><p data-en="Receipt fetched; only mismatches reach a person.">Dekont alınır; yalnız eşleşmeyenler bir kişiye düşer.</p></div><code>POST /v2/accounts/transactions/receipts</code></li>
+        <div class="win-bar"><b data-en="Flow ↔ API">Akış ↔ API</b></div>
+        <ol class="map-rows" data-sira="650">
+          <li data-sira-adim><span class="n">1</span><div><b data-en="Consent">İzin</b><p data-en="The SME allows the app on Kuveyt Türk’s screen.">KOBİ, Kuveyt Türk ekranında izin verir.</p></div><code>authorization code</code></li>
+          <li data-sira-adim><span class="n">2</span><div><b data-en="Account">Hesap</b><p data-en="Details of the allowed account.">İzinli hesabın ayrıntısı.</p></div><code>GET /v2/accounts/{suffix}</code></li>
+          <li data-sira-adim><span class="n">3</span><div><b data-en="Transactions">Hareketler</b><p data-en="New transactions, regularly.">Yeni hareketler, düzenli aralıkla.</p></div><code>GET /v3/accounts/{suffix}/transactions</code></li>
+          <li data-sira-adim><span class="n">4</span><div><b data-en="Receipt and matching">Dekont ve eşleme</b><p data-en="Only mismatches reach a person.">Yalnız eşleşmeyenler bir kişiye düşer.</p></div><code>POST /v2/accounts/transactions/receipts</code></li>
         </ol>
+      </div>
+      <p class="dipnot-satir"><span data-en="Endpoints from the API Market Swagger. The company, screens and figures are fictional.">Uç noktalar API Market Swagger’ından. Kurum, ekranlar ve rakamlar kurgusaldır.</span></p>
       </div>
     </div>
   </section>
 
   <section class="quotes" aria-label="Alıntı" data-en-label="Quote">
     <div class="wrap q-grid">
-      <figure class="q">
+      <figure class="q q-kart" data-kart-renk="#6a3f9c">
+        <div class="qk-ust"><span class="qk-logo" aria-hidden="true"><svg viewBox="0 0 20 20"><rect x="4" y="2.5" width="12" height="15" rx="1.5"/><path d="M7 6.5h6M7 10h6M7 13.5h3.5"/></svg><b>ÖM</b></span><span class="qk-org"><b data-en="Sample Accounting">Örnek Ön Muhasebe</b><small data-en="Fictional company · accounting software">Kurgusal kurum · ön muhasebe yazılımı</small></span><svg class="qk-tirnak" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6.3 4.2 1.6 12.3 0l1.4 3.4C9.3 4.9 7.3 8 7.1 12H13v12zm18 0V14c0-7.7 4.2-12.4 12.3-14l1.4 3.4C27.3 4.9 25.3 8 25.1 12H31v12z"/></svg></div>
         <blockquote data-en="“Downloading a statement is no longer the accountant’s first job of the day. Now they only look at the few transactions that don’t match.”">“Muhasebecinin sabah ilk işi ekstre indirmek olmaktan çıktı. Artık yalnız eşleşmeyen birkaç harekete bakıyor.”</blockquote>
-        <figcaption><span data-en="Product manager · Sample Accounting (fictional)">Ürün yöneticisi · Örnek Ön Muhasebe (kurgusal)</span><em class="ex" data-en="Sample quote">Örnek alıntı</em></figcaption>
+        <figcaption><span class="qk-avatar" aria-hidden="true">ÜY</span><span class="qk-kisi"><b data-en="Product manager">Ürün yöneticisi</b><small data-en="Sample Accounting (fictional)">Örnek Ön Muhasebe (kurgusal)</small></span><em class="ex" data-en="Sample quote">Örnek alıntı</em><span class="src" data-en="Not a real statement; the company is fictional.">Gerçek bir beyan değildir; kurum kurgusaldır.</span></figcaption>
       </figure>
-      <figure class="q">
+      <figure class="q q-kart" data-kart-renk="#006853">
+        <div class="qk-ust"><span class="qk-logo" aria-hidden="true"><b>KT</b></span><span class="qk-org"><b>Kuveyt Türk</b><small data-en="Bank statement">Banka beyanı</small></span><svg class="qk-tirnak" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6.3 4.2 1.6 12.3 0l1.4 3.4C9.3 4.9 7.3 8 7.1 12H13v12zm18 0V14c0-7.7 4.2-12.4 12.3-14l1.4 3.4C27.3 4.9 25.3 8 25.1 12H31v12z"/></svg></div>
         <blockquote data-en="“Through the 366 APIs we’ve made available with API Market, we have partnered with more than 70 partners.”">“API Market ile kullanıma sunduğumuz 366 API aracılığıyla 70’in üzerinde partnerle iş birliği yaptık.”</blockquote>
-        <figcaption><span data-en="Aslan Demir, Deputy GM for Strategy, Kuveyt Türk">Aslan Demir, Kuveyt Türk Stratejiden Sorumlu Genel Müdür Yardımcısı</span><span class="src"><span data-en="Bank statement, not a partner quote ·">Banka beyanı, partner alıntısı değildir ·</span> <a href="https://www.kuveytturk.com.tr/hakkimizda/kuveyt-turk-hakkinda/bizden-haberler/kuveyt-turk-is-birligine-en-acik-banka-secildi" target="_blank" rel="noopener" data-en="Kuveyt Türk press release, 2024">Kuveyt Türk 2024 bülteni</a></span></figcaption>
+        <figcaption><span class="qk-avatar" aria-hidden="true">AD</span><span class="qk-kisi"><b>Aslan Demir</b><small data-en="Deputy GM for Strategy, Kuveyt Türk">Stratejiden Sorumlu Genel Müdür Yardımcısı</small></span><span class="src"><span data-en="Bank statement, not a partner quote ·">Banka beyanı, partner alıntısı değildir ·</span> <a href="https://www.kuveytturk.com.tr/hakkimizda/kuveyt-turk-hakkinda/bizden-haberler/kuveyt-turk-is-birligine-en-acik-banka-secildi" target="_blank" rel="noopener" data-en="Kuveyt Türk press release, 2024">Kuveyt Türk 2024 bülteni</a></span></figcaption>
       </figure>
     </div>
   </section>
