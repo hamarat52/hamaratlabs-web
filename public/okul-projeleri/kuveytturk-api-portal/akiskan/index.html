@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/ipek-1600.webp" imagesrcset="img/ipek-1600.webp 1600w, img/ipek-2400.webp 2400w, img/ipek-3200.webp 3200w, img/ipek-3840.webp 3840w" imagesizes="(max-width: 760px) 260vw, 112vw">
-<link rel="stylesheet" href="style.css?v=20261201b">
-<link rel="stylesheet" href="../ortak/ortak.css?v=20261201b">
+<link rel="stylesheet" href="style.css?v=20261201c">
+<link rel="stylesheet" href="../ortak/ortak.css?v=20261201c">
 </head>
 <body>
 <div style="position:sticky;top:0;z-index:9999;background:#1d1d1b;color:#f4f1ea;font:500 13px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Bağımsız okul projesi · konsept tasarım. Kuveyt Türk ile bağlantısı yoktur; rakamlar ve alıntılar örnektir. <a href="/okul-projeleri/kuveytturk-api-portal/" style="color:#c8e86b">Projeye dön</a></div>
@@ -184,8 +184,11 @@
         </div>
         <div class="prompt">
           <div class="prompt-bar">
-            <span data-en="Setup prompt · one prompt for every tool">Kurulum talimatı · her araç için tek talimat</span>
-            <span class="concept" data-en="Concept: not available at Kuveyt Türk today">Konsept: Kuveyt Türk’te bugün yok</span>
+            <span class="pb-baslik"><span data-en="Setup prompt">Kurulum talimatı</span><span class="pb-ek" data-en=" · one prompt for every tool"> · her araç için tek talimat</span></span>
+            <span class="pb-sag">
+              <span class="concept"><span data-en="Concept">Konsept</span><span class="pb-ek" data-en=": not available at Kuveyt Türk today">: Kuveyt Türk’te bugün yok</span></span>
+              <button type="button" class="copy kopya-ust" data-copy="#prompt-text"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label" data-en="Copy prompt">Talimatı kopyala</span></button>
+            </span>
           </div>
 <pre id="prompt-text" tabindex="0"><span class="c"><span data-l="tr"># Kuveyt Türk API Market · kurulum talimatı (MCP paket adı konsept)</span><span data-l="en"># Kuveyt Türk API Market · setup prompt (MCP package name is a concept)</span></span>
 <span data-l="tr">Kuveyt Türk API Market test ortamında kurulum yapmama yardım et.
@@ -238,7 +241,6 @@ Rules
 - Never log national ID numbers or card details.
 - Save these rules to your tool's project rules file (for example CLAUDE.md, AGENTS.md or .cursor/rules).</span></pre>
         </div>
-        <button type="button" class="btn btn-dark copy copy-big" data-copy="#prompt-text"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg><span class="copy-label" data-en="Copy prompt">Talimatı kopyala</span></button>
         <p class="tool-works" data-en="Works with Claude Code, Cursor, Codex and ChatGPT.">Claude Code, Cursor, Codex ve ChatGPT ile çalışır.</p>
         <dl class="keys">
           <div><dt data-en="Sandbox client ID">Test istemci kimliği</dt><dd><code>kt_sandbox_••••••••••••</code></dd></div>
@@ -299,7 +301,7 @@ Rules
   </div>
 </footer>
 
-<script src="../ortak/ortak.js?v=20261201b"></script>
-<script src="app.js?v=20261201b"></script>
+<script src="../ortak/ortak.js?v=20261201c"></script>
+<script src="app.js?v=20261201c"></script>
 </body>
 </html>

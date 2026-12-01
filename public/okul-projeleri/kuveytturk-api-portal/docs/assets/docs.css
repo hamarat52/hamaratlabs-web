@@ -219,13 +219,14 @@ body.mp-open { overflow: hidden; }
 }
 .cb.talimat pre { white-space: pre-wrap; }
 .tool-note { margin: 8px 0 0; font-size: 14px; color: var(--ink-3); }
-/* Tek evrensel talimat (Yusuf, 1 Aralık): sekme yok; kopyala düğmesi tam genişlikte, birincil */
+/* Tek evrensel talimat (Yusuf, 1 Aralık): sekme yok; kopyala düğmesi başlık çubuğunda sağ üstte (Ek 3, kt.css .kopya-ust) */
 .cb.talimat { margin-bottom: 0; }
 .cb.talimat pre { max-height: 420px; overflow: auto; }
+.cb.talimat .cb-bar { gap: 12px; min-height: 52px; padding: 7px 7px 7px 10px; }
+.cb.talimat .cb-title { min-width: 0; }
+.cb.talimat .kopya-ust { margin-left: auto; }
 .pt-cmd, .pt-rule { color: #f3e2b5; }
-.btn.talimat-kopyala { width: 100%; min-height: 52px; margin-top: 10px; border-radius: var(--r); font-size: 16px; white-space: normal; }
-.btn.talimat-kopyala.kopyalandi { background: var(--green-2); }
-.talimat-kopyala + .tool-note { text-align: center; }
+@media (max-width: 760px) { .cb.talimat .pb-ek { display: none; } }
 /* Sihirbaz önerisi (Yusuf, 1 Aralık): kurumsal koyu yeşil zemin, beyaz metin, sağda beyaz düğme */
 .wz-oneri { display: flex; align-items: center; gap: 18px 24px; margin: 18px 0; padding: 18px 18px 18px 22px; border-radius: var(--r); background: var(--green); color: #fff; }
 .wz-oneri p { margin: 0; flex: 1; font-size: 15.5px; line-height: 1.5; color: #fff; }
