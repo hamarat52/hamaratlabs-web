@@ -73,23 +73,36 @@
     }
   });
 
-  // Menüde etkin bölüm
+  // Menüde etkin bölüm: kaydırmaya göre, menünün altına ulaşmış son bölüm
   var menu = document.querySelectorAll(".menu a");
-  if ("IntersectionObserver" in window && menu.length) {
+  var bolumler = Array.prototype.slice.call(document.querySelectorAll("section.bolum"));
+  var menuEl = document.querySelector(".menu");
+  if (menu.length && bolumler.length && menuEl) {
     var harita = {};
     menu.forEach(function (a) { harita[a.getAttribute("href").slice(1)] = a; });
-    var gozcu = new IntersectionObserver(function (girdiler) {
-      girdiler.forEach(function (g) {
-        if (!g.isIntersecting) return;
-        menu.forEach(function (a) { a.classList.remove("etkin"); });
-        var a = harita[g.target.id];
-        if (a) {
-          a.classList.add("etkin");
-          var ul = a.closest("ul");
-          if (ul) ul.scrollTo({ left: a.offsetLeft - 24, behavior: "auto" });
-        }
-      });
-    }, { rootMargin: "-20% 0px -70% 0px" });
-    document.querySelectorAll("section.bolum").forEach(function (s) { gozcu.observe(s); });
+    var onceki = null;
+    var bekliyor = false;
+    var guncelle = function () {
+      bekliyor = false;
+      var esik = menuEl.offsetHeight + 48;
+      var secili = null;
+      bolumler.forEach(function (s) { if (s.getBoundingClientRect().top <= esik) secili = s; });
+      // Menü yapıştıysa ama ilk bölüme henüz inilmediyse ilk bölüm etkin sayılır
+      if (!secili && menuEl.getBoundingClientRect().top <= 0) secili = bolumler[0];
+      var a = secili ? harita[secili.id] : null;
+      if (a === onceki) return;
+      menu.forEach(function (x) { x.classList.remove("etkin"); x.removeAttribute("aria-current"); });
+      onceki = a;
+      if (a) {
+        a.classList.add("etkin");
+        a.setAttribute("aria-current", "true");
+        var ul = a.closest("ul");
+        if (ul) ul.scrollTo({ left: Math.max(0, a.offsetLeft - 24), behavior: "auto" });
+      }
+    };
+    var iste = function () { if (!bekliyor) { bekliyor = true; window.requestAnimationFrame(guncelle); } };
+    window.addEventListener("scroll", iste, { passive: true });
+    window.addEventListener("resize", iste);
+    guncelle();
   }
 })();

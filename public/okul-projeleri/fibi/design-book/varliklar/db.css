@@ -82,7 +82,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .88em;
   white-space: nowrap; text-decoration: none; color: var(--metin-2); font-weight: 600; font-size: 14px;
 }
 .menu a:hover { background: var(--zemin); color: var(--metin); }
-.menu a.etkin { background: var(--yesil-zemin); color: #3d5e00; }
+.menu a.etkin { background: #e3f1b8; color: #2c4700; box-shadow: inset 0 -3px 0 var(--yesil-koyu); }
 
 main { max-width: 1248px; margin: 0 auto; padding: 0 24px 64px; }
 
