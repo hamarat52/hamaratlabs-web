@@ -35919,6 +35919,33 @@
     "lines": 4
   },
   {
+    "repo": "akce",
+    "hash": "fa65008c86",
+    "date": "2026-11-24T14:01:06+03:00",
+    "subject": "Fibi asistanı: Anthropic Messages API birincil yol, prompt caching, OpenAI uyumlu uca yedek",
+    "score": 59,
+    "is_merge": false,
+    "lines": 913
+  },
+  {
+    "repo": "akce",
+    "hash": "ca16381f5e",
+    "date": "2026-11-24T14:02:24+03:00",
+    "subject": "docs: RAPOR-claude-api (Claude API birincil yol, önbellek, canlı deneme komutu)",
+    "score": 37,
+    "is_merge": false,
+    "lines": 142
+  },
+  {
+    "repo": "akce",
+    "hash": "77e0a700c0",
+    "date": "2026-11-24T14:30:02+03:00",
+    "subject": "Claude API: ilk parça eşiği 15 sn -> 7 sn, canlıya alma notu",
+    "score": 47,
+    "is_merge": false,
+    "lines": 30
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "b13664d11d",
     "date": "2026-11-25T13:42:06+03:00",
@@ -36958,6 +36985,177 @@
     "hash": "7d8c21eb9f",
     "date": "2026-11-30T13:38:46+03:00",
     "subject": "Merge branch 'feat/son-baktiklar' (Son baktıkların + site adı sadeleştirme; Yusuf talimatı Depocu aracılığıyla 2026-11-30, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "akce",
+    "hash": "acaecb1e11",
+    "date": "2026-12-01T11:49:01+03:00",
+    "subject": "docs: RAPOR-tanitim-canli ve kanıtlar (1440/390 akış ortası ve bitmiş, video, test sonuçları, JS ölçümü)",
+    "score": 44,
+    "is_merge": false,
+    "lines": 1146
+  },
+  {
+    "repo": "akce",
+    "hash": "d1e7a1c22a",
+    "date": "2026-12-01T11:49:01+03:00",
+    "subject": "Tanıtım canlı önizleme: birim testi, uçtan uca test ve ölçüm betikleri",
+    "score": 57,
+    "is_merge": false,
+    "lines": 643
+  },
+  {
+    "repo": "akce",
+    "hash": "05ff3fdc9e",
+    "date": "2026-12-01T11:49:01+03:00",
+    "subject": "Tanıtım: asistan cevapları telefonlarda canlı akar",
+    "score": 59,
+    "is_merge": false,
+    "lines": 902
+  },
+  {
+    "repo": "akce",
+    "hash": "df2dff59eb",
+    "date": "2026-12-01T12:34:09+03:00",
+    "subject": "genui test betikleri: sahte model, uçtan uca, gerçek model, gerileme",
+    "score": 58,
+    "is_merge": false,
+    "lines": 727
+  },
+  {
+    "repo": "akce",
+    "hash": "3113fa11bf",
+    "date": "2026-12-01T12:34:09+03:00",
+    "subject": "Fibi asistanı: terim kartı, onaylı eylem, panoya parça, mini test",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1874
+  },
+  {
+    "repo": "akce",
+    "hash": "acdb2f69a1",
+    "date": "2026-12-01T12:34:09+03:00",
+    "subject": "Veri katmanı: bütçe sınırı değişikliği (YerelVeri.butce, butceKaydet)",
+    "score": 49,
+    "is_merge": false,
+    "lines": 51
+  },
+  {
+    "repo": "akce",
+    "hash": "ee27a057fc",
+    "date": "2026-12-01T12:34:10+03:00",
+    "subject": "docs: genui keşif notu, test çıktıları, ekran görüntüleri, rapor",
+    "score": 45,
+    "is_merge": false,
+    "lines": 1323
+  },
+  {
+    "repo": "akce",
+    "hash": "9071f6b80f",
+    "date": "2026-12-01T13:55:42+03:00",
+    "subject": "Tanıtım: grafikler kaydırınca hareketle oluşur (aşama 2)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3629
+  },
+  {
+    "repo": "akce",
+    "hash": "35deeb811b",
+    "date": "2026-12-01T13:57:45+03:00",
+    "subject": "Birlesik surum: tanitim canli (asama 1+2) birlestirildi",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "akce",
+    "hash": "41065d0c37",
+    "date": "2026-12-01T13:57:51+03:00",
+    "subject": "Birlesik surum: genui ornekler birlestirildi",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "akce",
+    "hash": "6fde575b0a",
+    "date": "2026-12-01T14:35:14+03:00",
+    "subject": "Birlesik surum: acil fon tek olcut, Turkce FollowUpBlock, Design Book, vitrin duzeltmeleri, Altin Gunu canli telefon",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1369
+  },
+  {
+    "repo": "akce",
+    "hash": "57a0e3166c",
+    "date": "2026-12-01T15:09:14+03:00",
+    "subject": "Acik mod dogrulamasi, React 185 kok neden duzeltmesi (cevap govdesi memo), 4 tur kaniti",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3682
+  },
+  {
+    "repo": "akce",
+    "hash": "3919dd5a0f",
+    "date": "2026-12-01T15:49:13+03:00",
+    "subject": "Birlesik surum 1201: vitrin pano boslugu 290 px, son olcum ve kanit, acik mod son dogrulama, Lighthouse, statik kopya, rapor",
+    "score": 60,
+    "is_merge": false,
+    "lines": 156718
+  },
+  {
+    "repo": "akce",
+    "hash": "334aed7712",
+    "date": "2026-12-01T17:35:34+03:00",
+    "subject": "Statik yedek telefon gorselleri yenilendi (En alta in ve sayac gizli, etiketler tek satir), JS kapali kontrol, Lighthouse tekrar",
+    "score": 60,
+    "is_merge": false,
+    "lines": 154862
+  },
+  {
+    "repo": "akce",
+    "hash": "a6ff1784d2",
+    "date": "2026-12-01T17:40:12+03:00",
+    "subject": "Rapor: statik gorsel, Lighthouse, siber on kontrol GECER, son dogrulama",
+    "score": 53,
+    "is_merge": false,
+    "lines": 164
+  },
+  {
+    "repo": "kitabe",
+    "hash": "028781b698",
+    "date": "2026-12-01T18:29:09+03:00",
+    "subject": "İlk açılış: birleşik onboarding (Eşik + Düşen Kubbeler) ürüne alındı",
+    "score": 60,
+    "is_merge": false,
+    "lines": 6757
+  },
+  {
+    "repo": "kitabe",
+    "hash": "53343e7a70",
+    "date": "2026-12-01T19:25:48+03:00",
+    "subject": "Onboarding: Android/iOS çekim, karşılaştırma ve APK farkı araçları",
+    "score": 56,
+    "is_merge": false,
+    "lines": 370
+  },
+  {
+    "repo": "kitabe",
+    "hash": "e0ee6de7bc",
+    "date": "2026-12-01T19:42:30+03:00",
+    "subject": "Onboarding: rapor (docs/onboarding/RAPOR.md), iOS hareketi azalt çekimi",
+    "score": 54,
+    "is_merge": false,
+    "lines": 228
+  },
+  {
+    "repo": "kitabe",
+    "hash": "fae04bc22f",
+    "date": "2026-12-01T19:48:39+03:00",
+    "subject": "Merge branch 'feat/onboarding' (ilk açılış: birleşik onboarding Eşik + Düşen Kubbeler; Yusuf onayı 2026-12-01, push yok)",
     "score": 50,
     "is_merge": true,
     "lines": 0
