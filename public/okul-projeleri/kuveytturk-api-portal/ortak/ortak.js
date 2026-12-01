@@ -45,20 +45,22 @@
       durdu: function () { return durdu; }
     };
   }
-  /* Oynat/Duraklat düğmesi. durum = düğmenin yapacağı iş: 'duraklat' (oynuyor), 'oynat' (duraklatıldı), 'tekrar' (bitti).
-     Metinli düğmede görünen metin değişir (erişilebilir ad = metin). .ikon düğmede ad sabittir (aria-label),
-     durum aria-pressed ile bildirilir (true = duraklatıldı). */
+  /* Oynat/Duraklat düğmesi (Ek 7: yalnız ikon). durum = düğmenin yapacağı iş: 'duraklat' (oynuyor, ❚❚),
+     'oynat' (duraklatıldı, ▶), 'tekrar' (bitti, ↻). Görünür metin yok; aria-label ve title durumla değişir,
+     aria-pressed = duraklatıldı mı. */
   var OYNAT_IKON = {
-    duraklat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg>',
-    oynat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="dolu" d="M5 3.2v9.6L12.6 8z"/></svg>',
+    duraklat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="dolu" d="M4 3h2.6v10H4zM9.4 3H12v10H9.4z"/></svg>',
+    oynat: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="dolu" d="M4.5 2.8v10.4L13 8z"/></svg>',
     tekrar: '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.6M3 2.5v2.5h2.5"/></svg>'
   };
   var OYNAT_METIN = { duraklat: ['Duraklat', 'Pause'], oynat: ['Oynat', 'Play'], tekrar: ['Tekrar oynat', 'Replay'] };
   function oynatDurum(b, durum) {
     if (!b) return;
+    var ad = T(OYNAT_METIN[durum][0], OYNAT_METIN[durum][1]);
     b.dataset.durum = durum; b.hidden = false;
-    if (b.classList.contains('ikon')) { b.innerHTML = OYNAT_IKON[durum]; b.setAttribute('aria-pressed', String(durum === 'oynat')); return; }
-    b.innerHTML = OYNAT_IKON[durum] + '<span>' + T(OYNAT_METIN[durum][0], OYNAT_METIN[durum][1]) + '</span>';
+    b.innerHTML = OYNAT_IKON[durum];
+    b.setAttribute('aria-label', ad); b.title = ad;
+    b.setAttribute('aria-pressed', String(durum === 'oynat'));
   }
   document.addEventListener('kt:lang', function () { $$('.oynat-btn[data-durum]').forEach(function (b) { oynatDurum(b, b.dataset.durum); }); });
   window.KTO = { girince: girince, gorunurluk: gorunurluk, reduce: reduce, T: T, zamanlayici: zamanlayici, oynatDurum: oynatDurum };

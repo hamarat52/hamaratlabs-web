@@ -1110,14 +1110,18 @@ button.kopya-ust.kopyalandi { background: #a6e2bb; }
 .imlec::after { content: ""; position: absolute; left: -7px; top: -9px; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--green-2); opacity: 0; }
 .imlec.tik::after { animation: tik .34s ease-out; }
 @keyframes tik { from { opacity: .8; transform: scale(.4); } to { opacity: 0; transform: scale(1.6); } }
-/* Durdurma düğmeleri (Ek 6, WCAG 2.2.2): sade, ikincil; dokunma alanı 32 px; durum ikonu + metin (ortak.js oynatDurum) */
-.oynat-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 32px; height: 32px; padding: 0 12px 0 10px; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-size: 13px; font-weight: 500; line-height: 1; white-space: nowrap; }
-.oynat-btn svg { flex: none; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+/* Durdurma düğmeleri (Ek 6, WCAG 2.2.2; Ek 7: yalnız ikon, silik). ❚❚ oynarken, ▶ duruyorken, ↻ bitince.
+   Görünür metin yok; ad aria-label + title (ortak.js oynatDurum). Dokunma alanı 28x28, ikon 14 px.
+   Varsayılan %45 opak, zemin/kenarlık yok; üzerine gelince ve klavye odağında tam opak. */
+.oynat-btn { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 999px; background: transparent; cursor: pointer; color: var(--ink-2); opacity: .45; transition: opacity .15s ease-out, background-color .15s ease-out; }
+.oynat-btn:hover, .oynat-btn:focus-visible { opacity: 1; }
+.oynat-btn:hover { background: rgba(11,26,21,.06); }
+.oynat-btn:focus-visible { outline: 2px solid var(--green-2); outline-offset: 2px; }
+.oynat-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .oynat-btn svg .dolu { fill: currentColor; stroke: none; }
-.oynat-btn.ikon { width: 32px; padding: 0; }
-.demo-tekrar { position: absolute; right: 22px; top: 18px; z-index: 3; font-size: 12.5px; color: #ecdcb0; background: rgba(0,0,0,.28); box-shadow: inset 0 0 0 1px rgba(236,220,176,.35); backdrop-filter: blur(6px); }
-.demo-tekrar:hover { background: rgba(0,0,0,.4); color: #f6ecd0; }
-.demo-tekrar:focus-visible { outline: 2px solid #d3f1dc; outline-offset: 2px; border-radius: 999px; }
+.demo-tekrar { position: absolute; right: 18px; top: 14px; z-index: 3; color: #ecdcb0; }
+.demo-tekrar:hover { background: rgba(236,220,176,.12); }
+.demo-tekrar:focus-visible { outline-color: #d3f1dc; }
 /* Duraklatılınca sahnedeki CSS animasyonları da durur (geçişler kendi süresinde biter) */
 #demo.duraklatildi *, #demo.duraklatildi *::before, #demo.duraklatildi *::after,
 .how-sahne.duraklatildi *, .how-sahne.duraklatildi *::before, .how-sahne.duraklatildi *::after { animation-play-state: paused !important; }
@@ -1132,16 +1136,13 @@ button.kopya-ust.kopyalandi { background: #a6e2bb; }
   .demo .msgs { padding-bottom: 18px; }
   .demo .approve { margin-top: 14px; }
 }
-@media (max-width: 760px) { .demo-tekrar { right: 14px; top: 12px; } }
+@media (max-width: 760px) { .demo-tekrar { right: 10px; top: 8px; } }
 
 /* ---------- "Asistan hazırlar, son onay sizde": üç kart sırayla oynar, araç sütunları eşlik eder (m17) ----------
    Metin HTML'de bir kez (.tam) durur; yazı katmanı (.yaz) ve gizleme JS'in satır içi stilleriyle gelir (Ek 5):
    CSS hiç yüklenmese de kartta metin tek kez görünür. */
 .how h2 { max-width: 20ch; }
 .how-yan { display: flex; align-items: center; gap: 12px; }
-.how-tekrar, .deste-dur { background: #fff; box-shadow: 0 0 0 1px var(--line); color: var(--ink-2); }
-.how-tekrar:hover, .deste-dur:hover { color: var(--ink); box-shadow: 0 0 0 1px rgba(11,26,21,.3); }
-.how-tekrar:focus-visible, .deste-dur:focus-visible { outline: 2px solid var(--green-2); outline-offset: 2px; border-radius: 999px; }
 .how-sahne > li { position: relative; transition: box-shadow .3s ease-out, opacity .3s ease-out; }
 .how-sahne .n { transition: background-color .25s ease-out, color .25s ease-out; }
 .how-sahne .yazilir { position: relative; }
