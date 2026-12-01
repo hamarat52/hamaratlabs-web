@@ -19,29 +19,17 @@ Kuveyt Türk'ü Claude Code, Cursor, Codex ya da ChatGPT ile test ortamında kur
 
 ## Kurulum talimatı
 
-Aracınızı seçin, talimatı kopyalayıp yapıştırın.
+Talimatı kopyalayıp yapay zekâ aracınıza yapıştırın. Araç, MCP sunucusunu kendi yöntemiyle ekler; adımlar ve kurallar her araçta aynıdır.
 
-**1) MCP sunucusunu ekleyin (paket adı konsept)**
-
-```bash
-# Claude Code
-claude mcp add kt-mcp -e KT_ENV=sandbox -- npx -y {KT_MCP_PAKETI}
-# Codex
-codex mcp add kt-mcp --env KT_ENV=sandbox -- npx -y {KT_MCP_PAKETI}
-```
-
-Cursor için `.cursor/mcp.json`:
-
-```json
-{ "mcpServers": { "kt-mcp": {
-    "command": "npx", "args": ["-y", "{KT_MCP_PAKETI}"],
-    "env": { "KT_ENV": "sandbox" } } } }
-```
-
-**2) Bu talimatı yapıştırın**
+**Talimat** (her yapay zekâ aracında aynı; MCP paket adı konsept)
 
 ```text
 Kuveyt Türk API Market test ortamında kurulum yapmama yardım et.
+
+Bağlantı
+- Kullandığın araca uygun şekilde {KT_MCP_PAKETI} MCP sunucusunu ekle; ortam değişkeni KT_ENV=sandbox olsun.
+- Aracına MCP sunucusunun nasıl eklendiğini bilmiyorsan aracının belgesine bak; komut uydurma.
+- MCP ekleyemiyorsan (ör. yalnız sohbet arayüzündeysen) her çağrıyı önce bana göster, ben çalıştırayım.
 
 Ortam
 - API ağ geçidi: https://prep-gateway.kuveytturk.com.tr
@@ -60,8 +48,10 @@ Kurallar
 - Her isteği Signature başlığıyla imzala (RSA-SHA256). Özel anahtarı dosyaya ya da sohbete yazma.
 - İadeden (POST /v1/vpos/digitalPaymentDoRefund) ve her para hareketinden önce dur, onayımı iste.
 - T.C. kimlik numarasını ve kart bilgisini loglara yazma.
-- Bu kuralları CLAUDE.md dosyasına kaydet.   (Cursor: .cursor/rules, Codex: AGENTS.md)
+- Bu kuralları aracının proje kuralları dosyasına kaydet (ör. CLAUDE.md, AGENTS.md ya da .cursor/rules).
 ```
+
+Claude Code, Cursor, Codex ve ChatGPT ile çalışır.
 
 ## Asistanın sınırları
 
