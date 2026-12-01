@@ -32,6 +32,7 @@
         ev.preventDefault();
         acan = a;
         goster(i);
+        document.documentElement.classList.add("kilit");
         dlg.showModal();
         dlg.querySelector(".b-kapat").focus();
       });
@@ -48,6 +49,7 @@
     });
     dlg.addEventListener("close", function () {
       dlg.querySelector(".buyuk-gorsel img").removeAttribute("src");
+      document.documentElement.classList.remove("kilit");
       if (acan) acan.focus();
     });
   }
