@@ -37159,5 +37159,374 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "1d58fc4de8",
+    "date": "2026-12-03T10:52:07+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 938
+  },
+  {
+    "repo": "kitabe",
+    "hash": "5e27f3179c",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 146
+  },
+  {
+    "repo": "kitabe",
+    "hash": "3570c2abaa",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 320
+  },
+  {
+    "repo": "kitabe",
+    "hash": "334ff1c30c",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 233
+  },
+  {
+    "repo": "kitabe",
+    "hash": "c18c687388",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 138
+  },
+  {
+    "repo": "kitabe",
+    "hash": "061a31792f",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 644
+  },
+  {
+    "repo": "kitabe",
+    "hash": "c4fd900ce7",
+    "date": "2026-12-03T13:15:05+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 126
+  },
+  {
+    "repo": "kitabe",
+    "hash": "6aa7667445",
+    "date": "2026-12-03T13:25:36+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "kitabe",
+    "hash": "217e2c80cb",
+    "date": "2026-12-03T13:27:35+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "kitabe",
+    "hash": "4a101c3437",
+    "date": "2026-12-03T14:31:00+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 383
+  },
+  {
+    "repo": "kitabe",
+    "hash": "b663a138d9",
+    "date": "2026-12-03T14:33:19+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "kitabe",
+    "hash": "da7cf66871",
+    "date": "2026-12-03T14:33:37+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "2a5d8e2ec6",
+    "date": "2026-12-03T14:33:43+03:00",
+    "subject": "",
+    "score": 74,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "kitabe",
+    "hash": "b38d7b9f64",
+    "date": "2026-12-03T14:42:26+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 542
+  },
+  {
+    "repo": "kitabe",
+    "hash": "1d309b6cf3",
+    "date": "2026-12-03T14:48:08+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 190
+  },
+  {
+    "repo": "kitabe",
+    "hash": "428ec55672",
+    "date": "2026-12-03T14:49:43+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 148
+  },
+  {
+    "repo": "kitabe",
+    "hash": "7176d6d6db",
+    "date": "2026-12-03T14:53:03+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 90
+  },
+  {
+    "repo": "kitabe",
+    "hash": "15883258e4",
+    "date": "2026-12-03T14:54:38+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
+    "repo": "kitabe",
+    "hash": "ea4b7e80ce",
+    "date": "2026-12-03T14:58:52+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 151
+  },
+  {
+    "repo": "kitabe",
+    "hash": "d8271bd825",
+    "date": "2026-12-03T15:01:49+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 114
+  },
+  {
+    "repo": "kitabe",
+    "hash": "82e2ea339b",
+    "date": "2026-12-03T15:04:18+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "kitabe",
+    "hash": "f7ca31fe5f",
+    "date": "2026-12-03T15:09:15+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 206
+  },
+  {
+    "repo": "kitabe",
+    "hash": "4f5bc4056e",
+    "date": "2026-12-03T15:11:29+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 46
+  },
+  {
+    "repo": "kitabe",
+    "hash": "7695af8eee",
+    "date": "2026-12-03T15:23:01+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "kitabe",
+    "hash": "fe99e71550",
+    "date": "2026-12-03T15:24:38+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "kitabe",
+    "hash": "c788dd711e",
+    "date": "2026-12-03T15:25:09+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 27
+  },
+  {
+    "repo": "kitabe",
+    "hash": "3b9104726e",
+    "date": "2026-12-03T15:42:41+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 104
+  },
+  {
+    "repo": "kitabe",
+    "hash": "228015e6da",
+    "date": "2026-12-03T15:47:55+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "kitabe",
+    "hash": "3bd4ae3dec",
+    "date": "2026-12-03T16:14:00+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 422
+  },
+  {
+    "repo": "kitabe",
+    "hash": "a9ab0dc6b9",
+    "date": "2026-12-03T16:24:59+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 283
+  },
+  {
+    "repo": "kitabe",
+    "hash": "e2e20aa5b4",
+    "date": "2026-12-03T16:31:10+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 1054
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "100e7b6c8f",
+    "date": "2026-12-03T16:36:51+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 626
+  },
+  {
+    "repo": "kitabe",
+    "hash": "1594dc931a",
+    "date": "2026-12-03T16:48:59+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 117
+  },
+  {
+    "repo": "kitabe",
+    "hash": "32a9439f53",
+    "date": "2026-12-03T16:50:32+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 106
+  },
+  {
+    "repo": "kitabe",
+    "hash": "17de062159",
+    "date": "2026-12-03T16:58:27+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "94f0502a35",
+    "date": "2026-12-03T16:58:27+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "35cf6b6167",
+    "date": "2026-12-03T16:58:32+03:00",
+    "subject": "",
+    "score": 74,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be180cfd57",
+    "date": "2026-12-03T17:15:05+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1815
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "35305e1c3b",
+    "date": "2026-12-03T17:23:57+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0d04fc4e3a",
+    "date": "2026-12-03T17:23:57+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 85
+  },
+  {
+    "repo": "latex-atolye",
+    "hash": "8885e116bd",
+    "date": "2026-12-03T20:35:54+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 415
   }
 ]
