@@ -37159,5 +37159,374 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "1d58fc4de8",
+    "date": "2026-12-03T10:52:07+03:00",
+    "subject": "Optimizasyon: gerçek cihaz ölçüm düzeneği (veri korumalı ölçüm derlemesi, adb dokunuşlu senaryolar, kurulum/özet betikleri)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 938
+  },
+  {
+    "repo": "kitabe",
+    "hash": "5e27f3179c",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "Harita: noktalar korpus başına bir kez, panel eşiğinde ekran yeniden kurulmaz, küme rozetleri sayı başına aynı",
+    "score": 52,
+    "is_merge": false,
+    "lines": 146
+  },
+  {
+    "repo": "kitabe",
+    "hash": "3570c2abaa",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "Korpus yükleme: arama dizini normalleştirmesi birim tablosuyla, büyük JSON'lar bayttan tek geçişte, dosyalar aynı anda (içerik birebir aynı)",
+    "score": 55,
+    "is_merge": false,
+    "lines": 320
+  },
+  {
+    "repo": "kitabe",
+    "hash": "334ff1c30c",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "Kök yeniden kurma: MaterialApp yalnız dil/ilk açılış değişince kurulur, tema bir kez; kabuk harita filtresini kendisi dinler",
+    "score": 54,
+    "is_merge": false,
+    "lines": 233
+  },
+  {
+    "repo": "kitabe",
+    "hash": "c18c687388",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "Arama: yazarken yalnız önceki eşleşenler taranır, aynı sorgu yeniden taranmaz (sonuç tam taramayla birebir aynı)",
+    "score": 52,
+    "is_merge": false,
+    "lines": 138
+  },
+  {
+    "repo": "kitabe",
+    "hash": "061a31792f",
+    "date": "2026-12-03T12:42:01+03:00",
+    "subject": "Optimizasyon ölçüm araçları: emülatör A/B (dönüşümlü turlar), UI iş parçacığı özeti, açılış damgaları (korpus hazır), cihazdan bağımsız ölçütler (olcut_test), görünüm karşılaştırma, kalibrasyon",
+    "score": 57,
+    "is_merge": false,
+    "lines": 644
+  },
+  {
+    "repo": "kitabe",
+    "hash": "c4fd900ce7",
+    "date": "2026-12-03T13:15:05+03:00",
+    "subject": "Bölüm 2 özetleri: cam seçenekleri cihaz tahmini (toplamsal model), ölçüm başına tekrar",
+    "score": 52,
+    "is_merge": false,
+    "lines": 126
+  },
+  {
+    "repo": "kitabe",
+    "hash": "6aa7667445",
+    "date": "2026-12-03T13:25:36+03:00",
+    "subject": "Paket: uyarlanabilir simge katmanları (yalnız flutter_launcher_icons girdisi) pakete alınmaz, ~1,2 MB",
+    "score": 48,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "kitabe",
+    "hash": "217e2c80cb",
+    "date": "2026-12-03T13:27:35+03:00",
+    "subject": "Paket: kullanılmayan cupertino_icons bağımlılığı (yazı tipi 257 KB, ağaç sarsılmadan pakete giriyordu) kaldırıldı",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "kitabe",
+    "hash": "4a101c3437",
+    "date": "2026-12-03T14:31:00+03:00",
+    "subject": "Optimizasyon raporu (emülatör ölçümleri, kalibrasyon, düzeltmeler, görünüm farkı, cam seçenekleri)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 383
+  },
+  {
+    "repo": "kitabe",
+    "hash": "b663a138d9",
+    "date": "2026-12-03T14:33:19+03:00",
+    "subject": "Rapor: Android cam çekimlerinde durum çubuğu notu",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "kitabe",
+    "hash": "da7cf66871",
+    "date": "2026-12-03T14:33:37+03:00",
+    "subject": "Merge perf/optimizasyon Tur 1 (4a101c3: arama, kök rebuild, korpus yükleme, harita, paket küçültme; Yusuf onayı 2026-12-03, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "2a5d8e2ec6",
+    "date": "2026-12-03T14:33:43+03:00",
+    "subject": "release: sürüm 0.1.2 (6), Play Alpha güncellemesi (Yusuf onayı 2026-12-03)",
+    "score": 74,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "kitabe",
+    "hash": "b38d7b9f64",
+    "date": "2026-12-03T14:42:26+03:00",
+    "subject": "Tur 2 ölçütü: ekran/etkileşim başına yeniden kurulma, boyanan RenderObject, yeniden boyanan sınır (resim katmanı kimliğiyle), katman/saveLayer sayısı, gökkuşağı çekimi; bağımlılık kullanım dökümü",
+    "score": 57,
+    "is_merge": false,
+    "lines": 542
+  },
+  {
+    "repo": "kitabe",
+    "hash": "1d309b6cf3",
+    "date": "2026-12-03T14:48:08+03:00",
+    "subject": "Arama: yazarken yalnız sonuç listesi yeniden kurulur (kabuk, başlık ve alt çubuk değil); harf başına yeniden kurulan 663 → 402",
+    "score": 53,
+    "is_merge": false,
+    "lines": 190
+  },
+  {
+    "repo": "kitabe",
+    "hash": "428ec55672",
+    "date": "2026-12-03T14:49:43+03:00",
+    "subject": "Arama: satır widget'ları kayıt başına önbellekte, harf eklenip silindikçe listede kalan satırlar yeniden kurulmaz; yazarken yeniden kurulan 4422 → 2500, sonuçlarda kaydırma 863 → 573",
+    "score": 52,
+    "is_merge": false,
+    "lines": 148
+  },
+  {
+    "repo": "kitabe",
+    "hash": "7176d6d6db",
+    "date": "2026-12-03T14:53:03+03:00",
+    "subject": "Keşif: \"Son baktıkların\" bölümü yalnız liste değişince yeniden kurulur; kaydet bildiriminde yeniden kurulan 190 → 1",
+    "score": 51,
+    "is_merge": false,
+    "lines": 90
+  },
+  {
+    "repo": "kitabe",
+    "hash": "15883258e4",
+    "date": "2026-12-03T14:54:38+03:00",
+    "subject": "Onboarding: ipucu nabzında metin her karede yeniden kurulmaz (yalnız opaklık); boşta yeniden kurulan kare başına 3 → 2",
+    "score": 50,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
+    "repo": "kitabe",
+    "hash": "ea4b7e80ce",
+    "date": "2026-12-03T14:58:52+03:00",
+    "subject": "Kabuk: sayfa gövdesi kendi katmanında (başlık çubuğu geçişi ve alt çubuk sayfayı yeniden boyatmaz); kaydırma/sekme senaryolarında boyanan RenderObject %4–42 az",
+    "score": 52,
+    "is_merge": false,
+    "lines": 151
+  },
+  {
+    "repo": "kitabe",
+    "hash": "d8271bd825",
+    "date": "2026-12-03T15:01:49+03:00",
+    "subject": "Harita paneli: panel boyuna bağlı katmanlar yalnız gizli/görünür değişince yeniden kurulur (önce her karede); panel açılışında yeniden kurulan 354 → 246",
+    "score": 51,
+    "is_merge": false,
+    "lines": 114
+  },
+  {
+    "repo": "kitabe",
+    "hash": "82e2ea339b",
+    "date": "2026-12-03T15:04:18+03:00",
+    "subject": "Harita paneli: eser başlığı (ad, meta, düğmeler) yalnız tam durak eşiğinde yeniden kurulur; seçili eserle panel fırlatmada yeniden kurulan 1434 → 196",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "kitabe",
+    "hash": "f7ca31fe5f",
+    "date": "2026-12-03T15:09:15+03:00",
+    "subject": "Onboarding: kapı açılışı ve kubbe fiziğiyle her karede kurulan sahnelerde başlık, ipucu ve üst çubuk aynı widget nesnesi; Geç sonrası 50 karede yeniden kurulan 5351 → 2820",
+    "score": 54,
+    "is_merge": false,
+    "lines": 206
+  },
+  {
+    "repo": "kitabe",
+    "hash": "4f5bc4056e",
+    "date": "2026-12-03T15:11:29+03:00",
+    "subject": "Onboarding: düşen kubbeler ve içeri dalan cephe kendi katmanında; sahnenin geri kalanı her karede yeniden boyanmaz (Geç sonrası 50 karede boyanan RenderObject 4128 → 1429)",
+    "score": 48,
+    "is_merge": false,
+    "lines": 46
+  },
+  {
+    "repo": "kitabe",
+    "hash": "7695af8eee",
+    "date": "2026-12-03T15:23:01+03:00",
+    "subject": "Tur 2 ölçütü: gökkuşağı çekiminde hata ayıklama değişkenleri test sonunda sıfırlanır; yeniden boyanan sınırların ekran kutuları (ısı haritası) ve önce/sonra paftası",
+    "score": 50,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "kitabe",
+    "hash": "fe99e71550",
+    "date": "2026-12-03T15:24:38+03:00",
+    "subject": "ab.sh: tur başı takas kaydında kullanılan miktar da yazılır (çift boşluk yüzünden kesiliyordu)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "kitabe",
+    "hash": "c788dd711e",
+    "date": "2026-12-03T15:25:09+03:00",
+    "subject": "Tur 2 ikinci test betiği: taban / Tur 1 / Tur 2, 3 dönüşümlü tur (kare, bellek, açılış) + görünüm çekimi",
+    "score": 47,
+    "is_merge": false,
+    "lines": 27
+  },
+  {
+    "repo": "kitabe",
+    "hash": "3b9104726e",
+    "date": "2026-12-03T15:42:41+03:00",
+    "subject": "Tur 2 ölçütü: taban/Tur 1/Tur 2 ağaç tabloları (3 koşu), iki ölçüm arası tür farkı, ara ölçüm seyri",
+    "score": 51,
+    "is_merge": false,
+    "lines": 104
+  },
+  {
+    "repo": "kitabe",
+    "hash": "228015e6da",
+    "date": "2026-12-03T15:47:55+03:00",
+    "subject": "agac_tablo.py: rapor kipi (yeniden kurulma; çizim ve katman tabloları)",
+    "score": 48,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "kitabe",
+    "hash": "3bd4ae3dec",
+    "date": "2026-12-03T16:14:00+03:00",
+    "subject": "Tur 2 ikinci test araçları: test motorunda gökkuşağısız önce/sonra çekimi (AGAC_GORUNTU), PSS ve ana makine durum özetleri, üç sürümlü kare tablosu",
+    "score": 56,
+    "is_merge": false,
+    "lines": 422
+  },
+  {
+    "repo": "kitabe",
+    "hash": "a9ab0dc6b9",
+    "date": "2026-12-03T16:24:59+03:00",
+    "subject": "Rapor: Tur 2 (kütüphane tablosu, ekran başına yeniden kurulma ve çizim önce/sonra, F7–F15, üç sürümlü ikinci test, görünüm, Tur 2 APK SHA-256)",
+    "score": 55,
+    "is_merge": false,
+    "lines": 283
+  },
+  {
+    "repo": "kitabe",
+    "hash": "e2e20aa5b4",
+    "date": "2026-12-03T16:31:10+03:00",
+    "subject": "Beta teşekkür sayfası: yeni kurulumda onboarding'in ilk ekranı, daha önce kurmuşta bir kez (her yapıda; Yusuf, 2026-12-03)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 1054
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "100e7b6c8f",
+    "date": "2026-12-03T16:36:51+03:00",
+    "subject": "fix(anahtarlar): profile özel anahtarlar taşınmaz + zaman aşımı mesajı durumu anlatır",
+    "score": 67,
+    "is_merge": false,
+    "lines": 626
+  },
+  {
+    "repo": "kitabe",
+    "hash": "1594dc931a",
+    "date": "2026-12-03T16:48:59+03:00",
+    "subject": "Beta teşekkür: düzen (düğme altta), Eşik/Keşif solarak gelir, iOS çekim betiği",
+    "score": 52,
+    "is_merge": false,
+    "lines": 117
+  },
+  {
+    "repo": "kitabe",
+    "hash": "32a9439f53",
+    "date": "2026-12-03T16:50:32+03:00",
+    "subject": "Beta teşekkür: rapor (docs/test-tesekkur/RAPOR.md)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 106
+  },
+  {
+    "repo": "kitabe",
+    "hash": "17de062159",
+    "date": "2026-12-03T16:58:27+03:00",
+    "subject": "Merge feat/test-tesekkur (beta teşekkür sayfası; Yusuf onayı 2026-12-03, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "94f0502a35",
+    "date": "2026-12-03T16:58:27+03:00",
+    "subject": "Merge perf/optimizasyon Tur 2 (a9ab0dc: arama/onboarding/harita paneli yeniden kurma ve boyama azaltma; Yusuf onayı 2026-12-03, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "35cf6b6167",
+    "date": "2026-12-03T16:58:32+03:00",
+    "subject": "release: sürüm 0.1.2 (7), beta teşekkür + optimizasyon Tur 2 (Yusuf onayı 2026-12-03)",
+    "score": 74,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be180cfd57",
+    "date": "2026-12-03T17:15:05+03:00",
+    "subject": "feat(anahtarlar): Ajan kasası — ekran kilitliyken de okunan ayrı Anahtar Zinciri",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1815
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "35305e1c3b",
+    "date": "2026-12-03T17:23:57+03:00",
+    "subject": "merge: Anahtarlar — profile özel anahtarlar, doğru kilit metinleri, Ajan kasası (fix/anahtar-profil)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0d04fc4e3a",
+    "date": "2026-12-03T17:23:57+03:00",
+    "subject": "docs(qa): anahtar-profil siberguvenlik kontrolü (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 85
+  },
+  {
+    "repo": "latex-atolye",
+    "hash": "8885e116bd",
+    "date": "2026-12-03T20:35:54+03:00",
+    "subject": "LaTeX Atölye: ilk sürüm",
+    "score": 56,
+    "is_merge": false,
+    "lines": 415
   }
 ]
