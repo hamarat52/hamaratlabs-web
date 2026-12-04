@@ -134,6 +134,62 @@ code, .ep, pre { font-family: var(--mono); }
 .acc li:first-child { border-top: 0; }
 .acc li b { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
 .acc li b.in { color: #13573f; }
+.acc li[hidden] { display: none; }
+
+/* Kart sahnelerinde amaçlı hareket (Ek 8). Sınıfları app.js ekler; JS yoksa çizimler durağan HTML olarak kalır.
+   Adımlar 200-600 ms, ease-out. Kutular sabit boyutlu (card-art 300/250 px), içerik yalnız opaklık/transform ile değişir. */
+.urun-bas { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.urun-bas .h2 { min-width: 0; }
+.urun-bas .servis-dur { margin-bottom: 4px; }
+/* Ek 7 durdurma düğmesi (urun/style.css ile aynı): yalnız ikon, 28x28, %45 opak, üzerine gelince ve odakta tam */
+.oynat-btn { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 999px; background: transparent; cursor: pointer; color: var(--ink-2); opacity: .45; transition: opacity .15s ease-out, background-color .15s ease-out; }
+.oynat-btn:hover, .oynat-btn:focus-visible { opacity: 1; }
+.oynat-btn:hover { background: rgba(11,26,21,.06); }
+.oynat-btn:focus-visible { outline: 2px solid var(--green-2); outline-offset: 2px; }
+.oynat-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.oynat-btn svg .dolu { fill: currentColor; stroke: none; }
+
+/* Ödeme: Öde'ye basılır (150 ms) → yükleme çubuğu dolar (600 ms) → ✓ Ödendi (300 ms) → "3D Secure ile" vurgulanır (300 ms) */
+.ps-btn { display: grid; place-items: center; transition: transform .15s ease-out, background-color .3s ease-out; }
+.ps-l { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: 6px; transition: opacity .25s ease-out; }
+.ps-l[hidden] { display: none; }
+.servis-hareket .ps-yuk, .servis-hareket .ps-ok { opacity: 0; }
+.ps-yuk { width: 56%; height: 3px; border-radius: 3px; background: rgba(246,241,230,.22); overflow: hidden; }
+.ps-yuk i { display: block; width: 100%; height: 100%; background: var(--cream); transform-origin: 0 50%; transform: scaleX(0); }
+.ps-ok svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ps-ok path { stroke-dasharray: 14; stroke-dashoffset: 14; transition: stroke-dashoffset .3s ease-out .1s; }
+.ps-btn.bas { transform: scale(.96); background: #0a2f24; }
+.ps-btn.yukleniyor .ps-ode, .ps-btn.odendi .ps-ode, .ps-btn.odendi .ps-yuk { opacity: 0; }
+.ps-btn.yukleniyor .ps-yuk, .ps-btn.odendi .ps-ok { opacity: 1; }
+.ps-btn.odendi .ps-yuk { transition-duration: .12s; }
+.ps-btn.odendi .ps-ok { transition-delay: .1s; }
+.ps-btn.yukleniyor .ps-yuk i { transform: scaleX(1); transition: transform .6s ease-out; }
+.ps-btn.odendi .ps-yuk i { transform: scaleX(1); }
+.ps-btn.odendi { background: #1f7a52; }
+.ps-btn.odendi .ps-ok path { stroke-dashoffset: 0; }
+.servis-hareket .ps-secure { position: relative; width: max-content; margin: 10px auto 0; transition: color .3s ease-out; }
+.servis-hareket .ps-secure > * { position: relative; }
+.servis-hareket .ps-secure::before { content: ""; position: absolute; inset: -3px -10px; border-radius: 999px; background: #e3efe6; opacity: 0; transition: opacity .3s ease-out; }
+.servis-hareket .ps-secure.vurgu { color: #13573f; }
+.servis-hareket .ps-secure.vurgu::before { opacity: 1; }
+
+/* Finansman: seçili vade göstergesi kayar (350 ms), tutar sayar (480 ms), çubuklar soldan sağa dolar (≤540 ms) */
+.fin-amt b { font-variant-numeric: tabular-nums; }
+.fin.hareket .fin-tabs { position: relative; }
+.fin.hareket .fin-tabs::before { content: ""; position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 4); border-radius: 8px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.08); transform: translateX(calc(var(--sekme, 2) * 100%)); transition: transform .35s ease-out; }
+.fin.hareket .fin-tabs span { position: relative; transition: color .25s ease-out; }
+.fin.hareket .fin-tabs .on { background: transparent; box-shadow: none; }
+.fin.hareket .fin-bars i { transform-origin: 50% 100%; transform: scaleY(0); transition: transform .3s ease-out; }
+.fin.hareket .fin-bars.dolu i { transform: none; }
+
+/* Hesap verisi: izin rozeti belirir (300 ms), hareketler yukarıdan kayarak gelir (450 ms), en eski satır alttan çıkar */
+.acc.hareket .acc-consent { opacity: 0; transform: translateY(-4px); transition: opacity .3s ease-out, transform .3s ease-out; }
+.acc.hareket.izin .acc-consent { opacity: 1; transform: none; }
+.acc.hareket ul { position: relative; overflow: hidden; }
+.acc.hareket li { position: absolute; left: 0; right: 0; top: 0; border-top: 1px solid var(--line); opacity: 0; transform: translateY(calc(var(--yer, -1) * 100%)); transition: transform .45s ease-out, opacity .3s ease-out, border-color .3s ease-out; }
+.acc.hareket li.gor { opacity: 1; }
+.acc.hareket li.ilk { border-top-color: transparent; }
+.acc.hareket.sifir li { transition: none; }
 
 /* Kurulum */
 .setup { padding: 120px 0 140px; background: linear-gradient(var(--cream), var(--cream-2)); }

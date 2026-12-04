@@ -179,3 +179,141 @@
 })();
 
 (function () { var s = document.querySelector("body > div[style*=\"position:sticky\"]"); if (!s) return; function o() { document.documentElement.style.setProperty("--serit-h", s.offsetHeight + "px"); } o(); window.addEventListener("resize", o); })();
+
+/* ---- "Üç servis, tek bağlantı": kart çizimlerinde amaçlı hareket (Ek 8) ----
+   Ödeme: Öde'ye basılır → yükleme çubuğu → ✓ Ödendi → "3D Secure ile" vurgulanır.
+   Finansman: vade 3 → 6 → 12 → 24; aylık taksit, HTML'deki örnekten (12 x 1.104,00) gelen 13.248,00 ₺'nin vadeye
+   bölümüdür ve sayarak değişir; çubuk sayısı = vade, çubuklar soldan sağa dolar.
+   Hesap verisi: izin rozeti belirir → hareketler yukarıdan sırayla gelir, dördüncüde en eski satır alttan çıkar.
+   Her sahne kendi çizimi ekrana girince başlar; ekrandan çıkınca ve sekme gizliyken durur, fare üstündeyken durmaz.
+   Döngü 8,9 sn: ~5,7 sn hareket, ~2,7 sn dinlenme, 0,5 sn sakin geri dönüş. Bölümdeki tek ikon düğmesi (Ek 7)
+   hepsini duraklatır; kullanıcı duraklattıysa kendiliğinden başlamaz. Reduced motion: hareket ve düğme yok, her kart
+   son durumunda (Ödendi, 24 ay, son üç hareket). Çizimler aria-hidden; değişen metin ekran okuyucuya gitmez. */
+(function () {
+  var K = window.KTO, bolum = document.querySelector('.products');
+  if (!K || !bolum) return;
+  var pay = bolum.querySelector('.c-pay .pay-sheet'), fin = bolum.querySelector('.c-fin .fin'), acc = bolum.querySelector('.c-acc .acc');
+  if (!pay || !fin || !acc) return;
+  var btn = pay.querySelector('.ps-btn'), guv = pay.querySelector('.ps-secure');
+  /* Stil dosyası yoksa çizimler durağan kalır */
+  if (!btn || !guv || getComputedStyle(btn).display !== 'grid') return;
+  function $$(s, el) { return Array.prototype.slice.call(el.querySelectorAll(s)); }
+
+  var TOPLAM = 13248, VADE = [3, 6, 12, 24];
+  var sekmeler = $$('.fin-tabs span', fin), tutar = fin.querySelector('.fin-amt b'), cubuk = fin.querySelector('.fin-bars');
+  var deger = 1104;
+  function para(v) { return v.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ₺'; }
+  function cubukKur(n) {
+    var h = ''; for (var i = 0; i < n; i++) h += '<i></i>';
+    cubuk.innerHTML = h;
+    cubuk.style.gridTemplateColumns = 'repeat(' + n + ', 1fr)';
+    cubuk.style.gap = n > 12 ? '3px' : '';
+    $$('i', cubuk).forEach(function (b, i) { b.style.opacity = i < n / 3 ? '.85' : i < 2 * n / 3 ? '.55' : '.35'; });
+  }
+  function sekmeSec(k) { fin.style.setProperty('--sekme', k); sekmeler.forEach(function (s, i) { s.classList.toggle('on', i === k); }); }
+
+  var satirlar = $$('ul li', acc).reverse(); /* geliş sırası: en eski önce */
+  var ul = acc.querySelector('ul');
+  function yerles(n) {
+    satirlar.forEach(function (li, a) {
+      var yer = n - 1 - a;
+      li.style.setProperty('--yer', yer);
+      li.classList.toggle('gor', yer >= 0 && yer <= 2);
+      li.classList.toggle('ilk', yer <= 0);
+    });
+  }
+
+  bolum.classList.add('servis-hareket');
+  $$('.ps-l[hidden]', btn).forEach(function (e) { e.hidden = false; });
+
+  if (K.reduce) {
+    btn.classList.add('odendi'); guv.classList.add('vurgu');
+    sekmeSec(3); tutar.textContent = para(TOPLAM / 24); cubukKur(24);
+    return;
+  }
+
+  /* Hareket kipi: satır yüksekliği durağan düzenden ölçülür, liste kutusu üç satırda sabitlenir (CLS yok) */
+  var satirH = satirlar[1].getBoundingClientRect().height;
+  ul.style.height = (3 * satirH) + 'px';
+  satirlar[0].hidden = false;
+  acc.classList.add('hareket', 'sifir'); yerles(0); void acc.offsetWidth; acc.classList.remove('sifir');
+  fin.classList.add('hareket'); sekmeSec(2); cubuk.classList.add('dolu');
+  /* Tutar kutusu en geniş tutara sabitlenir, sağa yaslı: sayarken genişlik değişip sola kaymasın (CLS 0) */
+  function tutarGenisligi() {
+    var simdi = tutar.textContent, en = 0;
+    tutar.style.minWidth = ''; tutar.style.textAlign = 'right';
+    VADE.forEach(function (n) { tutar.textContent = para(TOPLAM / n); en = Math.max(en, tutar.getBoundingClientRect().width); });
+    tutar.textContent = simdi; tutar.style.minWidth = Math.ceil(en) + 'px';
+  }
+  tutarGenisligi();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(tutarGenisligi);
+
+  function odeme(sonra) {
+    sonra(700, function () { btn.classList.add('bas'); });
+    sonra(860, function () { btn.classList.remove('bas'); btn.classList.add('yukleniyor'); });
+    sonra(1460, function () { btn.classList.remove('yukleniyor'); btn.classList.add('odendi'); });
+    sonra(1960, function () { guv.classList.add('vurgu'); });
+    sonra(8400, function () { btn.classList.remove('odendi'); guv.classList.remove('vurgu'); });
+  }
+  function vadeSec(sonra, t, k) {
+    var n = VADE[k], hedef = TOPLAM / n, bas = 0;
+    sonra(t, function () {
+      sekmeSec(k); bas = deger;
+      $$('i', cubuk).forEach(function (b) { b.style.transitionDelay = '0ms'; });
+      cubuk.classList.remove('dolu');
+    });
+    for (var j = 1; j <= 16; j++) (function (j) {
+      sonra(t + j * 30, function () { var p = 1 - Math.pow(1 - j / 16, 3); deger = j === 16 ? hedef : bas + (hedef - bas) * p; tutar.textContent = para(deger); });
+    })(j);
+    sonra(t + 250, function () {
+      cubukKur(n); void cubuk.offsetWidth;
+      var ara = n > 1 ? Math.min(70, 240 / (n - 1)) : 0;
+      $$('i', cubuk).forEach(function (b, i) { b.style.transitionDelay = Math.round(i * ara) + 'ms'; });
+      cubuk.classList.add('dolu');
+    });
+  }
+  function finansman(sonra) { VADE.forEach(function (_, k) { vadeSec(sonra, 400 + k * 1500, k); }); }
+  function hesap(sonra) {
+    acc.classList.add('sifir'); yerles(0); void acc.offsetWidth; acc.classList.remove('sifir');
+    sonra(300, function () { acc.classList.add('izin'); });
+    [1, 2, 3, 4].forEach(function (n) { sonra(900 + (n - 1) * 1000, function () { yerles(n); }); });
+    sonra(8400, function () { acc.classList.remove('izin'); satirlar.forEach(function (li) { li.classList.remove('gor'); }); });
+  }
+
+  var DONGU = 8900, kullanici = false;
+  var sahneler = [[pay, odeme], [fin, finansman], [acc, hesap]].map(function (x) {
+    var s = { art: x[0].closest('.card-art'), z: K.zamanlayici(), basladi: false, gorunur: false };
+    s.tur = function () { s.z.temizle(); x[1](s.z.sonra); s.z.sonra(DONGU, s.tur); };
+    return s;
+  });
+  function guncelle() {
+    sahneler.forEach(function (s) {
+      var calis = s.gorunur && !document.hidden && !kullanici;
+      if (calis && !s.basladi) { s.basladi = true; s.tur(); }
+      else if (calis) s.z.devam();
+      else s.z.duraklat();
+    });
+  }
+  var dugme = bolum.querySelector('.servis-dur');
+  if (dugme) {
+    K.oynatDurum(dugme, 'duraklat');
+    dugme.addEventListener('click', function () {
+      kullanici = !kullanici;
+      K.oynatDurum(dugme, kullanici ? 'oynat' : 'duraklat');
+      guncelle();
+    });
+  }
+  document.addEventListener('visibilitychange', guncelle);
+  /* Başlama: çizimin en az %40'ı görünür; durma: çizim ekrandan tamamen çıkınca. (isIntersecting eşikten
+     bağımsız olduğu için oran ayrıca okunur.) */
+  if (!('IntersectionObserver' in window)) { sahneler.forEach(function (s) { s.gorunur = true; }); guncelle(); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var s = sahneler.filter(function (x) { return x.art === e.target; })[0];
+      if (!e.isIntersecting) s.gorunur = false;
+      else if (e.intersectionRatio >= 0.4) s.gorunur = true;
+    });
+    guncelle();
+  }, { threshold: [0, 0.4] });
+  sahneler.forEach(function (s) { io.observe(s.art); });
+})();
