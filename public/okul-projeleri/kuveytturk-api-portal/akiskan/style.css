@@ -182,10 +182,11 @@ code, .ep, pre { font-family: var(--mono); }
 .fin.hareket .fin-bars i { transform-origin: 50% 100%; transform: scaleY(0); transition: transform .3s ease-out; }
 .fin.hareket .fin-bars.dolu i { transform: none; }
 
-/* Hesap verisi: izin rozeti belirir (300 ms), hareketler yukarıdan kayarak gelir (450 ms), en eski satır alttan çıkar */
-.acc.hareket .acc-consent { opacity: 0; transform: translateY(-4px); transition: opacity .3s ease-out, transform .3s ease-out; }
-.acc.hareket.izin .acc-consent { opacity: 1; transform: none; }
-.acc.hareket ul { position: relative; overflow: hidden; }
+/* Hesap verisi: rozet döngü başında kısa vurgulanır (300 ms), yeni hareket yukarıdan kayarak gelir (450 ms), en eski satır
+   alttan çıkar. Başlangıç ve döngü arası sayfanın eski hâli; kutu hiçbir anda boş değil. */
+.acc-consent { transition: background-color .3s ease-out, box-shadow .3s ease-out; }
+.acc-consent.vurgu { background: #cfe6d6; box-shadow: 0 0 0 3px rgba(31,138,91,.16); }
+.acc.hareket ul { position: relative; overflow: hidden; margin-top: 7px; }
 .acc.hareket li { position: absolute; left: 0; right: 0; top: 0; border-top: 1px solid var(--line); opacity: 0; transform: translateY(calc(var(--yer, -1) * 100%)); transition: transform .45s ease-out, opacity .3s ease-out, border-color .3s ease-out; }
 .acc.hareket li.gor { opacity: 1; }
 .acc.hareket li.ilk { border-top-color: transparent; }
