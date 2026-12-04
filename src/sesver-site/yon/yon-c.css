@@ -107,42 +107,27 @@
 
 .sv-yc__svg {
   position: absolute;
-  inset: 0 0 auto;
+  inset: 0;
   width: 100%;
-  height: 80%;
+  height: 100%;
 }
 
-.sv-yc__fig {
+.sv-yc__fig,
+.sv-yc__glow {
   transform-box: fill-box;
+}
+
+/* Konuşurken figür sesle hafifçe kalkar. */
+.sv-yc__fig {
   transform-origin: 50% 100%;
-  transform: scale(calc(1 + var(--lvl, 0) * 0.045));
+  transform: translateY(calc(var(--lvl, 0) * -2.5px)) scale(calc(1 + var(--lvl, 0) * 0.035));
 }
 
-/* Kart altındaki şerit: küçük dalga. Dinlenmede alçak, konuşurken sesle atar (transform: scaleY). */
-.sv-yc__wave {
-  position: absolute;
-  inset-inline: 0;
-  bottom: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 20%;
-  padding: 0 13%;
-  background: rgba(35, 26, 20, 0.12);
-  direction: ltr;
-}
-
-.sv-yc__bar {
-  width: 4px;
-  height: 58%;
-  border-radius: 999px;
-  background: #fffdf9;
-  opacity: 0.9;
-  transform: scaleY(var(--h));
-}
-
-.sv-yc__who--belgesel .sv-yc__bar {
-  background: #ffb15c;
+/* Başın arkasındaki ışık: dinlenmede kapalı, konuşurken ses seviyesiyle parlayıp büyür (opacity + transform). */
+.sv-yc__glow {
+  transform-origin: 50% 50%;
+  opacity: calc(var(--lvl, 0) * 1.1);
+  transform: scale(calc(0.7 + var(--lvl, 0) * 0.55));
 }
 
 .sv-yc__name {
@@ -276,14 +261,6 @@
     border-radius: 18px;
   }
 
-  .sv-yc__wave {
-    inset-inline: 10%;
-  }
-
-  .sv-yc__bar {
-    width: 3px;
-  }
-
   .sv-yc__name {
     font-size: 12.5px;
   }
@@ -335,6 +312,12 @@
   .sv-yc__who:hover .sv-yc__card,
   .sv-yc__who[aria-pressed='true'] .sv-yc__card,
   .sv-yc__who[aria-pressed='true']:hover .sv-yc__card {
+    transform: none;
+  }
+
+  /* Hareketsiz işaret: başın arkasındaki ışık sabit yanar. */
+  .sv-yc__who[aria-pressed='true'] .sv-yc__glow {
+    opacity: 0.8;
     transform: none;
   }
 }
