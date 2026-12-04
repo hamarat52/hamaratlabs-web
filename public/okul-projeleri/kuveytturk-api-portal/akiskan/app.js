@@ -184,11 +184,12 @@
    Ödeme: Öde'ye basılır → yükleme çubuğu → ✓ Ödendi → "3D Secure ile" vurgulanır.
    Finansman: vade 3 → 6 → 12 → 24; aylık taksit, HTML'deki örnekten (12 x 1.104,00) gelen 13.248,00 ₺'nin vadeye
    bölümüdür ve sayarak değişir; çubuk sayısı = vade, çubuklar soldan sağa dolar.
-   Hesap verisi: izin rozeti belirir → hareketler yukarıdan sırayla gelir, dördüncüde en eski satır alttan çıkar.
+   Hesap verisi: sayfadaki hâl (rozet + üç satır) korunur; döngü başında rozet kısa vurgulanır, iki yeni hareket
+   yukarıdan sırayla gelir, her birinde en eski satır alttan çıkar; döngü sonunda liste eski hâline geri kayar.
    Her sahne kendi çizimi ekrana girince başlar; ekrandan çıkınca ve sekme gizliyken durur, fare üstündeyken durmaz.
-   Döngü 8,9 sn: ~5,7 sn hareket, ~2,7 sn dinlenme, 0,5 sn sakin geri dönüş. Bölümdeki tek ikon düğmesi (Ek 7)
-   hepsini duraklatır; kullanıcı duraklattıysa kendiliğinden başlamaz. Reduced motion: hareket ve düğme yok, her kart
-   son durumunda (Ödendi, 24 ay, son üç hareket). Çizimler aria-hidden; değişen metin ekran okuyucuya gitmez. */
+   Döngü 8,9 sn: ~5,7 sn hareket, ~2,6 sn dinlenme, sakin geri dönüş. Bölümdeki tek ikon düğmesi (Ek 7)
+   hepsini duraklatır; kullanıcı duraklattıysa kendiliğinden başlamaz. Reduced motion: hareket ve düğme yok; Ödeme
+   "Ödendi" (3D Secure vurgulu), Finansman ve Hesap tasarımdaki hâlinde (12 ay, üç hareket). Çizimler aria-hidden. */
 (function () {
   var K = window.KTO, bolum = document.querySelector('.products');
   if (!K || !bolum) return;
@@ -212,8 +213,10 @@
   }
   function sekmeSec(k) { fin.style.setProperty('--sekme', k); sekmeler.forEach(function (s, i) { s.classList.toggle('on', i === k); }); }
 
-  var satirlar = $$('ul li', acc).reverse(); /* geliş sırası: en eski önce */
-  var ul = acc.querySelector('ul');
+  /* Geliş sırası (en eski önce): sayfadaki üç satır (alttan üste), sonra gizli yeni satırlar. n = gelen satır sayısı;
+     görünen son üç. n = 3 sayfanın eski hâlidir (başlangıç ve döngü arası). */
+  var satirlar = $$('ul li:not([hidden])', acc).reverse().concat($$('ul li[hidden]', acc));
+  var ul = acc.querySelector('ul'), rozet = acc.querySelector('.acc-consent');
   function yerles(n) {
     satirlar.forEach(function (li, a) {
       var yer = n - 1 - a;
@@ -228,15 +231,15 @@
 
   if (K.reduce) {
     btn.classList.add('odendi'); guv.classList.add('vurgu');
-    sekmeSec(3); tutar.textContent = para(TOPLAM / 24); cubukKur(24);
     return;
   }
 
-  /* Hareket kipi: satır yüksekliği durağan düzenden ölçülür, liste kutusu üç satırda sabitlenir (CLS yok) */
+  /* Hareket kipi: satır yüksekliği durağan düzenden ölçülür (kenarlıklı satır), liste kutusu üç satırda sabitlenir.
+     Mutlak konumda ilk satırın da (saydam) kenarlığı olduğu için üst boşluk 1 px azaltılır: görünüm piksel piksel aynı. */
   var satirH = satirlar[1].getBoundingClientRect().height;
   ul.style.height = (3 * satirH) + 'px';
-  satirlar[0].hidden = false;
-  acc.classList.add('hareket', 'sifir'); yerles(0); void acc.offsetWidth; acc.classList.remove('sifir');
+  satirlar.forEach(function (li) { li.hidden = false; });
+  acc.classList.add('hareket', 'sifir'); yerles(3); void acc.offsetWidth; acc.classList.remove('sifir');
   fin.classList.add('hareket'); sekmeSec(2); cubuk.classList.add('dolu');
   /* Tutar kutusu en geniş tutara sabitlenir, sağa yaslı: sayarken genişlik değişip sola kaymasın (CLS 0) */
   function tutarGenisligi() {
@@ -274,10 +277,12 @@
   }
   function finansman(sonra) { VADE.forEach(function (_, k) { vadeSec(sonra, 400 + k * 1500, k); }); }
   function hesap(sonra) {
-    acc.classList.add('sifir'); yerles(0); void acc.offsetWidth; acc.classList.remove('sifir');
-    sonra(300, function () { acc.classList.add('izin'); });
-    [1, 2, 3, 4].forEach(function (n) { sonra(900 + (n - 1) * 1000, function () { yerles(n); }); });
-    sonra(8400, function () { acc.classList.remove('izin'); satirlar.forEach(function (li) { li.classList.remove('gor'); }); });
+    sonra(300, function () { rozet.classList.add('vurgu'); });
+    sonra(900, function () { rozet.classList.remove('vurgu'); });
+    sonra(1300, function () { yerles(4); });
+    sonra(2500, function () { yerles(5); });
+    /* Sakin geri dönüş: liste iki satır geri kayar, eski hâle döner (hiçbir anda boş değil) */
+    sonra(8300, function () { yerles(3); });
   }
 
   var DONGU = 8900, kullanici = false;
