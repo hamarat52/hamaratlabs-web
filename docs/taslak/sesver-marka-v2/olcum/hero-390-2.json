@@ -1,0 +1,154 @@
+{
+ "url": "http://127.0.0.1:4870/2/",
+ "genislik": 390,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 18,
+   "kelime_hero": 18,
+   "kelime_nav": 0,
+   "kelimeler": "sesver Yazdığın, sese dönüşsün. Derin, tok erkek sesi Enerjik, hızlı Sıcak, sakin, yavaş Ücretsiz indir Hesapsız, açık kaynak.",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 2: Tarif",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 26,
+     "y": 760,
+     "w": 157,
+     "h": 52
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 26,
+      "y": 589,
+      "w": 339,
+      "h": 56
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 26,
+      "y": 646,
+      "w": 339,
+      "h": 56
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 26,
+      "y": 703,
+      "w": 339,
+      "h": 56
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 844
+  },
+  "konusma": {
+   "kelime": 29,
+   "kelime_hero": 29,
+   "kelime_nav": 0,
+   "kelimeler": "sesver SesVer. Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. Derin, tok erkek sesi Enerjik, hızlı Sıcak, sakin, yavaş Ücretsiz indir Hesapsız, açık kaynak.",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 2: Tarif",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 26,
+     "y": 760,
+     "w": 157,
+     "h": 52
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 26,
+      "y": 589,
+      "w": 339,
+      "h": 56
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 26,
+      "y": 646,
+      "w": 339,
+      "h": 56
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 26,
+      "y": 703,
+      "w": 339,
+      "h": 56
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 844
+  }
+ },
+ "konsol": [],
+ "kareler": [
+  "shots/hero-390-2.png",
+  "shots/konusma-390-2.png"
+ ],
+ "olaylar": [
+  {
+   "t": 4.69,
+   "bas": 0
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.72,
+   "url": "http://127.0.0.1:4870/ses/demo-belgesel.mp3"
+  }
+ ],
+ "font": [
+  "host-grotesk.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 10
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SesVer · Yön 3: Kutu</title>
+<link rel="preload" href="../fontlar/dosyalar/anybody/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23f3f3f0%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2711%27 fill=%27%2318191a%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%272.2%27 fill=%27%232e4bff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="yon3.css">
+</head>
+<body>
+<div class="y3" data-hero data-konusan="" data-aktif="">
+  <header class="ust">
+    <a class="imza" href="./" aria-label="SesVer" data-tek-kelime>
+      <svg class="imza__isaret" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" class="imza__kasa"/><g class="imza__delik"></g></svg>
+      <span>SesVer</span>
+    </a>
+  </header>
+
+  <main class="govde">
+    <h1 class="baslik">Yazdığın, sese dönüşsün.</h1>
+    <div class="eylem">
+      <a class="indir" data-indir href="#kur"><span data-indir-metin>Ücretsiz indir</span></a>
+      <p class="not">Metnin bilgisayarından çıkmaz.</p>
+    </div>
+
+    <section class="kutu" aria-label="Sesler">
+      <div class="izgara"><canvas class="izgara__c" aria-hidden="true"></canvas></div>
+      <div class="ekran" aria-hidden="true"><span class="sayac">00:00</span><span class="sure"></span></div>
+      <div class="tuslar" role="group" aria-label="Ses seç">
+        <button type="button" class="tus" data-avatar="belgesel"><span class="tus__led"></span><span class="tus__yuz"></span><span class="tus__ad">Belgesel Anlatıcı</span></button>
+        <button type="button" class="tus" data-avatar="heyecanli"><span class="tus__led"></span><span class="tus__yuz"></span><span class="tus__ad">Heyecanlı Sunucu</span></button>
+        <button type="button" class="tus" data-avatar="masalci"><span class="tus__led"></span><span class="tus__yuz"></span><span class="tus__ad">Yaşlı Masalcı</span></button>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="../ortak/veri.js"></script>
+<script src="../ortak/ses.js"></script>
+<script src="../ortak/indir.js"></script>
+<script src="yon3.js"></script>
+</body>
+</html>

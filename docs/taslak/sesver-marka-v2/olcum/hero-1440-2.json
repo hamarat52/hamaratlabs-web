@@ -1,0 +1,154 @@
+{
+ "url": "http://127.0.0.1:4870/2/",
+ "genislik": 1440,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 19,
+   "kelime_hero": 19,
+   "kelime_nav": 0,
+   "kelimeler": "sesver Yazdığın, sese dönüşsün. Derin, tok erkek sesi Enerjik, hızlı Sıcak, sakin, yavaş Mac için indir Hesapsız, açık kaynak.",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 2: Tarif",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 864,
+     "y": 563,
+     "w": 161,
+     "h": 52
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 864,
+      "y": 310,
+      "w": 481,
+      "h": 70
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 864,
+      "y": 381,
+      "w": 481,
+      "h": 70
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 864,
+      "y": 452,
+      "w": 481,
+      "h": 70
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 900
+  },
+  "konusma": {
+   "kelime": 30,
+   "kelime_hero": 30,
+   "kelime_nav": 0,
+   "kelimeler": "sesver Yazdığın Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. Derin, tok erkek sesi Enerjik, hızlı Sıcak, sakin, yavaş Mac için indir Hesapsız, açık kaynak.",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 2: Tarif",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 864,
+     "y": 563,
+     "w": 161,
+     "h": 52
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 864,
+      "y": 310,
+      "w": 481,
+      "h": 70
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 864,
+      "y": 381,
+      "w": 481,
+      "h": 70
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 864,
+      "y": 452,
+      "w": 481,
+      "h": 70
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 900
+  }
+ },
+ "konsol": [],
+ "kareler": [
+  "shots/hero-1440-2.png",
+  "shots/konusma-1440-2.png"
+ ],
+ "olaylar": [
+  {
+   "t": 4.54,
+   "bas": 0
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.55,
+   "url": "http://127.0.0.1:4870/ses/demo-belgesel.mp3"
+  }
+ ],
+ "font": [
+  "host-grotesk.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 10
+}

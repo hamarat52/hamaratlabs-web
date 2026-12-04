@@ -1,0 +1,95 @@
+{
+ "url": "http://127.0.0.1:4870/1/",
+ "genislik": 1440,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "(() => { const k = document.querySelector(\"[data-hero]\"); const b = [...document",
+   "sonuc": {
+    "basili": "heyecanli",
+    "calan": "heyecanli"
+   }
+  },
+  {
+   "ifade": "(() => { const k = document.querySelector(\"[data-hero]\"); const b = [...document",
+   "sonuc": {
+    "basili": "belgesel",
+    "calan": "belgesel"
+   }
+  },
+  {
+   "ifade": "(() => { const k = document.querySelector(\"[data-hero]\"); const b = [...document",
+   "sonuc": {
+    "basili": "-",
+    "calan": "-"
+   }
+  },
+  {
+   "ifade": "(() => { const k = document.querySelector(\"[data-hero]\"); const b = [...document",
+   "sonuc": {
+    "basili": "masalci",
+    "calan": "masalci"
+   }
+  },
+  {
+   "ifade": "(() => { const k = document.querySelector(\"[data-hero]\"); const b = [...document",
+   "sonuc": {
+    "basili": "-",
+    "calan": "-"
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "t": 4.25,
+   "bas": 1
+  },
+  {
+   "t": 5.57,
+   "bas": 0
+  },
+  {
+   "t": 6.87,
+   "bas": 0
+  },
+  {
+   "t": 7.85,
+   "tus": [
+    2,
+    "Enter"
+   ]
+  },
+  {
+   "t": 9.49,
+   "tus": [
+    2,
+    " "
+   ]
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.27,
+   "url": "http://127.0.0.1:4870/ses/demo-heyecanli.mp3"
+  },
+  {
+   "t": 5.71,
+   "url": "http://127.0.0.1:4870/ses/demo-belgesel.mp3"
+  },
+  {
+   "t": 7.54,
+   "url": "http://127.0.0.1:4870/ses/demo-masalci.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 11
+}

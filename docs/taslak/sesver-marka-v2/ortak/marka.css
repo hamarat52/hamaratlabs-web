@@ -1,0 +1,26 @@
+/* Marka paftası iskeleti (üç yön ortak). Renk ve fontu her yönün marka.html'i değişkenlerle verir. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--zemin); color: var(--yazi); font-family: var(--govde-font); font-size: 16px; line-height: 1.5; width: 1440px; }
+.pafta { padding: 56px 72px 64px; display: grid; gap: 40px; }
+.bas { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px; border-bottom: 1px solid var(--cizgi); padding-bottom: 22px; }
+.bas h1 { font-family: var(--baslik-font); font-weight: var(--baslik-agirlik, 400); font-stretch: var(--baslik-genislik, 100%); font-size: 64px; line-height: 1; }
+.bas p { color: var(--soluk); text-align: right; max-width: 34em; }
+.gercek { font-family: var(--baslik-font); font-weight: var(--baslik-agirlik, 400); font-stretch: var(--baslik-genislik, 100%); font-size: 30px; line-height: 1.25; max-width: 38em; }
+.etiket { font-size: 14px; color: var(--soluk); margin-bottom: 12px; }
+.izgara-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.izgara-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.kutu { border-radius: var(--kose, 6px); padding: 32px; min-height: 180px; display: flex; align-items: center; justify-content: center; gap: 24px; }
+.renkler { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.renk { border-radius: var(--kose, 6px); overflow: hidden; border: 1px solid var(--cizgi); }
+.renk i { display: block; height: 96px; }
+.renk b { display: block; padding: 8px 10px 0; font-weight: 600; font-size: 14px; }
+.renk span { display: block; padding: 0 10px 10px; font-size: 13px; color: var(--soluk); font-variant-numeric: tabular-nums; }
+.font { border-top: 1px solid var(--cizgi); padding-top: 16px; }
+.font .ornek { font-size: 52px; line-height: 1.1; margin: 6px 0 4px; }
+.font p { color: var(--soluk); font-size: 14px; }
+.font p.ornek { color: var(--yazi); }
+.motif img { width: 100%; display: block; border-radius: var(--kose, 6px); border: 1px solid var(--cizgi); }
+.motif ul { list-style: none; display: grid; gap: 10px; }
+.motif li { padding-left: 18px; position: relative; }
+.motif li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 8px; height: 2px; background: var(--vurgu); }
+.not { color: var(--soluk); font-size: 14px; }

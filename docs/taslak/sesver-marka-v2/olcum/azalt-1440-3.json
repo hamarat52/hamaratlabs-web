@@ -1,0 +1,40 @@
+{
+ "url": "http://127.0.0.1:4870/3/",
+ "genislik": 1440,
+ "olcumler": {},
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.24,
+   "bas": 1
+  }
+ ],
+ "js": [
+  {
+   "ifade": "window.__iz1 = [...document.querySelectorAll('[data-hero] [transform], [data-her",
+   "sonuc": "#102158"
+  },
+  {
+   "ifade": "[window.__iz1 === ([...document.querySelectorAll('[data-hero] [transform], [data",
+   "sonuc": [
+    true,
+    "heyecanli"
+   ]
+  }
+ ],
+ "kareler": [
+  "olcum/azalt-1440-3.png"
+ ],
+ "mp3": [
+  {
+   "t": 4.24,
+   "url": "http://127.0.0.1:4870/ses/demo-heyecanli.mp3"
+  }
+ ],
+ "font": [
+  "anybody.woff2",
+  "martian-mono.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 9
+}

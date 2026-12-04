@@ -1,0 +1,39 @@
+{
+ "url": "http://127.0.0.1:4870/2/",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.33,
+   "bas": 0
+  }
+ ],
+ "js": [
+  {
+   "ifade": "window.__iz1 = [...document.querySelectorAll('[data-hero] [transform], [data-her",
+   "sonuc": "300#0"
+  },
+  {
+   "ifade": "[window.__iz1 === ([...document.querySelectorAll('[data-hero] [transform], [data",
+   "sonuc": [
+    true,
+    "belgesel"
+   ]
+  }
+ ],
+ "kareler": [
+  "olcum/azalt-390-2.png"
+ ],
+ "mp3": [
+  {
+   "t": 4.33,
+   "url": "http://127.0.0.1:4870/ses/demo-belgesel.mp3"
+  }
+ ],
+ "font": [
+  "host-grotesk.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 10
+}

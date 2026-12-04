@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SesVer · Yön 1: Perde</title>
+<link rel="preload" href="../fontlar/dosyalar/newsreader/newsreader-baslik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%276%27 fill=%27%23120d0a%27/%3E%3Crect x=%273%27 y=%275%27 width=%2734%27 height=%2730%27 rx=%272%27 fill=%27%23efc067%27/%3E%3Cpath d=%27M13 37L13 31C9 28 8 22 10 17C12 11 18 8 23.5 9C28.5 10 30.5 13.5 30.5 17.5L33 21L30.8 21.8L30.8 23.6L29.2 24.2L30.6 25.6C29.8 27.6 28 28.4 25.8 28.4L23.6 28.4L23.6 31C23.6 33.4 25.4 35.4 27.6 37Z%27 fill=%27%2322357f%27 transform=%27translate(1 -2)%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="yon1.css">
+</head>
+<body>
+<!-- Ortak tanımlar: deriye oyulmuş delik deseni (ışık geçer). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="oyma" width="5.2" height="5.2" patternUnits="userSpaceOnUse"><circle cx="2.6" cy="2.6" r="1.05" fill="#f8e1a0"/></pattern>
+    <pattern id="oyma-iri" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.7" fill="#f8e1a0"/></pattern>
+  </defs>
+</svg>
+<div class="y1" data-hero data-konusan="" data-aktif="">
+  <header class="ust">
+    <a class="imza" href="./" aria-label="SesVer" data-tek-kelime>
+      <svg class="imza__isaret" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="3" width="38" height="34" rx="3" class="imza__perde"/>
+        <path d="M13 37L13 31C9 28 8 22 10 17C12 11 18 8 23.5 9C28.5 10 30.5 13.5 30.5 17.5L33 21L30.8 21.8L30.8 23.6L29.2 24.2L30.6 25.6C29.8 27.6 28 28.4 25.8 28.4L23.6 28.4L23.6 31C23.6 33.4 25.4 35.4 27.6 37Z" class="imza__tasvir"/>
+        <circle cx="25.2" cy="16.2" r="1.4" class="imza__goz"/>
+      </svg>
+      <span>SesVer</span>
+    </a>
+  </header>
+
+  <main class="govde">
+    <h1 class="baslik">Yazdığın, sese dönüşsün.</h1>
+
+    <section class="perde-alan" aria-label="Sesler">
+      <div class="perde">
+        <p class="ipucu">Bir karaktere dokun.</p>
+        <div class="tasvirler" role="group" aria-label="Ses seç">
+          <!-- Belgesel Anlatıcı: uzun boylu, fötr şapkalı, uzun paltolu, değnekli; sağa bakar. -->
+          <button type="button" class="tasvir" data-avatar="belgesel">
+            <svg viewBox="19 30 110 270" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+              <g class="t-govde" data-pivot="78 298">
+                <path class="koyu" d="M62 226 C62 250 60 272 58 294 L72 294 L77 242 L82 294 L96 294 C92 268 90 248 90 226 Z"/>
+                <path class="koyu" d="M52 292 L74 291 L76 298 L50 298 Z M80 291 L101 292 L105 298 L80 298 Z"/>
+                <path class="deri" d="M58 108 C50 140 46 190 42 236 C60 245 92 245 105 236 C101 190 99 140 92 108 C84 100 66 100 58 108 Z"/>
+                <path class="oy" d="M86 114 C90 150 93 190 97 233 L91 235 C87 192 84 150 81 115 Z"/>
+                <path class="oy" d="M47 222 C62 229 88 229 102 222 L103 230 C88 237 62 237 46 230 Z"/>
+                <path class="ikinci" d="M59 106 C68 113 84 113 92 104 L95 117 C84 125 68 125 57 119 Z"/>
+                <path class="deri" d="M66 98 C58 92 56 74 64 64 C72 54 90 56 94 66 L108 76 L97 80 L96 85 L70 99 Z"/>
+                <path class="deri t-cene" data-pivot="72 96" d="M72 96 L96 85 C99 92 95 101 86 103 L74 103 Z"/>
+                <circle class="mafsal" cx="72" cy="96" r="2.2"/>
+                <circle class="goz" cx="86" cy="71" r="2.7"/>
+                <path class="ikinci" d="M56 59 C70 52 92 52 105 58 L103 63 C91 58 70 58 58 63 Z"/>
+                <path class="deri" d="M64 57 C64 44 68 36 80 36 C92 36 95 44 94 56 Z"/>
+                <path class="oy" d="M65 50 L94 50 L94 55 L65 55 Z"/>
+                <g class="t-kol" data-pivot="86 116">
+                  <path class="cubuk" d="M114 156 L152 66"/>
+                  <path class="deri" d="M81 112 C90 130 98 146 110 160 L117 153 C107 141 99 124 92 108 Z"/>
+                  <circle class="deri" cx="114" cy="157" r="5.5"/>
+                  <circle class="mafsal" cx="86" cy="116" r="2.6"/>
+                </g>
+              </g>
+            </svg>
+          </button>
+          <!-- Heyecanlı Sunucu: öne eğik, saçları dik, adım atar, mikrofonu ağzında; sağa bakar. -->
+          <button type="button" class="tasvir" data-avatar="heyecanli">
+            <svg viewBox="25 30 110 270" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+              <g class="t-govde" data-pivot="80 298">
+                <path class="ikinci" d="M70 212 L58 292 L72 293 L81 238 L92 293 L106 291 L92 212 Z"/>
+                <path class="koyu" d="M50 290 L72 290 L73 298 L48 298 Z M92 290 L110 288 L114 297 L93 298 Z"/>
+                <path class="deri" d="M64 122 C58 138 52 152 46 166 L53 170 C60 157 66 144 72 128 Z"/>
+                <path class="deri" d="M62 120 C55 150 55 188 60 218 L99 218 C101 188 99 150 93 118 C85 109 70 109 62 120 Z"/>
+                <path class="oy" d="M84 116 C89 150 91 186 92 216 L86 216 C85 186 83 150 79 117 Z"/>
+                <path class="koyu" d="M61 200 L99 200 L99 210 L61 210 Z"/>
+                <path class="deri" d="M58 92 C52 72 66 56 86 58 C99 60 108 68 107 80 C97 74 85 75 76 80 C70 83 63 87 58 92 Z"/>
+                <path class="deri" d="M66 112 C58 104 58 86 68 78 C78 70 96 74 98 86 L111 93 L99 97 L98 101 L74 113 Z"/>
+                <path class="deri t-cene" data-pivot="76 110" d="M76 110 L98 100 C101 107 97 116 88 117 L78 117 Z"/>
+                <circle class="mafsal" cx="76" cy="110" r="2.2"/>
+                <circle class="goz" cx="88" cy="88" r="2.6"/>
+                <g class="t-kol" data-pivot="86 126">
+                  <path class="deri" d="M82 121 C95 127 108 128 119 119 L122 128 C109 137 95 137 84 132 Z"/>
+                  <circle class="deri" cx="120" cy="124" r="5.5"/>
+                  <path class="cubuk" d="M119 122 L111 108"/>
+                  <circle class="mik" cx="109" cy="104" r="7.5"/>
+                  <path class="mik-ag" d="M103 101 L115 101 M102 105 L116 105 M104 109 L114 109"/>
+                  <circle class="mafsal" cx="86" cy="126" r="2.6"/>
+                </g>
+              </g>
+            </svg>
+          </button>
+          <!-- Yaşlı Masalcı: taburede oturur, külahlı, uzun sakallı, dizinde açık kitap; sola bakar. -->
+          <button type="button" class="tasvir" data-avatar="masalci">
+            <svg viewBox="51 30 110 270" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+              <g transform="translate(184 0) scale(-1 1)">
+                <g class="t-govde" data-pivot="78 298">
+                  <path class="tabure" d="M38 226 L114 226 L114 235 L38 235 Z M45 235 L51 298 L58 298 L56 235 Z M98 235 L100 298 L107 298 L107 235 Z M52 262 L102 262 L102 267 L52 267 Z"/>
+                  <path class="koyu" d="M100 228 L104 268 L95 294 L119 296 L115 268 L113 228 Z"/>
+                  <path class="deri" d="M50 132 C44 160 42 200 40 230 L116 230 C115 214 113 200 107 190 C104 160 98 140 90 128 C78 118 60 120 50 132 Z"/>
+                  <path class="oy" d="M42 214 L115 214 L116 224 L41 224 Z"/>
+                  <path class="oy-iri" d="M56 140 C52 165 50 190 49 210 L57 210 C58 190 60 166 63 142 Z"/>
+                  <path class="deri" d="M70 128 C62 120 62 102 72 96 C82 88 98 92 100 102 L110 112 L100 114 L98 118 L76 128 Z"/>
+                  <path class="ikinci" d="M64 106 C64 88 80 80 98 90 C100 94 100 98 98 101 C86 96 74 98 64 106 Z"/>
+                  <path class="sakal t-cene" data-pivot="76 125" d="M76 124 L99 116 C102 124 101 135 97 147 C93 158 87 166 80 170 C80 157 78 141 74 133 Z"/>
+                  <circle class="mafsal" cx="76" cy="125" r="2.2"/>
+                  <circle class="goz" cx="90" cy="104" r="2.5"/>
+                  <g class="t-kol" data-pivot="92 140">
+                    <path class="deri" d="M88 136 C96 150 102 163 106 177 L114 173 C110 159 104 146 96 134 Z"/>
+                    <path class="kitap" d="M98 178 L124 166 L133 187 L108 199 Z"/>
+                    <path class="kitap-cizgi" d="M111 172 L120 193 M104 182 L116 177 M107 189 L119 184"/>
+                    <circle class="mafsal" cx="92" cy="140" r="2.6"/>
+                  </g>
+                </g>
+              </g>
+            </svg>
+          </button>
+        </div>
+        <div class="seki" aria-hidden="true"></div>
+      </div>
+      <ol class="adlar" aria-hidden="true">
+        <li data-ad="belgesel">Belgesel Anlatıcı</li>
+        <li data-ad="heyecanli">Heyecanlı Sunucu</li>
+        <li data-ad="masalci">Yaşlı Masalcı</li>
+      </ol>
+    </section>
+
+    <div class="eylem">
+      <a class="indir" data-indir href="#kur"><span data-indir-metin>Ücretsiz indir</span></a>
+      <p class="not">Açık kaynak, hesapsız.</p>
+    </div>
+  </main>
+</div>
+<script src="../ortak/veri.js"></script>
+<script src="../ortak/ses.js"></script>
+<script src="../ortak/indir.js"></script>
+<script src="yon1.js"></script>
+</body>
+</html>

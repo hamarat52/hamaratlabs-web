@@ -1,0 +1,40 @@
+{
+ "url": "http://127.0.0.1:4870/1/",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.24,
+   "bas": 2
+  }
+ ],
+ "js": [
+  {
+   "ifade": "window.__iz1 = [...document.querySelectorAll('[data-hero] [transform], [data-her",
+   "sonuc": "rotate(0.00 78 298)400|rotate(0.00 72 96)400|rotate(0.00 86 116)400|rotate(0.00 80 298)400|rotate(0.00 76 110)400|rotate(0.00 86 126)400|translate(184 0) scale(-1 1)400|rotate(0.00 78 298)400|rotate(12.00 76 125)400|rotate(0.00 92 140)400#0"
+  },
+  {
+   "ifade": "[window.__iz1 === ([...document.querySelectorAll('[data-hero] [transform], [data",
+   "sonuc": [
+    true,
+    "masalci"
+   ]
+  }
+ ],
+ "kareler": [
+  "olcum/azalt-390-1.png"
+ ],
+ "mp3": [
+  {
+   "t": 4.26,
+   "url": "http://127.0.0.1:4870/ses/demo-masalci.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 9
+}

@@ -1,0 +1,155 @@
+{
+ "url": "http://127.0.0.1:4870/3/",
+ "genislik": 1440,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 17,
+   "kelime_hero": 17,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Mac için indir Metnin bilgisayarından çıkmaz. 00:00 Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 3: Kutu",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 86,
+     "y": 566,
+     "w": 145,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 914,
+      "y": 614,
+      "w": 130,
+      "h": 98
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1054,
+      "y": 614,
+      "w": 130,
+      "h": 98
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1194,
+      "y": 614,
+      "w": 130,
+      "h": 98
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 900
+  },
+  "konusma": {
+   "kelime": 18,
+   "kelime_hero": 18,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Mac için indir Metnin bilgisayarından çıkmaz. 00:02 00:07 Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 3: Kutu",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 86,
+     "y": 566,
+     "w": 145,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 914,
+      "y": 614,
+      "w": 130,
+      "h": 98
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 1054,
+      "y": 614,
+      "w": 130,
+      "h": 98
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1194,
+      "y": 614,
+      "w": 130,
+      "h": 98
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "heyecanli",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 900
+  }
+ },
+ "konsol": [],
+ "kareler": [
+  "shots/hero-1440-3.png",
+  "shots/konusma-1440-3.png"
+ ],
+ "olaylar": [
+  {
+   "t": 4.43,
+   "bas": 1
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.47,
+   "url": "http://127.0.0.1:4870/ses/demo-heyecanli.mp3"
+  }
+ ],
+ "font": [
+  "anybody.woff2",
+  "martian-mono.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 9
+}
