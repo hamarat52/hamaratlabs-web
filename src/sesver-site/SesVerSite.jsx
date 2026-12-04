@@ -151,6 +151,27 @@ const DOWNLOADS = {
   mac: { href: MAC_DMG, label: 'Mac için indir' }
 };
 
+// Üst menü ve hero düğmesi: sistem kesin biliniyorsa doğrudan o sistemin dosyasını indirir
+// ("Windows için indir" / "Mac için indir") ve sayfayı kurulum adımlarına (#kur) kaydırır;
+// bilinmiyorsa (telefon, tablet, Linux) eskisi gibi "Ücretsiz indir" ile #kur'a gider.
+function DownloadCta({ className }) {
+  const { t } = useI18n();
+  const [os] = useState(detectOs);
+  const main = DOWNLOADS[os];
+  if (!main) {
+    return <a className={className} href="#kur" data-os={os}>{t('Ücretsiz indir')}</a>;
+  }
+  // İndirme sayfayı terk etmez (dosya ek olarak iner); kurulum notu görünsün diye #kur'a kaydırılır.
+  const showSteps = () => {
+    document.getElementById('kur')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  return (
+    <a className={className} href={main.href} onClick={showSteps} data-os={os}>
+      {t(main.label)}
+    </a>
+  );
+}
+
 // Kurulum bölümündeki tek birincil indirme düğmesi: algılanan sisteme göre .exe ya da .dmg.
 // Öbür sistem ve tüm sürümler küçük bağlantı olarak durur. Sistem bilinmiyorsa iki seçenek eşit gösterilir.
 function DownloadPick() {
@@ -227,7 +248,7 @@ function Nav() {
         <a href="#yerel">{t('Neden yerel')}</a>
       </nav>
       <LangSelect />
-      <a href="#kur" className="sv-nav__cta">{t('Ücretsiz indir')}</a>
+      <DownloadCta className="sv-nav__cta" />
     </header>
   );
 }
@@ -255,7 +276,7 @@ function Hero({ reduce }) {
           {t('SesVer metnini kendi bilgisayarında doğal Türkçe sese çevirir. Hazır seslerden seç, tarif ederek yeni bir ses tasarla ya da kendi sesini klonla. Hesap yok, API anahtarı yok, bulut yok.')}
         </p>
         <div className="sv-hero__actions">
-          <a className="sv-btn sv-btn--primary" href="#kur">{t('Ücretsiz indir')}</a>
+          <DownloadCta className="sv-btn sv-btn--primary" />
           <a className="sv-btn sv-btn--ghost" href={GITHUB} target="_blank" rel="noopener noreferrer">{t("GitHub'da incele")}</a>
         </div>
         <p className="sv-hero__meta">{t('macOS · Windows · ücretsiz ve açık kaynak (MIT)')}</p>
