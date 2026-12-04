@@ -1,0 +1,150 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=b&lang=en",
+ "genislik": 390,
+ "olcumler": {
+  "ilk": {
+   "kelime": 24,
+   "kelime_hero": 20,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Download free What you write, becomes speech. Documentary Narrator Excited Host Old Storyteller Download free macOS Windows free and open source (MIT) English",
+   "h1": "What you write,becomes speech.",
+   "h1_gorunur": true,
+   "title": "SesVer · Turn what you write into speech, on your own computer",
+   "cta": {
+    "metin": "Download free",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 672,
+     "w": 154,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Listen to Documentary Narrator",
+     "basili": "false",
+     "kutu": {
+      "x": 24,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Listen to Excited Host",
+     "basili": "false",
+     "kutu": {
+      "x": 92,
+      "y": 255,
+      "w": 205,
+      "h": 234
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Listen to Old Storyteller",
+     "basili": "false",
+     "kutu": {
+      "x": 201,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8653
+  },
+  "konusma": {
+   "kelime": 24,
+   "kelime_hero": 20,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Download free What you write, becomes speech. Documentary Narrator Excited Host Old Storyteller Download free macOS Windows free and open source (MIT) English",
+   "h1": "What you write,becomes speech.",
+   "h1_gorunur": true,
+   "title": "SesVer · Turn what you write into speech, on your own computer",
+   "cta": {
+    "metin": "Download free",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 672,
+     "w": 154,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Listen to Documentary Narrator",
+     "basili": "true",
+     "kutu": {
+      "x": 24,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Listen to Excited Host",
+     "basili": "false",
+     "kutu": {
+      "x": 92,
+      "y": 255,
+      "w": 205,
+      "h": 234
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Listen to Old Storyteller",
+     "basili": "false",
+     "kutu": {
+      "x": 201,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8653
+  }
+ },
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 5.78,
+   "bas": 0
+  }
+ ],
+ "kareler": [
+  "../olcum/dil-en-390-b.png"
+ ],
+ "mp3": [
+  {
+   "t": 5.78,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-belgesel.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 19
+}

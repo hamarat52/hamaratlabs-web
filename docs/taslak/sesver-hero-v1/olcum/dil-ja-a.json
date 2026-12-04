@@ -1,0 +1,150 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=a&lang=ja",
+ "genislik": 390,
+ "olcumler": {
+  "ilk": {
+   "kelime": 12,
+   "kelime_hero": 9,
+   "kelime_nav": 3,
+   "kelimeler": "SesVer 無料ダウンロード 書いた言葉を、 声に。 ドキュメンタリーのナレーター 元気な司会者 年老いた語り部 無料ダウンロード macOS Windows 無料・オープンソース（MIT） 日本語",
+   "h1": "書いた言葉を、声に。",
+   "h1_gorunur": true,
+   "title": "SesVer · 書いた文章を、自分のパソコンで声に",
+   "cta": {
+    "metin": "無料ダウンロード",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 622,
+     "w": 176,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "ドキュメンタリーのナレーターの声を聞く",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 418,
+      "w": 114,
+      "h": 184
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "元気な司会者の声を聞く",
+     "basili": "false",
+     "kutu": {
+      "x": 138,
+      "y": 433,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "年老いた語り部の声を聞く",
+     "basili": "false",
+     "kutu": {
+      "x": 258,
+      "y": 433,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8908
+  },
+  "konusma": {
+   "kelime": 25,
+   "kelime_hero": 22,
+   "kelime_nav": 3,
+   "kelimeler": "SesVer 無料ダウンロード 書いた言葉を、 声に。 Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. ドキュメンタリーのナレーター 元気な司会者 年老いた語り部 無料ダウンロード macOS Windows 無料・オープンソース（MIT） 日本語",
+   "h1": "書いた言葉を、声に。",
+   "h1_gorunur": true,
+   "title": "SesVer · 書いた文章を、自分のパソコンで声に",
+   "cta": {
+    "metin": "無料ダウンロード",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 622,
+     "w": 176,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "ドキュメンタリーのナレーターの声を聞く",
+     "basili": "true",
+     "kutu": {
+      "x": 18,
+      "y": 418,
+      "w": 114,
+      "h": 184
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "元気な司会者の声を聞く",
+     "basili": "false",
+     "kutu": {
+      "x": 138,
+      "y": 433,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "年老いた語り部の声を聞く",
+     "basili": "false",
+     "kutu": {
+      "x": 258,
+      "y": 433,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8908
+  }
+ },
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 6.52,
+   "bas": 0
+  }
+ ],
+ "kareler": [
+  "../olcum/dil-ja-390-a.png"
+ ],
+ "mp3": [
+  {
+   "t": 6.61,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-belgesel.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 19
+}

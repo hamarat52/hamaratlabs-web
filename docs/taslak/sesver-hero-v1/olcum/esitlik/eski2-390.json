@@ -1,0 +1,18 @@
+{
+ "url": "http://127.0.0.1:4811/sesver",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "(() => { document.getAnimations().forEach((a) => { a.pause(); a.currentTime = 0;",
+   "sonuc": 112
+  }
+ ],
+ "kareler": [
+  "../olcum/esitlik/eski2-390.png"
+ ],
+ "mp3": [],
+ "dis_istek": [],
+ "istek_sayisi": 14
+}

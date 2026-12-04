@@ -1,0 +1,6 @@
+a 390 dinlenme: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=86" | konusma: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=83"
+a 1440 dinlenme: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=86" | konusma: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=83"
+b 390 dinlenme: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=72" | konusma: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=72"
+b 1440 dinlenme: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=72" | konusma: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=72"
+c 390 dinlenme: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=80" | konusma: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=90"
+c 1440 dinlenme: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=80" | konusma: "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=90"

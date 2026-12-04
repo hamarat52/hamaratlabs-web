@@ -1,0 +1,30 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=a",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "(() => { const h = document.querySelector(\"[data-hero]\"); return \"sv-bars=\" + h.",
+   "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=86"
+  },
+  {
+   "ifade": "(() => { const h = document.querySelector(\"[data-hero]\"); return \"sv-bars=\" + h.",
+   "sonuc": "sv-bars=0 bar-sinifi=0 hero-oge=83"
+  }
+ ],
+ "olaylar": [
+  {
+   "t": 4.76,
+   "bas": 1
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.82,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-heyecanli.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 19
+}
