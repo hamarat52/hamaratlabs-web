@@ -4,18 +4,19 @@ import { HERO_AVATARS } from '../heroAvatars';
 import { useAvatarVoice } from './useAvatarVoice';
 import './yon-b.css';
 
-// Taslak B · "Ses halkaları": yüzü olmayan soyut küreler. Her kürenin çevresinde 40 çubukluk bir halka var;
-// dokununca halka sesin gerçek frekanslarıyla atar (WebAudio AnalyserNode), küre sesle hafifçe büyür,
-// halkanın dışında küçük bir nokta konuşmanın ilerleyişini gösterir. Metin yok: ses kendini anlatır.
+// Taslak B · "Ses halkaları": yüzü olmayan soyut küreler. Dokununca küre sesle hafifçe büyür ve sesteki her
+// hece vuruşunda (seviyenin sessizlikten ani yükselişi, WebAudio) küreden dışa doğru, suya taş atılmış gibi
+// bir halka yayılıp söner; dışta küçük bir nokta konuşmanın ilerleyişini gösterir. Metin yok: ses kendini anlatır.
+// Ek karar (2026-12-04): çubuk dizisi / ekvalizer görünümü yok; ses yalnız yayılan halkalarla görünür.
 
-const N = 40;
-const ANGLES = Array.from({ length: N }, (_, i) => (i * 360) / N);
+const RIPPLES = 4; // halka havuzu: yeni halka en eskisinin yerine geçer
+const RIPPLE_MS = 1100; // bir halkanın kenardan dışa yayılıp sönme süresi
 
 // Renkler kimlikten (sesver.css): pembe-turuncu ana vurgu; koyu kahve ve bal tonu ayırt etmek için.
 const ORBS = {
-  belgesel: { a: '#ffb15c', b: '#4a2a1c', bar: ['#ff8f1f', '#8a4a24'] },
-  heyecanli: { a: '#ffb3c6', b: '#ff5c86', bar: ['#ff5c86', '#ff8f1f'] },
-  masalci: { a: '#fff0c9', b: '#f0902f', bar: ['#ffb15c', '#d4660a'] }
+  belgesel: { a: '#ffb15c', b: '#4a2a1c', ring: '#c2621c' },
+  heyecanli: { a: '#ffb3c6', b: '#ff5c86', ring: '#ff5c86' },
+  masalci: { a: '#fff0c9', b: '#f0902f', ring: '#e07b18' }
 };
 
 // Kürenin içindeki beyaz simge: belgesel → dünya, sunucu → parıltı, masalcı → hilal ve yıldız.
@@ -54,17 +55,12 @@ function Orb({ id }) {
           <stop offset="0" stopColor={c.a} />
           <stop offset="1" stopColor={c.b} />
         </radialGradient>
-        <linearGradient id={`sv-yb-bar-${id}`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor={c.bar[0]} />
-          <stop offset="1" stopColor={c.bar[1]} />
-        </linearGradient>
       </defs>
       <circle className="sv-yb__halo" r="104" />
-      <g fill={`url(#sv-yb-bar-${id})`}>
-        {ANGLES.map((a) => (
-          <g key={a} transform={`rotate(${a})`}>
-            <rect className="sv-yb__bar" x="-2.4" y="-100" width="4.8" height="20" rx="2.4" />
-          </g>
+      {/* Yayılan halkalar: dinlenmede görünmez; her hece vuruşunda biri küre kenarından dışa açılıp söner. */}
+      <g className="sv-yb__ripples" fill="none" stroke={c.ring}>
+        {Array.from({ length: RIPPLES }, (_, i) => (
+          <circle key={i} className="sv-yb__ripple" r="72" />
         ))}
       </g>
       <g className="sv-yb__orb">
@@ -82,35 +78,42 @@ function Orb({ id }) {
 export default function HeroB({ cta, reduce }) {
   const { t } = useI18n();
   const castRef = useRef(null);
-  const smooth = useRef(new Float32Array(N));
+  const next = useRef(0);
 
   const onFrame = useCallback(
     (f) => {
       const cast = castRef.current;
       if (!cast) return;
       cast.querySelectorAll('[data-avatar]').forEach((b) => {
-        const bars = b.querySelectorAll('.sv-yb__bar');
         const prog = b.querySelector('.sv-yb__prog');
         if (!f || reduce || f.still || b.dataset.avatar !== f.id) {
           if (b.style.getPropertyValue('--lvl')) {
             b.style.removeProperty('--lvl');
-            bars.forEach((el) => el.style.removeProperty('transform'));
             prog?.style.removeProperty('transform');
+            b.querySelectorAll('.sv-yb__ripple').forEach((r) => r.getAnimations().forEach((a) => a.cancel()));
           }
           return;
         }
         b.style.setProperty('--lvl', f.level.toFixed(3));
-        const s = smooth.current;
-        for (let i = 0; i < N; i += 1) {
-          // Halka simetrik: sol ve sağ yarı aynı bandı gösterir (üstte bas, altta tiz).
-          const k = i <= N / 2 ? i : N - i;
-          const v = f.level * f.bands[k];
-          s[i] += (v - s[i]) * (v > s[i] ? 0.6 : 0.22);
-          bars[i].style.transform = `scaleY(${(0.28 + s[i] * 1.2).toFixed(3)})`;
-        }
         if (prog) prog.style.transform = `rotate(${(f.progress * 360).toFixed(1)}deg)`;
+        if (f.beat) {
+          const rings = b.querySelectorAll('.sv-yb__ripple');
+          const ring = rings[next.current % rings.length];
+          next.current += 1;
+          if (ring?.animate) {
+            // Güçlü hece daha geniş açılır. Yalnız transform + opacity (Web Animations API).
+            const reach = (1.22 + f.level * 0.22).toFixed(3);
+            ring.getAnimations().forEach((a) => a.cancel());
+            ring.animate(
+              [
+                { transform: 'scale(1)', opacity: 0.75 },
+                { transform: `scale(${reach})`, opacity: 0 }
+              ],
+              { duration: RIPPLE_MS, easing: 'cubic-bezier(0.2, 0.7, 0.3, 1)' }
+            );
+          }
+        }
       });
-      if (!f) smooth.current.fill(0);
     },
     [reduce]
   );

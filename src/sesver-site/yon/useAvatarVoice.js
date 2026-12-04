@@ -1,9 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { asset } from '../../base';
 
-// Kare başına verilen frekans bandı sayısı (B halkası ve C kart dalgası bunlardan örnekler).
-export const BANDS = 22;
-
 // İlk ekran avatarlarının ses denetimi (üç taslak yön ortak kullanır).
 //  - Tek <audio> (DOM dışı). Açılışta hiç oluşturulmaz; ilk tıklamada kurulur ve src ancak o an verilir:
 //    tıklanmadan tek bayt ses inmez. Avatar değişince aynı öğenin src'si değişir, öncekinin indirmesi kesilir.
@@ -60,7 +57,6 @@ export function useAvatarVoice(onFrame) {
         const ctx = new AC();
         const an = ctx.createAnalyser();
         an.fftSize = 512;
-        an.smoothingTimeConstant = 0.5;
         ctx.createMediaElementSource(el).connect(an);
         an.connect(ctx.destination);
         ctxRef.current = ctx;
@@ -119,14 +115,14 @@ export function useAvatarVoice(onFrame) {
     const el = elRef.current;
     const an = anRef.current;
     const td = an ? new Uint8Array(an.fftSize) : null;
-    const fd = an ? new Uint8Array(an.frequencyBinCount) : null;
-    // bands: konuşma bandının (yaklaşık 90 Hz - 2 kHz) BANDS kutusu; şekil = o anki spektrum,
-    // yükseklik = ses seviyesi. Kayıtlar farklı yükseklikte olabilir; tepe izleyici (peak) ölçeği eşitler.
-    const bands = new Float32Array(BANDS);
     // Hareket azaltma tercihi sayfa açıkken de değişebilir; her karede canlı okunur.
     const still = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    // level: RMS seviyesi; kayıtlar farklı yükseklikte olabilir, tepe izleyici (peak) ölçeği eşitler.
+    // beat: hece/vurgu başı (seviye sessizlikten yükselince, histerezisli, en sık 180 ms'de bir).
     let level = 0;
     let peak = 0.05;
+    let armed = true;
+    let lastBeat = -1;
     let raf = 0;
     const tick = () => {
       let raw;
@@ -141,23 +137,24 @@ export function useAvatarVoice(onFrame) {
         const rms = Math.sqrt(sum / td.length);
         peak = Math.max(peak * 0.997, rms, 0.02);
         raw = rms < 0.006 ? 0 : Math.min(1, rms / peak);
-        an.getByteFrequencyData(fd);
-        // Bayt değerleri desibel ölçeğinde: karedeki en güçlü banttan 80 birim (yaklaşık 22 dB) aşağısı sıfır sayılır,
-        // böylece halka/dalga düz bir taç değil, o anki sesin biçimini gösterir.
-        let max = 1;
-        for (let k = 0; k < BANDS; k += 1) max = Math.max(max, fd[1 + k]);
-        for (let k = 0; k < BANDS; k += 1) bands[k] = Math.max(0, (fd[1 + k] - (max - 80)) / 80) ** 1.3;
       } else {
         raw = 0.3 + 0.5 * Math.abs(Math.sin(t * 9.1) * Math.cos(t * 3.7));
-        for (let k = 0; k < BANDS; k += 1) bands[k] = 0.55 + 0.45 * Math.sin(k * 1.3 + t * 8);
       }
       // Hızlı yüksel, yavaş düş: ağız/gövde titremeden konuşma ritmini izler.
       level += (raw - level) * (raw > level ? 0.5 : 0.18);
+      let beat = false;
+      if (armed && raw > 0.6 && t - lastBeat > 0.18) {
+        beat = true;
+        armed = false;
+        lastBeat = t;
+      } else if (!armed && raw < 0.35) {
+        armed = true;
+      }
       const duration = Number.isFinite(el.duration) && el.duration > 0 ? el.duration : 0;
       frameRef.current?.({
         id: activeRef.current,
         level,
-        bands,
+        beat,
         still: Boolean(still?.matches),
         time: t,
         duration,

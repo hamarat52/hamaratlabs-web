@@ -5,22 +5,38 @@ import { useAvatarVoice, wordTimeline } from './useAvatarVoice';
 import './yon-c.css';
 
 // Taslak C · "Altyazılı sahne": üç portre kartı (yüzsüz, soyut figür + tek bir aksesuar; gerçek kişi değil).
-// Dokununca kart öne çıkar, altındaki küçük dalga sesle atar ve okunan cümle altta altyazı gibi kelime kelime
-// yanar: "yazdığın sese dönüşür" anı. Kelime vurgusu harf sayısına göre yaklaşıktır (kayıtta zaman damgası yok).
+// Dokununca kart öne çıkar, figürün arkasında sesle parlayıp sönen yumuşak bir ışık yanar ve okunan cümle altta
+// altyazı gibi kelime kelime yanar: "yazdığın sese dönüşür" anı. Kelime vurgusu harf sayısına göre yaklaşıktır
+// (kayıtta zaman damgası yok). Ek karar (2026-12-04): kart altındaki çubuk dalgası kalktı; sesin görsel
+// karşılığı ışık ve altyazıdır.
 
-const WAVE = 14;
-const WAVE_REST = Array.from({ length: WAVE }, (_, i) => 0.25 + 0.2 * Math.abs(Math.sin(i * 1.7)));
+// Figürün başının arkasındaki ışık: opaklığı ve boyu ses seviyesiyle (--lvl) değişir.
+function Glow({ id, color, cy = 60 }) {
+  return (
+    <>
+      <defs>
+        <radialGradient id={`sv-yc-glow-${id}`}>
+          <stop offset="0" stopColor={color} stopOpacity="1" />
+          <stop offset="0.4" stopColor={color} stopOpacity="0.6" />
+          <stop offset="1" stopColor={color} stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle className="sv-yc__glow" cx="60" cy={cy} r="58" fill={`url(#sv-yc-glow-${id})`} />
+    </>
+  );
+}
 
 function Portrait({ id }) {
   if (id === 'belgesel') {
     return (
-      <svg className="sv-yc__svg" viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+      <svg className="sv-yc__svg" viewBox="0 0 120 140" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <g fill="none" stroke="#fff" strokeOpacity="0.09" strokeWidth="2">
           <circle cx="92" cy="30" r="16" />
           <circle cx="92" cy="30" r="30" />
           <circle cx="92" cy="30" r="44" />
           <circle cx="92" cy="30" r="58" />
         </g>
+        <Glow id="belgesel" color="#ffb15c" />
         <g className="sv-yc__fig">
           <path d="M20 140c0-34 18-52 40-52s40 18 40 52z" fill="#f6d6b4" />
           <circle cx="60" cy="60" r="21" fill="#f6d6b4" />
@@ -32,7 +48,7 @@ function Portrait({ id }) {
   }
   if (id === 'heyecanli') {
     return (
-      <svg className="sv-yc__svg" viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+      <svg className="sv-yc__svg" viewBox="0 0 120 140" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
         <g fill="#fff" fillOpacity="0.35">
           <circle cx="16" cy="22" r="3" />
           <circle cx="98" cy="16" r="2.5" />
@@ -41,6 +57,7 @@ function Portrait({ id }) {
           <rect x="84" y="30" width="6" height="6" rx="1.5" transform="rotate(20 87 33)" />
           <rect x="26" y="40" width="5" height="5" rx="1.5" transform="rotate(-15 28 42)" />
         </g>
+        <Glow id="heyecanli" color="#ffffff" />
         <g className="sv-yc__fig">
           <path d="M20 140c0-34 18-52 40-52s40 18 40 52z" fill="#fffdf9" />
           <circle cx="60" cy="60" r="21" fill="#fffdf9" />
@@ -54,13 +71,14 @@ function Portrait({ id }) {
     );
   }
   return (
-    <svg className="sv-yc__svg" viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+    <svg className="sv-yc__svg" viewBox="0 0 120 140" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
       <g fill="#fff" fillOpacity="0.55">
         <path d="M18 22c1 5 2 6 7 7-5 1-6 2-7 7-1-5-2-6-7-7 5-1 6-2 7-7z" />
         <path d="M100 52c.8 4 1.6 4.8 5.6 5.6-4 .8-4.8 1.6-5.6 5.6-.8-4-1.6-4.8-5.6-5.6 4-.8 4.8-1.6 5.6-5.6z" />
         <circle cx="96" cy="20" r="2.2" />
         <circle cx="22" cy="70" r="2" />
       </g>
+      <Glow id="masalci" color="#fffbe8" cy={62} />
       <g className="sv-yc__fig">
         <path d="M20 140c0-34 18-52 40-52s40 18 40 52z" fill="#fffdf9" />
         <circle cx="60" cy="62" r="21" fill="#fffdf9" />
@@ -103,7 +121,6 @@ export default function HeroC({ cta, reduce }) {
   const subRef = useRef(null);
   const lastWord = useRef(-1);
   const lastLine = useRef(null);
-  const smooth = useRef(new Float32Array(WAVE));
 
   const onFrame = useCallback(
     (f) => {
@@ -128,25 +145,10 @@ export default function HeroC({ cta, reduce }) {
         }
       }
       cast.querySelectorAll('[data-avatar]').forEach((b) => {
-        const bars = b.querySelectorAll('.sv-yc__bar');
-        if (!f || reduce || f.still || b.dataset.avatar !== f.id) {
-          if (b.style.getPropertyValue('--lvl')) {
-            b.style.removeProperty('--lvl');
-            bars.forEach((el) => el.style.removeProperty('transform'));
-          }
-          return;
-        }
-        b.style.setProperty('--lvl', f.level.toFixed(3));
-        const s = smooth.current;
-        for (let i = 0; i < WAVE; i += 1) {
-          // Ortada bas (en güçlü), kenarlara doğru tiz: tanıdık ses dalgası görünümü.
-          const k = Math.round(Math.abs(i - (WAVE - 1) / 2));
-          const v = f.level * f.bands[1 + k];
-          s[i] += (v - s[i]) * (v > s[i] ? 0.6 : 0.22);
-          bars[i].style.transform = `scaleY(${(0.18 + s[i] * 0.95).toFixed(3)})`;
-        }
+        // Işık ve figür --lvl ile (CSS: opacity / transform); yalnız konuşan kartta yazılır.
+        if (f && !reduce && !f.still && b.dataset.avatar === f.id) b.style.setProperty('--lvl', f.level.toFixed(3));
+        else b.style.removeProperty('--lvl');
       });
-      if (!f) smooth.current.fill(0);
     },
     [reduce]
   );
@@ -177,11 +179,6 @@ export default function HeroC({ cta, reduce }) {
             >
               <span className="sv-yc__card">
                 <Portrait id={a.id} />
-                <span className="sv-yc__wave" aria-hidden="true">
-                  {WAVE_REST.map((h, i) => (
-                    <span key={i} className="sv-yc__bar" style={{ '--h': h.toFixed(3) }} />
-                  ))}
-                </span>
               </span>
               <span className="sv-yc__name">{t(a.name)}</span>
             </button>
