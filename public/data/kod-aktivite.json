@@ -37528,5 +37528,32 @@
     "score": 56,
     "is_merge": false,
     "lines": 415
+  },
+  {
+    "repo": "sesver",
+    "hash": "fb65381d76",
+    "date": "2026-12-04T20:50:55+03:00",
+    "subject": "chore(surum): 1.4.4 (Ses Klonlama'dan kutuphaneye kaydet)",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "sesver",
+    "hash": "2d686256d7",
+    "date": "2026-12-04T20:50:55+03:00",
+    "subject": "feat(klon): Ses Klonlama'dan referansi Ses Kutuphanesi'ne kaydet",
+    "score": 91,
+    "is_merge": false,
+    "lines": 483
+  },
+  {
+    "repo": "sesver",
+    "hash": "30c75411c7",
+    "date": "2026-12-04T21:58:05+03:00",
+    "subject": "fix(arayuz): 1.4.4 tur 2, Yusuf'un 14 arayuz geri bildirimi",
+    "score": 70,
+    "is_merge": false,
+    "lines": 1877
   }
 ]
