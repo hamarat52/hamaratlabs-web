@@ -1,0 +1,94 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=b",
+ "genislik": 390,
+ "olcumler": {
+  "reduce_konusma": {
+   "kelime": 22,
+   "kelime_hero": 18,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 672,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 24,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 92,
+      "y": 255,
+      "w": 205,
+      "h": 234
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 201,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "heyecanli",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  }
+ },
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.65,
+   "bas": 1
+  }
+ ],
+ "js": [
+  {
+   "ifade": "[...document.querySelectorAll(\"[data-avatar]\")].map((b) => b.dataset.avatar + \":",
+   "sonuc": "belgesel:-|transform=0 ; heyecanli:--lvl: 0.197;|transform=41 ; masalci:-|transform=0"
+  },
+  {
+   "ifade": "[...document.querySelectorAll(\"[data-avatar]\")].map((b) => b.dataset.avatar + \":",
+   "sonuc": "belgesel:-|transform=0 ; heyecanli:-|transform=0 ; masalci:-|transform=0"
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.66,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-heyecanli.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 19
+}

@@ -1,0 +1,49 @@
+{
+ "url": "http://127.0.0.1:4811/sesver",
+ "genislik": 390,
+ "olcumler": {
+  "ilk": {
+   "kelime": 53,
+   "kelime_hero": 49,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Türkçe ses üretimi ses klonlama beta Yazdığın, sese dönüşsün. SesVer metnini kendi bilgisayarında doğal Türkçe sese çevirir. Hazır seslerden seç, tarif ederek yeni bir ses tasarla ya da kendi sesini klonla. Hesap yok, API anahtarı yok, bulut yok. Ücretsiz indir GitHub'da incele macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 23,
+     "y": 508,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [],
+   "konusan": null,
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8683
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "(() => { document.getAnimations().forEach((a) => { a.pause(); a.currentTime = 0;",
+   "sonuc": 112
+  },
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((e) => /Hero[ABC]-/.test(e.name)",
+   "sonuc": []
+  }
+ ],
+ "kareler": [
+  "../olcum/esitlik/eski-390.png"
+ ],
+ "mp3": [],
+ "dis_istek": [],
+ "istek_sayisi": 14
+}

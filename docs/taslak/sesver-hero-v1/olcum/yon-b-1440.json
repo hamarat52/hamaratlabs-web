@@ -1,0 +1,442 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=b",
+ "genislik": 1440,
+ "olcumler": {
+  "1_ilk": {
+   "kelime": 29,
+   "kelime_hero": 19,
+   "kelime_nav": 10,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Mac için indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Mac için indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 80,
+     "y": 603,
+     "w": 143,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 688,
+      "y": 396,
+      "w": 199,
+      "h": 230
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 899,
+      "y": 307,
+      "w": 249,
+      "h": 280
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1161,
+      "y": 396,
+      "w": 200,
+      "h": 230
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8781
+  },
+  "2_konusma": {
+   "kelime": 29,
+   "kelime_hero": 19,
+   "kelime_nav": 10,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Mac için indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Mac için indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 80,
+     "y": 603,
+     "w": 143,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 688,
+      "y": 396,
+      "w": 199,
+      "h": 230
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 899,
+      "y": 307,
+      "w": 249,
+      "h": 280
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1161,
+      "y": 396,
+      "w": 200,
+      "h": 230
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "heyecanli",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8781
+  },
+  "3_ikinci_avatar": {
+   "kelime": 29,
+   "kelime_hero": 19,
+   "kelime_nav": 10,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Mac için indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Mac için indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 80,
+     "y": 603,
+     "w": 143,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 688,
+      "y": 396,
+      "w": 199,
+      "h": 230
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 899,
+      "y": 307,
+      "w": 249,
+      "h": 280
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1161,
+      "y": 396,
+      "w": 200,
+      "h": 230
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8781
+  },
+  "4_ayni_avatar_susar": {
+   "kelime": 29,
+   "kelime_hero": 19,
+   "kelime_nav": 10,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Mac için indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Mac için indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 80,
+     "y": 603,
+     "w": 143,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 688,
+      "y": 396,
+      "w": 199,
+      "h": 230
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 899,
+      "y": 307,
+      "w": 249,
+      "h": 280
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1161,
+      "y": 396,
+      "w": 200,
+      "h": 230
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8781
+  },
+  "5_klavye_enter": {
+   "kelime": 29,
+   "kelime_hero": 19,
+   "kelime_nav": 10,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Mac için indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Mac için indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 80,
+     "y": 603,
+     "w": 143,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 688,
+      "y": 396,
+      "w": 199,
+      "h": 230
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 899,
+      "y": 307,
+      "w": 249,
+      "h": 280
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 1161,
+      "y": 396,
+      "w": 200,
+      "h": 230
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "masalci",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8781
+  },
+  "6_klavye_bosluk_susar": {
+   "kelime": 29,
+   "kelime_hero": 19,
+   "kelime_nav": 10,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Mac için indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Mac için indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 80,
+     "y": 603,
+     "w": 143,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 688,
+      "y": 396,
+      "w": 199,
+      "h": 230
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 899,
+      "y": 307,
+      "w": 249,
+      "h": 280
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1161,
+      "y": 396,
+      "w": 200,
+      "h": 230
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8781
+  }
+ },
+ "konsol": [],
+ "kareler": [
+  "../olcum/../shots/hero-1440-b.png",
+  "../olcum/../shots/konusma-1440-b.png"
+ ],
+ "olaylar": [
+  {
+   "t": 4.98,
+   "bas": 1
+  },
+  {
+   "t": 7.95,
+   "bas": 0
+  },
+  {
+   "t": 9.74,
+   "bas": 0
+  },
+  {
+   "t": 11.0,
+   "tus": [
+    2,
+    "Enter"
+   ]
+  },
+  {
+   "t": 13.04,
+   "tus": [
+    2,
+    " "
+   ]
+  }
+ ],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((e) => /Hero[ABC]-/.test(e.name)",
+   "sonuc": [
+    "HeroB-8hO_v7SW.js",
+    "HeroB-CrX5Iodt.css"
+   ]
+  }
+ ],
+ "mp3": [
+  {
+   "t": 5.0,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-heyecanli.mp3"
+  },
+  {
+   "t": 8.07,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-belgesel.mp3"
+  },
+  {
+   "t": 10.59,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-masalci.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 21
+}

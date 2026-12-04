@@ -1,0 +1,93 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=a",
+ "genislik": 390,
+ "olcumler": {
+  "reduce_konusma": {
+   "kelime": 35,
+   "kelime_hero": 31,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 620,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 431,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 138,
+      "y": 431,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 258,
+      "y": 431,
+      "w": 114,
+      "h": 169
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "heyecanli",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 6751
+  }
+ },
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.87,
+   "bas": 1
+  }
+ ],
+ "js": [
+  {
+   "ifade": "[...document.querySelectorAll(\"[data-avatar]\")].map((b) => b.dataset.avatar + \":",
+   "sonuc": "belgesel:-|transform=0 ; heyecanli:-|transform=0 ; masalci:-|transform=0"
+  }
+ ],
+ "kareler": [
+  "../olcum/reduce-390-a.png"
+ ],
+ "mp3": [
+  {
+   "t": 4.89,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-heyecanli.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 19
+}
