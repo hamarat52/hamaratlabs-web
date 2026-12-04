@@ -1,0 +1,340 @@
+/* Taslak C · Altyazılı sahne (?yon=c). Tüm seçiciler .sv-yc önekli; yön seçilmezse bu dosya hiç yüklenmez. */
+
+.sv-yc {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  grid-template-areas:
+    '. stage'
+    'copy stage'
+    'actions stage'
+    '. stage';
+  align-items: center;
+  column-gap: clamp(24px, 4vw, 72px);
+  min-height: calc(100vh - 60px);
+  padding: clamp(28px, 6vh, 72px) clamp(20px, 6vw, 80px) clamp(28px, 6vh, 64px);
+  background:
+    radial-gradient(55% 55% at 78% 40%, rgba(255, 143, 31, 0.15), transparent 70%),
+    radial-gradient(50% 45% at 8% 92%, rgba(255, 92, 134, 0.12), transparent 70%);
+}
+
+.sv-yc__copy {
+  grid-area: copy;
+}
+
+.sv-yc__title {
+  margin: 0 0 32px;
+  font-size: clamp(48px, 7.2vw, 112px);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  font-weight: 800;
+}
+
+.sv-yc__actions {
+  grid-area: actions;
+  align-self: start;
+}
+
+.sv-yc__meta {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: var(--sv-ink-2);
+}
+
+/* ---------- sahne: üç portre kartı + altyazı ---------- */
+.sv-yc__stage {
+  grid-area: stage;
+  width: 100%;
+  max-width: 680px;
+  justify-self: center;
+}
+
+.sv-yc__cast {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.6vw, 22px);
+  align-items: end;
+}
+
+.sv-yc__who {
+  appearance: none;
+  display: grid;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--sv-ink-2);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.3s ease;
+}
+
+.sv-yc__who:focus-visible {
+  outline: none;
+}
+
+.sv-yc__who:focus-visible .sv-yc__card {
+  outline: 3px solid var(--sv-orange);
+  outline-offset: 3px;
+}
+
+.sv-yc__card {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 26px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset, 0 26px 50px -28px rgba(120, 60, 10, 0.45);
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sv-yc__who--belgesel .sv-yc__card {
+  background: linear-gradient(160deg, #5a3a2a 0%, #241812 100%);
+}
+
+.sv-yc__who--heyecanli .sv-yc__card {
+  background: linear-gradient(150deg, #ff5c86 0%, #ff8f1f 100%);
+}
+
+.sv-yc__who--masalci .sv-yc__card {
+  background: linear-gradient(165deg, #ffd59a 0%, #f0902f 100%);
+}
+
+.sv-yc__svg {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 80%;
+}
+
+.sv-yc__fig {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transform: scale(calc(1 + var(--lvl, 0) * 0.045));
+}
+
+/* Kart altındaki şerit: küçük dalga. Dinlenmede alçak, konuşurken sesle atar (transform: scaleY). */
+.sv-yc__wave {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 20%;
+  padding: 0 13%;
+  background: rgba(35, 26, 20, 0.12);
+  direction: ltr;
+}
+
+.sv-yc__bar {
+  width: 4px;
+  height: 58%;
+  border-radius: 999px;
+  background: #fffdf9;
+  opacity: 0.9;
+  transform: scaleY(var(--h));
+}
+
+.sv-yc__who--belgesel .sv-yc__bar {
+  background: #ffb15c;
+}
+
+.sv-yc__name {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sv-yc__who[aria-pressed='true'] {
+  color: var(--sv-ink);
+}
+
+.sv-yc__who[aria-pressed='true'] .sv-yc__card {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 0 0 3px var(--sv-card), 0 0 0 6px var(--sv-orange), 0 30px 60px -26px rgba(120, 60, 10, 0.55);
+}
+
+.sv-yc.is-talking .sv-yc__who:not([aria-pressed='true']) {
+  opacity: 0.5;
+}
+
+@media (hover: hover) {
+  .sv-yc__who:hover .sv-yc__card {
+    transform: translateY(-5px);
+  }
+
+  .sv-yc__who[aria-pressed='true']:hover .sv-yc__card {
+    transform: translateY(-12px) scale(1.03);
+  }
+
+  .sv-yc__who:hover {
+    color: var(--sv-ink);
+  }
+}
+
+/* ---------- altyazı: dinlenmede soluk satır izleri, konuşurken kelime kelime yanan cümle ---------- */
+.sv-yc__sub {
+  display: flex;
+  align-items: center;
+  min-height: 116px;
+  margin-top: 22px;
+  padding: 16px 22px;
+  border-radius: 22px;
+  background: rgba(35, 26, 20, 0.04);
+}
+
+.sv-yc__sub.is-on {
+  background: var(--sv-ink);
+}
+
+.sv-yc__line {
+  margin: 0;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.42;
+  font-weight: 700;
+  text-align: start;
+  animation: sv-yc-in 0.35s ease both;
+}
+
+@keyframes sv-yc-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.sv-yc__w {
+  color: rgba(255, 253, 249, 0.32);
+}
+
+.sv-yc__w.is-said {
+  color: #fffdf9;
+}
+
+.sv-yc__w.is-said:last-of-type,
+.sv-yc__w.is-said:has(+ .sv-yc__w:not(.is-said)) {
+  color: #ffb15c;
+}
+
+.sv-yc__ghost {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+}
+
+.sv-yc__ghost i {
+  display: block;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(35, 26, 20, 0.08);
+}
+
+.sv-yc__ghost i:nth-child(1) {
+  width: 92%;
+}
+
+.sv-yc__ghost i:nth-child(2) {
+  width: 78%;
+}
+
+.sv-yc__ghost i:nth-child(3) {
+  width: 46%;
+}
+
+/* ---------- telefon ---------- */
+@media (max-width: 720px) {
+  .sv-yc {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      'copy'
+      'stage'
+      'actions';
+    align-content: center;
+    min-height: calc(100svh - 60px);
+    padding: 22px 18px 28px;
+  }
+
+  .sv-yc__title {
+    margin: 0 0 26px;
+    font-size: 46px;
+  }
+
+  .sv-yc__cast {
+    gap: 8px;
+  }
+
+  .sv-yc__card {
+    border-radius: 18px;
+  }
+
+  .sv-yc__wave {
+    inset-inline: 10%;
+  }
+
+  .sv-yc__bar {
+    width: 3px;
+  }
+
+  .sv-yc__name {
+    font-size: 12.5px;
+  }
+
+  .sv-yc__who[aria-pressed='true'] .sv-yc__card,
+  .sv-yc__who[aria-pressed='true']:hover .sv-yc__card {
+    transform: translateY(-8px) scale(1.03);
+  }
+
+  .sv-yc__sub {
+    min-height: 98px;
+    margin-top: 14px;
+    padding: 12px 16px;
+    border-radius: 18px;
+  }
+
+  .sv-yc__line {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .sv-yc__actions {
+    margin-top: 20px;
+  }
+
+  .sv-yc__meta {
+    margin-top: 12px;
+    font-size: 13px;
+  }
+}
+
+.sv:is(:lang(ja), :lang(zh)) .sv-yc__title {
+  font-size: clamp(40px, 6vw, 84px);
+  letter-spacing: 0;
+}
+
+/* ---------- hareket azaltma: kart yerinde kalır; konuşan, turuncu çerçeve + adla belli olur ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .sv-yc__card,
+  .sv-yc__who,
+  .sv-yc__w {
+    transition: none;
+  }
+
+  .sv-yc__line {
+    animation: none;
+  }
+
+  .sv-yc__who:hover .sv-yc__card,
+  .sv-yc__who[aria-pressed='true'] .sv-yc__card,
+  .sv-yc__who[aria-pressed='true']:hover .sv-yc__card {
+    transform: none;
+  }
+}

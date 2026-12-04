@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { motion as Motion, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react';
 import AppIcon from '../AppIcon';
 import { Link } from '../nav';
@@ -285,6 +285,30 @@ function Hero({ reduce }) {
         <Bars heights={HERO_BARS} className="sv-bars--hero" />
       </Motion.div>
     </section>
+  );
+}
+
+// TASLAK (sesver-hero-v1): konuşan avatarlı ilk ekranın üç yönü, /sesver?yon=a|b|c ile seçilir.
+// Parametresiz sayfa yukarıdaki Hero'yu çizer ve bu parçaların hiçbirini (JS/CSS) yüklemez.
+// Seçilmeyen yönler kaldırılırken: ilgili satır + yon/Hero<X>.jsx + yon/yon-<x>.css.
+const HERO_YON = {
+  a: lazy(() => import('./yon/HeroA.jsx')),
+  b: lazy(() => import('./yon/HeroB.jsx')),
+  c: lazy(() => import('./yon/HeroC.jsx'))
+};
+
+function readYon() {
+  if (typeof window === 'undefined') return null;
+  const v = new URLSearchParams(window.location.search).get('yon');
+  return v && HERO_YON[v] ? v : null;
+}
+
+function HeroDraft({ yon, reduce }) {
+  const Draft = HERO_YON[yon];
+  return (
+    <Suspense fallback={<section id="ust" className="sv-yon-bekle" style={{ minHeight: 'calc(100vh - 60px)' }} />}>
+      <Draft reduce={reduce} cta={<DownloadCta className="sv-btn sv-btn--primary" />} />
+    </Suspense>
   );
 }
 
@@ -698,6 +722,7 @@ export default function SesVerSite() {
   const i18n = useLangState();
   const { lang, t } = i18n;
   const dir = isRtl(lang) ? 'rtl' : 'ltr';
+  const [yon] = useState(readYon);
 
   // Ana sitenin html arka planı farklı olabilir; bu sayfadayken başlık ve kaydırma taşması krem olsun, çıkınca geri dönsün.
   useEffect(() => {
@@ -727,10 +752,10 @@ export default function SesVerSite() {
 
   return (
     <LangContext.Provider value={i18n}>
-    <div className="sv" lang={lang} dir={dir}>
+    <div className="sv" lang={lang} dir={dir} data-yon={yon || undefined}>
       <Nav />
       <main>
-        <Hero reduce={reduce} />
+        {yon ? <HeroDraft yon={yon} reduce={reduce} /> : <Hero reduce={reduce} />}
 
         {/* Video Türkçe (dış ses + altyazı); öbür dillerde bölüm hiç çizilmez, sayfa eskisiyle aynı kalır.
             `selected` da bakılır: sözlük yüklenene kadar ekran Türkçe kalır (`lang` = tr); o arada bölüm

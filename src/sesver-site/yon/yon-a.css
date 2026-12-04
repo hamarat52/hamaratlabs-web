@@ -1,0 +1,322 @@
+/* Taslak A · Karakterler (?yon=a). Tüm seçiciler .sv-ya önekli; yön seçilmezse bu dosya hiç yüklenmez. */
+
+.sv-ya {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  grid-template-areas:
+    '. stage'
+    'copy stage'
+    'actions stage'
+    '. stage';
+  align-items: center;
+  column-gap: clamp(24px, 4vw, 72px);
+  min-height: calc(100vh - 60px);
+  padding: clamp(28px, 6vh, 72px) clamp(20px, 6vw, 80px) clamp(28px, 6vh, 64px);
+  background:
+    radial-gradient(55% 55% at 78% 45%, rgba(255, 143, 31, 0.16), transparent 70%),
+    radial-gradient(50% 45% at 8% 92%, rgba(255, 92, 134, 0.12), transparent 70%);
+}
+
+.sv-ya__copy {
+  grid-area: copy;
+}
+
+.sv-ya__title {
+  margin: 0 0 32px;
+  font-size: clamp(48px, 7.2vw, 112px);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  font-weight: 800;
+}
+
+.sv-ya__actions {
+  grid-area: actions;
+  align-self: start;
+}
+
+.sv-ya__meta {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: var(--sv-ink-2);
+}
+
+/* ---------- sahne: balon + üç karakter ---------- */
+.sv-ya__stage {
+  grid-area: stage;
+  align-self: center;
+  width: 100%;
+  max-width: 680px;
+  justify-self: center;
+}
+
+.sv-ya__bubble {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 128px;
+  margin: 0 0 22px;
+  padding: 18px 24px;
+  border: 1px solid var(--sv-line);
+  border-radius: 26px;
+  background: var(--sv-card);
+  box-shadow: 0 24px 50px -30px rgba(120, 60, 10, 0.35);
+}
+
+.sv-ya__tail {
+  position: absolute;
+  bottom: -9px;
+  inset-inline-start: calc((var(--i, 1) + 0.5) * 33.333% - 9px);
+  width: 18px;
+  height: 18px;
+  border-inline-end: 1px solid var(--sv-line);
+  border-bottom: 1px solid var(--sv-line);
+  background: var(--sv-card);
+  transform: rotate(45deg);
+}
+
+[dir='rtl'] .sv-ya__tail {
+  transform: rotate(-45deg);
+}
+
+.sv-ya__say {
+  margin: 0;
+  font-size: clamp(16px, 1.45vw, 20px);
+  line-height: 1.45;
+  font-weight: 600;
+  text-align: start;
+  animation: sv-ya-in 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes sv-ya-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sv-ya__dots {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.sv-ya__dots i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--sv-ink);
+  opacity: 0.18;
+}
+
+.sv-ya__dots i:nth-child(2) {
+  opacity: 0.28;
+}
+
+.sv-ya__dots i:nth-child(3) {
+  opacity: 0.38;
+}
+
+.sv-ya__cast {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(4px, 1.4vw, 18px);
+  align-items: end;
+}
+
+.sv-ya__who {
+  appearance: none;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 4px 10px;
+  border: 0;
+  border-radius: 24px;
+  background: transparent;
+  color: var(--sv-ink-2);
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.3s ease;
+}
+
+.sv-ya__who:focus-visible {
+  outline: 3px solid var(--sv-orange);
+  outline-offset: 2px;
+}
+
+.sv-ya__svg {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  overflow: visible;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sv-ya__name {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Konuşan: arkasında yumuşak hale, ad belirgin; öbürleri geri çekilir. Hareketsiz de okunur. */
+.sv-ya__who {
+  position: relative;
+  isolation: isolate;
+}
+
+.sv-ya__who::before {
+  content: '';
+  position: absolute;
+  inset: 4% -6% 12%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 143, 31, 0.3), rgba(255, 143, 31, 0));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.sv-ya__who[aria-pressed='true']::before {
+  opacity: 1;
+}
+
+.sv-ya__who[aria-pressed='true'] {
+  color: var(--sv-ink);
+}
+
+.sv-ya.is-talking .sv-ya__who:not([aria-pressed='true']) {
+  opacity: 0.5;
+}
+
+@media (hover: hover) {
+  .sv-ya__who:hover .sv-ya__svg {
+    transform: translateY(-5px);
+  }
+
+  .sv-ya__who:hover {
+    color: var(--sv-ink);
+  }
+}
+
+/* Sesle hareket: --lvl (0..1) yalnız konuşan düğmeye JS yazar; yokken hepsi dinlenme hâlinde. */
+.sv-ya__body,
+.sv-ya__mouth,
+.sv-ya__eyes,
+.sv-ya__shadow,
+.sv-ya__spark {
+  transform-box: fill-box;
+}
+
+.sv-ya__body {
+  transform-origin: 50% 100%;
+  transform: translateY(calc(var(--lvl, 0) * -9px)) scale(calc(1 - var(--lvl, 0) * 0.035), calc(1 + var(--lvl, 0) * 0.07));
+}
+
+.sv-ya__mouth {
+  transform-origin: 50% 40%;
+  transform: scaleY(min(1.15, calc(0.16 + var(--lvl, 0) * 1.5)));
+}
+
+.sv-ya__eyes {
+  transform-origin: 50% 50%;
+  transform: scale(calc(1 + var(--lvl, 0) * 0.08));
+}
+
+.sv-ya__shadow {
+  fill: rgba(35, 26, 20, 0.12);
+  transform-origin: 50% 50%;
+  transform: scaleX(calc(1 - var(--lvl, 0) * 0.14));
+}
+
+.sv-ya__spark {
+  opacity: min(1, calc(var(--lvl, 0) * 1.6));
+}
+
+/* ---------- telefon ---------- */
+@media (max-width: 720px) {
+  .sv-ya {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      'copy'
+      'stage'
+      'actions';
+    align-content: center;
+    row-gap: 0;
+    min-height: calc(100svh - 60px);
+    padding: 22px 18px 28px;
+  }
+
+  .sv-ya__title {
+    margin: 0 0 18px;
+    font-size: 46px;
+  }
+
+  .sv-ya__bubble {
+    min-height: 104px;
+    margin-bottom: 14px;
+    padding: 12px 16px;
+    border-radius: 20px;
+  }
+
+  .sv-ya__say {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .sv-ya__who {
+    padding: 6px 2px 8px;
+    border-radius: 18px;
+  }
+
+  .sv-ya__name {
+    font-size: 12.5px;
+  }
+
+  .sv-ya__actions {
+    margin-top: 20px;
+  }
+
+  .sv-ya__meta {
+    margin-top: 12px;
+    font-size: 13px;
+  }
+}
+
+.sv:is(:lang(ja), :lang(zh)) .sv-ya__title {
+  font-size: clamp(40px, 6vw, 84px);
+  letter-spacing: 0;
+}
+
+/* ---------- hareket azaltma: ses yine çalar; konuşan, açık ağız + zemin + adla belli olur ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .sv-ya__say {
+    animation: none;
+  }
+
+  .sv-ya__svg,
+  .sv-ya__who {
+    transition: none;
+  }
+
+  .sv-ya__who:hover .sv-ya__svg {
+    transform: none;
+  }
+
+  .sv-ya__who[aria-pressed='true'] .sv-ya__mouth {
+    transform: scaleY(0.75);
+  }
+
+  .sv-ya__who[aria-pressed='true'] .sv-ya__spark {
+    opacity: 1;
+  }
+}
