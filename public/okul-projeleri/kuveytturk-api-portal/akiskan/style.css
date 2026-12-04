@@ -121,10 +121,10 @@ code, .ep, pre { font-family: var(--mono); }
 .fin-amt small { color: var(--ink-3); font-size: 12.5px; }
 .fin-amt b { font-size: 21px; font-weight: 600; letter-spacing: -.02em; }
 .fin-bars { margin-top: 14px; height: 54px; display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; align-items: end; }
+/* Çubuklar kalan borcu gösterir: her çubuk bir ay, yükseklik o ayın başındaki kalan borç (taksit x kalan ay) / toplam */
 .fin-bars i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(#b49a5b, #d9c08a); opacity: .85; }
-.fin-bars i:nth-child(n+5) { opacity: .55; }
-.fin-bars i:nth-child(n+9) { opacity: .35; }
-.fin-note { margin-top: 10px; font-size: 11px; color: var(--ink-3); }
+.fin-alt { margin-top: 10px; display: flex; justify-content: space-between; gap: 10px; font-size: 11px; color: var(--ink-3); }
+.fin-note { white-space: nowrap; }
 
 .acc { width: 286px; background: #fbf8f1; border-radius: 16px; padding: 16px 18px 8px; box-shadow: 0 30px 50px -26px rgba(20,50,30,.45); font-size: 13px; }
 .acc-consent { display: inline-flex; gap: 7px; align-items: center; background: #e3efe6; color: #13573f; border-radius: 999px; padding: 4px 10px; font-size: 11.5px; font-weight: 500; }

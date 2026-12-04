@@ -183,7 +183,7 @@
 /* ---- "Üç servis, tek bağlantı": kart çizimlerinde amaçlı hareket (Ek 8) ----
    Ödeme: Öde'ye basılır → yükleme çubuğu → ✓ Ödendi → "3D Secure ile" vurgulanır.
    Finansman: vade 3 → 6 → 12 → 24; aylık taksit, HTML'deki örnekten (12 x 1.104,00) gelen 13.248,00 ₺'nin vadeye
-   bölümüdür ve sayarak değişir; çubuk sayısı = vade, çubuklar soldan sağa dolar.
+   bölümüdür ve sayarak değişir; çubuklar kalan borcu gösterir (çubuk sayısı = vade, soldan sağa ay ay dolar).
    Hesap verisi: sayfadaki hâl (rozet + üç satır) korunur; döngü başında rozet kısa vurgulanır, iki yeni hareket
    yukarıdan sırayla gelir, her birinde en eski satır alttan çıkar; döngü sonunda liste eski hâline geri kayar.
    Her sahne kendi çizimi ekrana girince başlar; ekrandan çıkınca ve sekme gizliyken durur, fare üstündeyken durmaz.
@@ -204,12 +204,13 @@
   var sekmeler = $$('.fin-tabs span', fin), tutar = fin.querySelector('.fin-amt b'), cubuk = fin.querySelector('.fin-bars');
   var deger = 1104;
   function para(v) { return v.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ₺'; }
+  /* Kalan borç merdiveni: k. çubuk = k. ayın başındaki borç = taksit x (n - k + 1); toplam her vadede 13.248 ₺,
+     bu yüzden ilk çubuk hep tam boy, son çubuk tek taksit (3 ayda dik, 24 ayda yumuşak iniş). */
   function cubukKur(n) {
-    var h = ''; for (var i = 0; i < n; i++) h += '<i></i>';
+    var h = ''; for (var i = 0; i < n; i++) h += '<i style="height:' + (Math.round((n - i) / n * 10000) / 100) + '%"></i>';
     cubuk.innerHTML = h;
     cubuk.style.gridTemplateColumns = 'repeat(' + n + ', 1fr)';
     cubuk.style.gap = n > 12 ? '3px' : '';
-    $$('i', cubuk).forEach(function (b, i) { b.style.opacity = i < n / 3 ? '.85' : i < 2 * n / 3 ? '.55' : '.35'; });
   }
   function sekmeSec(k) { fin.style.setProperty('--sekme', k); sekmeler.forEach(function (s, i) { s.classList.toggle('on', i === k); }); }
 
