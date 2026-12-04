@@ -1,0 +1,167 @@
+{
+ "host-grotesk": {
+  "ad": "Host Grotesk",
+  "dokumhane": "Element Type (İstanbul)",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/hostgrotesk",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/host-grotesk/host-grotesk.woff2",
+  "kb": 24.1,
+  "kaynak_ttf_kb": 79.9,
+  "eksenler": {
+   "wght": [
+    300.0,
+    800.0
+   ]
+  },
+  "turkce_eksik": []
+ },
+ "haskoy": {
+  "ad": "Hasköy",
+  "dokumhane": "Ertekin Erdin / zerobytes (İstanbul)",
+  "kaynak": "https://github.com/ertekinno/haskoy",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/haskoy/haskoy.woff2",
+  "kb": 30.1,
+  "kaynak_ttf_kb": 107.4,
+  "eksenler": {
+   "wght": [
+    100.0,
+    800.0
+   ]
+  },
+  "turkce_eksik": []
+ },
+ "karrik": {
+  "ad": "Karrik",
+  "dokumhane": "Phantom Foundry + Bretagne Type, Velvetyne",
+  "kaynak": "https://gitlab.com/phantomfoundry/karrik_fonts",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/karrik/karrik.woff2",
+  "kb": 25.5,
+  "kaynak_ttf_kb": 89.1,
+  "eksenler": {},
+  "turkce_eksik": []
+ },
+ "anybody": {
+  "ad": "Anybody",
+  "dokumhane": "Etcetera Type Co",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/anybody",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/anybody/anybody.woff2",
+  "kb": 60.9,
+  "kaynak_ttf_kb": 196.6,
+  "eksenler": {
+   "wdth": [
+    50.0,
+    150.0
+   ],
+   "wght": [
+    100.0,
+    900.0
+   ]
+  },
+  "turkce_eksik": []
+ },
+ "gloock": {
+  "ad": "Gloock",
+  "dokumhane": "Duarte Pinto",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/gloock",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/gloock/gloock.woff2",
+  "kb": 27.4,
+  "kaynak_ttf_kb": 95.8,
+  "eksenler": {},
+  "turkce_eksik": []
+ },
+ "young-serif": {
+  "ad": "Young Serif",
+  "dokumhane": "Bastien Sozeau / noirblancrouge",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/youngserif",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/young-serif/young-serif.woff2",
+  "kb": 29.2,
+  "kaynak_ttf_kb": 104.1,
+  "eksenler": {},
+  "turkce_eksik": []
+ },
+ "newsreader": {
+  "ad": "Newsreader",
+  "dokumhane": "Production Type",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/newsreader",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/newsreader/newsreader.woff2",
+  "kb": 157.9,
+  "kaynak_ttf_kb": 441.1,
+  "eksenler": {
+   "wght": [
+    200.0,
+    800.0
+   ],
+   "opsz": [
+    6.0,
+    72.0
+   ]
+  },
+  "turkce_eksik": [],
+  "turev": {
+   "dosya": "dosyalar/newsreader/newsreader-baslik.woff2",
+   "kb": 28.8,
+   "eksen": {
+    "opsz": 72,
+    "wght": 380
+   }
+  }
+ },
+ "familjen-grotesk": {
+  "ad": "Familjen Grotesk",
+  "dokumhane": "Familjen STHLM",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/familjengrotesk",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/familjen-grotesk/familjen-grotesk.woff2",
+  "kb": 19.9,
+  "kaynak_ttf_kb": 87.9,
+  "eksenler": {
+   "wght": [
+    400.0,
+    700.0
+   ]
+  },
+  "turkce_eksik": []
+ },
+ "big-shoulders": {
+  "ad": "Big Shoulders Display",
+  "dokumhane": "Patric King",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/bigshouldersdisplay",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/big-shoulders/big-shoulders.woff2",
+  "kb": 49.8,
+  "kaynak_ttf_kb": 214.4,
+  "eksenler": {
+   "wght": [
+    100.0,
+    900.0
+   ]
+  },
+  "turkce_eksik": []
+ },
+ "martian-mono": {
+  "ad": "Martian Mono",
+  "dokumhane": "Evil Martians",
+  "kaynak": "https://github.com/google/fonts/tree/main/ofl/martianmono",
+  "lisans": "SIL OFL 1.1",
+  "dosya": "dosyalar/martian-mono/martian-mono.woff2",
+  "kb": 43.0,
+  "kaynak_ttf_kb": 145.0,
+  "eksenler": {
+   "wght": [
+    100.0,
+    800.0
+   ],
+   "wdth": [
+    75.0,
+    112.5
+   ]
+  },
+  "turkce_eksik": []
+ }
+}

@@ -1,0 +1,11 @@
+/* SesVer marka v2: tüm aday fontlar (yerel woff2, alt küme U+0020-017F + noktalama + ₺). Dış istek yok. */
+@font-face { font-family: 'Host Grotesk'; src: url('dosyalar/host-grotesk/host-grotesk.woff2') format('woff2'); font-weight: 300 800; font-display: swap; }
+@font-face { font-family: 'Haskoy'; src: url('dosyalar/haskoy/haskoy.woff2') format('woff2'); font-weight: 100 800; font-display: swap; }
+@font-face { font-family: 'Karrik'; src: url('dosyalar/karrik/karrik.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Anybody'; src: url('dosyalar/anybody/anybody.woff2') format('woff2'); font-weight: 100 900; font-stretch: 50% 150%; font-display: swap; }
+@font-face { font-family: 'Gloock'; src: url('dosyalar/gloock/gloock.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Young Serif'; src: url('dosyalar/young-serif/young-serif.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Newsreader'; src: url('dosyalar/newsreader/newsreader.woff2') format('woff2'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Familjen Grotesk'; src: url('dosyalar/familjen-grotesk/familjen-grotesk.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'Big Shoulders Display'; src: url('dosyalar/big-shoulders/big-shoulders.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Martian Mono'; src: url('dosyalar/martian-mono/martian-mono.woff2') format('woff2'); font-weight: 100 800; font-stretch: 75% 112.5%; font-display: swap; }
