@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SesVer font paftası (marka v2)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fontlar.css">
+<style>
+  :root { --ink: #141414; --soluk: #6b6b6b; --cizgi: #d9d9d6; --zemin: #ffffff; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--zemin); color: var(--ink); font: 15px/1.5 'Familjen Grotesk', system-ui, sans-serif; padding: 48px 40px 64px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 8px; }
+  header h1 { font-weight: 600; font-size: 22px; }
+  header p { color: var(--soluk); }
+  .izgara { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+  .kart { border-bottom: 1px solid var(--cizgi); padding: 28px 0 30px; min-width: 0; }
+  .ust { display: grid; grid-template-columns: 2.2em 1fr auto; gap: 4px 12px; align-items: baseline; }
+  .no { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ad { font-weight: 600; font-size: 17px; }
+  .yon { font-weight: 600; text-align: right; white-space: nowrap; }
+  .yon.bos { color: var(--soluk); font-weight: 400; }
+  .bilgi { grid-column: 2 / 4; color: var(--soluk); font-size: 13.5px; }
+  .baslik, .sinama { font-size: 54px; line-height: 1.12; margin-top: 18px; overflow-wrap: anywhere; }
+  .sinama { margin-top: 6px; letter-spacing: 0.02em; }
+  .govde { font-size: 18px; line-height: 1.5; margin-top: 16px; max-width: 36em; }
+  .govde-ad { color: var(--soluk); font-size: 13px; margin-top: 6px; }
+  footer { margin-top: 28px; color: var(--soluk); font-size: 13.5px; max-width: 70em; }
+  @media (max-width: 900px) { body { padding: 24px 18px; } .izgara { grid-template-columns: 1fr; } .baslik, .sinama { font-size: 38px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>SesVer font paftası</h1>
+  <p>Hepsi açık lisans (SIL OFL 1.1), woff2 yerel, Türkçe alt küme. Başlık ve sınama satırı 54 px.</p>
+</header>
+<main class="izgara" id="izgara"></main>
+<footer>
+  Boyutlar alt küme sonrası woff2 (U+0020-017F + tipografik noktalama + ₺; değişken eksenler korunur). Kaynak adresleri ve lisans dosyaları: <code>dosyalar/&lt;font&gt;/LICENSE.txt</code>, <code>fontlar.json</code>, RAPOR.md font tablosu.
+  Kaçınılanlar: Inter, Geist, Space Grotesk, Instrument Serif/Sans, Fraunces, yuvarlak sistem fontları.
+</footer>
+<script>
+  // [ad, aile, dökümhane, KB, eksen, başlık stili, gövde ailesi (yoksa aynı), gövde stili, kullanım]
+  var FONTLAR = [
+    ['Host Grotesk', 'Host Grotesk', 'Element Type, İstanbul', '24,0', 'değişken ağırlık 300-800', 'font-weight:340', null, 'font-weight:400', 'Yön 2 · başlık + gövde'],
+    ['Newsreader', 'Newsreader', 'Production Type', '157,8 (Yön 1 kesiti 28,8)', 'değişken ağırlık 200-800, optik boy 6-72; Yön 1 kesiti: optik boy 72, ağırlık 380', 'font-weight:380;font-variation-settings:\'opsz\' 72', 'Familjen Grotesk', 'font-weight:400', 'Yön 1 · başlık + imza'],
+    ['Familjen Grotesk', 'Familjen Grotesk', 'Familjen STHLM', '20,0', 'değişken ağırlık 400-700', 'font-weight:500', null, 'font-weight:400', 'Yön 1 · ad, düğme, not'],
+    ['Anybody', 'Anybody', 'Etcetera Type Co', '61,0', 'değişken genişlik 50-150, ağırlık 100-900', 'font-weight:430;font-stretch:70%', 'Martian Mono', 'font-weight:400;font-size:15px', 'Yön 3 · başlık, imza, etiket'],
+    ['Martian Mono', 'Martian Mono', 'Evil Martians', '43,0', 'değişken ağırlık 100-800, genişlik 75-112,5', 'font-weight:300;font-stretch:87.5%', null, 'font-weight:400;font-size:15px', 'Yön 3 · sayaç ekranı'],
+    ['Hasköy', 'Haskoy', 'Ertekin Erdin / zerobytes, İstanbul', '30,1', 'değişken ağırlık 100-800', 'font-weight:500', null, 'font-weight:400', 'yedek: Yön 2 için'],
+    ['Gloock', 'Gloock', 'Duarte Pinto', '27,4', 'tek ağırlık', '', 'Familjen Grotesk', 'font-weight:400', 'yedek: Yön 1 için (çok siyah)'],
+    ['Karrik', 'Karrik', 'Phantom Foundry + Bretagne Type, Velvetyne', '25,5', 'tek ağırlık', '', 'Martian Mono', 'font-weight:400;font-size:15px', 'yedek: Yön 3 için'],
+    ['Young Serif', 'Young Serif', 'Bastien Sozeau / noirblancrouge', '29,2', 'tek ağırlık', '', 'Familjen Grotesk', 'font-weight:400', 'yedek'],
+    ['Big Shoulders Display', 'Big Shoulders Display', 'Patric King', '49,8', 'değişken ağırlık 100-900', 'font-weight:600', 'Familjen Grotesk', 'font-weight:400', 'yedek']
+  ];
+  var BASLIK = 'Yazdığın, sese dönüşsün.';
+  var SINAMA = 'Ğ ğ Ş ş İ ı Ö ö Ü ü Ç ç';
+  var GOVDE = 'SesVer yazdığın metni kendi bilgisayarında, internete göndermeden Türkçe sese çevirir.';
+  var kok = document.getElementById('izgara');
+  FONTLAR.forEach(function (f, i) {
+    var g = f[6] || f[1];
+    var k = document.createElement('section');
+    k.className = 'kart';
+    k.innerHTML =
+      '<div class="ust"><span class="no">' + (i + 1) + '</span><span class="ad">' + f[0] + '</span>' +
+      '<span class="yon' + (/^Yön/.test(f[8]) ? '' : ' bos') + '">' + f[8] + '</span>' +
+      '<span class="bilgi">' + f[2] + ' · SIL OFL 1.1 · ' + f[3] + ' KB woff2 · ' + f[4] + '</span></div>' +
+      '<p class="baslik" style="font-family:\'' + f[1] + '\';' + f[5] + '">' + BASLIK + '</p>' +
+      '<p class="sinama" style="font-family:\'' + f[1] + '\';' + f[5] + '">' + SINAMA + '</p>' +
+      '<p class="govde" style="font-family:\'' + g + '\';' + f[7] + '">' + GOVDE + '</p>' +
+      '<p class="govde-ad">gövde: ' + (f[6] || f[0]) + '</p>';
+    kok.appendChild(k);
+  });
+  document.fonts.ready.then(function () { document.documentElement.dataset.hazir = '1'; });
+</script>
+</body>
+</html>
