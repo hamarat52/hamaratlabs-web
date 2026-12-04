@@ -1,0 +1,442 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=c",
+ "genislik": 390,
+ "olcumler": {
+  "1_ilk": {
+   "kelime": 22,
+   "kelime_hero": 18,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 624,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 259,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  },
+  "2_konusma": {
+   "kelime": 35,
+   "kelime_hero": 31,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 624,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 139,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 259,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "heyecanli",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  },
+  "3_ikinci_avatar": {
+   "kelime": 35,
+   "kelime_hero": 31,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 624,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 18,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 259,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  },
+  "4_ayni_avatar_susar": {
+   "kelime": 22,
+   "kelime_hero": 18,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 624,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 259,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  },
+  "5_klavye_enter": {
+   "kelime": 35,
+   "kelime_hero": 31,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum. Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 624,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 259,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "masalci",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  },
+  "6_klavye_bosluk_susar": {
+   "kelime": 22,
+   "kelime_hero": 18,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer Ücretsiz indir Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 18,
+     "y": 624,
+     "w": 144,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 18,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 259,
+      "y": 317,
+      "w": 113,
+      "h": 175
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8669
+  }
+ },
+ "konsol": [],
+ "kareler": [
+  "../olcum/../shots/hero-390-c.png",
+  "../olcum/../shots/konusma-390-c.png"
+ ],
+ "olaylar": [
+  {
+   "t": 5.61,
+   "bas": 1
+  },
+  {
+   "t": 8.97,
+   "bas": 0
+  },
+  {
+   "t": 10.89,
+   "bas": 0
+  },
+  {
+   "t": 12.17,
+   "tus": [
+    2,
+    "Enter"
+   ]
+  },
+  {
+   "t": 14.21,
+   "tus": [
+    2,
+    " "
+   ]
+  }
+ ],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((e) => /Hero[ABC]-/.test(e.name)",
+   "sonuc": [
+    "HeroC-xeFMac_I.js",
+    "HeroC-Iunm93B5.css"
+   ]
+  }
+ ],
+ "mp3": [
+  {
+   "t": 5.63,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-heyecanli.mp3"
+  },
+  {
+   "t": 9.08,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-belgesel.mp3"
+  },
+  {
+   "t": 11.76,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-masalci.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 21
+}

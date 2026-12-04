@@ -18,10 +18,10 @@ Dil ile birlikte de çalışır: `/sesver?yon=c&lang=ar`.
 - Eyebrow, uzun açıklama ve "GitHub'da incele" ilk ekrandan çıktı. Yeni iddia yok; görünen metinlerin hepsi sözlükte zaten vardı.
 - Avatarlar uygulamadaki üç hazır ses: Belgesel Anlatıcı, Heyecanlı Sunucu, Yaşlı Masalcı. Hepsi kodla çizilmiş SVG; fotoğraf, stok ya da yapay zekâ yüzü yok.
 - Ses: tek `<audio>` (DOM dışı), açılışta oluşturulmaz; `src` yalnız tıklamada verilir. Aynı anda tek avatar konuşur; konuşana yeniden basınca susar; başkasına basınca öncekisi susar. Avatar başlarken sayfadaki ses/video durur; sayfada başka bir ses başlarsa avatar susar.
-- Hareket sesi izler: WebAudio `AnalyserNode` yalnız ilk tıklamada açılır; ses seviyesi ve konuşma bandı (yaklaşık 90 Hz-2 kHz) her karede ölçülür, rAF döngüsü yalnız ses çalarken döner, durunca görsel sıfırlanır. Değerler CSS değişkeni (`--lvl`) ya da `transform` olarak yazılır; tüm hareket transform/opacity.
-- `prefers-reduced-motion`: ses yine çalar, hiçbir sesle hareket yazılmaz; konuşan avatar hareketsiz bir işaretle belli olur (A: hale + açık ağız, B: tam halka çizgisi, C: turuncu çerçeve). Tercih sayfa açıkken değişirse de her karede canlı okunur.
+- Hareket sesi izler: WebAudio `AnalyserNode` yalnız ilk tıklamada açılır; her karede ses seviyesi (RMS) ve hece başları (seviyenin sessizlikten ani yükselişi) ölçülür. rAF döngüsü yalnız ses çalarken döner, durunca görsel sıfırlanır. Değerler CSS değişkeni (`--lvl`), `transform` ya da Web Animations (transform + opacity) olarak yazılır; tüm hareket transform/opacity. Frekans/spektrum kullanılmıyor, dalga çubuğu hiçbir yönde yok (bkz. "Ek karar: dalga çubukları").
+- `prefers-reduced-motion`: ses yine çalar, hiçbir sesle hareket yazılmaz; konuşan avatar hareketsiz bir işaretle belli olur (A: hale + açık ağız, B: tam halka çizgisi + duran ikinci halka, C: turuncu çerçeve + sabit ışık). Tercih sayfa açıkken değişirse de her karede canlı okunur.
 - Erişilebilirlik: her avatar `<button>`, erişilebilir adı "{ad} sesini dinle" (10 dile çevrildi), çalarken `aria-pressed="true"`, Enter ve Boşluk çalışır, grup adı mevcut "Ses seç".
-- Yönler tembel yüklenir: parametresiz sayfa yönlerin JS/CSS parçalarını hiç indirmez (ölçüldü, aşağıda). Yön başına ek ağırlık (gzip): A 2,1 KB JS + 1,7 KB CSS, B 1,9 + 1,3, C 2,2 + 1,7; ortak ses kancası ayrı parça.
+- Yönler tembel yüklenir: parametresiz sayfa yönlerin JS/CSS parçalarını hiç indirmez (ölçüldü, aşağıda). Yön başına ek ağırlık (gzip): A 2,1 KB JS + 1,7 KB CSS, B 1,8 + 1,3, C 2,2 + 1,6; ortak ses kancası ayrı parça (1,5 KB).
 
 ### Avatar veri dizisi (tek kaynak)
 
@@ -41,19 +41,19 @@ Kareler: `shots/hero-1440-a.png`, `shots/hero-390-a.png`, `shots/konusma-1440-a.
 
 Kareler: `shots/hero-1440-b.png`, `shots/hero-390-b.png`, `shots/konusma-1440-b.png`, `shots/konusma-390-b.png`
 
-Yüzü olmayan üç küre; içinde beyaz bir simge (dünya, parıltı, hilal ve yıldız), çevresinde 40 çubukluk halka. Telefonda üçgen dizilim (sunucu üstte büyük), masaüstünde ortadaki yukarıda.
+Yüzü olmayan üç küre; içinde beyaz bir simge (dünya, parıltı, hilal ve yıldız). Telefonda üçgen dizilim (sunucu üstte büyük), masaüstünde ortadaki yukarıda.
 
-- Vurucu an: küreye dokununca çevresindeki halka sesin o anki frekanslarıyla atıyor, küre sesle hafifçe büyüyor, halkanın dışında dönen nokta cümlenin neresinde olunduğunu gösteriyor; ekranda tek kelime yok, yalnız ses.
-- Zayıf yan: yüz yok; "avatar"dan çok "ses düğmesi" gibi okunabilir. Okunan cümle görünmez, "yazdığın sese dönüşür" bağını görsel kurmaz. Ortadaki küre büyük olduğu için sesler arasında hiyerarşi varmış gibi durur.
+- Vurucu an: küreye dokununca küre sesle hafifçe büyüyor ve her hecede kenarından suya taş atılmış gibi bir halka yayılıp sönüyor; dışta dönen nokta cümlenin neresinde olunduğunu gösteriyor. Ekranda tek kelime yok, yalnız ses.
+- Zayıf yan: yüz yok; "avatar"dan çok "ses düğmesi" gibi okunabilir. Okunan cümle görünmez, "yazdığın sese dönüşür" bağını görsel kurmaz. Halkalar hece başlarında çıktığı için sesli ama düz okunan yerlerde seyrek kalır; durağan bir karede çoğu zaman tek halka görünür. Ortadaki küre büyük olduğu için sesler arasında hiyerarşi varmış gibi durur.
 
 ## Yön C · Altyazılı sahne
 
 Kareler: `shots/hero-1440-c.png`, `shots/hero-390-c.png`, `shots/konusma-1440-c.png`, `shots/konusma-390-c.png`
 
-Üç portre kartı: yüzsüz soyut figür + tek aksesuar (atkı, kulaklık-mikrofon, açık kitap); kartın alt şeridinde küçük bir dalga. Altta altyazı kutusu: dinlenmede soluk satır izleri, konuşurken cümle.
+Üç portre kartı: yüzsüz soyut figür + tek aksesuar (atkı, kulaklık-mikrofon, açık kitap). Altta altyazı kutusu: dinlenmede soluk satır izleri, konuşurken cümle.
 
-- Vurucu an: karta dokununca kart öne çıkıyor, alt şeridindeki dalga sesle atıyor ve cümle altyazı gibi kelime kelime yanıyor; "yazdığın sese dönüşüyor" ekranda yaşanıyor.
-- Zayıf yan: kelime vurgusu harf sayısına göre yaklaşık (kayıtlarda kelime zaman damgası yok); bazı kelimelerde sesten biraz önde ya da geride kalabilir. Yüzsüz figürler üç yönün en az sevimli olanı. Dinlenmede boş altyazı kutusu yer kaplar.
+- Vurucu an: karta dokununca kart öne çıkıyor, figürün başının arkasında sesle parlayıp sönen bir ışık yanıyor ve cümle altyazı gibi kelime kelime yanıyor; "yazdığın sese dönüşüyor" ekranda yaşanıyor.
+- Zayıf yan: kelime vurgusu harf sayısına göre yaklaşık (kayıtlarda kelime zaman damgası yok); bazı kelimelerde sesten biraz önde ya da geride kalabilir. Yüzsüz figürler üç yönün en az sevimli olanı. Kart içindeki ışık telefonda küçük ve pembe kartta soluk; hareketin asıl taşıyıcısı altyazı. Dinlenmede boş altyazı kutusu yer kaplar.
 
 ## Ölçümler
 
@@ -90,7 +90,7 @@ Sayfadaki öbür medyayla çakışma (A, 1440, `olcum/medya-cakisma-a-1440.json`
 ### Hareket azaltma (390)
 
 - Ayar açılışta açık: üç yönde de ses çaldı (`çalan=heyecanli`), avatarlara satır içi `--lvl`/`transform` hiç yazılmadı (0), konsol 0. Kare: `olcum/reduce-390-{a,b,c}.png`.
-- Ayar konuşurken açıldı: önce A'da `--lvl`, B'de 41, C'de 14 satır içi transform vardı; ayar açılınca hepsi 0'a indi, ses sürdü.
+- Ayar konuşurken açıldı: önce üç yönde de konuşan avatarda `--lvl` vardı (B'de ayrıca ilerleme noktasının satır içi transform'u); ayar açılınca hepsi kalktı, ses sürdü.
 
 ### Diller (390, ilk avatara basıldı)
 
@@ -101,7 +101,7 @@ ar (sağdan sola), ja, en; üç yönde: h1 ve düğme çevrilmiş, `scrollWidth`
 Eski derleme (bu dalın değişiklikten önceki hâli, 399dceb) ile yeni derleme, animasyonlar sıfırda dondurulup karşılaştırıldı (`araclar/fark.py`):
 
 - 1440: 0 farklı piksel (kontrol: eski-eski 0).
-- 390: `dogrula.sh` turunda eski-yeni 90.790 piksel (%6,9) farklı, en büyük fark 2/255 renk düzeyi, bütün kareye yayılı. Aynı fark eski derlemenin kendi iki çekimi arasında da çıktı: başsız Chrome bu sayfayı 390'da birkaç farklı gradyan rasterlemesiyle çiziyor. `araclar/esitlik-tekrar.sh` ile eski ve yeni dönüşümlü 5'er kez çekildi (`olcum/esitlik/tekrar-390-n/md5.txt`): eski derleme 4 farklı kare verdi; yeni derlemenin 5 karesinin her biri eski derlemenin çektiği bir kareyle bayt bayt aynı (md5). Ayrıca `olcum/esitlik/tekrar-390/fark.txt`: eski-B ile yeni-B 0 piksel.
+- 390: `dogrula.sh` turunda eski-yeni 90.791 piksel (%6,9) farklı, en büyük fark 2/255 renk düzeyi, bütün kareye yayılı. Başsız Chrome bu sayfayı 390'da birkaç farklı gradyan rasterlemesiyle çiziyor (eski derlemenin kendi çekimleri de birbirinden farklı çıkıyor). `araclar/esitlik-tekrar.sh` ile eski ve yeni dönüşümlü 5'er kez çekildi (`olcum/esitlik/tekrar-390-n/md5.txt`): yeni derlemenin 5 karesi iki farklı md5 verdi (4× `03de0c5…`, 1× `6a7e322…`). İkisi de eski derlemenin çektiği karelerle bayt bayt aynı: `03de0c5…` bu turda eskiden 4 kez çıktı; `6a7e322…` ilk turda (çubuk düzeltmesinden önce, `_kullanilmayan/tur1-cubuklu/olcum/esitlik/tekrar-390-n/md5.txt`) eskiden çıktı.
 - İki genişlikte de hero kelimesi (49 / 50), `scrollHeight` (8683 / 8960), mp3 0, konsol 0 eşit; yön parçaları (`Hero[ABC]-*.js/css`) indirilmedi.
 
 ### Derleme ve lint
@@ -111,26 +111,45 @@ Eski derleme (bu dalın değişiklikten önceki hâli, 399dceb) ile yeni derleme
 
 ## Akış önerisi (sayfanın geri kalanı, kod yok)
 
-Bugün: 494 görünür kelime, masaüstünde 6041 px (~6,7 ekran). Avatarlı ilk ekran üç sesi zaten duyurduğu için:
+Bugün: 494 görünür kelime; sayfa boyu 1440x900'de 8960 px (~10 ekran), 390x844'te 8691 px (~10,3 ekran; telefon sınırı 10 ekran). (Kendi ölçümüm: 1440'ta 8960, 390'da iPhone UA ile 8683 px; fark düğme metninden.) Avatarlı ilk ekran üç sesi zaten duyurduğu için:
 
 1. Ses demosu bölümü (1074 px; üç ses aynı cümleyi okuyor, kaydırmaya bağlı okuma) kalkar: işini ilk ekran yapıyor ve aynı üç kaydı çalıyor. Kayıtlar avatarlara özel cümlelerle yenilenince tekrar da olmaz.
-2. Klon demosu ilk ekranın hemen altına gelir, 1074 px'lik yapışkan kaydırma yerine tek ekran: "Kaynak ses" ve "Klon" iki düğme, aynı dalga görseli, benzerlik sayısı.
-3. Etik notu ayrı bölüm olmaktan çıkar, klonun altında tek satırlık not olur (izin kutucuğu + "AI ile üretildi" etiketi cümlesi kalır).
-4. Tanıtım videosu (yalnız Türkçe) klondan sonra kalır; ilk ekranı ve klonu dinleyen ziyaretçi için "uygulamanın içi" kanıtı.
-5. Dört özellik kartı (Hazır sesler, Tarif ederek tasarla, Efektler, WAV indir) üçe iner: "Hazır sesler" ilk ekranda gösterildiği için çıkar; kalanlar ikonlu tek satırlık şerit.
-6. "Neden yerel" (869 px) üç ikonlu tek satıra iner (Bulut yok · Hesap ve ücret yok · Güçlü model); model sayıları (2B, 30 dil, 48 kHz) küçük kalır, lisans kutusu kapalı kalır.
-7. Kurulum (907 px, 125 kelime): `DownloadPick` kalır; algılanan sistemin 3 adımı açık, öbürü kapalı (`details`); RAM notları tek satırda birleşir.
-8. Yeni sıra: ilk ekran (avatarlar) → klon (+ etik notu) → video → özellik şeridi → neden yerel → kur.
-9. Ölçü hedefi: sayfa ≤ 300 kelime, masaüstünde ≤ 4 ekran, telefonda her bölüm ≤ 1 ekran (tahmin, kod yazılınca ölçülür).
+2. O bölümdeki dalga çubukları (`sv-bars--tts`) ilk ekrandan kaldırılan şeridin aynı dilini taşıyor (eşit aralıklı, gradyanlı, simetrik dikey çubuklar). Bölüm kalkarsa onlar da gider. Kalırsa çubuklar yerine seçilen yönün ses dili kullanılır (A: konuşan karakter, B: yayılan halka, C: altyazı vurgusu ve ışık) ya da yalnız oynat düğmesi ve cümle kalır. Çubuk dili sayfanın hiçbir yerinde kalmamalı.
+3. Klon demosu ilk ekranın hemen altına gelir, 1074 px'lik yapışkan kaydırma yerine tek ekran: "Kaynak ses" ve "Klon" iki düğme, iki çizgi dalga görseli, benzerlik sayısı.
+4. Etik notu ayrı bölüm olmaktan çıkar, klonun altında tek satırlık not olur (izin kutucuğu + "AI ile üretildi" etiketi cümlesi kalır).
+5. Tanıtım videosu (yalnız Türkçe) klondan sonra kalır; ilk ekranı ve klonu dinleyen ziyaretçi için "uygulamanın içi" kanıtı.
+6. Dört özellik kartı (Hazır sesler, Tarif ederek tasarla, Efektler, WAV indir) üçe iner: "Hazır sesler" ilk ekranda gösterildiği için çıkar; kalanlar ikonlu tek satırlık şerit.
+7. "Neden yerel" (869 px) üç ikonlu tek satıra iner (Bulut yok · Hesap ve ücret yok · Güçlü model); model sayıları (2B, 30 dil, 48 kHz) küçük kalır, lisans kutusu kapalı kalır.
+8. Kurulum (907 px, 125 kelime): `DownloadPick` kalır; algılanan sistemin 3 adımı açık, öbürü kapalı (`details`); RAM notları tek satırda birleşir.
+9. Yeni sıra: ilk ekran (avatarlar) → klon (+ etik notu) → video → özellik şeridi → neden yerel → kur.
+10. Ölçü hedefi: sayfa ≤ 300 kelime, telefonda ≤ 10 ekran (bugün 10,3), masaüstünde ≤ 6 ekran; bölüm başına telefonda ≤ 1 ekran (tahmin, kod yazılınca ölçülür).
+
+## Ek karar: dalga çubukları (2026-12-04)
+
+Yusuf, bugünkü ilk ekranın altındaki dalga çubuğu şeridi için: "bu ses efekti çok kötü kesinlikle değişmesi lazım". Kural: üç yönde de bu şerit ya da ona benzeyen bir şey (eşit aralıklı, gradyanlı, ortadan simetrik uzayan dikey çubuk dizisi; ekvalizer görünümü) yok, avatar konuşması da bu dille yapılmaz.
+
+İlk teslimde iki yön bu kuralı çiğniyordu, ikisi de değişti:
+- B'de kürenin çevresinde 40 çubukluk, frekansla atan halka vardı. Kaldırıldı.
+- C'de kartın alt şeridinde 14 çubukluk dalga vardı. Kaldırıldı.
+- Ortak kancadaki frekans bandı hesabı (`getByteFrequencyData`) da kalktı; yerine hece başı algılama geldi.
+- A'da çubuk yoktu, değişmedi.
+- Eski kareler ve ölçümler `_kullanilmayan/tur1-cubuklu/` altında.
+
+Dalga çubukları yerine ne kullandım:
+- A Karakterler: çubuk yok; ses, karakterin ağzının seviyeyle açılıp kapanması ve gövdesinin esnemesiyle görünür (sunucuda ayrıca yanlardaki üçer kıvılcım çizgisi sesle belirir).
+- B Ses halkaları: her hece başında küre kenarından dışa yayılıp sönen tek bir halka (suya atılan taş), küre de seviyeyle hafifçe büyür.
+- C Altyazılı sahne: figürün başının arkasında seviyeyle parlayıp büyüyen yumuşak ışık; asıl görsel karşılık kelime kelime yanan altyazı.
+
+Denetim (`araclar/cubuk-denetimi.sh`, `olcum/cubuk-denetimi.txt`): üç yön × 390/1440, dinlenmede ve konuşurken ilk ekranda `.sv-bars` 0 öğe, sınıfında "bar" geçen öğe 0. Kaynakta `src/sesver-site/yon/` içinde "bar", "band", "freq" araması 0 satır. Parametresiz `/sesver` bugünkü hâliyle (çubuklarla) kaldı; eşitlik ölçümü yukarıda.
 
 ## Değişen ve eklenen dosyalar
 
 - `src/sesver-site/SesVerSite.jsx`: `?yon=a|b|c` seçimi ve tembel yükleme (`HERO_YON`, `HeroDraft`); parametresiz yol aynı `Hero`.
 - `src/sesver-site/heroAvatars.js`: avatar veri dizisi.
-- `src/sesver-site/yon/useAvatarVoice.js`: ortak ses + seviye kancası, `wordTimeline`.
+- `src/sesver-site/yon/useAvatarVoice.js`: ortak ses + seviye + hece başı kancası, `wordTimeline`.
 - `src/sesver-site/yon/HeroA.jsx` + `yon-a.css`, `HeroB.jsx` + `yon-b.css`, `HeroC.jsx` + `yon-c.css`: yönler, her biri kendi önekiyle (`.sv-ya`, `.sv-yb`, `.sv-yc`).
 - `src/sesver-site/locales/*.json` (10 dil): yeni tek anahtar "{ad} sesini dinle".
-- `docs/taslak/sesver-hero-v1/`: bu rapor, `shots/`, `olcum/`, `araclar/` (olc.py, dogrula.sh, ozet.py, fark.py, pafta.py, esitlik-tekrar.sh, sozluk-ekle.sh), `_kullanilmayan/` (ilk ölçüm turunun kareleri ve JSON'ları).
+- `docs/taslak/sesver-hero-v1/`: bu rapor, `shots/`, `olcum/`, `araclar/` (olc.py, dogrula.sh, ozet.py, denet.py, fark.py, pafta.py, esitlik-tekrar.sh, cubuk-denetimi.sh, sozluk-ekle.sh), `_kullanilmayan/tur1-cubuklu/` (çubuklu ilk teslimin kareleri ve ölçümleri).
 
 Seçim sonrası kaldırma: seçilmeyen yönün `HERO_YON` satırı + `yon/Hero<X>.jsx` + `yon/yon-<x>.css`; seçilen yön parametresiz hâle gelince `HeroDraft`/`readYon` ve `data-yon` de kalkar.
 

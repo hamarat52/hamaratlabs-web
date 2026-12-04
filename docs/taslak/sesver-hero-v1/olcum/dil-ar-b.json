@@ -1,0 +1,150 @@
+{
+ "url": "http://127.0.0.1:4812/sesver?yon=b&lang=ar",
+ "genislik": 390,
+ "olcumler": {
+  "ilk": {
+   "kelime": 24,
+   "kelime_hero": 20,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer نزّل مجانًا ما تكتبه، يتحوّل إلى صوت. راوي الأفلام الوثائقية مقدّم متحمس حكواتي مُسِنّ نزّل مجانًا macOS Windows مجاني ومفتوح المصدر (MIT) العربية",
+   "h1": "ما تكتبه،يتحوّل إلى صوت.",
+   "h1_gorunur": true,
+   "title": "SesVer · ما تكتبه يتحوّل إلى صوت على حاسوبك",
+   "cta": {
+    "metin": "نزّل مجانًا",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 262,
+     "y": 672,
+     "w": 111,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "استمع إلى راوي الأفلام الوثائقية",
+     "basili": "false",
+     "kutu": {
+      "x": 201,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "استمع إلى مقدّم متحمس",
+     "basili": "false",
+     "kutu": {
+      "x": 92,
+      "y": 255,
+      "w": 205,
+      "h": 234
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "استمع إلى حكواتي مُسِنّ",
+     "basili": "false",
+     "kutu": {
+      "x": 24,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8205
+  },
+  "konusma": {
+   "kelime": 24,
+   "kelime_hero": 20,
+   "kelime_nav": 4,
+   "kelimeler": "SesVer نزّل مجانًا ما تكتبه، يتحوّل إلى صوت. راوي الأفلام الوثائقية مقدّم متحمس حكواتي مُسِنّ نزّل مجانًا macOS Windows مجاني ومفتوح المصدر (MIT) العربية",
+   "h1": "ما تكتبه،يتحوّل إلى صوت.",
+   "h1_gorunur": true,
+   "title": "SesVer · ما تكتبه يتحوّل إلى صوت على حاسوبك",
+   "cta": {
+    "metin": "نزّل مجانًا",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 262,
+     "y": 672,
+     "w": 111,
+     "h": 48
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "استمع إلى راوي الأفلام الوثائقية",
+     "basili": "true",
+     "kutu": {
+      "x": 201,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "استمع إلى مقدّم متحمس",
+     "basili": "false",
+     "kutu": {
+      "x": 92,
+      "y": 255,
+      "w": 205,
+      "h": 234
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "استمع إلى حكواتي مُسِنّ",
+     "basili": "false",
+     "kutu": {
+      "x": 24,
+      "y": 479,
+      "w": 165,
+      "h": 171
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "belgesel",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 8205
+  }
+ },
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 5.99,
+   "bas": 0
+  }
+ ],
+ "kareler": [
+  "../olcum/dil-ar-390-b.png"
+ ],
+ "mp3": [
+  {
+   "t": 6.0,
+   "url": "http://127.0.0.1:4812/audio/sesver/demo-belgesel.mp3"
+  }
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 19
+}

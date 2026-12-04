@@ -1,0 +1,1 @@
+{'a': 'eski-1440.png', 'b': 'eski2-1440.png', 'boyut': (1440, 900), 'farkli_piksel': 0, 'oran': 0.0, 'en_buyuk_fark': 0, 'kutu': None}
