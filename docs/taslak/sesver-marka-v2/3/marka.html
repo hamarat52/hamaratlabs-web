@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>SesVer · Yön 3 marka paftası</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../ortak/marka.css">
+<style>
+  @font-face { font-family: 'Anybody'; src: url('../fontlar/dosyalar/anybody/anybody.woff2') format('woff2'); font-weight: 100 900; font-stretch: 50% 150%; }
+  @font-face { font-family: 'Martian Mono'; src: url('../fontlar/dosyalar/martian-mono/martian-mono.woff2') format('woff2'); font-weight: 100 800; font-stretch: 75% 112.5%; }
+  :root { --zemin: #d9dbd8; --yazi: #151515; --soluk: #5d605e; --cizgi: #c3c5c1; --vurgu: #2e4bff;
+    --baslik-font: 'Anybody', system-ui, sans-serif; --baslik-agirlik: 430; --baslik-genislik: 70%; --govde-font: 'Anybody', system-ui, sans-serif; --kose: 14px; }
+  body { font-stretch: 85%; }
+  .imza { display: inline-flex; align-items: center; gap: 0.36em; font-family: 'Anybody'; font-weight: 600; font-stretch: 72%; }
+  .imza svg { width: 1.15em; height: 1.15em; }
+  .ekran { font-family: 'Martian Mono'; font-stretch: 87.5%; background: #1c1e1d; color: #eef1ff; padding: 10px 18px; border-radius: 8px; font-size: 28px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="pafta">
+  <div class="bas">
+    <h1>Yön 3 · Kutu</h1>
+    <p>Ses buluttan değil, masadaki kutudan gelir. Açık gri masa, kırık beyaz gövde, koyu hoparlör ızgarası, tek vurgu kobalt.</p>
+  </div>
+
+  <div>
+    <p class="etiket">Dayandığı SesVer gerçeği</p>
+    <p class="gercek">SesVer sesi kendi bilgisayarında üretir. Metnin, ses kayıtların ve ürettiğin sesler hiçbir yere gönderilmez; hesap, telemetri, analitik yok.</p>
+  </div>
+
+  <div>
+    <p class="etiket">İmza ve işaret (işaret: hoparlör ızgarası, ortadaki delik kobalt: sesin çıktığı yer)</p>
+    <div class="izgara-3">
+      <div class="kutu" style="background:#d9dbd8;border:1px solid #c3c5c1"><span class="imza" style="font-size:64px;color:#151515"><svg viewBox="0 0 40 40" class="isaret" data-renk="#4a4d50"></svg>SesVer</span></div>
+      <div class="kutu" style="background:#18191a;color:#f3f3f0"><span class="imza" style="font-size:64px"><svg viewBox="0 0 40 40" class="isaret" data-kasa="#f3f3f0" data-renk="#9a9d9b"></svg>SesVer</span></div>
+      <div class="kutu" style="background:#f3f3f0;gap:28px">
+        <svg viewBox="0 0 40 40" width="96" height="96" class="isaret" data-renk="#4a4d50"></svg>
+        <svg viewBox="0 0 40 40" width="40" height="40" class="isaret" data-renk="#4a4d50"></svg>
+        <span class="ekran">00:02 / 00:07</span>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <p class="etiket">Renkler</p>
+    <div class="renkler">
+      <div class="renk"><i style="background:#d9dbd8"></i><b>Masa</b><span>#D9DBD8 · zemin</span></div>
+      <div class="renk"><i style="background:#f3f3f0"></i><b>Gövde</b><span>#F3F3F0 · kutu</span></div>
+      <div class="renk"><i style="background:#18191a"></i><b>Izgara</b><span>#18191A · hoparlör, sayaç</span></div>
+      <div class="renk"><i style="background:#2e4bff"></i><b>Kobalt</b><span>#2E4BFF · LED, düğme</span></div>
+      <div class="renk"><i style="background:#eef1ff"></i><b>Yanık delik</b><span>#EEF1FF · ses çalarken</span></div>
+      <div class="renk"><i style="background:#151515"></i><b>Mürekkep</b><span>#151515 · yazı</span></div>
+    </div>
+    <p class="not" style="margin-top:10px">Tuş yüzü #262728, sönük delik #34373A, sönük LED #C4C6C2, ikincil yazı #6A6D6B.</p>
+  </div>
+
+  <div class="izgara-2">
+    <div class="font">
+      <p class="etiket">Başlık, imza, etiket: Anybody (Etcetera Type Co, OFL), genişlik 70-85, ağırlık 430-600, 61,0 KB</p>
+      <p class="ornek" style="font-family:'Anybody';font-weight:430;font-stretch:70%;font-size:64px">Yazdığın, sese dönüşsün.</p>
+      <p class="ornek" style="font-family:'Anybody';font-weight:430;font-stretch:70%;font-size:64px">Ğ ğ Ş ş İ ı Ö ö Ü ü Ç ç</p>
+    </div>
+    <div class="font">
+      <p class="etiket">Sayaç ekranı: Martian Mono (Evil Martians, OFL), genişlik 87,5, 43,0 KB</p>
+      <p class="ornek" style="font-family:'Martian Mono';font-stretch:87.5%;font-size:40px">00:02 / 00:07</p>
+      <p class="ornek" style="font-family:'Martian Mono';font-stretch:87.5%;font-size:40px">Ğ ğ Ş ş İ ı Ö ö Ü ü</p>
+    </div>
+  </div>
+
+  <div class="izgara-2 motif">
+    <div>
+      <p class="etiket">Ses motifi: ses çalınca ne oluyor (dalga çubuğu yok)</p>
+      <ul>
+        <li>Tuş basılı kalır, üstündeki LED kobalt yanar; sayaç kaydın süresini sayar (hazır bir kaydın çaldığı açık).</li>
+        <li>Hoparlör ızgarasındaki delikler sesin gücüyle büyüyüp aydınlanır.</li>
+        <li>Güç ortadan kenara gecikmeyle yayılır, bir zar gibi; hece başlarında biraz daha itilir.</li>
+        <li>Hareket azaltmada: ızgara tek düze yanık durur, kıpırdamaz; LED ve sayaç yine çalışır.</li>
+        <li>Dalga çubuklarının yerine: sesin çıktığı yer, hoparlörün kendisi.</li>
+      </ul>
+    </div>
+    <div><img src="../shots/konusma-1440-3.png" alt="Yön 3, Heyecanlı Sunucu konuşurken"></div>
+  </div>
+</div>
+<script>
+  // İşaret: küçük ızgara (yon3.js imzasıyla aynı desen), ortadaki delik kobalt.
+  document.querySelectorAll('svg.isaret').forEach(function (svg) {
+    var ns = 'http://www.w3.org/2000/svg';
+    var kasa = document.createElementNS(ns, 'circle');
+    kasa.setAttribute('cx', '20'); kasa.setAttribute('cy', '20'); kasa.setAttribute('r', '19');
+    kasa.setAttribute('fill', svg.dataset.kasa || '#18191a');
+    svg.appendChild(kasa);
+    var s = 6.4;
+    for (var y = -3; y <= 3; y += 1) {
+      for (var x = -3; x <= 3; x += 1) {
+        var px = 20 + (x + (Math.abs(y) % 2 ? 0.5 : 0)) * s;
+        var py = 20 + y * s * 0.866;
+        if (Math.hypot(px - 20, py - 20) > 15.5) continue;
+        var c = document.createElementNS(ns, 'circle');
+        c.setAttribute('cx', px.toFixed(2)); c.setAttribute('cy', py.toFixed(2)); c.setAttribute('r', '1.9');
+        c.setAttribute('fill', x === 0 && y === 0 ? '#2e4bff' : (svg.dataset.kasa ? '#18191a' : svg.dataset.renk));
+        svg.appendChild(c);
+      }
+    }
+  });
+  document.fonts.ready.then(function () { document.documentElement.dataset.hazir = '1'; });
+</script>
+</body>
+</html>

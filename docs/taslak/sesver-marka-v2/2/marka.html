@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>SesVer · Yön 2 marka paftası</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../ortak/marka.css">
+<style>
+  @font-face { font-family: 'Host Grotesk'; src: url('../fontlar/dosyalar/host-grotesk/host-grotesk.woff2') format('woff2'); font-weight: 300 800; }
+  :root { --zemin: #ffffff; --yazi: #111111; --soluk: #6d6d69; --cizgi: #e4e4e1; --vurgu: #f25c3b;
+    --baslik-font: 'Host Grotesk', system-ui, sans-serif; --baslik-agirlik: 300; --govde-font: 'Host Grotesk', system-ui, sans-serif; --kose: 4px; }
+  .imza { font-family: var(--baslik-font); letter-spacing: -0.01em; }
+  .imza .s { font-weight: 300; } .imza .v { font-weight: 700; }
+  .font p.agirlik { color: var(--yazi); display: flex; align-items: baseline; gap: 18px; font-size: 64px; letter-spacing: -0.02em; }
+</style>
+</head>
+<body>
+<div class="pafta">
+  <div class="bas">
+    <h1>Yön 2 · Tarif</h1>
+    <p>Yalnız yazı. Beyaz sayfa, mürekkep siyahı, tek vurgu (uygulamanın mercanı). Yazı inceyken yazıdır, seslenince kalınlaşır.</p>
+  </div>
+
+  <div>
+    <p class="etiket">Dayandığı SesVer gerçeği</p>
+    <p class="gercek">SesVer'de bir ses kelimelerle tarif edilir. Uygulamadaki her hazır sesin yanında kendi tarifi yazar: "Derin, tok erkek sesi", "Enerjik, hızlı", "Sıcak, sakin, yavaş".</p>
+  </div>
+
+  <div>
+    <p class="etiket">İmza ve işaret (imza: "ses" yazı inceliğinde, "ver" seslenmiş kalınlıkta; işaret: "s" ince + "v" kalın, altında mercan satır (o an seslenen))</p>
+    <div class="izgara-3">
+      <div class="kutu" style="background:#fff;border:1px solid #e4e4e1"><span class="imza" style="font-size:76px"><span class="s">ses</span><span class="v">ver</span></span></div>
+      <div class="kutu" style="background:#111;color:#fff"><span class="imza" style="font-size:76px"><span class="s">ses</span><span class="v">ver</span></span></div>
+      <div class="kutu" style="background:#fff;border:1px solid #e4e4e1;gap:28px">
+        <img src="isaret.svg" width="96" height="96" alt="">
+        <img src="isaret.svg" width="40" height="40" alt="">
+        <img src="isaret.svg" width="20" height="20" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <p class="etiket">Renkler</p>
+    <div class="renkler">
+      <div class="renk"><i style="background:#ffffff"></i><b>Kâğıt</b><span>#FFFFFF · zemin</span></div>
+      <div class="renk"><i style="background:#111111"></i><b>Mürekkep</b><span>#111111 · yazı, düğme</span></div>
+      <div class="renk"><i style="background:#a3a39f"></i><b>Söylenmemiş</b><span>#A3A39F · sıradaki kelime</span></div>
+      <div class="renk"><i style="background:#f25c3b"></i><b>Mercan</b><span>#F25C3B · o anki kelime, çalan tarif</span></div>
+      <div class="renk"><i style="background:#e4e4e1"></i><b>Çizgi</b><span>#E4E4E1 · ayraç</span></div>
+      <div class="renk"><i style="background:#6d6d69"></i><b>Not</b><span>#6D6D69 · ikincil yazı</span></div>
+    </div>
+    <p class="not" style="margin-top:10px">Mercan uygulamanın bugünkü vurgusu (sesver/app.py içindeki sv renk değişkenleri); krem zemin ve gradyan alınmadı. Vurgu yalnız "şu an seslenen" anlamında kullanılır.</p>
+  </div>
+
+  <div class="izgara-2">
+    <div class="font">
+      <p class="etiket">Tek font: Host Grotesk (Element Type, İstanbul; OFL), değişken ağırlık 300-800, 24,0 KB</p>
+      <p class="ornek" style="font-weight:300">Yazdığın, <b style="font-weight:640">sese dönüşsün.</b></p>
+      <p class="ornek" style="font-weight:340">Ğ ğ Ş ş İ ı Ö ö Ü ü Ç ç</p>
+    </div>
+    <div class="font">
+      <p class="etiket">Ağırlık ekseni sesin gücünü taşır: yazı 300, seslenen 780</p>
+      <p class="agirlik"><span style="font-weight:300">ses</span><span style="font-weight:420">ses</span><span style="font-weight:540">ses</span><span style="font-weight:660">ses</span><span style="font-weight:780">ses</span></p>
+    </div>
+  </div>
+
+  <div class="izgara-2 motif">
+    <div>
+      <p class="etiket">Ses motifi: ses çalınca ne oluyor (dalga çubuğu yok)</p>
+      <ul>
+        <li>Tarife dokununca başlık çekilir; yerine o an söylenen kelime büyük durur.</li>
+        <li>Kelimenin ağırlığı sesin gücünü izler: sessizde 300, en güçlü hecede 780. Yazı nefes alır.</li>
+        <li>Altında cümlenin tamamı: söylenen kelimeler mürekkep, sıradaki soluk, o anki mercan altı çizili.</li>
+        <li>Kelime izleme hece sayısıyla yürür (Türkçede her ünlü bir hece), sesteki duraklarda cümle parçasına oturur; yaklaşıktır.</li>
+        <li>Hareket azaltmada: büyük kelime yok, cümle tek parça siyah, çalan tarif kalın ve mercan durdur işaretli.</li>
+        <li>Dalga çubuklarının yerine: yazının kendisi. Ses, harfin kalınlığında görünür.</li>
+      </ul>
+    </div>
+    <div><img src="../shots/konusma-1440-2.png" alt="Yön 2, Belgesel Anlatıcı konuşurken"></div>
+  </div>
+</div>
+<script>document.fonts.ready.then(function () { document.documentElement.dataset.hazir = '1'; });</script>
+</body>
+</html>

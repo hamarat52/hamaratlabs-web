@@ -1,0 +1,73 @@
+/* Yön 2 · Tarif: yalnız yazı. Beyaz sayfa, mürekkep siyahı, tek vurgu (uygulamanın mercanı).
+   Tek font: Host Grotesk (Element Type, İstanbul), değişken ağırlık 300-800. */
+@font-face { font-family: 'Host Grotesk'; src: url('../fontlar/dosyalar/host-grotesk/host-grotesk.woff2') format('woff2'); font-weight: 300 800; font-display: swap; }
+
+:root {
+  --kagit: #ffffff;
+  --murekkep: #111111;
+  --soluk: #a3a39f;
+  --cizgi: #e4e4e1;
+  --mercan: #f25c3b;
+  --pad: clamp(20px, 6.6vw, 96px);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--kagit); color: var(--murekkep); font-family: 'Host Grotesk', system-ui, sans-serif; font-weight: 400; overflow-x: clip; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
+:focus-visible { outline: 2px solid var(--mercan); outline-offset: 4px; }
+
+.y2 { min-height: 100svh; display: flex; flex-direction: column; }
+.ust { padding: 22px var(--pad) 0; }
+.imza { display: inline-flex; font-size: 30px; line-height: 1; letter-spacing: -0.01em; color: var(--murekkep); text-decoration: none; }
+/* İmza: "ses" yazı inceliğinde, "ver" seslenmiş kalınlıkta. Başlık da aynı kuralla dizilir. */
+.imza__ses { font-weight: 300; }
+.imza__ver { font-weight: 700; }
+
+.govde { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 28px; padding: 28px var(--pad) 32px; }
+
+/* Sahne: dinlenmede başlık; konuşurken o an söylenen kelime, sesin gücüyle kalınlaşıp incelir. */
+.sahne { position: relative; min-height: 270px; display: grid; }
+.sahne > * { grid-area: 1 / 1; }
+.baslik { align-self: start; font-weight: 300; font-size: clamp(56px, 18.4vw, 132px); line-height: 0.98; letter-spacing: -0.03em; transition: opacity 0.25s ease; }
+.baslik__ses { font-weight: 640; }
+.soz { align-self: start; justify-self: start; white-space: nowrap; line-height: 1.1; padding-top: 6px; opacity: 0; transition: opacity 0.2s ease; }
+.soz__k { display: inline-block; font-weight: 300; letter-spacing: -0.02em; }
+.cumle { align-self: start; margin-top: 128px; font-size: 17px; line-height: 1.45; color: var(--soluk); opacity: 0; transition: opacity 0.2s ease; max-width: 34em; }
+.cumle span.soylendi { color: var(--murekkep); }
+.cumle span.simdi { color: var(--murekkep); text-decoration: underline; text-decoration-color: var(--mercan); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+.y2[data-aktif]:not([data-aktif='']) .baslik { opacity: 0; }
+.y2[data-aktif]:not([data-aktif='']) .soz,
+.y2[data-aktif]:not([data-aktif='']) .cumle { opacity: 1; }
+
+/* Tarifler: uygulamadaki hazır seslerin kendi tarifi. */
+.tarifler { list-style: none; border-top: 1px solid var(--cizgi); }
+.tarifler li { border-bottom: 1px solid var(--cizgi); }
+.tarif { width: 100%; min-height: 56px; display: flex; align-items: center; gap: 14px; padding: 12px 0; font-size: clamp(22px, 6vw, 34px); font-weight: 300; letter-spacing: -0.01em; color: var(--murekkep); transition: font-weight 0.2s ease; }
+.tarif__i { width: 18px; height: 18px; flex: none; fill: var(--murekkep); }
+.tarif__i .durdur { display: none; }
+.tarif[aria-pressed='true'] { font-weight: 560; }
+.tarif[aria-pressed='true'] .tarif__i { fill: var(--mercan); }
+.tarif[aria-pressed='true'] .oynat { display: none; }
+.tarif[aria-pressed='true'] .durdur { display: inline; }
+@media (hover: hover) { .tarif:hover { font-weight: 450; } }
+
+.eylem { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.indir { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: var(--murekkep); color: var(--kagit); font-size: 18px; font-weight: 500; text-decoration: none; border-radius: 4px; }
+.indir:hover { background: #2a2a2a; }
+.not { font-size: 16px; color: #6d6d69; }
+
+@media (min-width: 900px) {
+  .ust { padding-top: 34px; }
+  .imza { font-size: 34px; }
+  .govde { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); grid-template-rows: none; gap: 72px; align-content: center; align-items: center; padding-bottom: 72px; }
+  .sahne { min-height: 420px; }
+  .soz { align-self: center; padding-top: 0; }
+  .baslik { font-size: clamp(88px, 8.2vw, 132px); }
+  .cumle { align-self: end; margin-top: 0; font-size: 19px; }
+  .yan { display: grid; gap: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .baslik, .soz, .cumle, .tarif { transition: none; }
+}

@@ -1,0 +1,155 @@
+{
+ "url": "http://127.0.0.1:4870/1/",
+ "genislik": 390,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 18,
+   "kelime_hero": 18,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Bir karaktere dokun. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir Açık kaynak, hesapsız.",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 1: Perde",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 23,
+     "y": 772,
+     "w": 146,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 27,
+      "y": 293,
+      "w": 112,
+      "h": 327
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 293,
+      "w": 112,
+      "h": 327
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 251,
+      "y": 293,
+      "w": 112,
+      "h": 327
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 844
+  },
+  "konusma": {
+   "kelime": 15,
+   "kelime_hero": 15,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Ücretsiz indir Açık kaynak, hesapsız.",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yön 1: Perde",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 23,
+     "y": 772,
+     "w": 146,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 27,
+      "y": 293,
+      "w": 112,
+      "h": 327
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 139,
+      "y": 293,
+      "w": 112,
+      "h": 327
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 251,
+      "y": 293,
+      "w": 112,
+      "h": 327
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "masalci",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 844
+  }
+ },
+ "konsol": [],
+ "kareler": [
+  "shots/hero-390-1.png",
+  "shots/konusma-390-1.png"
+ ],
+ "olaylar": [
+  {
+   "t": 4.88,
+   "bas": 2
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.89,
+   "url": "http://127.0.0.1:4870/ses/demo-masalci.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 9
+}

@@ -1,0 +1,24 @@
+{
+ "url": "http://127.0.0.1:4870/fontlar/",
+ "genislik": 1440,
+ "olcumler": {},
+ "konsol": [],
+ "kareler": [
+  "fontlar/pafta.png"
+ ],
+ "mp3": [],
+ "font": [
+  "anybody.woff2",
+  "big-shoulders.woff2",
+  "familjen-grotesk.woff2",
+  "gloock.woff2",
+  "haskoy.woff2",
+  "host-grotesk.woff2",
+  "karrik.woff2",
+  "martian-mono.woff2",
+  "newsreader.woff2",
+  "young-serif.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 12
+}

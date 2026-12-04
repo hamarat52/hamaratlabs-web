@@ -1,0 +1,16 @@
+{
+ "url": "http://127.0.0.1:4870/3/marka.html",
+ "genislik": 1440,
+ "olcumler": {},
+ "konsol": [],
+ "kareler": [
+  "3/marka.png"
+ ],
+ "mp3": [],
+ "font": [
+  "anybody.woff2",
+  "martian-mono.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 5
+}
