@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SesVer: Gizlilik</title><meta name="robots" content="index,follow">
+<style>body{font:16px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;color:#231a14;background:#FBF6EE}h1{font-size:28px;line-height:1.25}h2{font-size:20px;margin-top:28px}a{color:#9E2118}ul{padding-left:22px}li{margin:4px 0}code{font-size:14px;background:rgba(0,0,0,.06);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}nav{font-size:14px;margin-bottom:24px}@media (prefers-color-scheme: dark){body{color:#F8E1A0;background:#120D0A}a{color:#F2C14E}code{background:rgba(255,255,255,.08)}}</style>
+</head><body><nav><a href="/sesver">SesVer</a> · <a href="/sesver/gizlilik/">Türkçe</a> · <a href="/sesver/privacy/">English</a></nav>
+<h1>SesVer Gizlilik</h1>
+<p>Bu metin SesVer 1.4.5 için geçerlidir. Son güncelleme: 5 Aralık 2026.</p>
+<h2>Kısaca</h2>
+<p>SesVer bilgisayarınızda çalışır. Yazdığınız metin, ses kayıtlarınız ve ürettiğiniz sesler hiçbir yere gönderilmez. Hesap yoktur. Telemetri ve analitik yoktur.</p>
+<h2>SesVer internete ne zaman bağlanır?</h2>
+<p>Yalnız şu durumlarda:</p>
+<ul>
+<li><strong>Kurulumda:</strong> Python, gerekli paketler ve NVIDIA ekran kartı olan Windows&#x27;ta PyTorch indirilir (GitHub, PyPI, download.pytorch.org). Her dosya önceden bilinen SHA-256 değeriyle doğrulanır. Paketleri değiştiren bir güncellemeden sonra da yalnız değişen paketler iner.
+</li>
+<li><strong>İlk &quot;Üret&quot;te:</strong> ses modeli VoxCPM2 Hugging Face&#x27;ten bir kez indirilir (yaklaşık 5 GB, sabit model sürümü). Sonra bilgisayarınızdaki kopya kullanılır.
+</li>
+<li><strong>&quot;Otomatik yazıya dök&quot; ilk kullanıldığında:</strong> yazıya dökme modeli Hugging Face&#x27;ten bir kez indirilir.
+</li>
+<li><strong>Yalnız siz tıklarsanız:</strong> &quot;Hızlı Mod&#x27;u indir&quot; ve &quot;Hızlandırmayı etkinleştir&quot; ilgili dosyaları indirir.
+</li>
+<li><strong>Güncelleme denetimi:</strong> SesVer her açılışta GitHub&#x27;a yeni sürüm olup olmadığını sorar. Gövdesiz tek bir istektir; yalnız uygulama adı ve sürümü gider. &quot;Güncellemeleri şimdi denetle&quot;ye bastığınızda aynı istek yapılır.
+<ul>
+<li>Kapatmak için: Windows kurulumundaki &quot;Açılışta güncellemeleri denetle&quot; kutusunun işaretini kaldırın ya da sonra Ayarlar&#x27;dan kapatın.
+</li>
+<li>&quot;Şimdi güncelle&quot; (yalnız Windows kurulum programıyla kurulan SesVer&#x27;de) yeni kurulum dosyasını GitHub&#x27;dan yalnız siz basınca indirir; dosya çalıştırılmadan önce SHA-256 ile doğrulanır.
+</li></ul>
+</li></ul>
+<p>Bağlanılan sunucular IP adresinizi ve istenen dosyanın adını görür; onların kendi gizlilik politikaları geçerlidir: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a>, <a href="https://policies.python.org/pypi.org/Privacy-Notice/" rel="noopener">PyPI</a>, <a href="https://www.linuxfoundation.org/legal/privacy-policy" rel="noopener">PyTorch / Linux Foundation</a>, <a href="https://huggingface.co/privacy" rel="noopener">Hugging Face</a>.</p>
+<h2>Verileriniz nerede durur?</h2>
+<ul>
+<li><strong>Kendi sesleriniz</strong> (<code>voices/seslerim</code>), <strong>ürettiğiniz sesler</strong> (<code>outputs</code>) ve ayarlar SesVer klasöründe durur. Windows: <code>%LOCALAPPDATA%\Programs\SesVer</code>. Mac: <code>~/Library/Application Support/SesVer</code>.
+</li>
+<li>SesVer&#x27;in arayüzü yalnız bu bilgisayarda (<code>127.0.0.1</code>) çalışır; paylaşım bağlantısı açılmaz.
+</li>
+<li><strong>Mikrofon</strong> yalnız siz &quot;Mikrofonla kaydet&quot;i seçip izin verdiğinizde açılır. Kayıt ve yüklediğiniz dosyalar SesVer&#x27;in geçici klasörüne gider; 2 saat kullanılmayan dosyalar ve SesVer kapanınca hepsi silinir. Seçtiğiniz mikrofon bir sonraki sefer seçili gelsin diye hatırlanır; başka bir şey saklanmaz. İzni işletim sisteminin gizlilik ayarlarından istediğiniz an kaldırabilirsiniz.
+</li>
+<li><strong>Hata raporu</strong> kendiliğinden gönderilmez. &quot;Hata raporu gönder&quot;e basarsanız raporu önce görürsünüz; &quot;E-posta uygulamasında aç&quot; kendi e-posta uygulamanızda bir taslak açar, gönderen sizsiniz. Raporda ev klasörü yolları, e-posta adresleri ve erişim anahtarları gizlenir.
+</li></ul>
+<h2>Kaldırınca ne kalır?</h2>
+<ul>
+<li><strong>Windows</strong> (Ayarlar &gt; Uygulamalar &gt; SesVer &gt; Kaldır): kendi sesleriniz, ürettiğiniz sesler ve ayarlar dosyası silinmez. İndirilen Python ortamı ve paketler (yaklaşık 3 GB) için size sorulur: Sakla ya da Sil.
+</li>
+<li><strong>Mac:</strong> SesVer&#x27;i Uygulamalar&#x27;dan sildiğinizde <code>~/Library/Application Support/SesVer</code> klasörü (sesleriniz, ürettiğiniz sesler, Python ortamı) yerinde kalır; isterseniz elle silin.
+</li>
+<li><strong>İki sistemde de</strong> indirilen ses modelleri (yaklaşık 5 GB) Hugging Face&#x27;in önbellek klasöründe (<code>~/.cache/huggingface</code>, Windows&#x27;ta <code>%USERPROFILE%\.cache\huggingface</code>) kalır; isterseniz elle silebilirsiniz.
+</li></ul>
+<h2>Mac sürümü notu</h2>
+<p>Mac için indirilen dosya şu an SesVer 1.4.0&#x27;dır (1.4.5 Apple onayını bekliyor). 1.4.0&#x27;da mikrofonla kayıt, &quot;Güncellemeleri şimdi denetle&quot; düğmesi ve geçici dosyaların kendiliğinden silinmesi yoktur. İnternete bağlandığı durumlar ve verilerin yeri aynıdır.</p>
+<h2>Bu web sitesi</h2>
+<p>Bu metin uygulama içindir. hamaratlabs.com/sesver sayfasının kendisi ise çerez yazmaz, yalnız seçtiğiniz dili tarayıcınızda saklar, ses örneklerini ve videoyu yalnız siz tıklayınca indirir ve sayfa ziyaretlerini ölçmek için çerezsiz Cloudflare Web Analytics kullanır (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare gizlilik politikası</a>).</p>
+<h2>İletişim</h2>
+<p>Sorularınız için: <a href="mailto:hermes.agent.hamarat@gmail.com">hermes.agent.hamarat@gmail.com</a></p>
+<p>SesVer, HamaratLabs tarafından geliştirilen açık kaynak bir uygulamadır. Ayrıntılı teknik liste: <a href="https://github.com/hamarat52/sesver#privacy-policy" rel="noopener">github.com/hamarat52/sesver#privacy-policy</a></p>
+</body></html>
