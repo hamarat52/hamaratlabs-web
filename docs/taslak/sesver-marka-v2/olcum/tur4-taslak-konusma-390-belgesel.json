@@ -141,7 +141,7 @@
  "konsol": [],
  "olaylar": [
   {
-   "t": 4.75,
+   "t": 4.71,
    "bas": 0
   }
  ],
@@ -149,7 +149,7 @@
   {
    "ifade": "araclar/tasvir-izle.js",
    "sonuc": {
-    "kare": 48,
+    "kare": 41,
     "enKotuTasmaPx": {
      "belgesel": 0,
      "heyecanli": 0,
@@ -172,7 +172,7 @@
  ],
  "mp3": [
   {
-   "t": 4.75,
+   "t": 4.72,
    "url": "http://127.0.0.1:4873/ses/avatar-belgesel.mp3"
   }
  ],

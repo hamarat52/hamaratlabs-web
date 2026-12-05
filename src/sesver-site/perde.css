@@ -209,6 +209,7 @@
 .svp .gereksinim a, .svp .ayak a { color: var(--yazi); }
 
 .svp .ayak { display: flex; justify-content: space-between; gap: 16px; padding: 48px var(--pad) 36px; max-width: calc(1080px + 2 * var(--pad)); margin: 0 auto; font-size: 14px; color: var(--yazi-soluk); }
+.svp .ayak__baglar { display: flex; gap: 18px; }
 
 @media (min-width: 900px) {
   .svp .ust { padding-top: 30px; }

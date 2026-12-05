@@ -503,7 +503,11 @@ export default function SesVerSite() {
           <span>
             SesVer · © <Link to="/">HamaratLabs</Link>
           </span>
-          <a href={GITHUB} target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span className="ayak__baglar">
+            {/* Gizlilik sayfaları statik HTML (public/sesver/gizlilik/, public/sesver/privacy/): tam sayfa geçiş, router değil. */}
+            <a href={asset(lang === DEFAULT_LANG ? '/sesver/gizlilik/' : '/sesver/privacy/')}>{t('Gizlilik')}</a>
+            <a href={GITHUB} target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
         </footer>
       </div>
     </LangContext.Provider>

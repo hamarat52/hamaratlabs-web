@@ -56,5 +56,6 @@
   "Aç; macOS sorarsa Aç de.": "Öffnen; fragt macOS nach, wieder Öffnen wählen.",
   "İlk açılışta gerekenleri indirir.": "Beim ersten Start lädt es selbst, was es braucht.",
   "En az 20 GB boş alan. Mac'te Apple Silicon ve macOS 14 gerekir; Intel'de kurulum başlamaz. 8 GB RAM önerilmez.": "Mindestens 20 GB freier Speicher. Auf dem Mac sind Apple Silicon und macOS 14 nötig; auf Intel-Macs startet die Installation nicht. 8 GB RAM werden nicht empfohlen.",
-  "Ayrıntılı kurulum": "Ausführliche Installation"
+  "Ayrıntılı kurulum": "Ausführliche Installation",
+  "Gizlilik": "Datenschutz"
 }

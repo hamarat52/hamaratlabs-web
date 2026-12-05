@@ -141,7 +141,7 @@
  "konsol": [],
  "olaylar": [
   {
-   "t": 4.89,
+   "t": 4.76,
    "bas": 2
   }
  ],
@@ -149,7 +149,7 @@
   {
    "ifade": "araclar/tasvir-izle.js",
    "sonuc": {
-    "kare": 39,
+    "kare": 43,
     "enKotuTasmaPx": {
      "belgesel": 0,
      "heyecanli": 0,
@@ -172,7 +172,7 @@
  ],
  "mp3": [
   {
-   "t": 4.89,
+   "t": 4.76,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-masalci.mp3"
   }
  ],

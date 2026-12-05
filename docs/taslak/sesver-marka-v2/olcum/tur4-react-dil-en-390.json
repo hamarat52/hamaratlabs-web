@@ -166,7 +166,7 @@
   {
    "ifade": "araclar/sayfa-kelime.js",
    "sonuc": {
-    "kelime": 360,
+    "kelime": 361,
     "bolum": {
      "ust": 34,
      "nasil": 59,
@@ -174,21 +174,21 @@
      "klon": 58,
      "yerel": 50,
      "kur": 104,
-     "ayak": 3
+     "ayak": 4
     },
     "aktarilan_kb": 243.4,
     "ortam_kb": 55.7,
     "dosyalar": [
      "fonts/geist-latin.woff2 28.9",
      "fonts/geist-latin-ext.woff2 16.4",
-     "assets/index-DonBM6Dr.js 114.8",
      "assets/index-Cf9jMt1_.css 12.6",
-     "assets/SesVerSite-tmkCGGdI.js 11.3",
-     "assets/SesVerSite-CiBFWUGK.css 4.2",
+     "assets/index-CNIb_euk.js 114.8",
+     "assets/SesVerSite-uRHHZeVh.js 11.3",
+     "assets/SesVerSite-CwNi3WRK.css 4.2",
      "127.0.0.1:4872/favicon.svg 1.0",
      "sesver/newsreader-baslik.woff2 29.1",
      "sesver/familjen-grotesk.woff2 20.2",
-     "assets/en-DNsZBs1y.js 2.9",
+     "assets/en-CHAqN8_L.js 2.9",
      "127.0.0.1:4872/favicon.svg 0.3"
     ],
     "scrollHeight": 4194,
@@ -210,13 +210,13 @@
  ],
  "olaylar": [
   {
-   "t": 5.68,
+   "t": 5.56,
    "bas": 1
   }
  ],
  "mp3": [
   {
-   "t": 5.68,
+   "t": 5.59,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
   }
  ],

@@ -463,3 +463,24 @@ Ağırlık bugünküyle aynı düzeyde. SesVer parçası küçüldü (JS 13,1 �
 1. Türkçe olmayan arayüzde ilk ekran 23-25 kelime, sayfa 322-360 kelime (Türkçede 19-20 ve 260). Bu kabul mü, yoksa öbür dillerde metin kısaltılsın mı (ör. repertuvar açıklamaları)? `docs/taslak/sesver-marka-v2/shots/react-pafta-diller-390.png`
 2. SesVer sayfasının alt bilgisinde gizlilik/destek bağlantısı bugün de yok (`public/sesver/gizlilik/` yok). Yayından önce SesVer için gizlilik sayfası eklensin mi? (Metni pm-sesver'den, README "Privacy policy / Gizlilik" bölümüne dayalı.) `docs/taslak/sesver-marka-v2/shots/react-sayfa-390-tam.png`
 3. Avatar kayıtları (`public/audio/sesver/avatar-*.mp3`) Yusuf'un son onayını bekliyordu; React'e girdiler. Yayın için onay var mı? `docs/taslak/sesver-marka-v2/shots/react-pafta-konusma-390-tasarim.png`
+
+## Tur 4 ek: düzeltmeler (2026-12-05)
+
+Kararlar (pm-hamaratlabs): öbür dillerdeki kelime sayısı kabul; gizlilik sayfası bu yayınla çıkacak (sayfaları PM ekliyor); dört avatar kaydı onaylandı, klon kaydı yine kullanılmaz.
+
+**1. Arapçada ad satırı (bildirilen hata).** Yeniden ölçüldü; ad satırı tasvirlerle zaten aynı sütunda, kod değişmedi. Perde ve ad satırı `dir="ltr"` tutuluyor (tur 4'ten beri): soldan sağa Belgesel, Sunucu, Masalcı, Tasarlanan; adları da aynı sırada. Arapça adlar sağdan sola okunduğu için satır ters dizilmiş gibi algılanabiliyor, ama her ad kendi tasvirinin altında. Ölçü `araclar/ad-hiza.js`: kutunun değil, ad yazısının çizildiği metin aralığının yatay merkezi. Her ses için ayrı koşuldu:
+
+| dil | konuşan | tasvir merkezi px | vurgulanan (kehribar) ad | ad yazısının merkezi px | aynı sütun |
+|---|---|---|---|---|---|
+| ar | belgesel | 70,1 | راوي الأفلام الوثائقية | 70,1 | evet |
+| ar | heyecanli | 153,4 | المقدّم المتحمّس | 153,4 | evet |
+| ar | masalci | 236,6 | الحكواتي العجوز | 236,6 | evet |
+| ar | tasarim | 319,9 | الصوت المصمَّم | 319,8 | evet |
+
+EN ve TR'de de her ses için fark 0-0,1 px (tablo `olcum/tur4-ozet.md`). Kanıt karesi: `shots/react-dil-ar-390-hiza.png`, dört ses ayrı ayrı konuşurken. Örneğin Belgesel karesinde mavi tasvirin ayakları ile kehribar "راوي الأفلام الوثائقية" aynı sütunda. `shots/react-dil-ar-390*.png` ve `shots/react-pafta-diller-390.png` yeniden çekildi.
+
+**2. Alt bilgiye gizlilik bağlantısı.** Türkçe arayüzde "Gizlilik" → `/sesver/gizlilik/`, öbür dillerde o dilin karşılığı → `/sesver/privacy/` (10 dil sözlükte; denetim 58 anahtar, eksik 0). Bağlantı düz `<a>`, router'a girmiyor: statik sayfaya tam sayfa geçiş. Sayfalar henüz yok, yerelde 404 verir. Kareler: `shots/react-altbilgi-tr-390.png` ("Gizlilik · GitHub"), `shots/react-altbilgi-en-390.png` ("Privacy · GitHub"); ikisinde de alt bilgi görünür, 390/390.
+
+**Piksel farkı.** Alt bilgi değişikliğinden önce ve sonra TR, EN ve AR ilk ekranı 390 ve 1440'ta çekildi: altı karenin altısı bayt bayt aynı. Sayfa kelime sayısı alt bilgideki bir kelimeyle 260 → 261 (390), 252 → 253 (1440). Sayfa boyu değişmedi (4067 / 4044 px).
+
+**Lint ve derleme.** `npm run lint`: 139 hata, 3 uyarı. Hata sayısı main ile aynı, değişen dosyalarda 0 hata. Tek uyarı App.jsx:58 (önceden vardı). `npm run build` geçti.

@@ -1,0 +1,46 @@
+{
+ "url": "http://127.0.0.1:4872/sesver?lang=en",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "document.querySelectorAll('.y1').forEach((e) => { e.style.minHeight = e.getBound",
+   "sonuc": 1
+  },
+  {
+   "ifade": "(() => { const a = [...document.querySelectorAll('.ayak a')].map((x) => ({ metin",
+   "sonuc": {
+    "baglar": [
+     {
+      "metin": "HamaratLabs",
+      "href": "/"
+     },
+     {
+      "metin": "Privacy",
+      "href": "/sesver/privacy/"
+     },
+     {
+      "metin": "GitHub",
+      "href": "https://github.com/hamarat52/sesver"
+     }
+    ],
+    "gorunur": true,
+    "sw": 390,
+    "iw": 390
+   }
+  }
+ ],
+ "kareler": [
+  "shots/react-altbilgi-en-390.png"
+ ],
+ "mp3": [],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 11
+}

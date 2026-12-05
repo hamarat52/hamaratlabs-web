@@ -1,0 +1,82 @@
+{
+ "url": "http://127.0.0.1:4872/sesver?lang=ar",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 5.35,
+   "bas": 1
+  }
+ ],
+ "js": [
+  {
+   "ifade": "araclar/ad-hiza.js",
+   "sonuc": {
+    "dir": "rtl",
+    "satir": [
+     {
+      "id": "belgesel",
+      "tasvirX": 70.1,
+      "adX": 70.1,
+      "metinX": 70.1,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "راوي الأفلام الوثائقية"
+     },
+     {
+      "id": "heyecanli",
+      "tasvirX": 153.4,
+      "adX": 153.4,
+      "metinX": 153.4,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "المقدّم المتحمّس"
+     },
+     {
+      "id": "masalci",
+      "tasvirX": 236.6,
+      "adX": 236.6,
+      "metinX": 236.6,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "الحكواتي العجوز"
+     },
+     {
+      "id": "tasarim",
+      "tasvirX": 319.9,
+      "adX": 319.9,
+      "metinX": 319.8,
+      "fark": -0.1,
+      "ayniSutun": true,
+      "metin": "الصوت المصمَّم"
+     }
+    ],
+    "vurgu": {
+     "basiliX": 153.4,
+     "vurguX": 153.4,
+     "vurguMetinX": 153.4,
+     "vurguId": "heyecanli",
+     "ayniSutun": true
+    }
+   }
+  }
+ ],
+ "kareler": [
+  "olcum/tur4-kare/ar-hiza-heyecanli.png"
+ ],
+ "mp3": [
+  {
+   "t": 5.37,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 13
+}
