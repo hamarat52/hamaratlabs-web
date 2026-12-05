@@ -141,7 +141,7 @@
  "konsol": [],
  "olaylar": [
   {
-   "t": 4.69,
+   "t": 4.68,
    "bas": 3
   }
  ],
@@ -149,7 +149,7 @@
   {
    "ifade": "araclar/tasvir-izle.js",
    "sonuc": {
-    "kare": 48,
+    "kare": 42,
     "enKotuTasmaPx": {
      "belgesel": 0,
      "heyecanli": 0,

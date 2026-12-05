@@ -1,0 +1,79 @@
+{
+ "url": "http://127.0.0.1:4872/sesver?lang=en",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 5.27,
+   "bas": 0
+  }
+ ],
+ "js": [
+  {
+   "ifade": "araclar/ad-hiza.js",
+   "sonuc": {
+    "dir": "ltr",
+    "satir": [
+     {
+      "id": "belgesel",
+      "tasvirX": 70.1,
+      "adX": 70.1,
+      "metinX": 70.1,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "Documentary Narrator"
+     },
+     {
+      "id": "heyecanli",
+      "tasvirX": 153.4,
+      "adX": 153.4,
+      "metinX": 153.4,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "Excited Host"
+     },
+     {
+      "id": "masalci",
+      "tasvirX": 236.6,
+      "adX": 236.6,
+      "metinX": 236.6,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "Old Storyteller"
+     },
+     {
+      "id": "tasarim",
+      "tasvirX": 319.9,
+      "adX": 319.9,
+      "metinX": 319.9,
+      "fark": 0,
+      "ayniSutun": true,
+      "metin": "Designed voice"
+     }
+    ],
+    "vurgu": {
+     "basiliX": 70.1,
+     "vurguX": 70.1,
+     "vurguMetinX": 70.1,
+     "vurguId": "belgesel",
+     "ayniSutun": true
+    }
+   }
+  }
+ ],
+ "mp3": [
+  {
+   "t": 5.28,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-belgesel.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 13
+}

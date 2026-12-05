@@ -113,6 +113,22 @@ def main():
         dis = ', '.join(sorted({u.split('/')[2] for u in r['dis_istek']})) or '0'
         print(f"| {etk} | {w} | {a['aktarilan_kb']} KB | {b['aktarilan_kb']} KB | {len(b['dosyalar'])} | {b['kelime']} | {dis} |")
     print()
+    print('### Ad satırı ile tasvir hizası (React, 390; konuşan tasvir ve kehribar adın yazısının yatay merkezi)\n')
+    print('| dil | konuşan | tasvir merkezi px | vurgulanan ad | ad yazısının merkezi px | fark px | aynı sütun |')
+    print('|---|---|---|---|---|---|---|')
+    for d in ('ar', 'en', 'tr'):
+        for s in SESLER:
+            h = js(oku(f'react-hiza-{d}-{s}'), 0)
+            v = h['vurgu']
+            satir = next(x for x in h['satir'] if x['id'] == v.get('vurguId'))
+            print(f"| {d} ({h['dir']}) | {s} | {v['basiliX']} | {v['vurguId']} ({satir['metin']}) | {v['vurguMetinX']} | {round(v['vurguMetinX'] - v['basiliX'], 1)} | {'evet' if v['ayniSutun'] else 'HAYIR'} |")
+    h = js(oku('react-hiza-ar-belgesel'), 0)
+    print('\nAR dört adın yazı merkezi (soldan): ' + ', '.join(f"{x['id']} {x['metinX']} px ({x['metin']})" for x in h['satir']) + '\n')
+    print('### Alt bilgi (React, 390)\n')
+    for d in ('tr', 'en'):
+        a = js(oku(f'react-altbilgi-{d}'), 1)
+        print(f"- {d}: " + ', '.join(f"{b['metin']} → {b['href']}" for b in a['baglar']) + f"; görünür {a['gorunur']}, sw {a['sw']}/{a['iw']}")
+    print()
     print('### Diğer sayfalar: eski derleme | yeni derleme\n')
     print('| sayfa | genişlik | eski konsol | yeni konsol | eski sw/iw | yeni sw/iw | eski boy | yeni boy |')
     print('|---|---|---|---|---|---|---|---|')

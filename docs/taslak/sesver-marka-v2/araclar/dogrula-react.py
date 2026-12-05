@@ -121,6 +121,22 @@ def main():
             for w in (390, 1440):
                 kos(taban + yol, w, [['bekle', 2.0], ['js', "({ sw: document.documentElement.scrollWidth, iw: innerWidth, sh: document.documentElement.scrollHeight })"]],
                     f'diger-{ad}-{taraf}-{w}')
+    # 10) AR: her ses için konuşan tasvir ile vurgulanan adın yatay merkezi (araclar/ad-hiza.js); TR ve EN de aynı ölçü.
+    for d in ('ar', 'en', 'tr'):
+        q = '' if d == 'tr' else f'?lang={d}'
+        for i, s in enumerate(SESLER):
+            adim = [['bekle', 2.0], ['bas', i], ['bekle', 1.5], ['jsdosya', 'araclar/ad-hiza.js']]
+            if d == 'ar':
+                adim += [['kare', f'{ARA}/ar-hiza-{s}.png']]
+            kos(r + q, 390, adim, f'react-hiza-{d}-{s}')
+    # 11) Alt bilgi: gizlilik bağlantısı (TR /sesver/gizlilik/, öbür diller /sesver/privacy/).
+    AYAK = ['js', "(() => { const a = [...document.querySelectorAll('.ayak a')].map((x) => ({ metin: x.textContent, href: x.getAttribute('href') })); const b = document.querySelector('.ayak').getBoundingClientRect(); return { baglar: a, gorunur: b.top >= 0 && b.bottom <= innerHeight + 1, sw: document.documentElement.scrollWidth, iw: innerWidth }; })()"]
+    for d in ('tr', 'en'):
+        q = '' if d == 'tr' else f'?lang={d}'
+        kos(r + q, 390, [['bekle', 2.0], SABITLE, ['bekle', 1.0], AYAK, ['kare', f'shots/react-altbilgi-{d}-390.png']], f'react-altbilgi-{d}')
+    pafta('shots/react-dil-ar-390-hiza.png', *[f'{ARA}/ar-hiza-{s}.png' for s in SESLER])
+    pafta('shots/react-pafta-diller-390.png', 'shots/react-dil-en-390.png', 'shots/react-dil-en-390-konusma.png',
+          'shots/react-dil-ar-390.png', 'shots/react-dil-ar-390-konusma.png')
     # 9) Bugünkü canlı sayfa (ağırlık ve kelime karşılaştırması; internet gerekir).
     sayfa_adim = [['bekle', 3], MP3, ['olc', 'dinlenme'], SAYFA, ['js', "window.scrollTo(0, document.body.scrollHeight); 1"], ['bekle', 2], SAYFA]
     for w in (390, 1440):

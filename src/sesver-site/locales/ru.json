@@ -56,5 +56,6 @@
   "Aç; macOS sorarsa Aç de.": "Откройте; если macOS спросит, снова выберите Открыть.",
   "İlk açılışta gerekenleri indirir.": "При первом запуске он сам скачает всё нужное.",
   "En az 20 GB boş alan. Mac'te Apple Silicon ve macOS 14 gerekir; Intel'de kurulum başlamaz. 8 GB RAM önerilmez.": "Не меньше 20 ГБ свободного места. На Mac нужны Apple Silicon и macOS 14; на Mac с Intel установка не запустится. 8 ГБ ОЗУ не рекомендуются.",
-  "Ayrıntılı kurulum": "Подробная установка"
+  "Ayrıntılı kurulum": "Подробная установка",
+  "Gizlilik": "Конфиденциальность"
 }

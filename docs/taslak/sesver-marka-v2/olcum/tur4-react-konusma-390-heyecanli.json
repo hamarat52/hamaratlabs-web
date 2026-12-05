@@ -141,7 +141,7 @@
  "konsol": [],
  "olaylar": [
   {
-   "t": 4.86,
+   "t": 4.72,
    "bas": 1
   }
  ],
@@ -149,7 +149,7 @@
   {
    "ifade": "araclar/tasvir-izle.js",
    "sonuc": {
-    "kare": 46,
+    "kare": 43,
     "enKotuTasmaPx": {
      "belgesel": 0,
      "heyecanli": 0,
@@ -172,7 +172,7 @@
  ],
  "mp3": [
   {
-   "t": 4.86,
+   "t": 4.73,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
   }
  ],

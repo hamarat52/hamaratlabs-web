@@ -53,51 +53,51 @@
  ],
  "olaylar": [
   {
-   "t": 4.73,
+   "t": 4.86,
    "bas": 1
   },
   {
-   "t": 6.3,
+   "t": 6.25,
    "bas": 0
   },
   {
-   "t": 7.63,
+   "t": 7.71,
    "bas": 0
   },
   {
-   "t": 8.67,
+   "t": 8.75,
    "tus": [
     3,
     "Enter"
    ]
   },
   {
-   "t": 10.3,
+   "t": 10.38,
    "tus": [
     3,
     " "
    ]
   },
   {
-   "t": 11.03,
+   "t": 11.02,
    "bas": 2
   }
  ],
  "mp3": [
   {
-   "t": 4.73,
+   "t": 4.86,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
   },
   {
-   "t": 6.3,
+   "t": 6.32,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-belgesel.mp3"
   },
   {
-   "t": 8.25,
+   "t": 8.34,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-tasarim-kadin.mp3"
   },
   {
-   "t": 11.12,
+   "t": 11.05,
    "url": "http://127.0.0.1:4872/audio/sesver/avatar-masalci.mp3"
   }
  ],

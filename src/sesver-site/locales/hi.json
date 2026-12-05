@@ -56,5 +56,6 @@
   "Aç; macOS sorarsa Aç de.": "खोलें; macOS पूछे तो फिर से Open चुनें।",
   "İlk açılışta gerekenleri indirir.": "पहली बार खुलने पर यह ज़रूरी चीज़ें खुद डाउनलोड करता है।",
   "En az 20 GB boş alan. Mac'te Apple Silicon ve macOS 14 gerekir; Intel'de kurulum başlamaz. 8 GB RAM önerilmez.": "कम से कम 20 GB ख़ाली जगह। Mac पर Apple Silicon और macOS 14 ज़रूरी हैं; Intel Mac पर इंस्टॉल शुरू नहीं होता। 8 GB RAM की सलाह नहीं दी जाती।",
-  "Ayrıntılı kurulum": "विस्तृत इंस्टॉल निर्देश"
+  "Ayrıntılı kurulum": "विस्तृत इंस्टॉल निर्देश",
+  "Gizlilik": "गोपनीयता"
 }

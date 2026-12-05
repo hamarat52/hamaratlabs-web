@@ -118,33 +118,33 @@
    "bas": 0
   },
   {
-   "t": 6.73,
+   "t": 6.65,
    "bas": 6
   },
   {
-   "t": 10.68,
+   "t": 10.85,
    "bas": 8
   },
   {
-   "t": 12.98,
+   "t": 13.23,
    "tus": [
     7,
     "Enter"
    ]
   },
   {
-   "t": 14.61,
+   "t": 14.87,
    "tus": [
     7,
     " "
    ]
   },
   {
-   "t": 15.73,
+   "t": 15.96,
    "bas": 4
   },
   {
-   "t": 19.73,
+   "t": 20.09,
    "bas": 5
   }
  ],
@@ -162,19 +162,19 @@
    "url": "http://127.0.0.1:4872/audio/sesver/demo-masalci.mp3"
   },
   {
-   "t": 10.72,
+   "t": 10.95,
    "url": "http://127.0.0.1:4872/audio/sesver/klon-demo.mp3"
   },
   {
-   "t": 12.74,
+   "t": 12.91,
    "url": "http://127.0.0.1:4872/audio/sesver/kaynak-ses.mp3"
   },
   {
-   "t": 15.74,
+   "t": 16.04,
    "url": "http://127.0.0.1:4872/audio/sesver/demo-belgesel.mp3"
   },
   {
-   "t": 19.85,
+   "t": 20.1,
    "url": "http://127.0.0.1:4872/audio/sesver/demo-heyecanli.mp3"
   }
  ],
