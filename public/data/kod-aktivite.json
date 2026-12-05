@@ -37555,5 +37555,95 @@
     "score": 70,
     "is_merge": false,
     "lines": 1877
+  },
+  {
+    "repo": "sesver",
+    "hash": "033af08f56",
+    "date": "2026-12-05T19:43:00+03:00",
+    "subject": "feat(guncelleme): 1.4.5 Windows'ta uygulama icinden \"Simdi guncelle\"",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2703
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be2a3a8431",
+    "date": "2026-12-05T20:30:43+03:00",
+    "subject": "feat(tema): Saate göre koyu tema + açılışta doğru tema (beyaz pencere yok)",
+    "score": 93,
+    "is_merge": false,
+    "lines": 780
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c1be9cc70e",
+    "date": "2026-12-05T20:36:44+03:00",
+    "subject": "merge: Koyu tema › Saate göre + açılışta doğru tema (feat/tema-saat)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "91788e67aa",
+    "date": "2026-12-05T20:36:44+03:00",
+    "subject": "docs(qa): tema-saat siberguvenlik kontrolü (GEÇER)",
+    "score": 27,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "sesver",
+    "hash": "6f8ed6d15e",
+    "date": "2026-12-05T20:37:11+03:00",
+    "subject": "Ses Klonlama: Referans ses tek kart ve Kütüphaneye ekle penceresi; Ses Oluştur'dan Dosya yükle kalktı",
+    "score": 60,
+    "is_merge": false,
+    "lines": 4169
+  },
+  {
+    "repo": "sesver",
+    "hash": "4eade96969",
+    "date": "2026-12-05T20:51:45+03:00",
+    "subject": "Merge feat/referans-ses into feat/uygulama-ici-guncelleme (1.4.5)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "27c8093c9b",
+    "date": "2026-12-05T21:12:47+03:00",
+    "subject": "docs(qa): tema-saat RAPOR — emülatör görüntüleri (Görünüm açık/koyu/sistem/saate göre, saat seçici, karo açık/koyu, 21:00 kendiliğinden geçiş, ön plana dönüş, soğuk açılış şeridi), testler, kararlar",
+    "score": 32,
+    "is_merge": false,
+    "lines": 126
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "5c22f8828b",
+    "date": "2026-12-05T21:12:47+03:00",
+    "subject": "feat(tema): Koyu tema › Saate göre — Açık · Koyu · Sistem · Saate göre; koyu 19:00–07:00 varsayılan, saat seçiciler, geçiş anında ve ön plana dönüşte yeniden hesap, karo «Saate göre · koyu 19:00–07:00», Android 13+ splash temaya uyar; eski dark_theme ile geri uyum, 22 yeni test",
+    "score": 94,
+    "is_merge": false,
+    "lines": 910
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "eb9de7aecb",
+    "date": "2026-12-05T21:17:36+03:00",
+    "subject": "chore(release): 0.3.38 (versionCode 43) — Koyu tema saate göre: belirlediğin saatlerde kendiliğinden koyu",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "501adcc2c0",
+    "date": "2026-12-05T21:17:36+03:00",
+    "subject": "docs(qa): tema-saat siberguvenlik (GEÇER)",
+    "score": 26,
+    "is_merge": false,
+    "lines": 26
   }
 ]
