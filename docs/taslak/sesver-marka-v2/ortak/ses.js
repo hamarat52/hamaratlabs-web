@@ -64,6 +64,8 @@
     el.preload = 'none';
     el.addEventListener('playing', function () {
       self.calan = self.aktif;
+      // Sayfadaki öbür ortamlar (tanıtım videosu) aynı anda konuşmasın.
+      document.querySelectorAll('audio, video').forEach(function (m) { if (m !== el) m.pause(); });
       self._durum();
       self._dongu();
     });
@@ -201,6 +203,7 @@
       for (var w = 0; w < cz.kelimeler.length; w += 1) {
         if (imlec >= cz.kelimeler[w].bas) kelime = w;
       }
+      var kw = cz.kelimeler[kelime];
       self.onKare({
         id: self.calan ? self.calan.id : null,
         level: level,
@@ -210,8 +213,8 @@
         time: t,
         duration: sure,
         progress: sure ? Math.min(1, t / sure) : 0,
-        kelime: kelime,
-        kelimeIci: Math.max(0, Math.min(1, (imlec - cz.kelimeler[kelime].bas) / (cz.kelimeler[kelime].son - cz.kelimeler[kelime].bas))),
+        kelime: kw ? kelime : -1,
+        kelimeIci: kw ? Math.max(0, Math.min(1, (imlec - kw.bas) / (kw.son - kw.bas))) : 0,
         kelimeler: cz.kelimeler
       });
       self.raf = requestAnimationFrame(tick);
@@ -224,7 +227,7 @@
 
   // Ortak bağlama: [data-avatar="id"] düğmeleri -> motor; aria-pressed, data-konusan kökte.
   window.sesleriBagla = function (kok, secenek) {
-    var sesler = window.SESVER_SESLER;
+    var sesler = secenek.liste || window.SESVER_SESLER.concat(window.SESVER_ORNEKLER || []);
     var motor = new SesMotoru({
       kok: secenek.kok,
       onKare: secenek.onKare,
@@ -239,7 +242,7 @@
     });
     kok.querySelectorAll('[data-avatar]').forEach(function (b) {
       var ses = sesler.filter(function (s) { return s.id === b.dataset.avatar; })[0];
-      b.setAttribute('aria-label', ses.ad + ' sesini dinle');
+      b.setAttribute('aria-label', ses.etiket || ses.ad + ' sesini dinle');
       b.setAttribute('aria-pressed', 'false');
       b.addEventListener('click', function () { motor.cal(ses); });
     });

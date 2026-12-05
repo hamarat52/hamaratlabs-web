@@ -195,6 +195,9 @@ def main():
                 rapor.setdefault('olaylar', []).append({'t': round(time.time() - t0, 2), 'tus': [st[1], key]})
             elif k == 'js':
                 rapor.setdefault('js', []).append({'ifade': st[1][:80], 'sonuc': ev(st[1])})
+            elif k == 'jsdosya':
+                with open(st[1]) as jf:
+                    rapor.setdefault('js', []).append({'ifade': st[1], 'sonuc': ev(jf.read())})
             elif k == 'hareket':
                 cdp('Emulation.setEmulatedMedia', features=[{'name': 'prefers-reduced-motion', 'value': st[1]}])
         origin = url.split('/', 3)[:3]
