@@ -1,0 +1,238 @@
+{
+ "url": "http://127.0.0.1:4873/1/sayfa/",
+ "genislik": 390,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 19,
+   "kelime_hero": 19,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Bir karaktere dokun. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Tasarlanan ses Ücretsiz indir Açık kaynak.",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, sese dönüşsün.",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 23,
+     "y": 772,
+     "w": 146,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 29,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 112,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 195,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "tasarim",
+     "ad": "Tarifle tasarlanmış sesi dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 278,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "ornek-belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 1199,
+      "w": 161,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 194,
+      "y": 1199,
+      "w": 172,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 1255,
+      "w": 138,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "kaynak",
+     "ad": "Kaynak kaydı dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 2495,
+      "w": 165,
+      "h": 231
+     },
+     "gorunur": false
+    },
+    {
+     "id": "klon",
+     "ad": "Klonla okunan yeni cümleyi dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 202,
+      "y": 2495,
+      "w": 165,
+      "h": 231
+     },
+     "gorunur": false
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 4044
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "araclar/tasvir-kutu.js",
+   "sonuc": {
+    "tasvirler": [
+     {
+      "id": "belgesel",
+      "kutu": {
+       "x": 28.5,
+       "y": 274.2,
+       "sag": 111.8,
+       "alt": 621.5
+      },
+      "cizim": {
+       "x": 37.3,
+       "y": 329.7,
+       "sag": 104.1,
+       "alt": 617.2
+      },
+      "icinde": true,
+      "kutuG": 83,
+      "kutuY": 347
+     },
+     {
+      "id": "heyecanli",
+      "kutu": {
+       "x": 111.8,
+       "y": 274.2,
+       "sag": 195,
+       "alt": 621.5
+      },
+      "cizim": {
+       "x": 120.5,
+       "y": 328.7,
+       "sag": 189,
+       "alt": 617.2
+      },
+      "icinde": true,
+      "kutuG": 83,
+      "kutuY": 347
+     },
+     {
+      "id": "masalci",
+      "kutu": {
+       "x": 195,
+       "y": 274.2,
+       "sag": 278.2,
+       "alt": 621.5
+      },
+      "cizim": {
+       "x": 203.2,
+       "y": 342.2,
+       "sag": 270.6,
+       "alt": 617.2
+      },
+      "icinde": true,
+      "kutuG": 83,
+      "kutuY": 347
+     },
+     {
+      "id": "tasarim",
+      "kutu": {
+       "x": 278.2,
+       "y": 274.2,
+       "sag": 361.5,
+       "alt": 621.5
+      },
+      "cizim": {
+       "x": 283.2,
+       "y": 324.7,
+       "sag": 357.1,
+       "alt": 619.3
+      },
+      "icinde": true,
+      "kutuG": 83,
+      "kutuY": 347
+     }
+    ],
+    "cakisma": []
+   }
+  }
+ ],
+ "kareler": [
+  "olcum/tur4-kare/taslak-hero-390.png"
+ ],
+ "mp3": [],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 12
+}

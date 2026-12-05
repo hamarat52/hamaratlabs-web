@@ -335,3 +335,131 @@ Her yeni basış öncekini susturuyor (basılı tek düğme). Video oynatma öl�
 2. Yaşlı Masalcı başlıklı pelerinle cinsiyetsiz mi okunuyor, yoksa örtülü bir kadın gibi mi? `docs/taslak/sesver-marka-v2/shots/perde3-konusma-390-masalci.png`
 3. React'e taşırken bugünkü 10 dilli arayüz korunacak mı? Korunursa ses kayıtları Türkçe kalır, yalnız arayüz metinleri çevrilir (bugünkü sayfadaki gibi). `docs/taslak/sesver-marka-v2/shots/sayfa-390-1.png`
 4. Dördüncü ses için "henüz boyanmamış, konuşunca boyanan tasvir" fikri anlaşılıyor mu? `docs/taslak/sesver-marka-v2/shots/perde3-pafta-390.png`
+
+---
+
+# Tur 4: React (2026-12-05)
+
+Karar (Yusuf): tur 3 taslağı onaylandı ("Güzel"). `hamaratlabs.com/sesver` React sayfası (`src/sesver-site/`) onaylı taslağın aynısı oldu: Perde ilk ekranı + 7 bölüm, aynı sıra. Dördüncü (boyanan) tasvir ve Yaşlı Masalcı olduğu gibi kaldı. Yayın yok; dal `design/sesver-hero`.
+
+## Ne değişti
+
+| dosya | ne |
+|---|---|
+| `src/sesver-site/SesVerSite.jsx` | yeniden yazıldı: Perde ilk ekranı ve 7 bölüm (taslaktaki sırayla), dil düzeni (`useLangState`, `?lang=`), `DownloadCta` sistem algılaması (399dceb ile aynı mantık, indirme adresleri aynı), tanıtım videosu (yalnız Türkçe arayüzde, tıklanmadan inmez) |
+| `src/sesver-site/sesler.js` (yeni) | ses verisinin tek kaynağı: `PERDE_SESLERI` (4 avatar kaydı, `metin` kayıtla birebir), `ORNEK_SESLER` (#nasil), `KLON_SESLERI` (#klon) |
+| `src/sesver-site/sesMotoru.js` (yeni) | `ortak/ses.js`'in ES modülü: tek `Audio`, açılışta ses isteği yok, aynı anda tek ses, video ile birbirini susturur, WebAudio seviye, hece tabanlı kelime izleme, hareket azaltma her karede canlı |
+| `src/sesver-site/perdeKare.js` (yeni) | `yon1.js` `PerdeTasvir` + `sayfa.js`'in #nasil ve #klon işleyicileri; SVG özniteliklerini kare kare doğrudan yazar (React'e durum yazılmaz) |
+| `src/sesver-site/Perde.jsx` (yeni) | dört tasvirin, imza işaretinin ve ortak SVG tanımlarının JSX'i (taslaktaki yollar aynen; id'ler `svp-` önekli) |
+| `src/sesver-site/perde.css` (yeni) | `yon1.css` + `sayfa.css`, bütün kurallar `.svp` altında (ana sitenin `index.css`'i sızmasın, bu sayfanınki dışarı çıkmasın) |
+| `src/sesver-site/locales/*.json` (10 dil) | yeni Türkçe metinlerin çevirisi (57 anahtar); eski sayfanın anahtarları kalktı |
+| `src/seo/routeMeta.js` | `PAGE_META['/sesver']`: başlık "SesVer · Yazdığın, sese dönüşsün.", açıklama taslaktaki meta; `routeMeta()` tema `bg #120d0a / fg #efe4cf` |
+| `src/App.jsx` | yalnız `/sesver` satırları: yükleme yedeği zemini `#fbf6ee` → `#120d0a` (koyu sayfadan önce krem parlama olmasın) ve yorum. İş tanımının yazma alanında yoktu; atlanırsa sayfa parçası inene kadar krem zemin görünür |
+| `public/audio/sesver/avatar-{belgesel,heyecanli,masalci,tasarim-kadin}.mp3` | taslaktan kopya; `avatar-yusuf-klon.mp3` hiçbir yere girmedi |
+| `public/fonts/sesver/` | `newsreader-baslik.woff2` (Yön 1 kesiti, 29 KB), `familjen-grotesk.woff2` (20 KB), `OFL-Newsreader.txt`, `OFL-FamiljenGrotesk.txt` |
+
+Kullanılmayan ama silinmeyen (import yok, üretim paketine girmiyor): `src/sesver-site/yon/HeroA.jsx`, `HeroB.jsx`, `HeroC.jsx`, `yon-a.css`, `yon-b.css`, `yon-c.css`, `useAvatarVoice.js`, `src/sesver-site/heroAvatars.js`, `src/sesver-site/sesver.css`. `?yon=` seçimi kalktı. `motion/react` SesVer sayfasından kalktı (paket bağımlılığı yerinde; başka sayfalar kullanıyor).
+
+`dist/assets/` taraması: `Hero[ABC]`, `sv-yon`, `avatar-yusuf-klon` izi 0 (bir `yon-b` eşleşmesi WingWire'ın kendi `data-yon-blok` özniteliği, SesVer'le ilgisiz). SesVer parçasında `useScroll`/`whileInView` 0, eski `sv-bars`/`sv-grad`/`sv-clone` sınıfları 0.
+
+`dist/sesver.html` ön-render: `<title>SesVer · Yazdığın, sese dönüşsün.</title>`, `<h1>Yazdığın, sese dönüşsün.</h1>`, `description` yeni metin, gövde `background:#120d0a;color:#efe4cf`.
+
+## Taslaktan bilerek ayrılan yerler
+
+- **Dil seçici:** taslakta yoktu. İlk ekranın sağ üstünde yer küre simgesi, üstünde görünmez yerel `<select>` (seçenek adları her dilin kendi adı). Görünür yazı eklemediği için ilk ekran kelime sayısı değişmedi (390'da 19, 1440'ta 20).
+- **Türkçe olmayan arayüz:** sesler Türkçe kalır. İlk ekranda adların altında bir satır: dinlenmede "Sesler Türkçe konuşur." (o dilde), konuşurken "Türkçe sesin çevirisi: “…”". #nasil'de levhadaki cümle Türkçe kalır (`lang="tr"`), altında aynı biçimde çevirisi. Tanıtım videosu (Türkçe dış ses ve altyazı) bugünkü gibi yalnız Türkçe arayüzde çizilir.
+- **Sağdan sola (ar):** sayfa `dir="rtl"`; perde ve ad satırı `dir="ltr"` tutuldu, tasvirlerin birbirine dönük dizilişi ve ad sırası bozulmasın. Klon kuralının çizgisi `border-inline-start`.
+- **README'ye göre düzeltilen iki ifade:** efekt listesi "Telefon, telsiz, eski radyo, megafon, yankı" → "Cızırtı, lo-fi, telefon, telsiz, yankı, megafon" (README'de "eski radyo" yok); "İnternet yalnız kurulumda ve ilk üretimde" → "İnternet kurulumda ve ilk üretimde" (README'ye göre açılışta isteğe bağlı sürüm denetimi de var, "yalnız" yanlış olurdu).
+- **Kurulum gereksinimi (README'den yeniden doğrulandı, `sesver/README.md` Mac Kurulum ve Sorun giderme):** "En az 20 GB boş alan. Mac'te Apple Silicon ve macOS 14 gerekir; Intel'de kurulum başlamaz. 8 GB RAM önerilmez." Kelime bütçesi taslağı aşmasın diye iki adım kısaldı: "yine Aç de" → "Aç de", "gerekenleri kendisi indirir" → "gerekenleri indirir". Sürüm numarası yok.
+- **Alt bilgi:** bugünkü sayfadaki hamaratlabs ana sayfa bağlantısı korundu ("© HamaratLabs" bağlantı), yanında GitHub. Bugünkü SesVer sayfasında gizlilik/destek bağlantısı yok (`public/sesver*` yok); yenisi de eklenmedi (soru 2).
+- **Yazı inceliği:** sitenin `index.css`'i `body`'ye `-webkit-font-smoothing: antialiased` veriyor, taslaktan ince görünüyordu; `.svp`'de tarayıcı varsayılanına döndü.
+- **`<use>` tuzağı:** tasarlanan sesin şekli bir kez tanımlanıp iki kez `<use>` ile çiziliyor. `<use>` klonlarına `.svp .hilal` gibi ata seçicili kurallar uymuyor (taslakta seçiciler atasızdı); ilk derlemede hilaller ve şerit siyah çıktı. Bu öğelerin sabit renkleri öznitelik olarak yazıldı.
+
+## Kareler (tur 4)
+
+| ne | yol |
+|---|---|
+| Taslak \| React, ilk ekran dinlenme | `shots/react-pafta-hero-390.png`, `shots/react-pafta-hero-1440.png` |
+| Taslak \| React, konuşurken (dört ses, telefon) | `shots/react-pafta-konusma-390-belgesel.png`, `-heyecanli.png`, `-masalci.png`, `-tasarim.png` |
+| Taslak \| React, konuşurken (masaüstü) | `shots/react-pafta-konusma-1440.png` |
+| Taslak \| React, bütün sayfa | `shots/react-pafta-sayfa-390-tam.png`, `shots/react-pafta-sayfa-1440-tam.png` |
+| React tek kareler | `shots/react-hero-*.png`, `shots/react-konusma-*.png`, `shots/react-sayfa-*-tam.png`, `shots/react-sayfa-390-nasil-konusma.png`, `shots/react-sayfa-390-klon-konusma.png` |
+| Diller (390) | `shots/react-pafta-diller-390.png` (en dinlenme, en konuşurken, ar dinlenme, ar konuşurken); tek tek `shots/react-dil-{en,ar}-390*.png`, tam sayfa `shots/react-dil-{en,ar}-390-tam.png` |
+
+Taslak ve React aynı adımlarla, aynı bekleme süreleriyle çekildi (tıklamadan 0,6 sn sonra 3 sn tasvir sınırı izlenir, hemen ardından kare). Taslak tarafının ham kareleri `olcum/tur4-kare/` (commit'lenmez).
+
+## Ölçümler (tur 4)
+
+Yöntem: `python3 araclar/dogrula-react.py` (taslak `araclar/sunucu.mjs`, React `npx serve -s dist`, eski derleme kopyası ayrı `serve`; başsız Chrome + CDP, `araclar/olc.py`). Özet `olcum/tur4-ozet.md` (`araclar/ozet-tur4.py`), ham ölçüler `olcum/tur4-*.json`. Sözlük denetimi `araclar/sozluk-denetle.py` (10 dil × 57 anahtar, eksik 0, fazla 0, yer tutucu/etiket bozuk 0, em dash 0). `olc.py` select sayımı düzeltildi: görünmez (opaklık 0) select'in metni artık görünen kelime sayılmıyor.
+
+### İlk ekran (dinlenme): taslak | React
+
+| taraf | genişlik | görünen kelime | indirme düğmesi | tasvir kutuları | çizim kutusunda | scrollWidth/innerWidth | açılışta mp3 | dış istek | konsol |
+|---|---|---|---|---|---|---|---|---|---|
+| taslak | 390 | 19 | Ücretsiz indir | 83×347 | hepsi | 390/390 | 0 | 0 | 0 |
+| taslak | 1440 | 20 | Mac için indir | 165×513 | hepsi | 1440/1440 | 0 | 0 | 0 |
+| React | 390 | 19 | Ücretsiz indir | 83×347 | hepsi | 390/390 | 0 | 0 | 0 |
+| React | 1440 | 20 | Mac için indir | 165×513 | hepsi | 1440/1440 | 0 | 0 | 0 |
+
+### Konuşurken (3 sn her karede tasvir sınırı): taslak | React
+
+| kare | taraf | çalan | inen mp3 | en kötü taşma px | çakışan kare | scrollWidth | konsol |
+|---|---|---|---|---|---|---|---|
+| konusma-390-belgesel | taslak / React | belgesel / belgesel | avatar-belgesel | 0 / 0 | 0 / 0 | 390 / 390 | 0 / 0 |
+| konusma-390-heyecanli | taslak / React | heyecanli / heyecanli | avatar-heyecanli | 0 / 0 | 0 / 0 | 390 / 390 | 0 / 0 |
+| konusma-390-masalci | taslak / React | masalci / masalci | avatar-masalci | 0 / 0 | 0 / 0 | 390 / 390 | 0 / 0 |
+| konusma-390-tasarim | taslak / React | tasarim / tasarim | avatar-tasarim-kadin | 0 / 0 | 0 / 0 | 390 / 390 | 0 / 0 |
+| konusma-1440 | taslak / React | tasarim / tasarim | avatar-tasarim-kadin | 0 / 0 | 0 / 0 | 1440 / 1440 | 0 / 0 |
+
+### Bütün sayfa: taslak | React
+
+| taraf | genişlik | ilk ekran kelime | sayfa kelime | sayfa boyu px | ekran | açılışta mp3 | sonda mp3 | scrollWidth | dış istek | konsol |
+|---|---|---|---|---|---|---|---|---|---|---|
+| taslak | 390 | 19 | 260 | 4044 | 4,79 | 0 | 0 | 390/390 | 0 | 0 |
+| taslak | 1440 | 20 | 252 | 4044 | 4,49 | 0 | 0 | 1440/1440 | 0 | 0 |
+| React | 390 | 19 | 260 | 4067 | 4,82 | 0 | 0 | 390/390 | 0 | 0 |
+| React | 1440 | 20 | 252 | 4044 | 4,49 | 0 | 0 | 1440/1440 | 0 | 0 |
+
+Telefonda +23 px: kurulum gereksinim notu Intel cümlesiyle 3 satıra çıktı. Bölüm başına kelime (React 390): ilk ekran 19, nasil 31, video 5, repertuvar 40, klon 49, yerel 38, kur 75, alt bilgi 3.
+
+### Etkileşimler (React)
+
+- İlk ekran, aynı oturumda sırayla (390 ve 1440 aynı): sunucuya bas → çalan sunucu; belgesele bas → sunucu sustu, belgesel; belgesele yine bas → sustu; tasarlanana Enter → tasarlanan; Boşluk → sustu; masalcıya bas → masalcı. Basılı düğme her adımda tek (`aria-pressed`). İnen mp3 sırası: avatar-heyecanli → avatar-belgesel → avatar-tasarim-kadin → avatar-masalci. Açılışta mp3 0, konsol 0.
+- Sayfa boyunca tek motor (390 ve 1440 aynı): ilk ekran belgesel → #nasil masalcı (belgesel sustu) → #klon klon → #klon kaynak Enter → Boşluk ile sustu → #nasil belgesel → video oynat düğmesi: ses sustu, video oynuyor → #nasil sunucu: video durdu, sunucu çalıyor → video yeniden oynat: ses sustu, video oynuyor. Konsol 0.
+- Hareket azaltma (`prefers-reduced-motion: reduce`, sayfa açılmadan önce): tasarlanan ses konuşurken 0,9 sn arayla hareket izi aynı (390 ve 1440), çalan belli (tasvir keskin, tam boyalı, ad kehribar). Aynı sınama hareketli kipte "farklı" veriyor.
+
+### Diller (React, 390)
+
+| dil | ilk ekran kelime | html lang/dir | h1 | scrollWidth/innerWidth | konuşurken çalan | sayfa kelime | sayfa boyu | konsol |
+|---|---|---|---|---|---|---|---|---|
+| en | 25 | en/ltr | What you write becomes speech. | 390/390 | heyecanli | 360 | 4194 | 0 |
+| ar | 23 | ar/rtl | ما تكتبه يصير صوتًا. | 390/390 | heyecanli | 322 | 3845 | 0 |
+
+Dil seçici: tr (parametresiz) → de (`?lang=de`, h1 "Was du schreibst, wird zu Sprache.", 390/390) → tr (parametresiz), konsol 0. Türkçe olmayan dillerde ilk ekran 20'yi, sayfa 300'ü aşıyor: İngilizce aynı bilgiyi Türkçeden çok kelimeyle söylüyor, üstüne "Sesler Türkçe konuşur." / çeviri satırları geliyor (soru 1). Karşılaştırma için bugünkü canlı sayfa İngilizcede 597 kelime.
+
+### Ağırlık: bugünkü canlı | React (yerel derleme)
+
+| sayfa | genişlik | açılışta aktarılan (ses/video hariç) | dosya | sayfa kelime (sonuna kadar) | dış istek |
+|---|---|---|---|---|---|
+| canlı (tr) | 390 | 271,4 KB | 14 | 417 | static.cloudflareinsights.com |
+| React (tr) | 390 | 268,3 KB | 10 | 260 | 0 |
+| canlı (tr) | 1440 | 353,5 KB | 14 | 436 | static.cloudflareinsights.com |
+| React (tr) | 1440 | 350,5 KB | 10 | 252 | 0 |
+| canlı (en) | 390 | 248,4 KB | 14 | 597 | static.cloudflareinsights.com |
+| React (en) | 390 | 243,4 KB | 11 | 360 | 0 |
+
+Ağırlık bugünküyle aynı düzeyde. SesVer parçası küçüldü (JS 13,1 → 11,3 KB, CSS 5,4 → 4,2 KB, `motion` parçaları yok), iki Perde fontu (49 KB) eklendi. Kalanın çoğu sitenin ortak kabuğu: index JS 115 KB, Geist fontları 45 KB (site geneli `index.html`/`index.css`, bu işin dışında). Canlıda Cloudflare'ın sunduğu sıkıştırma ile yerel `serve` sıkıştırması farklı; karşılaştırma kabadır. Canlıdaki dış istek (Cloudflare Web Analytics) yayın ortamından gelir, yerelde yoktur.
+
+### Diğer sayfalar: eski derleme | yeni derleme
+
+`/`, `/uretiyorum`, `/wingwire`, `/titimer`, 390 ve 1440: konsol 0 / 0, scrollWidth = innerWidth her ikisinde, sayfa boyu bire bir aynı (ör. `/` 6727 / 6727 px, `/titimer` 7643 / 7643 px). Tablo `olcum/tur4-ozet.md`.
+
+### Lint ve derleme
+
+`npx eslint src/sesver-site src/seo/routeMeta.js src/App.jsx`: 0 hata, 1 uyarı (App.jsx:58 `react-refresh/only-export-components`, değişiklikten önce de vardı). `npm run build`: geçti (`prerender-routes: 19 sayfa`).
+
+## Açık sorular (tur 4)
+
+1. Türkçe olmayan arayüzde ilk ekran 23-25 kelime, sayfa 322-360 kelime (Türkçede 19-20 ve 260). Bu kabul mü, yoksa öbür dillerde metin kısaltılsın mı (ör. repertuvar açıklamaları)? `docs/taslak/sesver-marka-v2/shots/react-pafta-diller-390.png`
+2. SesVer sayfasının alt bilgisinde gizlilik/destek bağlantısı bugün de yok (`public/sesver/gizlilik/` yok). Yayından önce SesVer için gizlilik sayfası eklensin mi? (Metni pm-sesver'den, README "Privacy policy / Gizlilik" bölümüne dayalı.) `docs/taslak/sesver-marka-v2/shots/react-sayfa-390-tam.png`
+3. Avatar kayıtları (`public/audio/sesver/avatar-*.mp3`) Yusuf'un son onayını bekliyordu; React'e girdiler. Yayın için onay var mı? `docs/taslak/sesver-marka-v2/shots/react-pafta-konusma-390-tasarim.png`

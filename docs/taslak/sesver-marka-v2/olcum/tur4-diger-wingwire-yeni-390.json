@@ -1,0 +1,32 @@
+{
+ "url": "http://127.0.0.1:4872/wingwire",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "({ sw: document.documentElement.scrollWidth, iw: innerWidth, sh: document.docume",
+   "sonuc": {
+    "sw": 390,
+    "iw": 390,
+    "sh": 4183
+   }
+  }
+ ],
+ "mp3": [],
+ "font": [
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "jetbrains-mono-latin-400-normal.woff2",
+  "jetbrains-mono-latin-ext-400-normal.woff2",
+  "plus-jakarta-sans-latin-400-normal.woff2",
+  "plus-jakarta-sans-latin-600-normal.woff2",
+  "plus-jakarta-sans-latin-800-normal.woff2",
+  "plus-jakarta-sans-latin-ext-400-normal.woff2",
+  "plus-jakarta-sans-latin-ext-600-normal.woff2",
+  "plus-jakarta-sans-latin-ext-800-normal.woff2",
+  "sora-latin-700-normal.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 23
+}

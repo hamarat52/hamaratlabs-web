@@ -1,0 +1,242 @@
+{
+ "url": "http://127.0.0.1:4873/1/sayfa/",
+ "genislik": 1440,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 20,
+   "kelime_hero": 20,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Bir karaktere dokun. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Tasarlanan ses Mac için indir Açık kaynak.",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, sese dönüşsün.",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 86,
+     "y": 616,
+     "w": 149,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 684,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 849,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1014,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "tasarim",
+     "ad": "Tarifle tasarlanmış sesi dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1179,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "ornek-belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 180,
+      "y": 1375,
+      "w": 161,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 351,
+      "y": 1375,
+      "w": 172,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 533,
+      "y": 1375,
+      "w": 138,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "kaynak",
+     "ad": "Kaynak kaydı dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 672,
+      "y": 2814,
+      "w": 282,
+      "h": 276
+     },
+     "gorunur": false
+    },
+    {
+     "id": "klon",
+     "ad": "Klonla okunan yeni cümleyi dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 978,
+      "y": 2814,
+      "w": 282,
+      "h": 276
+     },
+     "gorunur": false
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 4044
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "araclar/sayfa-kelime.js",
+   "sonuc": {
+    "kelime": 252,
+    "bolum": {
+     "ust": 20,
+     "nasil": 31,
+     "bolum--video": 5,
+     "repertuvar": 40,
+     "klon": 49,
+     "yerel": 39,
+     "kur": 65,
+     "ayak": 3
+    },
+    "aktarilan_kb": 219,
+    "ortam_kb": 0,
+    "dosyalar": [
+     "newsreader/newsreader-baslik.woff2 29.1",
+     "1/yon1.css 7.6",
+     "sayfa/sayfa.css 8.6",
+     "ortak/indir.js 1.7",
+     "ortak/veri.js 3.0",
+     "1/yon1.js 3.2",
+     "sayfa/sayfa.js 3.5",
+     "ortak/ses.js 9.5",
+     "familjen-grotesk/familjen-grotesk.woff2 20.2",
+     "video/sesver-tanitim-1.4.0-kapak.webp 110.3",
+     "1/isaret.svg 0.8"
+    ],
+    "scrollHeight": 4044,
+    "innerHeight": 900,
+    "ekran": 4.49,
+    "scrollWidth": 1440,
+    "innerWidth": 1440
+   }
+  },
+  {
+   "ifade": "document.querySelectorAll('.y1').forEach((e) => { e.style.minHeight = e.getBound",
+   "sonuc": 1
+  },
+  {
+   "ifade": "araclar/sayfa-kelime.js",
+   "sonuc": {
+    "kelime": 252,
+    "bolum": {
+     "ust": 20,
+     "nasil": 31,
+     "bolum--video": 5,
+     "repertuvar": 40,
+     "klon": 49,
+     "yerel": 39,
+     "kur": 65,
+     "ayak": 3
+    },
+    "aktarilan_kb": 219,
+    "ortam_kb": 0,
+    "dosyalar": [
+     "newsreader/newsreader-baslik.woff2 29.1",
+     "1/yon1.css 7.6",
+     "sayfa/sayfa.css 8.6",
+     "ortak/indir.js 1.7",
+     "ortak/veri.js 3.0",
+     "1/yon1.js 3.2",
+     "sayfa/sayfa.js 3.5",
+     "ortak/ses.js 9.5",
+     "familjen-grotesk/familjen-grotesk.woff2 20.2",
+     "video/sesver-tanitim-1.4.0-kapak.webp 110.3",
+     "1/isaret.svg 0.8"
+    ],
+    "scrollHeight": 4044,
+    "innerHeight": 900,
+    "ekran": 4.49,
+    "scrollWidth": 1440,
+    "innerWidth": 1440
+   }
+  },
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "window.scrollTo({ top: 0, behavior: 'instant' }); 1",
+   "sonuc": 1
+  }
+ ],
+ "kareler": [
+  "olcum/tur4-kare/taslak-sayfa-1440-tam.png"
+ ],
+ "mp3": [],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 12
+}

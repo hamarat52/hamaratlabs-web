@@ -1,0 +1,112 @@
+{
+ "url": "http://127.0.0.1:4872/sesver",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "heyecanli",
+    "calan": "heyecanli"
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "belgesel",
+    "calan": "belgesel"
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "-",
+    "calan": "-"
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "tasarim",
+    "calan": "tasarim"
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "-",
+    "calan": "-"
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "masalci",
+    "calan": "masalci"
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "t": 4.73,
+   "bas": 1
+  },
+  {
+   "t": 6.3,
+   "bas": 0
+  },
+  {
+   "t": 7.63,
+   "bas": 0
+  },
+  {
+   "t": 8.67,
+   "tus": [
+    3,
+    "Enter"
+   ]
+  },
+  {
+   "t": 10.3,
+   "tus": [
+    3,
+    " "
+   ]
+  },
+  {
+   "t": 11.03,
+   "bas": 2
+  }
+ ],
+ "mp3": [
+  {
+   "t": 4.73,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
+  },
+  {
+   "t": 6.3,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-belgesel.mp3"
+  },
+  {
+   "t": 8.25,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-tasarim-kadin.mp3"
+  },
+  {
+   "t": 11.12,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-masalci.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 16
+}

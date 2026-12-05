@@ -1,0 +1,114 @@
+{
+ "url": "https://hamaratlabs.com/sesver",
+ "genislik": 1440,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 58,
+   "kelime_hero": 49,
+   "kelime_nav": 9,
+   "kelimeler": "SesVer Nasıl çalışır Klonlama Neden yerel Ücretsiz indir Türkçe ses üretimi ses klonlama beta Yazdığın, sese dönüşsün. SesVer metnini kendi bilgisayarında doğal Türkçe sese çevirir. Hazır seslerden seç, tarif ederek yeni bir ses tasarla ya da kendi sesini klonla. Hesap yok, API anahtarı yok, bulut yok. Ücretsiz indir GitHub'da incele macOS Windows ücretsiz ve açık kaynak (MIT) Türkçe",
+   "h1": "Yazdığın,sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün",
+   "cta": null,
+   "avatarlar": [],
+   "konusan": null,
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 8960
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "araclar/sayfa-kelime.js",
+   "sonuc": {
+    "kelime": 167,
+    "bolum": {
+     "diger": 8,
+     "ust": 49,
+     "nasil": 47,
+     "klon": 61,
+     "sv-foot": 2
+    },
+    "aktarilan_kb": 353.5,
+    "ortam_kb": 0,
+    "dosyalar": [
+     "fonts/geist-latin.woff2 28.9",
+     "beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 0.0",
+     "assets/index-Cf9jMt1_.css 12.6",
+     "fonts/geist-latin-ext.woff2 16.4",
+     "assets/index-HQWXi2DY.js 114.7",
+     "assets/SesVerSite-O2L5P0E0.js 13.1",
+     "assets/use-motion-value-DoVTtaTj.js 0.5",
+     "assets/react-CwVK6lcJ.js 41.9",
+     "assets/use-combine-values-CDb1Xr7s.js 0.5",
+     "assets/SesVerSite-CcxmFTp9.css 5.4",
+     "cdn-cgi/rum? 0.3",
+     "hamaratlabs.com/favicon.svg 1.0",
+     "brand/hamaratlabs-logo-main.svg 6.0",
+     "sesver/sesver-tanitim-1.4.0-kapak.webp 110.3"
+    ],
+    "scrollHeight": 8960,
+    "innerHeight": 900,
+    "ekran": 9.96,
+    "scrollWidth": 1440,
+    "innerWidth": 1440
+   }
+  },
+  {
+   "ifade": "window.scrollTo(0, document.body.scrollHeight); 1",
+   "sonuc": 1
+  },
+  {
+   "ifade": "araclar/sayfa-kelime.js",
+   "sonuc": {
+    "kelime": 436,
+    "bolum": {
+     "diger": 119,
+     "nasil": 60,
+     "klon": 61,
+     "yerel": 69,
+     "kur": 125,
+     "sv-foot": 2
+    },
+    "aktarilan_kb": 353.5,
+    "ortam_kb": 0,
+    "dosyalar": [
+     "fonts/geist-latin.woff2 28.9",
+     "beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 0.0",
+     "assets/index-Cf9jMt1_.css 12.6",
+     "fonts/geist-latin-ext.woff2 16.4",
+     "assets/index-HQWXi2DY.js 114.7",
+     "assets/SesVerSite-O2L5P0E0.js 13.1",
+     "assets/use-motion-value-DoVTtaTj.js 0.5",
+     "assets/react-CwVK6lcJ.js 41.9",
+     "assets/use-combine-values-CDb1Xr7s.js 0.5",
+     "assets/SesVerSite-CcxmFTp9.css 5.4",
+     "cdn-cgi/rum? 0.3",
+     "hamaratlabs.com/favicon.svg 1.0",
+     "brand/hamaratlabs-logo-main.svg 6.0",
+     "sesver/sesver-tanitim-1.4.0-kapak.webp 110.3"
+    ],
+    "scrollHeight": 8960,
+    "innerHeight": 900,
+    "ekran": 9.96,
+    "scrollWidth": 1440,
+    "innerWidth": 1440
+   }
+  }
+ ],
+ "mp3": [],
+ "font": [
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2"
+ ],
+ "dis_istek": [
+  "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+ ],
+ "istek_sayisi": 16
+}

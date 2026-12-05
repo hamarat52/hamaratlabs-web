@@ -1,0 +1,28 @@
+{
+ "url": "http://127.0.0.1:4872/titimer",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "({ sw: document.documentElement.scrollWidth, iw: innerWidth, sh: document.docume",
+   "sonuc": {
+    "sw": 390,
+    "iw": 390,
+    "sh": 7643
+   }
+  }
+ ],
+ "mp3": [],
+ "font": [
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "kalam-400.woff2",
+  "kalam-700.woff2",
+  "nunito-400.woff2",
+  "nunito-700.woff2",
+  "nunito-800.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 16
+}

@@ -1,0 +1,231 @@
+{
+ "url": "http://127.0.0.1:4872/sesver?lang=en",
+ "genislik": 390,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 25,
+   "kelime_hero": 25,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer What you write becomes speech. Tap a character. Documentary Narrator Excited Host Old Storyteller Designed voice The voices speak Turkish. Download free Open source.",
+   "h1": "What you write becomes speech.",
+   "h1_gorunur": true,
+   "title": "SesVer · What you write becomes speech.",
+   "cta": {
+    "metin": "Download free",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 23,
+     "y": 772,
+     "w": 157,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Listen to Documentary Narrator",
+     "basili": "false",
+     "kutu": {
+      "x": 29,
+      "y": 273,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Listen to Excited Host",
+     "basili": "false",
+     "kutu": {
+      "x": 112,
+      "y": 273,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Listen to Old Storyteller",
+     "basili": "false",
+     "kutu": {
+      "x": 195,
+      "y": 273,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "tasarim",
+     "ad": "Listen to the voice designed from a description",
+     "basili": "false",
+     "kutu": {
+      "x": 278,
+      "y": 273,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "ornek-belgesel",
+     "ad": "Listen to Documentary Narrator",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 1327,
+      "w": 203,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-heyecanli",
+     "ad": "Listen to Excited Host",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 1383,
+      "w": 133,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-masalci",
+     "ad": "Listen to Old Storyteller",
+     "basili": "false",
+     "kutu": {
+      "x": 167,
+      "y": 1383,
+      "w": 146,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "kaynak",
+     "ad": "Listen to the source recording",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 2378,
+      "w": 165,
+      "h": 250
+     },
+     "gorunur": false
+    },
+    {
+     "id": "klon",
+     "ad": "Listen to the new sentence read by the clone",
+     "basili": "false",
+     "kutu": {
+      "x": 202,
+      "y": 2378,
+      "w": 165,
+      "h": 250
+     },
+     "gorunur": false
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 4194
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "({ lang: document.documentElement.lang, dir: document.documentElement.dir, url: ",
+   "sonuc": {
+    "lang": "en",
+    "dir": "ltr",
+    "url": "?lang=en",
+    "h1": "What you write becomes speech.",
+    "title": "SesVer · What you write becomes speech.",
+    "sw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "heyecanli",
+    "calan": "heyecanli"
+   }
+  },
+  {
+   "ifade": "document.querySelectorAll('.y1').forEach((e) => { e.style.minHeight = e.getBound",
+   "sonuc": 1
+  },
+  {
+   "ifade": "araclar/sayfa-kelime.js",
+   "sonuc": {
+    "kelime": 360,
+    "bolum": {
+     "ust": 34,
+     "nasil": 59,
+     "repertuvar": 52,
+     "klon": 58,
+     "yerel": 50,
+     "kur": 104,
+     "ayak": 3
+    },
+    "aktarilan_kb": 243.4,
+    "ortam_kb": 55.7,
+    "dosyalar": [
+     "fonts/geist-latin.woff2 28.9",
+     "fonts/geist-latin-ext.woff2 16.4",
+     "assets/index-DonBM6Dr.js 114.8",
+     "assets/index-Cf9jMt1_.css 12.6",
+     "assets/SesVerSite-tmkCGGdI.js 11.3",
+     "assets/SesVerSite-CiBFWUGK.css 4.2",
+     "127.0.0.1:4872/favicon.svg 1.0",
+     "sesver/newsreader-baslik.woff2 29.1",
+     "sesver/familjen-grotesk.woff2 20.2",
+     "assets/en-DNsZBs1y.js 2.9",
+     "127.0.0.1:4872/favicon.svg 0.3"
+    ],
+    "scrollHeight": 4194,
+    "innerHeight": 844,
+    "ekran": 4.97,
+    "scrollWidth": 390,
+    "innerWidth": 390
+   }
+  },
+  {
+   "ifade": "window.scrollTo({ top: 0, behavior: 'instant' }); 1",
+   "sonuc": 1
+  }
+ ],
+ "kareler": [
+  "shots/react-dil-en-390.png",
+  "shots/react-dil-en-390-konusma.png",
+  "shots/react-dil-en-390-tam.png"
+ ],
+ "olaylar": [
+  {
+   "t": 5.68,
+   "bas": 1
+  }
+ ],
+ "mp3": [
+  {
+   "t": 5.68,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 13
+}
