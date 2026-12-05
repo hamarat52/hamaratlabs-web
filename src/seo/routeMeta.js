@@ -25,8 +25,12 @@ export const HOME_META = {
 
 // Kendi başlığını kendi bileşeninde koyan sayfalar. Bileşenler TITLE/DESC sabitlerini buradan alır.
 export const PAGE_META = {
-  // src/sesver-site/SesVerSite.jsx (t(TITLE) ile arayüz diline çevrilir; anahtar bu Türkçe metindir)
-  '/sesver': { title: 'SesVer · Yazdığın, kendi bilgisayarında sese dönüşsün' },
+  // src/sesver-site/SesVerSite.jsx (t(TITLE) ile arayüz diline çevrilir; anahtar bu Türkçe metindir).
+  // Açıklama Perde ilk ekranıyla aynı söz (taslak: docs/taslak/sesver-marka-v2/1/sayfa/_kaynak.html).
+  '/sesver': {
+    title: 'SesVer · Yazdığın, sese dönüşsün.',
+    description: 'SesVer metnini kendi bilgisayarında Türkçe sese çevirir. Ücretsiz, açık kaynak, Windows ve Mac.'
+  },
   // src/wingwire-site/WingWireSite.jsx
   '/wingwire': {
     title: 'WingWire · Masadan kalk',
@@ -227,19 +231,17 @@ export function metaForPath(path, data) {
   }
 
   if (path === '/sesver') {
-    // Metinler: SesVerSite.jsx → Hero. data.js kaydı yoksa (ad değişirse) hero metniyle devam edilir.
+    // Metinler: SesVerSite.jsx → Hero (h1) ve PAGE_META (başlık, açıklama); maddeler data.js kaydından.
     const app = data.FEATURED.find(a => a.name === 'SesVer');
-    const lead =
-      'SesVer metnini kendi bilgisayarında doğal Türkçe sese çevirir. Hazır seslerden seç, tarif ederek yeni bir ses tasarla ya da kendi sesini klonla. Hesap yok, API anahtarı yok, bulut yok.';
     return base(path, {
       title: PAGE_META[path].title,
-      description: clipText(app?.lead || lead),
+      description: PAGE_META[path].description,
       manages: ['title'],
       h1: 'Yazdığın, sese dönüşsün.',
-      lead,
+      lead: PAGE_META[path].description,
       points: app?.points || [],
       links: app?.download ? [{ href: app.download, label: app.downloadLabel || 'İndir', external: true }] : [],
-      theme: { bg: '#fbf6ee', fg: '#231a14' } // sesver.css --sv-bg, --sv-ink
+      theme: { bg: '#120d0a', fg: '#efe4cf' } // perde.css --oda, --yazi
     });
   }
   if (path === '/wingwire') {
