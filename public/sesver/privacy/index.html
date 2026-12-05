@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SesVer: Privacy</title><meta name="robots" content="index,follow">
+<style>body{font:16px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;color:#231a14;background:#FBF6EE}h1{font-size:28px;line-height:1.25}h2{font-size:20px;margin-top:28px}a{color:#9E2118}ul{padding-left:22px}li{margin:4px 0}code{font-size:14px;background:rgba(0,0,0,.06);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}nav{font-size:14px;margin-bottom:24px}@media (prefers-color-scheme: dark){body{color:#F8E1A0;background:#120D0A}a{color:#F2C14E}code{background:rgba(255,255,255,.08)}}</style>
+</head><body><nav><a href="/sesver">SesVer</a> · <a href="/sesver/gizlilik/">Türkçe</a> · <a href="/sesver/privacy/">English</a></nav>
+<h1>SesVer Privacy</h1>
+<p>This text applies to SesVer 1.4.5. Last updated: 5 December 2026.</p>
+<h2>In short</h2>
+<p>SesVer runs on your computer. The text you type, your voice recordings and the audio you generate are never sent anywhere. There is no account. There is no telemetry and no analytics.</p>
+<h2>When does SesVer connect to the internet?</h2>
+<p>Only in these cases:</p>
+<ul>
+<li><strong>During setup:</strong> Python, the required packages and, on Windows with an NVIDIA graphics card, PyTorch are downloaded (GitHub, PyPI, download.pytorch.org). Every file is checked against a known SHA-256 value. After an update that changes the packages, only the changed packages are downloaded.
+</li>
+<li><strong>On the first &quot;Generate&quot;:</strong> the VoxCPM2 voice model is downloaded once from Hugging Face (about 5 GB, fixed model revision). After that the copy on your computer is used.
+</li>
+<li><strong>On the first use of &quot;Transcribe automatically&quot;:</strong> the transcription model is downloaded once from Hugging Face.
+</li>
+<li><strong>Only if you click them:</strong> &quot;Download Fast Mode&quot; and &quot;Enable acceleration&quot; download their own files.
+</li>
+<li><strong>Update check:</strong> each time SesVer starts, it asks GitHub whether there is a new version. It is a single request with no body; only the app name and version are sent. &quot;Check for updates now&quot; makes the same request.
+<ul>
+<li>To turn it off: untick &quot;Check for updates at startup&quot; in the Windows installer, or turn it off later in Settings.
+</li>
+<li>&quot;Update now&quot; (only in SesVer installed with the Windows installer) downloads the new installer from GitHub only when you click it; the file is checked with SHA-256 before it runs.
+</li></ul>
+</li></ul>
+<p>The servers contacted see your IP address and the name of the requested file; their own privacy policies apply: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a>, <a href="https://policies.python.org/pypi.org/Privacy-Notice/" rel="noopener">PyPI</a>, <a href="https://www.linuxfoundation.org/legal/privacy-policy" rel="noopener">PyTorch / Linux Foundation</a>, <a href="https://huggingface.co/privacy" rel="noopener">Hugging Face</a>.</p>
+<h2>Where is your data kept?</h2>
+<ul>
+<li><strong>Your own voices</strong> (<code>voices/seslerim</code>), <strong>the audio you generate</strong> (<code>outputs</code>) and your settings stay in the SesVer folder. Windows: <code>%LOCALAPPDATA%\Programs\SesVer</code>. Mac: <code>~/Library/Application Support/SesVer</code>.
+</li>
+<li>SesVer&#x27;s interface runs only on this computer (<code>127.0.0.1</code>); no share link is opened.
+</li>
+<li><strong>The microphone</strong> turns on only after you choose &quot;Record with microphone&quot; and allow it. Recordings and files you add go to SesVer&#x27;s temporary folder; files unused for 2 hours are deleted, and everything is deleted when SesVer closes. The microphone you chose is remembered so it is preselected next time; nothing else is stored. You can withdraw the permission at any time in your operating system&#x27;s privacy settings.
+</li>
+<li><strong>Error reports</strong> are never sent automatically. If you click &quot;Send error report&quot;, you see the report first; &quot;Open in email app&quot; opens a draft in your own email app, and you send it yourself. Home folder paths, email addresses and access keys are masked in the report.
+</li></ul>
+<h2>What remains after uninstalling?</h2>
+<ul>
+<li><strong>Windows</strong> (Settings &gt; Apps &gt; SesVer &gt; Uninstall): your own voices, the audio you generated and the settings file are not deleted. You are asked what to do with the downloaded Python environment and packages (about 3 GB): Keep or Delete.
+</li>
+<li><strong>Mac:</strong> when you delete SesVer from Applications, the <code>~/Library/Application Support/SesVer</code> folder (your voices, generated audio, Python environment) stays; delete it yourself if you want.
+</li>
+<li><strong>On both systems</strong> the downloaded voice models (about 5 GB) stay in the Hugging Face cache folder (<code>~/.cache/huggingface</code>, on Windows <code>%USERPROFILE%\.cache\huggingface</code>); you can delete it yourself.
+</li></ul>
+<h2>Note on the Mac version</h2>
+<p>The Mac download is currently SesVer 1.4.0 (1.4.5 is waiting for Apple&#x27;s approval). Version 1.4.0 has no microphone recording, no &quot;Check for updates now&quot; button and no automatic deletion of temporary files. When it connects to the internet and where your data is kept are the same.</p>
+<h2>This website</h2>
+<p>This text is about the app. The hamaratlabs.com/sesver page itself writes no cookies, only stores your chosen language in your browser, downloads the audio samples and the video only when you click them, and uses cookie-free Cloudflare Web Analytics to count page visits (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare privacy policy</a>).</p>
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:hermes.agent.hamarat@gmail.com">hermes.agent.hamarat@gmail.com</a></p>
+<p>SesVer is an open source app made by HamaratLabs. Full technical list: <a href="https://github.com/hamarat52/sesver#privacy-policy" rel="noopener">github.com/hamarat52/sesver#privacy-policy</a></p>
+</body></html>
