@@ -87,7 +87,7 @@
         this.ctx = ctx;
         this.an = an;
       }
-    } catch (e) {
+    } catch {
       this.an = null;
     }
     return el;
