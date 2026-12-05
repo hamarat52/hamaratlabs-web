@@ -1,0 +1,125 @@
+{
+ "url": "http://127.0.0.1:4871/1/",
+ "genislik": 390,
+ "olcumler": {
+  "konusma": {
+   "kelime": 16,
+   "kelime_hero": 16,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Tasarlanan ses Ücretsiz indir Açık kaynak.",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Perde",
+   "cta": {
+    "metin": "Ücretsiz indir",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 23,
+     "y": 772,
+     "w": 146,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 29,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 112,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 195,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "tasarim",
+     "ad": "Tarifle tasarlanmış sesi dinle",
+     "basili": "true",
+     "kutu": {
+      "x": 278,
+      "y": 274,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "tasarim",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 844
+  }
+ },
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.17,
+   "bas": 3
+  }
+ ],
+ "js": [
+  {
+   "ifade": "araclar/tasvir-izle.js",
+   "sonuc": {
+    "kare": 36,
+    "enKotuTasmaPx": {
+     "belgesel": 0,
+     "heyecanli": 0,
+     "masalci": 0,
+     "tasarim": 0
+    },
+    "cakismaKaresi": 0
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "tasarim",
+    "calan": "tasarim"
+   }
+  }
+ ],
+ "kareler": [
+  "shots/perde3-konusma-390-tasarim.png"
+ ],
+ "mp3": [
+  {
+   "t": 4.17,
+   "url": "http://127.0.0.1:4871/ses/avatar-tasarim-kadin.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 11
+}
