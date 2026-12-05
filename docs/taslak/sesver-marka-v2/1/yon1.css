@@ -1,4 +1,4 @@
-/* Yön 1 · Perde: tek perdeci, bütün karakterlerin sesi.
+/* Perde: tek perdeci, bütün karakterlerin sesi.
    Karanlık oda, kandille aydınlanan perde, saydam boyalı deriden oyma tasvirler.
    Fontlar: Newsreader (optik boy 72, ağırlık 380; başlık ve imza), Familjen Grotesk (ad, düğme, not). */
 @font-face { font-family: 'Newsreader Baslik'; src: url('../fontlar/dosyalar/newsreader/newsreader-baslik.woff2') format('woff2'); font-weight: 380; font-display: swap; }
@@ -14,9 +14,10 @@
   --yazi-soluk: #a8957b;
   --kehribar: #f2c14e;
   --kontur: #1a0f09;
-  --civit: #22357f;
-  --lal: #b3261e;
-  --yesil: #2d6a43;
+  --civit: #2a3c7c;
+  --lal: #9c2b22;
+  --yesil: #2f6345;
+  --firuze: #1d6f73;
   --pad: clamp(18px, 6vw, 88px);
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -31,59 +32,67 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .imza__isaret { width: 32px; height: 32px; }
 .imza__perde { fill: var(--isik-orta); }
 .imza__tasvir { fill: var(--civit); stroke: var(--kontur); stroke-width: 1.2; }
+.imza__goz { fill: var(--isik-ic); }
 
 .govde { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: 'baslik' 'perde' 'eylem'; align-content: space-between; gap: 18px; padding: 10px var(--pad) 22px; }
 .baslik { grid-area: baslik; font-family: 'Newsreader Baslik', Georgia, serif; font-weight: 380; font-size: clamp(44px, 12.6vw, 112px); line-height: 1.02; letter-spacing: -0.012em; }
 
 /* Perde: ahşap çerçeve, arkadan kandil ışığı, altta tasvirlerin durduğu peşdahta. */
 .perde-alan { grid-area: perde; display: grid; gap: 10px; }
-.perde { position: relative; aspect-ratio: 10 / 11; border-radius: 4px; overflow: hidden;
+.perde { position: relative; aspect-ratio: 20 / 23; border-radius: 4px; overflow: hidden;
   background:
     repeating-linear-gradient(90deg, rgba(120, 72, 20, 0.05) 0 1px, transparent 1px 3px),
     radial-gradient(ellipse 70% 62% at 50% 40%, var(--isik-ic) 0%, var(--isik-orta) 48%, var(--isik-dis) 100%);
   box-shadow: 0 0 0 7px var(--ahsap), 0 0 0 8px #3d2a1b, 0 30px 80px -30px rgba(242, 193, 78, 0.35); }
 .ipucu { position: absolute; left: 14px; top: 11px; font-size: 14px; color: rgba(26, 15, 9, 0.72); transition: opacity 0.3s ease; }
 .y1:not([data-aktif='']) .ipucu { opacity: 0; }
-.seki { position: absolute; left: 0; right: 0; bottom: 0; height: 5.5%; background: var(--ahsap); }
-.tasvirler { position: absolute; left: 1%; right: 1%; bottom: 5.5%; top: 8%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; }
+.seki { position: absolute; left: 0; right: 0; bottom: 0; height: 5%; background: var(--ahsap); }
+/* Dört eşit dokunma kutusu; her tasvirin çizimi kendi kutusunun içinde kalır (svg taşmayı keser). */
+.tasvirler { position: absolute; left: 1.5%; right: 1.5%; bottom: 5%; top: 7%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: end; }
 .tasvir { height: 100%; display: flex; align-items: flex-end; justify-content: center; min-height: 44px;
-  filter: blur(1.4px); opacity: 0.8; transition: filter 0.28s ease, opacity 0.28s ease; -webkit-tap-highlight-color: transparent; }
-.tasvir svg { width: 100%; height: 100%; overflow: visible; }
-@media (hover: hover) { .tasvir:hover { filter: blur(0.5px); opacity: 0.92; } }
+  filter: blur(1.3px); opacity: 0.82; transition: filter 0.28s ease, opacity 0.28s ease; -webkit-tap-highlight-color: transparent; }
+.tasvir svg { width: 100%; height: 100%; overflow: hidden; }
+@media (hover: hover) { .tasvir:hover { filter: blur(0.5px); opacity: 0.94; } }
 /* Konuşan tasvir perdeye yapışır: gölgesi keskinleşir. */
 .tasvir[aria-pressed='true'] { filter: none; opacity: 1; }
-.tasvir:focus-visible { outline-offset: -6px; filter: none; }
+.tasvir:focus-visible { outline-offset: -4px; filter: none; }
 
-.deri, .ikinci, .koyu, .sakal { stroke: var(--kontur); stroke-width: 1.8; stroke-linejoin: round; fill-opacity: 0.9; }
+/* Boyalı deri: ana renk, ikinci renk (yaka, şapka, etek bandı), koyu (ayakkabı, kemer, saç). */
+.deri, .ikinci, .koyu { stroke: var(--kontur); stroke-width: 1.6; stroke-linejoin: round; fill-opacity: 0.86; }
+.ince { stroke-width: 1; }
 .oy { fill: url(#oyma); }
 .oy-iri { fill: url(#oyma-iri); }
-.goz { fill: var(--isik-ic); stroke: var(--kontur); stroke-width: 1; }
-/* Her tasvir kendi boyalı derisinden: ana renk, ikinci renk (yaka, şapka, pantolon), koyu (ayakkabı, kemer). */
-.tasvir[data-avatar='belgesel'] .deri { fill: var(--civit); }
-.tasvir[data-avatar='belgesel'] .ikinci { fill: #c98a2b; }
-.tasvir[data-avatar='belgesel'] .koyu { fill: #17214f; }
-.tasvir[data-avatar='heyecanli'] .deri { fill: var(--lal); }
-.tasvir[data-avatar='heyecanli'] .ikinci { fill: #d9a32c; }
-.tasvir[data-avatar='heyecanli'] .koyu { fill: #4a120d; }
-.tasvir[data-avatar='masalci'] .deri { fill: var(--yesil); }
-.tasvir[data-avatar='masalci'] .ikinci { fill: #8a3b1c; }
-.tasvir[data-avatar='masalci'] .koyu { fill: #1e472d; }
-.sakal { fill: #efe2bf; }
-.mik { fill: #2a1d14; stroke: var(--kontur); stroke-width: 1.4; }
-.mik-ag { stroke: #6b5a48; stroke-width: 1; }
-.imza__goz { fill: var(--isik-ic); }
-.cubuk { stroke: var(--kontur); stroke-width: 3; stroke-linecap: round; fill: none; }
+.hilal, .delik circle { fill: var(--isik-ic); }
+.goz { fill: var(--isik-ic); stroke: var(--kontur); stroke-width: 0.9; }
+.cizgi { fill: none; stroke: var(--kontur); stroke-width: 1.1; stroke-linecap: round; }
+.cubuk { stroke: var(--kontur); stroke-width: 2.6; stroke-linecap: round; fill: none; }
 .mafsal { fill: var(--kontur); }
+.mik { fill: #2a1d14; stroke: var(--kontur); stroke-width: 1.2; }
+.mik-ag { stroke: #7a6650; stroke-width: 0.9; }
+.tasvir[data-avatar='belgesel'] .deri { fill: var(--civit); }
+.tasvir[data-avatar='belgesel'] .ikinci { fill: #b98a3a; }
+.tasvir[data-avatar='belgesel'] .koyu { fill: #151d45; }
+.tasvir[data-avatar='heyecanli'] .deri { fill: var(--lal); }
+.tasvir[data-avatar='heyecanli'] .ikinci { fill: #c99a35; }
+.tasvir[data-avatar='heyecanli'] .koyu { fill: #3d110c; }
+.tasvir[data-avatar='masalci'] .deri { fill: var(--yesil); }
+.tasvir[data-avatar='masalci'] .ikinci { fill: #87401f; }
+.tasvir[data-avatar='masalci'] .koyu { fill: #1b3d29; }
 
-.tabure { fill: #4a2e17; stroke: var(--kontur); stroke-width: 1.6; }
-.kitap { fill: #e9d3a1; stroke: var(--kontur); stroke-width: 1.8; stroke-linejoin: round; }
-.kitap-cizgi { stroke: var(--kontur); stroke-width: 1.4; }
+/* Tasarlanan ses: aynı şekil iki kez (use). Altta ham deri + kesim izi, üstte boya (konuşurken aşağıdan işler). */
+.tasvir use { stroke: var(--kontur); stroke-width: 1.6; stroke-linejoin: round; fill-opacity: 0.86; }
+.tasvir use.ham { --r1: #e2c38c; --r2: #d3ae74; --r3: #c49d62; stroke-dasharray: 3 2.2; stroke-width: 1.2; }
+.tasvir use.boya { --r1: var(--firuze); --r2: #3a2416; --r3: #123f42; }
+.kulaklik { fill: none; stroke: var(--kontur); stroke-width: 2.4; stroke-linecap: round; }
+.kesim { fill: rgba(233, 205, 150, 0.22); stroke: rgba(26, 15, 9, 0.55); stroke-width: 1; stroke-dasharray: 4 3; transition: opacity 0.3s ease; }
+.tasvir[data-avatar='tasarim'][aria-pressed='true'] .kesim { opacity: 0.35; }
 
-.adlar { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; font-size: 14px; line-height: 1.2; color: var(--yazi-soluk); padding: 6px 3% 0; }
-.adlar li { transition: color 0.2s ease; }
+.adlar { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; font-size: 13.5px; line-height: 1.2; color: var(--yazi-soluk); padding: 6px 1.5% 0; }
+.adlar li { transition: color 0.2s ease; padding: 0 2px; }
 .y1[data-aktif='belgesel'] [data-ad='belgesel'],
 .y1[data-aktif='heyecanli'] [data-ad='heyecanli'],
-.y1[data-aktif='masalci'] [data-ad='masalci'] { color: var(--kehribar); }
+.y1[data-aktif='masalci'] [data-ad='masalci'],
+.y1[data-aktif='tasarim'] [data-ad='tasarim'] { color: var(--kehribar); }
 
 .eylem { grid-area: eylem; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .indir { display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; background: var(--kehribar); color: #1a120c; font-size: 17px; font-weight: 600; text-decoration: none; border-radius: 3px; }
@@ -94,8 +103,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .ust { padding-top: 30px; }
   .imza { font-size: 31px; }
   .imza__isaret { width: 36px; height: 36px; }
-  .govde { grid-template-columns: minmax(0, 1fr) minmax(0, 640px); grid-template-areas: 'baslik perde' 'eylem perde'; grid-template-rows: auto auto; align-content: center; column-gap: 72px; row-gap: 36px; padding-bottom: 52px; }
-  .baslik { align-self: end; font-size: clamp(84px, 7.4vw, 116px); }
+  .govde { grid-template-columns: minmax(0, 1fr) minmax(0, 680px); grid-template-areas: 'baslik perde' 'eylem perde'; grid-template-rows: auto auto; align-content: center; column-gap: 64px; row-gap: 36px; padding-bottom: 52px; }
+  .baslik { align-self: end; font-size: clamp(84px, 7.2vw, 112px); }
   .eylem { align-self: start; }
   .perde-alan { align-self: center; }
   .perde { aspect-ratio: 7 / 6; }
@@ -104,5 +113,5 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tasvir, .ipucu, .adlar li { transition: none; }
+  .tasvir, .ipucu, .adlar li, .kesim { transition: none; }
 }
