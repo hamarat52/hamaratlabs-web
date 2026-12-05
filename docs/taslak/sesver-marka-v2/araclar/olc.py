@@ -55,7 +55,8 @@ OLC_JS = r"""
   }
   document.querySelectorAll('select').forEach((s) => {
     const b = s.getBoundingClientRect();
-    if (b.bottom > 0 && b.top < vh && b.width > 0) { const w = s.selectedOptions[0]?.textContent.trim().split(/\s+/).filter(isWord) || []; all.push(...w); nav.push(...w); }
+    // Görünmez select (ör. simge üstüne bindirilmiş, opaklık 0) yazı göstermez; sayılmaz.
+    if (b.bottom > 0 && b.top < vh && b.width > 0 && op(s) > 0.05) { const w = s.selectedOptions[0]?.textContent.trim().split(/\s+/).filter(isWord) || []; all.push(...w); nav.push(...w); }
   });
   const rect = (el) => { if (!el) return null; const b = el.getBoundingClientRect(); return { x: Math.round(b.left), y: Math.round(b.top), w: Math.round(b.width), h: Math.round(b.height) }; };
   const inView = (b) => b && b.w > 0 && b.y >= 0 && b.y + b.h <= vh && b.x >= 0 && b.x + b.w <= vw;

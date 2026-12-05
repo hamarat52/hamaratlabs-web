@@ -1,0 +1,231 @@
+{
+ "url": "http://127.0.0.1:4872/sesver?lang=ar",
+ "genislik": 390,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 23,
+   "kelime_hero": 23,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer ما تكتبه يصير صوتًا. المس شخصية. راوي الأفلام الوثائقية المقدّم المتحمّس الحكواتي العجوز الصوت المصمَّم الأصوات تتكلم التركية. نزّله مجانًا مفتوح المصدر.",
+   "h1": "ما تكتبه يصير صوتًا.",
+   "h1_gorunur": true,
+   "title": "SesVer · ما تكتبه يصير صوتًا.",
+   "cta": {
+    "metin": "نزّله مجانًا",
+    "href": "#kur",
+    "os": "other",
+    "gorunur": true,
+    "kutu": {
+     "x": 250,
+     "y": 772,
+     "w": 117,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "استمع إلى راوي الأفلام الوثائقية",
+     "basili": "false",
+     "kutu": {
+      "x": 29,
+      "y": 248,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "استمع إلى المقدّم المتحمّس",
+     "basili": "false",
+     "kutu": {
+      "x": 112,
+      "y": 248,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "استمع إلى الحكواتي العجوز",
+     "basili": "false",
+     "kutu": {
+      "x": 195,
+      "y": 248,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "tasarim",
+     "ad": "استمع إلى الصوت المصمَّم من وصف",
+     "basili": "false",
+     "kutu": {
+      "x": 278,
+      "y": 248,
+      "w": 83,
+      "h": 347
+     },
+     "gorunur": true
+    },
+    {
+     "id": "ornek-belgesel",
+     "ad": "استمع إلى راوي الأفلام الوثائقية",
+     "basili": "false",
+     "kutu": {
+      "x": 206,
+      "y": 1327,
+      "w": 161,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-heyecanli",
+     "ad": "استمع إلى المقدّم المتحمّس",
+     "basili": "false",
+     "kutu": {
+      "x": 67,
+      "y": 1327,
+      "w": 129,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "ornek-masalci",
+     "ad": "استمع إلى الحكواتي العجوز",
+     "basili": "false",
+     "kutu": {
+      "x": 225,
+      "y": 1383,
+      "w": 142,
+      "h": 46
+     },
+     "gorunur": false
+    },
+    {
+     "id": "kaynak",
+     "ad": "استمع إلى التسجيل الأصلي",
+     "basili": "false",
+     "kutu": {
+      "x": 202,
+      "y": 2272,
+      "w": 165,
+      "h": 231
+     },
+     "gorunur": false
+    },
+    {
+     "id": "klon",
+     "ad": "استمع إلى الجملة الجديدة بالصوت المستنسخ",
+     "basili": "false",
+     "kutu": {
+      "x": 23,
+      "y": 2272,
+      "w": 165,
+      "h": 231
+     },
+     "gorunur": false
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 3845
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "({ lang: document.documentElement.lang, dir: document.documentElement.dir, url: ",
+   "sonuc": {
+    "lang": "ar",
+    "dir": "rtl",
+    "url": "?lang=ar",
+    "h1": "ما تكتبه يصير صوتًا.",
+    "title": "SesVer · ما تكتبه يصير صوتًا.",
+    "sw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "heyecanli",
+    "calan": "heyecanli"
+   }
+  },
+  {
+   "ifade": "document.querySelectorAll('.y1').forEach((e) => { e.style.minHeight = e.getBound",
+   "sonuc": 1
+  },
+  {
+   "ifade": "araclar/sayfa-kelime.js",
+   "sonuc": {
+    "kelime": 322,
+    "bolum": {
+     "ust": 30,
+     "nasil": 52,
+     "repertuvar": 46,
+     "klon": 49,
+     "yerel": 41,
+     "kur": 101,
+     "ayak": 3
+    },
+    "aktarilan_kb": 243.9,
+    "ortam_kb": 55.7,
+    "dosyalar": [
+     "fonts/geist-latin.woff2 28.9",
+     "fonts/geist-latin-ext.woff2 16.4",
+     "assets/index-DonBM6Dr.js 114.8",
+     "assets/index-Cf9jMt1_.css 12.6",
+     "assets/SesVerSite-tmkCGGdI.js 11.3",
+     "assets/SesVerSite-CiBFWUGK.css 4.2",
+     "127.0.0.1:4872/favicon.svg 1.0",
+     "sesver/newsreader-baslik.woff2 29.1",
+     "sesver/familjen-grotesk.woff2 20.2",
+     "assets/ar-Cw8ibejY.js 3.4",
+     "127.0.0.1:4872/favicon.svg 0.3"
+    ],
+    "scrollHeight": 3845,
+    "innerHeight": 844,
+    "ekran": 4.56,
+    "scrollWidth": 390,
+    "innerWidth": 390
+   }
+  },
+  {
+   "ifade": "window.scrollTo({ top: 0, behavior: 'instant' }); 1",
+   "sonuc": 1
+  }
+ ],
+ "kareler": [
+  "shots/react-dil-ar-390.png",
+  "shots/react-dil-ar-390-konusma.png",
+  "shots/react-dil-ar-390-tam.png"
+ ],
+ "olaylar": [
+  {
+   "t": 5.69,
+   "bas": 1
+  }
+ ],
+ "mp3": [
+  {
+   "t": 5.7,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-heyecanli.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 13
+}

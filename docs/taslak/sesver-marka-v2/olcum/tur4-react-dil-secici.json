@@ -1,0 +1,61 @@
+{
+ "url": "http://127.0.0.1:4872/sesver",
+ "genislik": 390,
+ "olcumler": {},
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "({ lang: document.documentElement.lang, dir: document.documentElement.dir, url: ",
+   "sonuc": {
+    "lang": "tr",
+    "dir": "ltr",
+    "url": "",
+    "h1": "Yazdığın, sese dönüşsün.",
+    "title": "SesVer · Yazdığın, sese dönüşsün.",
+    "sw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "ifade": "(() => { const s = document.querySelector('.dil__sec'); s.value = 'de'; s.dispat",
+   "sonuc": "de"
+  },
+  {
+   "ifade": "({ lang: document.documentElement.lang, dir: document.documentElement.dir, url: ",
+   "sonuc": {
+    "lang": "de",
+    "dir": "ltr",
+    "url": "?lang=de",
+    "h1": "Was du schreibst, wird zu Sprache.",
+    "title": "SesVer · Was du schreibst, wird zu Sprache.",
+    "sw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "ifade": "(() => { const s = document.querySelector('.dil__sec'); s.value = 'tr'; s.dispat",
+   "sonuc": "tr"
+  },
+  {
+   "ifade": "({ lang: document.documentElement.lang, dir: document.documentElement.dir, url: ",
+   "sonuc": {
+    "lang": "tr",
+    "dir": "ltr",
+    "url": "",
+    "h1": "Yazdığın, sese dönüşsün.",
+    "title": "SesVer · Yazdığın, sese dönüşsün.",
+    "sw": 390,
+    "iw": 390
+   }
+  }
+ ],
+ "mp3": [],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 12
+}

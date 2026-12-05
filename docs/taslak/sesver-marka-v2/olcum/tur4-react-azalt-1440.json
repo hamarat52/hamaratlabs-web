@@ -1,0 +1,46 @@
+{
+ "url": "http://127.0.0.1:4872/sesver",
+ "genislik": 1440,
+ "olcumler": {},
+ "konsol": [],
+ "olaylar": [
+  {
+   "t": 4.66,
+   "bas": 3
+  }
+ ],
+ "js": [
+  {
+   "ifade": "araclar/hareket-izi.js",
+   "sonuc": null
+  },
+  {
+   "ifade": "araclar/hareket-izi.js",
+   "sonuc": true
+  },
+  {
+   "ifade": "araclar/durum.js",
+   "sonuc": {
+    "basili": "tasarim",
+    "calan": "tasarim"
+   }
+  }
+ ],
+ "kareler": [
+  "olcum/tur4-kare/react-azalt-1440.png"
+ ],
+ "mp3": [
+  {
+   "t": 4.67,
+   "url": "http://127.0.0.1:4872/audio/sesver/avatar-tasarim-kadin.mp3"
+  }
+ ],
+ "font": [
+  "familjen-grotesk.woff2",
+  "geist-latin-ext.woff2",
+  "geist-latin.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 13
+}
