@@ -1,0 +1,178 @@
+{
+ "url": "http://127.0.0.1:4871/1/",
+ "genislik": 1440,
+ "olcumler": {
+  "dinlenme": {
+   "kelime": 20,
+   "kelime_hero": 20,
+   "kelime_nav": 0,
+   "kelimeler": "SesVer Yazdığın, sese dönüşsün. Bir karaktere dokun. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Tasarlanan ses Mac için indir Açık kaynak.",
+   "h1": "Yazdığın, sese dönüşsün.",
+   "h1_gorunur": true,
+   "title": "SesVer · Perde",
+   "cta": {
+    "metin": "Mac için indir",
+    "href": "https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg",
+    "os": "mac",
+    "gorunur": true,
+    "kutu": {
+     "x": 86,
+     "y": 616,
+     "w": 149,
+     "h": 50
+    }
+   },
+   "avatarlar": [
+    {
+     "id": "belgesel",
+     "ad": "Belgesel Anlatıcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 684,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "heyecanli",
+     "ad": "Heyecanlı Sunucu sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 849,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "masalci",
+     "ad": "Yaşlı Masalcı sesini dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1014,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    },
+    {
+     "id": "tasarim",
+     "ad": "Tarifle tasarlanmış sesi dinle",
+     "basili": "false",
+     "kutu": {
+      "x": 1179,
+      "y": 196,
+      "w": 165,
+      "h": 513
+     },
+     "gorunur": true
+    }
+   ],
+   "konusan": "",
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "scrollHeight": 900
+  }
+ },
+ "konsol": [],
+ "js": [
+  {
+   "ifade": "performance.getEntriesByType('resource').filter((r) => r.name.includes('.mp3')).",
+   "sonuc": 0
+  },
+  {
+   "ifade": "araclar/tasvir-kutu.js",
+   "sonuc": {
+    "tasvirler": [
+     {
+      "id": "belgesel",
+      "kutu": {
+       "x": 683.8,
+       "y": 196.4,
+       "sag": 848.7,
+       "alt": 709.3
+      },
+      "cizim": {
+       "x": 709.9,
+       "y": 208.6,
+       "sag": 824.5,
+       "alt": 701.8
+      },
+      "icinde": true,
+      "kutuG": 165,
+      "kutuY": 513
+     },
+     {
+      "id": "heyecanli",
+      "kutu": {
+       "x": 848.7,
+       "y": 196.4,
+       "sag": 1013.6,
+       "alt": 709.3
+      },
+      "cizim": {
+       "x": 874.8,
+       "y": 206.9,
+       "sag": 992.2,
+       "alt": 701.8
+      },
+      "icinde": true,
+      "kutuG": 165,
+      "kutuY": 513
+     },
+     {
+      "id": "masalci",
+      "kutu": {
+       "x": 1013.6,
+       "y": 196.4,
+       "sag": 1178.5,
+       "alt": 709.3
+      },
+      "cizim": {
+       "x": 1038.8,
+       "y": 230,
+       "sag": 1154.3,
+       "alt": 701.8
+      },
+      "icinde": true,
+      "kutuG": 165,
+      "kutuY": 513
+     },
+     {
+      "id": "tasarim",
+      "kutu": {
+       "x": 1178.5,
+       "y": 196.4,
+       "sag": 1343.4,
+       "alt": 709.3
+      },
+      "cizim": {
+       "x": 1198,
+       "y": 200.1,
+       "sag": 1324.8,
+       "alt": 705.5
+      },
+      "icinde": true,
+      "kutuG": 165,
+      "kutuY": 513
+     }
+    ],
+    "cakisma": []
+   }
+  }
+ ],
+ "kareler": [
+  "shots/perde3-hero-1440.png"
+ ],
+ "mp3": [],
+ "font": [
+  "familjen-grotesk.woff2",
+  "newsreader-baslik.woff2"
+ ],
+ "dis_istek": [],
+ "istek_sayisi": 9
+}

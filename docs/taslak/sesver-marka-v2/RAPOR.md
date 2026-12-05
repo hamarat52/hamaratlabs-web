@@ -176,3 +176,162 @@ Kayıtlar: demo-belgesel 154 KB, demo-heyecanli 111 KB, demo-masalci 124 KB; yal
 2. Font: yönle gelen font mu kalsın, paftadan başka biri mi? `docs/taslak/sesver-marka-v2/fontlar/pafta.png`
 3. Yön 3 seçilirse: kutu "SesVer bir cihaz" gibi okunur mu? Okunursa ızgara aynı kalıp kutunun gövdesi bir dizüstü ekranına çevrilebilir. `docs/taslak/sesver-marka-v2/3/marka.png`
 4. Yön 1 seçilirse: perdeci fikri yalnız görselde mi kalsın, yoksa ilk ekranın altında kısa bir satırla mı anlatılsın (kelime bütçesi 20'de 18 dolu)? `docs/taslak/sesver-marka-v2/1/marka.png`
+
+---
+
+# Tur 3 · Perde seçildi: ilk ekran bitti, bütün sayfa taslağı (2026-12-05)
+
+Karar (Yusuf): Yön 1 Perde. Ad SesVer kalır, fontlar Perde'nin kendi fontları (Newsreader optik boy 72 + Familjen Grotesk). Yön 2 ve 3'ün dosyalarına dokunulmadı (ortak `ortak/veri.js` güncellendi; Yön 2 artık yeni kayıtları çalar, işlevi aynı). Tur 2'nin Perde kareleri (`shots/hero-*-1.png`, `konusma-*-1.png`) tur 2 kaydı olarak duruyor; tur 3 kareleri `perde3-*` ve `sayfa-*`.
+
+Önizleme (aynı kökten): `/1/` ilk ekran, `/1/sayfa/` bütün sayfa, `/1/marka.html` güncel marka paftası (`1/marka.png`).
+
+## A. İlk ekran (`1/`)
+
+- Gerçek kayıtlar bağlandı (pm-sesver teslimi, SesVer'in kendisiyle üretildi, taslak `ses/` klasörüne kopyalandı, kaynak klasöre dokunulmadı). `ortak/veri.js` `SESVER_SESLER`, `metin` alanı kayıtla birebir:
+  - `avatar-belgesel.mp3` Belgesel Anlatıcı: "Ben bilgisayarında çalışırım. Yazdığın metin hiçbir sunucuya gitmez."
+  - `avatar-heyecanli.mp3` Heyecanlı Sunucu: "Hesap açmak yok, abonelik yok. SesVer tamamen ücretsiz ve açık kaynak!" (kayıt metni ünlemle bitiyor; sayfada görünmüyor, yalnız kelime izleme için)
+  - `avatar-masalci.mp3` Yaşlı Masalcı: "Bir varmış, bir yokmuş. Sen masalını yaz, ben sana okuyayım."
+  - `avatar-tasarim-kadin.mp3` Tasarlanan ses: "Ben birkaç seçimle tasarlandım. Sen de SesVer'de kendi sesini tasarlayabilirsin."
+  - `avatar-yusuf-klon.mp3` kopyalanmadı, hiçbir yerde geçmiyor (`ls ses | grep -c yusuf` = 0). Kayıtlar Yusuf'un son onayını bekliyor.
+- Dördüncü ses (tarifle tasarlanan) kararı: perdeye dördüncü tasvir, ama ötekilerden farklı bir hâlde: perdecinin yeni oyduğu, henüz boyanmamış tasvir. Dinlenmede ham deri rengi, kesik çizgili kenar ve çevresinde kesim izi (deri parçasının sınırı); konuşurken firuze boya aşağıdan yukarı, kaydın ilerleyişi kadar işler, bitince ham hâline döner. Gerekçe: tarifle ses tasarlamak SesVer'de "yeni bir ses yapmak"tır; hazır seslerle aynı görünse fark kaybolur, ayrı bir kart açsa perdenin dışına çıkar ve telefonda yer kalmaz. Kendi cümlesi ("birkaç seçimle tasarlandım") boyanın işlemesiyle aynı anda duyuluyor. Telefonda dört kutu 83×347 px (eşik 44).
+- Çakışma çözüldü: her tasvir kendi viewBox'ında çiziliyor, svg taşmayı kesiyor; Belgesel'in çapraz değneği kalktı (yerine koltuğunda dürülmüş harita), Masalcı'nın tabure ve kitabı kalktı (dik asa). Kol, gövde salınımı ve kalkış kutudan taşmayacak kadar sınırlı (`data-sinir`). Ölçü: dinlenmede ve konuşurken 3 sn boyunca her karede çizim sınırı kutuyla karşılaştırıldı, taşma 0 px, çakışan kare 0 (tablo aşağıda, araç `araclar/tasvir-izle.js`).
+- "Çocuk tiyatrosu" riskine karşı: baş/boy oranı yaklaşık 1/8 (tur 2'de 1/5'e yakındı, büyük kafa sevimli okunuyordu); yuvarlak göz yerine badem göz oyuğu; giysilerde oyma delik sıraları ve hilal kesikleri (deriye ışık geçiren işçilik); mafsal pimleri görünür; renkler bir ton koyulaştı, %86 opak (ışık deriden geçer). Masalcı sakalsız, başlıklı uzun pelerinli, hafif eğik ve asalı: yaş, cinsiyetten bağımsız okunuyor (risk: başlık örtü gibi okunabilir, soru 2).
+- Perdeci fikri ilk ekranda yazılmadı. "Tek perdeci, çok ses." cümlesi sayfanın aşağısında, repertuvar bölümünün başlığı.
+- Not satırı "Açık kaynak." oldu (tur 2: "Açık kaynak, hesapsız."): dördüncü ad için kelime yeri açıldı; "hesap yok, ücretsiz" bilgisini Heyecanlı Sunucu kendi kaydında söylüyor. İlk ekran 390'da 19, 1440'ta 20 kelime.
+- Kod: `1/yon1.js` artık `window.PerdeTasvir(kok)` kare işleyicisini dışa veriyor; bütün sayfa aynı işleyiciyi kendi motoruna bağlıyor. Tur 2'deki bir hata düzeldi: kolun yay salınımı her karede sıfırlanıyordu, jest hiç oluşmuyordu.
+
+## B. Bütün sayfa
+
+### Akış önerisi
+
+Ziyaretçinin yolu: dinle (ilk ekran) → anla (metin sese nasıl döner, uygulamanın kendisi, neler yapılır, klon) → güven (rıza, yerel, lisans) → indir (kurulum). Her bölümün tek işi var; kayan animasyon, kart ızgarası, başlık üstü etiket yok.
+
+| sıra | bölüm | tek işi | bugünkü sayfadan |
+|---|---|---|---|
+| 1 | `#ust` Perde | dinlet: dört ses, dokun ve duy | yenilendi (eyebrow, uzun açıklama, GitHub düğmesi, ekolayzer kalktı) |
+| 2 | `#nasil` Yaz, sesi seç, dinle. | metnin sese döndüğünü göster: aynı cümle, üç hazır ses | kalır; kaydırmayla ilerleyen vurgu, ekolayzer, "Kalite: Dengeli" çipi ve "MP3 · 48 kHz" etiketi kalkar; tıkla-dinle |
+| 3 | Video: Perdenin arkası | uygulamanın kendisini 35 sn'de göster | kalır, ses demosunun arkasına taşındı (önce ses, sonra uygulama); ahşap çerçeve |
+| 4 | `#repertuvar` Tek perdeci, çok ses. | neler yapılır: hazır ses, tarifle tasarım, efekt, WAV | özellikler bölümü; 4 kart düz terim/açıklama listesine döndü |
+| 5 | `#klon` Kendi sesin de olur. | klonu duyur, rıza ve etiket kuralını aynı yerde söyle | klon + etik kutusu birleşti; gradyan dalgalar ve sahte "benzerlik %18 → %96" sayacı kalktı |
+| 6 | `#yerel` Sesin, bilgisayarından çıkmaz. | güven: bulut yok, ücretsiz, açık kaynak, model lisansı | yerel + lisans akordiyonu birleşti; 3 ikon kart ve büyük sayılar (2B, 30, 48 kHz) kalktı |
+| 7 | `#kur` Kur, aç, yaz. | indir: algılanan sistemin düğmesi önde, 3'er adım | kalır; gereksinimler README'den güncellendi |
+
+Kalkanlar (sayfanın tamamında): başlık üstü mono etiketler, gradyan dolgulu başlıklar, kart gölgeleri, kaydırmaya bağlı belirme animasyonları, ekolayzer/dalga çubukları, sahte benzerlik sayacı, model sayı vitrini, footer'daki hamaratlabs logosu (taslakta metin).
+
+Dalga çubuklarının yerine, bölüm bölüm:
+- `#ust`: konuşan tasvir (çene sesin gücüyle, kol hece başında, tasarlanan seste boya).
+- `#nasil`: okurken söylenmemiş kelimeler perdeden uzak (soluk, yumuşak), söylenen kelime perdeye yapışır (keskin), o anki kelimenin altı lal çizgili. Dinlenmede metin düz okunur.
+- Video: hareket yok, videonun kendisi.
+- `#repertuvar`, `#yerel`, `#kur`: hareket yok.
+- `#klon`: kaynak = gerçek kişinin perdeye düşen gölgesi (kenarı yumuşak), klon = o gölgeden oyulmuş keskin tasvir; konuşanın çenesi sesin gücüyle açılır, çerçevesi kehribar.
+
+Gerçeklerin kaynağı: bugünkü sayfa metinleri (`src/sesver-site/SesVerSite.jsx`) ve sesver README (Özellikler, Kurulum, Gizlilik), lisans `LICENSE` (MIT). Bugünkü sitede yazan iki kural sayfada duruyor: "Yalnız kendi sesini ya da açık izin aldığın bir sesi klonla." ve "Paylaşırken “AI ile üretildi” diye etiketle; uygulama filigran eklemez." README ile sitenin ayrıştığı yer: site "Intel Mac'te denenmedi" diyor, README "Apple Silicon ve macOS 14 gerekir, Intel'de kurulum başlamaz" diyor; taslak README'yi izledi. Sürüm numarası sayfada yok (repo VERSION şu an 1.4.4).
+
+### Taslak
+
+`1/sayfa/index.html`, `araclar/sayfa-uret.py` ile üretiliyor: ilk ekran tek yerde (`1/index.html`, `PERDE:BAS ... PERDE:SON`), sayfanın geri kalanı `1/sayfa/_kaynak.html`. Stil `1/yon1.css` + `1/sayfa/sayfa.css`, davranış `1/yon1.js` + `1/sayfa/sayfa.js`. Tek ses motoru bütün sayfada (aynı anda tek ses; ilk ekran, `#nasil`, `#klon` hepsi aynı motor; video başlayınca ses susar, ses başlayınca video durur). Örnek kayıtlar `ortak/veri.js` `SESVER_ORNEKLER`. Video ve kapağı `video/` altına kopyalandı; video yalnız oynat'a basınca iner, kapak tembel.
+
+İndirme: ilk ekran düğmesi `ortak/indir.js` (sitedeki `DownloadCta` algılaması). `#kur`'da iki düğme; algılanan sistemin düğmesi kehribar ve önde, telefonda ikisi eşit ve "SesVer Windows ve Mac bilgisayarda çalışır; telefon sürümü yok." satırı görünür.
+
+## Kareler (tur 3)
+
+| ne | yol |
+|---|---|
+| İlk ekran, dinlenme | `shots/perde3-hero-390.png`, `shots/perde3-hero-1440.png` |
+| İlk ekran, konuşurken (telefon, dört ses) | `shots/perde3-konusma-390-belgesel.png`, `-heyecanli.png`, `-masalci.png`, `-tasarim.png` |
+| İlk ekran, konuşurken (masaüstü, tasarlanan ses) | `shots/perde3-konusma-1440.png` |
+| İlk ekran yan yana (dinlenme + dört ses) | `shots/perde3-pafta-390.png` |
+| Bütün sayfa | `shots/sayfa-390-tam.png`, `shots/sayfa-1440-tam.png` |
+| Bölüm bölüm telefon | `shots/sayfa-390-1.png` (ilk ekran) … `sayfa-390-7.png` (kurulum), yan yana `shots/sayfa-390-pafta.png` |
+| Sayfada konuşurken | `shots/sayfa-390-nasil-konusma.png`, `shots/sayfa-390-klon-konusma.png` |
+| Hareket azaltma | `olcum/tur3-azalt-390.png`, `olcum/tur3-azalt-1440.png` |
+| Marka paftası (güncel) | `1/marka.png` |
+
+Tam sayfa kareleri çekilirken ilk ekranın `100svh` yüksekliği o anki piksel boyuna sabitlenir (pencere sayfa boyuna uzayınca ilk ekran da uzamasın); sayfa boyu ölçüsü 390x844 / 1440x900 penceresinde alındı.
+
+## Ölçümler (tur 3)
+
+Yöntem: `python3 araclar/dogrula-tur3.py [taban]` (başsız Chrome + CDP, `araclar/olc.py`; her koşuda bütün kareleri ve `olcum/tur3-*.json`'u yeniden yazar), özet `olcum/tur3-ozet.md` (`araclar/ozet-tur3.py`). Kelime sayımı: görünür metin düğümleri, imza tek kelime; ilk ekran görünüm alanıyla kesişenler, sayfa sayımı görünüm alanından bağımsız (`araclar/sayfa-kelime.js`). Aktarılan: Resource Timing `transferSize` + belge, ses/video hariç.
+
+### Perde ilk ekranı (dinlenme)
+
+| genişlik | görünen kelime | başlık | indirme düğmesi | tasvir kutuları (g×y px) | çizim kutusunda | çakışma | scrollWidth/innerWidth | açılışta mp3 | dış istek | konsol |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 390 | 19 | görünür | Ücretsiz indir (görünür) | 83×347, 83×347, 83×347, 83×347 | hepsi | yok | 390/390 | 0 | 0 | 0 |
+| 1440 | 20 | görünür | Mac için indir (görünür) | 165×513, 165×513, 165×513, 165×513 | hepsi | yok | 1440/1440 | 0 | 0 | 0 |
+
+Görünen kelimeler (390): SesVer Yazdığın, sese dönüşsün. Bir karaktere dokun. Belgesel Anlatıcı Heyecanlı Sunucu Yaşlı Masalcı Tasarlanan ses Ücretsiz indir Açık kaynak.
+
+Tasvir kutusu ve çizim sınırı (390, dinlenme; px, sayfa koordinatı):
+
+| tasvir | kutu x..sağ | çizim x..sağ | kutu y..alt | çizim y..alt |
+|---|---|---|---|---|
+| belgesel | 28.5..111.8 | 37.3..104.1 | 274.2..621.5 | 329.7..617.2 |
+| heyecanli | 111.8..195 | 120.5..189 | 274.2..621.5 | 328.7..617.2 |
+| masalci | 195..278.2 | 203.2..270.6 | 274.2..621.5 | 342.2..617.2 |
+| tasarim | 278.2..361.5 | 283.2..357.1 | 274.2..621.5 | 324.7..619.3 |
+
+### Konuşurken tasvir sınırları (3 sn, her karede)
+
+| kare | çalan | inen mp3 | izlenen kare | en kötü taşma (px, dört tasvir) | çakışan kare | scrollWidth | konsol |
+|---|---|---|---|---|---|---|---|
+| konusma-390-belgesel | belgesel | avatar-belgesel | 58 | belgesel 0, heyecanli 0, masalci 0, tasarim 0 | 0 | 390 | 0 |
+| konusma-390-heyecanli | heyecanli | avatar-heyecanli | 46 | belgesel 0, heyecanli 0, masalci 0, tasarim 0 | 0 | 390 | 0 |
+| konusma-390-masalci | masalci | avatar-masalci | 53 | belgesel 0, heyecanli 0, masalci 0, tasarim 0 | 0 | 390 | 0 |
+| konusma-390-tasarim | tasarim | avatar-tasarim-kadin | 36 | belgesel 0, heyecanli 0, masalci 0, tasarim 0 | 0 | 390 | 0 |
+| konusma-1440 | tasarim | avatar-tasarim-kadin | 45 | belgesel 0, heyecanli 0, masalci 0, tasarim 0 | 0 | 1440 | 0 |
+
+### Ses akışı, ilk ekran (dört ses, aynı oturumda sırayla; "çalan" = `playing` olayı gelmiş)
+
+| genişlik | açılışta mp3 | 1 sunucuya bas | 2 belgesele bas | 3 belgesele yine bas | 4 tasarlanan Enter | 5 tasarlanan Boşluk | 6 masalcıya bas | inen mp3 (sıra) | konsol |
+|---|---|---|---|---|---|---|---|---|---|
+| 390 | 0 | basılı=heyecanli çalan=heyecanli | basılı=belgesel çalan=belgesel | basılı=- çalan=- | basılı=tasarim çalan=tasarim | basılı=- çalan=- | basılı=masalci çalan=masalci | avatar-heyecanli → avatar-belgesel → avatar-tasarim-kadin → avatar-masalci | 0 |
+| 1440 | 0 | basılı=heyecanli çalan=heyecanli | basılı=belgesel çalan=belgesel | basılı=- çalan=- | basılı=tasarim çalan=tasarim | basılı=- çalan=- | basılı=masalci çalan=masalci | avatar-heyecanli → avatar-belgesel → avatar-tasarim-kadin → avatar-masalci | 0 |
+
+### Hareket azaltma (ilk ekran, tasarlanan ses konuşurken)
+
+| kip | genişlik | 0,9 sn arayla hareket izi aynı | çalan | konsol |
+|---|---|---|---|---|
+| reduce | 390 | evet | tasarim | 0 |
+| reduce | 1440 | evet | tasarim | 0 |
+| hareketli (sınamanın ayırt ettiği) | 390 | hayır (hareket var) | - | 0 |
+
+Hareket azaltmada konuşan belli: tasvir keskin, çene sabit aralık açık, tasarlanan ses tam boyalı, ad kehribar; `#nasil`'de çalan düğme basılı ve kehribar, metin bütün keskin; `#klon`'da kehribar çerçeve.
+
+### Bütün sayfa (1/sayfa/)
+
+| genişlik | ilk ekran kelime | sayfa kelime | sayfa boyu (px) | ekran | açılışta aktarılan | kaydırınca aktarılan | açılışta mp3 | sonda mp3 | scrollWidth/innerWidth | dış istek | konsol |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 390 | 19 | 260 | 4044 | 4,79 | 136,8 KB | 136,8 KB | 0 | 0 | 390/390 | 0 | 0 |
+| 1440 | 20 | 252 | 4044 | 4,49 | 219 KB | 219 KB | 0 | 0 | 1440/1440 | 0 | 0 |
+
+Hedefler: sayfa ≤ 300 kelime (260), telefonda ≤ 10 ekran / 8440 px (4044 px, 4,8 ekran), aktarılan ≤ 2 MB (137-219 KB), dış istek 0, konsol 0, SSS yok. Açılış ve kaydırma sonrası aktarım aynı: tembel video kapağı Chrome'un yükleme eşiği içinde kaldığı için açılışta iniyor (telefonda 960'lık kapak 28 KB, masaüstünde 1920'lik 110 KB).
+
+Bölüm başına kelime (390): ilk ekran 19, nasil 31, video 5, repertuvar 40, klon 49, yerel 39, kur 74, alt bilgi 3.
+
+İnen dosyalar (390, KB): newsreader-baslik.woff2 29,1; familjen-grotesk.woff2 20,2; kapak-960.webp 28,1; ses.js 9,5; sayfa.css 8,6; yon1.css 7,6; sayfa.js 3,5; yon1.js 3,2; veri.js 3,0; indir.js 1,7; isaret.svg 0,8 (+ belge).
+
+### Sayfada ses akışı (tek motor)
+
+| genişlik | açılışta mp3 | ilk ekran belgesel | #nasil masalcı | #klon klon | #klon kaynak Enter | kaynak Boşluk | inen mp3 (sıra) | konsol |
+|---|---|---|---|---|---|---|---|---|
+| 390 | 0 | basılı=belgesel çalan=belgesel | basılı=ornek-masalci çalan=ornek-masalci | basılı=klon çalan=klon | basılı=kaynak çalan=kaynak | basılı=- çalan=- | avatar-belgesel → demo-masalci → klon-demo → kaynak-ses | 0 |
+| 1440 | 0 | basılı=belgesel çalan=belgesel | basılı=ornek-masalci çalan=ornek-masalci | basılı=klon çalan=klon | basılı=kaynak çalan=kaynak | basılı=- çalan=- | avatar-belgesel → demo-masalci → klon-demo → kaynak-ses | 0 |
+
+Her yeni basış öncekini susturuyor (basılı tek düğme). Video oynatma ölçüme girmedi (7,3 MB indirir); davranışı kodda: ses başlarken sayfadaki `video` durur, video başlarken ses motoru durur.
+
+## Zayıf yanlar ve sınırlar (tur 3)
+
+- Tasvirler elle SVG; usta işi bir Karagöz tasviri kadar ince değil. Profesyonel bir çizerle aynı iskelet (parça + mafsal) üzerinde inceltilebilir; kod değişmez.
+- Masalcı'nın başlığı örtü gibi okunup "yaşlı kadın" izlenimi verebilir (soru 2).
+- `#nasil` kelime vurgusu yaklaşık (hece + durak; kayıtlarda zaman damgası yok).
+- Klon örnek kayıtlarının (`kaynak-ses`, `klon-demo`) metinleri bilinmediği için sayfada metinleri yok; yalnız dinletiliyor.
+- Taslak yalnız Türkçe; bugünkü sayfanın 10 dil seçicisi taslakta yok (soru 3).
+- `#kur` adımları kısaltıldı; ayrıntı ve sorun giderme README bağlantısında.
+
+## Açık sorular (tur 3)
+
+1. Bütün sayfa akışı ve görünümü uygun mu? Telefon: `docs/taslak/sesver-marka-v2/shots/sayfa-390-pafta.png` (bölüm bölüm) ve `docs/taslak/sesver-marka-v2/shots/sayfa-390-tam.png`; masaüstü: `docs/taslak/sesver-marka-v2/shots/sayfa-1440-tam.png`.
+2. Yaşlı Masalcı başlıklı pelerinle cinsiyetsiz mi okunuyor, yoksa örtülü bir kadın gibi mi? `docs/taslak/sesver-marka-v2/shots/perde3-konusma-390-masalci.png`
+3. React'e taşırken bugünkü 10 dilli arayüz korunacak mı? Korunursa ses kayıtları Türkçe kalır, yalnız arayüz metinleri çevrilir (bugünkü sayfadaki gibi). `docs/taslak/sesver-marka-v2/shots/sayfa-390-1.png`
+4. Dördüncü ses için "henüz boyanmamış, konuşunca boyanan tasvir" fikri anlaşılıyor mu? `docs/taslak/sesver-marka-v2/shots/perde3-pafta-390.png`

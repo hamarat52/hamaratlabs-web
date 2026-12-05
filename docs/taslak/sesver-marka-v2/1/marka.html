@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<title>SesVer · Yön 1 marka paftası</title>
+<title>SesVer · Perde marka paftası</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../ortak/marka.css">
 <style>
@@ -18,7 +18,7 @@
 <body>
 <div class="pafta">
   <div class="bas">
-    <h1>Yön 1 · Perde</h1>
+    <h1>Perde (seçilen yön)</h1>
     <p>Tek perdeci, bütün karakterlerin sesi. Karanlık oda, kandille aydınlanan perde, boyalı deriden oyma tasvirler.</p>
   </div>
 
@@ -42,15 +42,16 @@
 
   <div>
     <p class="etiket">Renkler</p>
-    <div class="renkler">
+    <div class="renkler" style="grid-template-columns:repeat(7,1fr)">
       <div class="renk"><i style="background:#120d0a"></i><b>Oda</b><span>#120D0A · zemin</span></div>
       <div class="renk"><i style="background:radial-gradient(circle at 50% 40%,#f8e1a0,#efc067 55%,#b97a33)"></i><b>Kandil ışığı</b><span>#F8E1A0 → #EFC067 → #B97A33</span></div>
       <div class="renk"><i style="background:#f2c14e"></i><b>Kehribar</b><span>#F2C14E · düğme, etkin ad</span></div>
-      <div class="renk"><i style="background:#22357f"></i><b>Çivit</b><span>#22357F · Belgesel Anlatıcı</span></div>
-      <div class="renk"><i style="background:#b3261e"></i><b>Lal</b><span>#B3261E · Heyecanlı Sunucu</span></div>
-      <div class="renk"><i style="background:#2d6a43"></i><b>Yeşil</b><span>#2D6A43 · Yaşlı Masalcı</span></div>
+      <div class="renk"><i style="background:#2a3c7c"></i><b>Çivit</b><span>#2A3C7C · Belgesel Anlatıcı</span></div>
+      <div class="renk"><i style="background:#9c2b22"></i><b>Lal</b><span>#9C2B22 · Heyecanlı Sunucu, klon</span></div>
+      <div class="renk"><i style="background:#2f6345"></i><b>Yeşil</b><span>#2F6345 · Yaşlı Masalcı</span></div>
+      <div class="renk"><i style="background:#1d6f73"></i><b>Firuze</b><span>#1D6F73 · tasarlanan ses (boya)</span></div>
     </div>
-    <p class="not" style="margin-top:10px">Yazı #EFE4CF, ikincil yazı #A8957B, kontur #1A0F09, ahşap çerçeve #2A1C12. Tasvir renkleri %90 opak: perdenin ışığı derinin içinden geçer.</p>
+    <p class="not" style="margin-top:10px">Yazı #EFE4CF, ikincil yazı #A8957B, kontur #1A0F09, ahşap çerçeve #2A1C12, ham deri #E2C38C. Tasvir renkleri %86 opak: perdenin ışığı derinin içinden geçer. (Tur 3: renkler bir ton koyulaştı, firuze eklendi.)</p>
   </div>
 
   <div class="izgara-2">
@@ -70,14 +71,16 @@
     <div>
       <p class="etiket">Ses motifi: ses çalınca ne oluyor (dalga çubuğu yok)</p>
       <ul>
-        <li>Dinlenmede üç tasvir perdeden biraz uzak durur: gölgeleri yumuşak, hafif soluk.</li>
+        <li>Dinlenmede dört tasvir perdeden biraz uzak durur: gölgeleri yumuşak, hafif soluk.</li>
         <li>Dokununca o tasvir perdeye yapışır: gölgesi keskinleşir, adı kehribar yanar.</li>
-        <li>Çenesi sesin gücüyle açılıp kapanır (0-24 derece), kolu hece başlarında jest yapar, gövdesi çubuk ucundaki gibi hafifçe kalkıp eğilir.</li>
-        <li>Hareket azaltmada: tasvir keskin, çene sabit aralık açık, ad kehribar; hiçbir şey kıpırdamaz.</li>
+        <li>Çenesi sesin gücüyle açılıp kapanır (0-24 derece), kolu hece başlarında jest yapar, gövdesi çubuk ucundaki gibi hafifçe kalkıp eğilir; çizim kendi kutusundan çıkmaz.</li>
+        <li>Tasarlanan ses: ham deriden, kesim iziyle duran yeni tasvir; konuşurken firuze boya aşağıdan yukarı işler.</li>
+        <li>Sayfada aynı dil: #nasil'de söylenen kelime perdeye yapışır (keskinleşir), #klon'da konuşan büstün çenesi açılır.</li>
+        <li>Hareket azaltmada: tasvir keskin, çene sabit aralık açık, tasarlanan ses tam boyalı, ad kehribar; hiçbir şey kıpırdamaz.</li>
         <li>Dalga çubuklarının yerine: konuşan bir yüz ve el. Ses görselleşmez, oynanır.</li>
       </ul>
     </div>
-    <div><img src="../shots/konusma-1440-1.png" alt="Yön 1, Yaşlı Masalcı konuşurken"></div>
+    <div><img src="../shots/perde3-konusma-1440.png" alt="Perde, tasarlanan ses konuşurken"></div>
   </div>
 </div>
 <script>document.fonts.ready.then(function () { document.documentElement.dataset.hazir = '1'; });</script>

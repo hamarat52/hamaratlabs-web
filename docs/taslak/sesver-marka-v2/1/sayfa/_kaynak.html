@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SesVer · Yazdığın, sese dönüşsün.</title>
+<meta name="description" content="SesVer metnini kendi bilgisayarında Türkçe sese çevirir. Ücretsiz, açık kaynak, Windows ve Mac.">
+<link rel="preload" href="../../fontlar/dosyalar/newsreader/newsreader-baslik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../isaret.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../yon1.css">
+<link rel="stylesheet" href="sayfa.css">
+</head>
+<body>
+<!-- Bu dosya araclar/sayfa-uret.py ile 1/sayfa/_kaynak.html + 1/index.html (ilk ekran) birleştirilerek üretilir.
+     Elle düzenleme: ilk ekran için 1/index.html, geri kalan için _kaynak.html. -->
+<div class="sayfa" data-konusan="" data-aktif="">
+
+<!-- PERDE -->
+
+<main class="bolumler">
+
+  <!-- 2. Anla: metin sese nasıl döner. Kelime sesle söylenince perdeye yapışır (keskinleşir). -->
+  <section id="nasil" class="bolum">
+    <h2 class="b-baslik">Yaz, sesi seç, dinle.</h2>
+    <div class="levha" data-levha>
+      <p class="levha__metin" lang="tr" data-cumle>Merhaba, ben SesVer. Yazdığın her cümleyi kendi bilgisayarında, internete göndermeden Türkçe sese çeviriyorum.</p>
+    </div>
+    <div class="secim" role="group" aria-label="Ses seç">
+      <button type="button" class="sec" data-avatar="ornek-belgesel"><span class="sec__i" aria-hidden="true"></span>Belgesel Anlatıcı</button>
+      <button type="button" class="sec" data-avatar="ornek-heyecanli"><span class="sec__i" aria-hidden="true"></span>Heyecanlı Sunucu</button>
+      <button type="button" class="sec" data-avatar="ornek-masalci"><span class="sec__i" aria-hidden="true"></span>Yaşlı Masalcı</button>
+    </div>
+    <p class="dipnot">Aynı cümle, üç hazır ses. Gerçek SesVer çıktısı.</p>
+  </section>
+
+  <!-- 3. Anla: uygulamanın kendisi. Tıklanmadan video inmez; kapak tembel yüklenir. -->
+  <section class="bolum bolum--video" aria-label="Tanıtım videosu">
+    <h2 class="b-baslik">Perdenin arkası: 35 saniyede SesVer.</h2>
+    <div class="cerceve" data-video>
+      <video class="cerceve__video" playsinline preload="none" aria-label="SesVer tanıtım videosu"></video>
+      <button type="button" class="cerceve__oynat" aria-label="SesVer tanıtım videosunu oynat, 35 saniye, sesli">
+        <picture>
+          <source media="(max-width: 720px)" srcset="../../video/sesver-tanitim-1.4.0-kapak-960.webp" width="960" height="540">
+          <img class="cerceve__kapak" alt="" width="1920" height="1080" loading="lazy" decoding="async" sizes="(min-width: 1260px) 1080px, 88vw" srcset="../../video/sesver-tanitim-1.4.0-kapak-960.webp 960w, ../../video/sesver-tanitim-1.4.0-kapak.webp 1920w" src="../../video/sesver-tanitim-1.4.0-kapak.webp">
+        </picture>
+        <span class="cerceve__disk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8a1 1 0 0 0 1.5.86l10.4-6.4a1 1 0 0 0 0-1.72L9.5 4.74A1 1 0 0 0 8 5.6Z"/></svg></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 4. Anla: neler yapılır. Kart ızgarası yok; düz liste. -->
+  <section id="repertuvar" class="bolum bolum--iki">
+    <h2 class="b-baslik">Tek perdeci, çok ses.</h2>
+    <dl class="liste">
+      <div><dt>Hazır sesler</dt><dd>Belgesel, sunucu, masalcı. Tarifle tasarlanmış; gerçek kişi değil.</dd></div>
+      <div><dt>Tarifle tasarla</dt><dd>Yaş, cinsiyet, ton, hız seç; dört aday dinle, beğendiğini kaydet.</dd></div>
+      <div><dt>Efektler</dt><dd>Telefon, telsiz, eski radyo, megafon, yankı.</dd></div>
+      <div><dt>WAV indir</dt><dd>Dinle, beğen, tek tıkla kaydet.</dd></div>
+    </dl>
+  </section>
+
+  <!-- 5. Anla + güven: klon ve rıza aynı yerde. Kaynak = gölgen; klon = o gölgeden oyulmuş tasvir. -->
+  <section id="klon" class="bolum bolum--iki">
+    <h2 class="b-baslik">Kendi sesin de olur.</h2>
+    <p class="b-giris sol">Birkaç saniyelik temiz bir kayıt yükle ya da mikrofonla konuş; SesVer yeni cümleleri o sesle okur.</p>
+    <div class="ikili">
+      <button type="button" class="bust" data-avatar="kaynak">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <g class="bust__sekil golge">
+            <path d="M30 120 C30 100 38 92 50 89 L50 82 C40 77 35 66 37 52 C40 34 54 24 70 27 C83 29 90 39 89 51 L95 61 L89 63 L89 66 L86 67 L88 71 C86 75 82 77 77 77 L72 77 L72 89 C84 92 92 100 92 120 Z"/>
+            <path class="t-cene" data-pivot="70 76" d="M70 76 L86 72 C87 78 84 84 78 85 L72 85 Z"/>
+          </g>
+        </svg>
+        <span class="bust__ad"><b>Kaynak</b> kısa bir kayıt</span>
+      </button>
+      <button type="button" class="bust" data-avatar="klon">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <g class="bust__sekil oyma-deri">
+            <path d="M30 120 C30 100 38 92 50 89 L50 82 C40 77 35 66 37 52 C40 34 54 24 70 27 C83 29 90 39 89 51 L95 61 L89 63 L89 66 L86 67 L88 71 C86 75 82 77 77 77 L72 77 L72 89 C84 92 92 100 92 120 Z"/>
+            <path class="t-cene" data-pivot="70 76" d="M70 76 L86 72 C87 78 84 84 78 85 L72 85 Z"/>
+            <path class="bust__goz" d="M70 50 C73 48 77 48.5 78.5 51 C76 53 72.5 53 70 50 Z"/>
+            <path class="bust__oy" d="M36 112 C38 102 44 96 52 94 L54 99 C47 101 43 106 42 113 Z M88 112 C86 103 80 97 72 95 L71 100 C78 102 82 107 83 113 Z"/>
+            <g class="bust__delik"><circle cx="47" cy="44" r="1.6"/><circle cx="44" cy="52" r="1.6"/><circle cx="43" cy="60" r="1.6"/><circle cx="45" cy="68" r="1.6"/><circle cx="61" cy="106" r="1.6"/><circle cx="61" cy="114" r="1.6"/></g>
+          </g>
+        </svg>
+        <span class="bust__ad"><b>Klon</b> aynı ses, yeni cümle</span>
+      </button>
+    </div>
+    <p class="kural"><strong>Yalnız kendi sesini ya da açık izin aldığın bir sesi klonla.</strong> Paylaşırken “AI ile üretildi” diye etiketle; uygulama filigran eklemez.</p>
+  </section>
+
+  <!-- 6. Güven: yerel, ücretsiz, lisans. Üç özdeş ikon kart yerine tek liste. -->
+  <section id="yerel" class="bolum bolum--iki">
+    <h2 class="b-baslik">Sesin, bilgisayarından çıkmaz.</h2>
+    <ul class="guven">
+      <li><b>Bulut yok.</b> Metnin ve kayıtların hiçbir sunucuya gitmez; hesap ve telemetri yok.</li>
+      <li><b>Ücretsiz, açık kaynak.</b> Kod MIT lisanslı; ticari kullanım da serbest.</li>
+      <li><b>Model:</b> OpenBMB VoxCPM2 (Apache-2.0). İnternet yalnız kurulumda ve ilk üretimde, modeli indirmek için gerekir.</li>
+    </ul>
+  </section>
+
+  <!-- 7. İndir: algılanan sistemin düğmesi önde, öbürü yanında; kısa adımlar. -->
+  <section id="kur" class="bolum bolum--iki">
+    <h2 class="b-baslik">Kur, aç, yaz.</h2>
+    <p class="kur-telefon sol">SesVer Windows ve Mac bilgisayarda çalışır; telefon sürümü yok.</p>
+    <div class="kur-dugmeler">
+      <a class="kur-d" data-sistem="win" href="https://github.com/hamarat52/sesver/releases/latest/download/SesVer-Kurulum-Windows.exe">Windows için indir</a>
+      <a class="kur-d" data-sistem="mac" href="https://github.com/hamarat52/sesver/releases/latest/download/SesVer-macOS.dmg">Mac için indir</a>
+    </div>
+    <div class="adimlar">
+      <div class="adim" data-sistem="win">
+        <h3>Windows</h3>
+        <ol>
+          <li>Kurulum dosyasına çift tıkla.</li>
+          <li>“Bilgisayarınızı korudu” derse: Ek bilgi, Yine de çalıştır.</li>
+          <li>İleri, Kur. İlk kurulum 5-30 dakika sürer.</li>
+        </ol>
+      </div>
+      <div class="adim" data-sistem="mac">
+        <h3>macOS</h3>
+        <ol>
+          <li>DMG'yi aç, SesVer'i Uygulamalar'a sürükle.</li>
+          <li>Aç; macOS sorarsa yine Aç de.</li>
+          <li>İlk açılışta gerekenleri kendisi indirir.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="gereksinim">En az 20 GB boş alan. Mac'te Apple Silicon ve macOS 14 gerekir. 8 GB RAM önerilmez. <a href="https://github.com/hamarat52/sesver#readme">Ayrıntılı kurulum</a></p>
+  </section>
+</main>
+
+<footer class="ayak">
+  <span>SesVer · © HamaratLabs</span>
+  <a href="https://github.com/hamarat52/sesver">GitHub</a>
+</footer>
+</div>
+<script>window.PERDE_SAYFA = true;</script>
+<script src="../../ortak/veri.js"></script>
+<script src="../../ortak/ses.js"></script>
+<script src="../../ortak/indir.js"></script>
+<script src="../yon1.js"></script>
+<script src="sayfa.js"></script>
+</body>
+</html>
