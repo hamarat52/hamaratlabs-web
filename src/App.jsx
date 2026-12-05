@@ -80,7 +80,7 @@ const PAGES = {
 const STATIC_PAGES = {
   '/privacy': PrivacyPage,
   '/wingwire': lazy(() => import('./wingwire-site/WingWireSite')),
-  // /sesver: SesVer'in kendi sitesi (ayrı parça, açık/krem kimlik).
+  // /sesver: SesVer'in kendi sitesi (ayrı parça, Perde kimliği: karanlık oda, aydınlık perde).
   '/sesver': lazy(() => import('./sesver-site/SesVerSite')),
   // /titimer: tiTimer'ın kendi sitesi (ayrı parça; kâğıt zemin, Kalam/Nunito, maskot Titi).
   '/titimer': lazy(() => import('./titimer-site/TiTimerSite')),
@@ -94,11 +94,11 @@ const STATIC_PAGES = {
 const STANDALONE_PAGES = new Set(['/wingwire', '/sesver', '/titimer']);
 
 // Bağımsız sayfanın yükleme yedeği (sayfa parçası inene kadar): sayfanın kendi zemini, açılışta renk sıçraması olmasın.
-// /wingwire açık/koyu temalı, cihaz tercihini izler (WingWireSite.jsx ZEMIN); /sesver (sesver.css --sv-bg) ve /titimer
+// /wingwire açık/koyu temalı, cihaz tercihini izler (WingWireSite.jsx ZEMIN); /sesver yalnız koyu (perde.css --oda); /titimer
 // (titimer.css --paper) yalnız açık.
 const STANDALONE_BG = {
   '/wingwire': () => (window.matchMedia('(prefers-color-scheme: dark)').matches ? '#0B0F14' : '#F7F5F0'),
-  '/sesver': () => '#fbf6ee',
+  '/sesver': () => '#120d0a',
   '/titimer': () => '#f8f7f3'
 };
 
