@@ -1,5 +1,3551 @@
 [
   {
+    "repo": "screenarc",
+    "hash": "0e4dc71f8a",
+    "date": "2025-09-30T10:51:52+07:00",
+    "subject": "initial commit",
+    "score": 60,
+    "is_merge": false,
+    "lines": 21076
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2f9f7535b7",
+    "date": "2025-09-30T17:20:20+07:00",
+    "subject": "fix: change cursor scale flow",
+    "score": 70,
+    "is_merge": false,
+    "lines": 3112
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f0149e5c9b",
+    "date": "2025-09-30T17:22:49+07:00",
+    "subject": "fix: app icons",
+    "score": 45,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8d01949588",
+    "date": "2025-09-30T20:42:45+07:00",
+    "subject": "refactor: remove countdown",
+    "score": 53,
+    "is_merge": false,
+    "lines": 203
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a916decba0",
+    "date": "2025-10-01T05:21:42+01:00",
+    "subject": "Merge pull request #1 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ae519fca91",
+    "date": "2025-10-01T08:54:38+07:00",
+    "subject": "fix: import global mouse events",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6db55d34b7",
+    "date": "2025-10-01T08:55:01+01:00",
+    "subject": "Merge pull request #2 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f8684e160f",
+    "date": "2025-10-01T08:56:14+01:00",
+    "subject": "Merge pull request #3 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "34ea692134",
+    "date": "2025-10-01T09:39:01+07:00",
+    "subject": "fix: clean up old sessions",
+    "score": 62,
+    "is_merge": false,
+    "lines": 116
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d60ba5f3e2",
+    "date": "2025-10-01T09:52:50+07:00",
+    "subject": "fix: click on close export modal",
+    "score": 57,
+    "is_merge": false,
+    "lines": 33
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9b2f000616",
+    "date": "2025-10-01T14:23:31+07:00",
+    "subject": "fix: click-through partially recorder window",
+    "score": 60,
+    "is_merge": false,
+    "lines": 75
+  },
+  {
+    "repo": "screenarc",
+    "hash": "29320e4771",
+    "date": "2025-10-01T14:25:31+07:00",
+    "subject": "refactor: remove dockerfiles",
+    "score": 48,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
+    "repo": "screenarc",
+    "hash": "546c22412f",
+    "date": "2025-10-01T14:27:02+07:00",
+    "subject": "fix: add binaries folder",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "baf3bfdc0a",
+    "date": "2025-10-01T14:54:27+07:00",
+    "subject": "fix: ci/cd",
+    "score": 63,
+    "is_merge": false,
+    "lines": 164
+  },
+  {
+    "repo": "screenarc",
+    "hash": "96a1651c28",
+    "date": "2025-10-01T14:55:48+07:00",
+    "subject": "refactor: change version",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ea7f7e002a",
+    "date": "2025-10-01T15:02:12+07:00",
+    "subject": "fix: ci/cd 1",
+    "score": 47,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "screenarc",
+    "hash": "02e6166522",
+    "date": "2025-10-01T15:05:36+07:00",
+    "subject": "fix: ci/cd 2",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d3f242ae62",
+    "date": "2025-10-01T15:53:17+07:00",
+    "subject": "fix: stop recording",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cc1989a053",
+    "date": "2025-10-01T15:53:47+07:00",
+    "subject": "refactor: app version",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "19db0d203f",
+    "date": "2025-10-01T16:23:57+07:00",
+    "subject": "fix: webcam busy",
+    "score": 60,
+    "is_merge": false,
+    "lines": 75
+  },
+  {
+    "repo": "screenarc",
+    "hash": "633ffb460e",
+    "date": "2025-10-01T17:06:55+07:00",
+    "subject": "fix: webcam busy",
+    "score": 62,
+    "is_merge": false,
+    "lines": 121
+  },
+  {
+    "repo": "screenarc",
+    "hash": "36eda2339b",
+    "date": "2025-10-01T17:07:21+07:00",
+    "subject": "refactor: app version",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e7c1155b70",
+    "date": "2025-10-01T17:27:42+07:00",
+    "subject": "fix: missing ffi-rs",
+    "score": 64,
+    "is_merge": false,
+    "lines": 207
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b49708eeaa",
+    "date": "2025-10-01T17:50:55+07:00",
+    "subject": "fix: missing ffi-rs 1",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1d98e22f9e",
+    "date": "2025-10-01T18:23:30+07:00",
+    "subject": "fix: missing electron rebuild",
+    "score": 53,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "screenarc",
+    "hash": "dfd61207c4",
+    "date": "2025-10-01T18:43:09+07:00",
+    "subject": "fix: ffi-rs",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2bd603740e",
+    "date": "2025-10-01T18:55:28+07:00",
+    "subject": "fix: npm install windows",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ccca0a724d",
+    "date": "2025-10-01T19:05:43+07:00",
+    "subject": "fix: minor fix",
+    "score": 54,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "screenarc",
+    "hash": "02c6826d2c",
+    "date": "2025-10-01T20:30:55+07:00",
+    "subject": "fix: ffi-rs version",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "911e1425e3",
+    "date": "2025-10-01T21:00:34+07:00",
+    "subject": "fix: mic and webcam name in ffmpeg command on windows",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1720aa560e",
+    "date": "2025-10-01T21:07:20+07:00",
+    "subject": "fix: stop ffmpeg on windows",
+    "score": 55,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "screenarc",
+    "hash": "79c6b57da0",
+    "date": "2025-10-01T21:18:00+07:00",
+    "subject": "fix: elevate recording reliability",
+    "score": 61,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e3905ca539",
+    "date": "2025-10-01T21:19:30+07:00",
+    "subject": "fix: remove 4x cursor scale",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "58dd9b97fa",
+    "date": "2025-10-01T21:27:54+07:00",
+    "subject": "fix: stop ffmpeg on windows return code",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9914fd4973",
+    "date": "2025-10-01T21:28:32+07:00",
+    "subject": "fix: open editor window maximized on start",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5580d89b80",
+    "date": "2025-10-01T21:31:00+07:00",
+    "subject": "fix: recorder window size",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4dc01cbdec",
+    "date": "2025-10-01T21:44:52+07:00",
+    "subject": "feat: add about",
+    "score": 82,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e7a55b9e7d",
+    "date": "2025-10-01T21:45:43+07:00",
+    "subject": "feat: new version",
+    "score": 77,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "95ade5b725",
+    "date": "2025-10-01T21:49:36+07:00",
+    "subject": "fix: missing component",
+    "score": 63,
+    "is_merge": false,
+    "lines": 166
+  },
+  {
+    "repo": "screenarc",
+    "hash": "dcbd5c01ba",
+    "date": "2025-10-02T08:32:02+07:00",
+    "subject": "fix: get media inputs",
+    "score": 54,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "screenarc",
+    "hash": "51c819f6d6",
+    "date": "2025-10-02T10:28:45+07:00",
+    "subject": "fix: get media devices",
+    "score": 69,
+    "is_merge": false,
+    "lines": 869
+  },
+  {
+    "repo": "screenarc",
+    "hash": "68be5f5f72",
+    "date": "2025-10-02T15:50:16+07:00",
+    "subject": "fix: device busy",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7fca4d5f00",
+    "date": "2025-10-02T15:58:28+07:00",
+    "subject": "fix: device busy 2",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1699e32956",
+    "date": "2025-10-02T16:13:19+07:00",
+    "subject": "fix: device busy 3",
+    "score": 61,
+    "is_merge": false,
+    "lines": 87
+  },
+  {
+    "repo": "screenarc",
+    "hash": "826c04ff19",
+    "date": "2025-10-02T16:57:58+07:00",
+    "subject": "fix: webcam preview not showing on Windows",
+    "score": 56,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c3158cfd4e",
+    "date": "2025-10-02T17:10:05+07:00",
+    "subject": "fix: trim region zindex logic",
+    "score": 57,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f17abc4707",
+    "date": "2025-10-02T17:28:16+07:00",
+    "subject": "feat: add more gradient styles",
+    "score": 85,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "screenarc",
+    "hash": "469ff09621",
+    "date": "2025-10-02T23:42:19+07:00",
+    "subject": "fix: trim region zindex logic 2",
+    "score": 64,
+    "is_merge": false,
+    "lines": 213
+  },
+  {
+    "repo": "screenarc",
+    "hash": "07f4557302",
+    "date": "2025-10-03T08:22:29+07:00",
+    "subject": "fix: recorder page ui",
+    "score": 65,
+    "is_merge": false,
+    "lines": 276
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8acecb1d26",
+    "date": "2025-10-03T08:58:50+07:00",
+    "subject": "refactor: enhance timeline ui",
+    "score": 55,
+    "is_merge": false,
+    "lines": 301
+  },
+  {
+    "repo": "screenarc",
+    "hash": "975e55e3c5",
+    "date": "2025-10-03T09:35:39+07:00",
+    "subject": "refactor: enhance whole app ui",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2219
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c2f756b59b",
+    "date": "2025-10-03T09:36:45+01:00",
+    "subject": "Merge pull request #4 from tamnguyenvan/release/1.1.0",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "370d4ba04b",
+    "date": "2025-10-03T10:34:09+01:00",
+    "subject": "Merge pull request #5 from tamnguyenvan/release/1.1.1",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cb3758cab1",
+    "date": "2025-10-03T10:43:21+01:00",
+    "subject": "Merge pull request #6 from tamnguyenvan/release/1.1.2",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "995a159877",
+    "date": "2025-10-03T11:00:21+01:00",
+    "subject": "Merge pull request #7 from tamnguyenvan/release/1.1.3",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "341a299154",
+    "date": "2025-10-03T14:19:15+07:00",
+    "subject": "feat: load from video",
+    "score": 87,
+    "is_merge": false,
+    "lines": 131
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e966cb078d",
+    "date": "2025-10-03T14:27:21+07:00",
+    "subject": "fix: preview, previewcontrols & timeline layout",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4a9e3a27a0",
+    "date": "2025-10-03T14:43:48+07:00",
+    "subject": "refactor: clean comments",
+    "score": 52,
+    "is_merge": false,
+    "lines": 116
+  },
+  {
+    "repo": "screenarc",
+    "hash": "57be5d9aa1",
+    "date": "2025-10-03T14:59:51+07:00",
+    "subject": "refactor: clean code",
+    "score": 49,
+    "is_merge": false,
+    "lines": 61
+  },
+  {
+    "repo": "screenarc",
+    "hash": "973c9e763a",
+    "date": "2025-10-03T15:29:37+07:00",
+    "subject": "refactor: minor change",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a6c457da67",
+    "date": "2025-10-03T15:29:59+07:00",
+    "subject": "docs: add documents",
+    "score": 39,
+    "is_merge": false,
+    "lines": 234
+  },
+  {
+    "repo": "screenarc",
+    "hash": "57a59b3162",
+    "date": "2025-10-03T15:35:51+07:00",
+    "subject": "chore(release): prepare for v1.1.0",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "screenarc",
+    "hash": "df8601a917",
+    "date": "2025-10-03T15:48:59+07:00",
+    "subject": "chore(docs): add funding",
+    "score": 44,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2cf49398e4",
+    "date": "2025-10-03T16:11:26+07:00",
+    "subject": "fix: export in production",
+    "score": 55,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "screenarc",
+    "hash": "003e45ce7a",
+    "date": "2025-10-03T16:15:44+07:00",
+    "subject": "chore(release): prepare for v1.1.1",
+    "score": 53,
+    "is_merge": false,
+    "lines": 194
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fb0ab44c69",
+    "date": "2025-10-03T16:40:54+07:00",
+    "subject": "fix: remove ci",
+    "score": 57,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b39221605d",
+    "date": "2025-10-03T16:42:36+07:00",
+    "subject": "chore(release): prepare for v1.1.2",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bf74d5ffd9",
+    "date": "2025-10-03T16:59:19+07:00",
+    "subject": "chore(release): prepare for v1.1.3",
+    "score": 57,
+    "is_merge": false,
+    "lines": 560
+  },
+  {
+    "repo": "screenarc",
+    "hash": "591bc065f9",
+    "date": "2025-10-03T18:48:40+07:00",
+    "subject": "refactor: update readme and change license",
+    "score": 58,
+    "is_merge": false,
+    "lines": 784
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fc033d7a59",
+    "date": "2025-10-03T20:44:40+07:00",
+    "subject": "fix: cut region pointer events",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b81611e246",
+    "date": "2025-10-03T21:39:11+07:00",
+    "subject": "fix: enhance preview ui",
+    "score": 63,
+    "is_merge": false,
+    "lines": 193
+  },
+  {
+    "repo": "screenarc",
+    "hash": "602a78124e",
+    "date": "2025-10-04T15:12:43+01:00",
+    "subject": "Merge pull request #8 from tamnguyenvan/feat/next-frame",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1219fe45e9",
+    "date": "2025-10-04T16:26:14+07:00",
+    "subject": "feat: smooth pan",
+    "score": 88,
+    "is_merge": false,
+    "lines": 165
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ad798677ab",
+    "date": "2025-10-04T21:11:41+07:00",
+    "subject": "feat: implement prev/next frame",
+    "score": 87,
+    "is_merge": false,
+    "lines": 140
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8478a68842",
+    "date": "2025-10-04T21:51:53+07:00",
+    "subject": "fix: cut region overflow",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "screenarc",
+    "hash": "48ce5b33fb",
+    "date": "2025-10-05T14:35:27+07:00",
+    "subject": "fix: minor change",
+    "score": 56,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f2c11679ff",
+    "date": "2025-10-06T09:32:58+07:00",
+    "subject": "fix: pan",
+    "score": 65,
+    "is_merge": false,
+    "lines": 344
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a9ea17d029",
+    "date": "2025-10-06T20:04:25+07:00",
+    "subject": "fix: recording geometry",
+    "score": 63,
+    "is_merge": false,
+    "lines": 180
+  },
+  {
+    "repo": "screenarc",
+    "hash": "54cefa926c",
+    "date": "2025-10-06T20:36:58+07:00",
+    "subject": "fix: pan",
+    "score": 65,
+    "is_merge": false,
+    "lines": 355
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0047ce0282",
+    "date": "2025-10-07T09:42:51+07:00",
+    "subject": "fix: pan 1",
+    "score": 65,
+    "is_merge": false,
+    "lines": 301
+  },
+  {
+    "repo": "screenarc",
+    "hash": "09d156c59b",
+    "date": "2025-10-07T09:48:44+07:00",
+    "subject": "fix: pan 2",
+    "score": 63,
+    "is_merge": false,
+    "lines": 170
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d5d7bb8dc2",
+    "date": "2025-10-07T10:12:14+07:00",
+    "subject": "fix: pan 3",
+    "score": 64,
+    "is_merge": false,
+    "lines": 228
+  },
+  {
+    "repo": "screenarc",
+    "hash": "887f29d8cc",
+    "date": "2025-10-07T10:14:40+07:00",
+    "subject": "fix: pan 4",
+    "score": 62,
+    "is_merge": false,
+    "lines": 121
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cfbac083ba",
+    "date": "2025-10-07T10:18:38+07:00",
+    "subject": "fix: pan 5",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e43511cae8",
+    "date": "2025-10-07T10:22:51+07:00",
+    "subject": "fix: pan 6",
+    "score": 64,
+    "is_merge": false,
+    "lines": 239
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ecc70ac1ee",
+    "date": "2025-10-07T14:56:28+07:00",
+    "subject": "fix: remove border",
+    "score": 61,
+    "is_merge": false,
+    "lines": 107
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6d5b0ad79d",
+    "date": "2025-10-07T15:27:40+07:00",
+    "subject": "feat: more shadow and border settings",
+    "score": 89,
+    "is_merge": false,
+    "lines": 260
+  },
+  {
+    "repo": "screenarc",
+    "hash": "51c7ae23c4",
+    "date": "2025-10-07T15:37:38+07:00",
+    "subject": "refactor: frame effects settings with collapse",
+    "score": 57,
+    "is_merge": false,
+    "lines": 573
+  },
+  {
+    "repo": "screenarc",
+    "hash": "262feb325a",
+    "date": "2025-10-07T15:55:13+07:00",
+    "subject": "fix: scrollbar unstable",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "screenarc",
+    "hash": "af92a0d65d",
+    "date": "2025-10-07T16:15:06+07:00",
+    "subject": "fix: preview control bar",
+    "score": 58,
+    "is_merge": false,
+    "lines": 37
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b029b73f55",
+    "date": "2025-10-07T17:22:22+07:00",
+    "subject": "fix: store relative mouse movement position",
+    "score": 55,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7b375aab3e",
+    "date": "2025-10-07T17:34:49+07:00",
+    "subject": "refactor: linting",
+    "score": 50,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "screenarc",
+    "hash": "06d24dd10d",
+    "date": "2025-10-07T18:23:06+07:00",
+    "subject": "feat: support webcam preview shape",
+    "score": 87,
+    "is_merge": false,
+    "lines": 116
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f01f1b759d",
+    "date": "2025-10-07T18:29:41+07:00",
+    "subject": "fix: implement collapse for camera settings",
+    "score": 63,
+    "is_merge": false,
+    "lines": 184
+  },
+  {
+    "repo": "screenarc",
+    "hash": "344ff08bc9",
+    "date": "2025-10-07T18:39:54+07:00",
+    "subject": "feat: add more webcam positions",
+    "score": 85,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f2efa0a773",
+    "date": "2025-10-07T20:14:34+07:00",
+    "subject": "feat: enhance preview controls icons",
+    "score": 85,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "screenarc",
+    "hash": "108e79e164",
+    "date": "2025-10-07T20:17:50+07:00",
+    "subject": "fix: zooom/trim state",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e24285a6f4",
+    "date": "2025-10-07T20:24:00+07:00",
+    "subject": "fix: camera settings layout shift",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "638b0580b1",
+    "date": "2025-10-07T20:27:56+07:00",
+    "subject": "refactor: change default webcam shape",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "dfd108aeed",
+    "date": "2025-10-07T21:06:12+07:00",
+    "subject": "refactor: better comments",
+    "score": 50,
+    "is_merge": false,
+    "lines": 67
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4e817cfee8",
+    "date": "2025-10-07T21:15:30+07:00",
+    "subject": "fix: playhead reset in full screen mode",
+    "score": 62,
+    "is_merge": false,
+    "lines": 125
+  },
+  {
+    "repo": "screenarc",
+    "hash": "434d0e28e6",
+    "date": "2025-10-07T22:32:25+07:00",
+    "subject": "feat: zoom animation settings",
+    "score": 91,
+    "is_merge": false,
+    "lines": 390
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9637c708d0",
+    "date": "2025-10-07T23:04:46+07:00",
+    "subject": "feat: add shortcuts tab",
+    "score": 85,
+    "is_merge": false,
+    "lines": 77
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9488c4dfd0",
+    "date": "2025-10-07T23:05:00+07:00",
+    "subject": "feat: add fullscreen toggle shortcut",
+    "score": 75,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f8c1692881",
+    "date": "2025-10-08T10:19:58+07:00",
+    "subject": "fix: pan 7",
+    "score": 63,
+    "is_merge": false,
+    "lines": 178
+  },
+  {
+    "repo": "screenarc",
+    "hash": "25b1cba9c6",
+    "date": "2025-10-08T11:13:00+07:00",
+    "subject": "fix: enhance recorder page ui",
+    "score": 64,
+    "is_merge": false,
+    "lines": 218
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7abcb3dfae",
+    "date": "2025-10-08T14:33:41+07:00",
+    "subject": "refactor: app icons",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ab6619cebf",
+    "date": "2025-10-08T14:33:52+07:00",
+    "subject": "refactor: enhance recorder page ui",
+    "score": 53,
+    "is_merge": false,
+    "lines": 191
+  },
+  {
+    "repo": "screenarc",
+    "hash": "db8942a75f",
+    "date": "2025-10-08T15:18:25+07:00",
+    "subject": "feat: hidpi screen and macos support",
+    "score": 88,
+    "is_merge": false,
+    "lines": 166
+  },
+  {
+    "repo": "screenarc",
+    "hash": "70794f7f85",
+    "date": "2025-10-08T17:42:03+07:00",
+    "subject": "fix: pan 8",
+    "score": 64,
+    "is_merge": false,
+    "lines": 206
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e35a43f841",
+    "date": "2025-10-09T17:39:49+07:00",
+    "subject": "feat: render cursor independently",
+    "score": 93,
+    "is_merge": false,
+    "lines": 649
+  },
+  {
+    "repo": "screenarc",
+    "hash": "95848ab64d",
+    "date": "2025-10-09T20:59:17+07:00",
+    "subject": "feat: click animation",
+    "score": 84,
+    "is_merge": false,
+    "lines": 58
+  },
+  {
+    "repo": "screenarc",
+    "hash": "15c35f369f",
+    "date": "2025-10-09T22:16:46+07:00",
+    "subject": "fix: sync recording and click animation",
+    "score": 64,
+    "is_merge": false,
+    "lines": 222
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6ed47aed8b",
+    "date": "2025-10-10T09:45:59+07:00",
+    "subject": "fix: minor preset modal change",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3b924dd582",
+    "date": "2025-10-10T10:54:51+07:00",
+    "subject": "refactor: use slices",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2646
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e1b07fb021",
+    "date": "2025-10-10T11:05:27+07:00",
+    "subject": "refactor: animation settings panel ui",
+    "score": 52,
+    "is_merge": false,
+    "lines": 150
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1fc565eda4",
+    "date": "2025-10-10T11:26:33+07:00",
+    "subject": "fix: renderer click animation performance issue",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "screenarc",
+    "hash": "306f562cdb",
+    "date": "2025-10-10T11:40:17+07:00",
+    "subject": "fix: X closed issue",
+    "score": 51,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "screenarc",
+    "hash": "487a0c684f",
+    "date": "2025-10-10T16:12:29+07:00",
+    "subject": "fix: cursor and click animation not showing in export video",
+    "score": 58,
+    "is_merge": false,
+    "lines": 46
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4d9ac9a25f",
+    "date": "2025-10-10T16:23:36+07:00",
+    "subject": "fix: transform",
+    "score": 62,
+    "is_merge": false,
+    "lines": 141
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8b94823f4d",
+    "date": "2025-10-10T16:46:50+07:00",
+    "subject": "fix: sync recording and click animation",
+    "score": 58,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cd11286243",
+    "date": "2025-10-10T18:26:20+07:00",
+    "subject": "fix: optimize cursor images to render",
+    "score": 60,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6c9cdffc84",
+    "date": "2025-10-11T15:28:10+07:00",
+    "subject": "fix: cursor on windows",
+    "score": 69,
+    "is_merge": false,
+    "lines": 883
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f972ca1a53",
+    "date": "2025-10-11T16:37:56+07:00",
+    "subject": "fix: icons",
+    "score": 63,
+    "is_merge": false,
+    "lines": 197
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d468840aee",
+    "date": "2025-10-11T16:48:19+07:00",
+    "subject": "fix: select ui component",
+    "score": 58,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c5a9005205",
+    "date": "2025-10-11T17:10:02+07:00",
+    "subject": "feat: support flip webcam left right",
+    "score": 86,
+    "is_merge": false,
+    "lines": 105
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a54c9db3d6",
+    "date": "2025-10-11T17:12:17+07:00",
+    "subject": "fix: animation settings panel",
+    "score": 59,
+    "is_merge": false,
+    "lines": 53
+  },
+  {
+    "repo": "screenarc",
+    "hash": "71ab4ce9c1",
+    "date": "2025-10-11T21:54:49+07:00",
+    "subject": "feat: macos cursor",
+    "score": 91,
+    "is_merge": false,
+    "lines": 419
+  },
+  {
+    "repo": "screenarc",
+    "hash": "84c2738242",
+    "date": "2025-10-11T23:57:22+07:00",
+    "subject": "fix: use lib instead of dylib",
+    "score": 57,
+    "is_merge": false,
+    "lines": 32
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4664e1dc24",
+    "date": "2025-10-12T09:04:55+07:00",
+    "subject": "fix: add node-win-cursor",
+    "score": 64,
+    "is_merge": false,
+    "lines": 250
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b47b57b9bc",
+    "date": "2025-10-12T09:08:35+07:00",
+    "subject": "refactor: add darwin binaries folder",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "46038f7db1",
+    "date": "2025-10-12T10:42:49+07:00",
+    "subject": "fix: cursor theme magic number",
+    "score": 59,
+    "is_merge": false,
+    "lines": 50
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3d8c526f7b",
+    "date": "2025-10-12T11:26:29+07:00",
+    "subject": "fix: export video on windows",
+    "score": 61,
+    "is_merge": false,
+    "lines": 98
+  },
+  {
+    "repo": "screenarc",
+    "hash": "09395d6f6d",
+    "date": "2025-10-12T15:17:28+07:00",
+    "subject": "fix: add cursor theme for darwin",
+    "score": 45,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1711fe1e7a",
+    "date": "2025-10-12T17:02:13+07:00",
+    "subject": "fix: import",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5ba817a76f",
+    "date": "2025-10-12T17:04:18+07:00",
+    "subject": "fix: missing requestAccessibilityPermissions",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5504011d74",
+    "date": "2025-10-12T17:04:39+07:00",
+    "subject": "fix: macos cursor not showing",
+    "score": 56,
+    "is_merge": false,
+    "lines": 22
+  },
+  {
+    "repo": "screenarc",
+    "hash": "28fbe01e24",
+    "date": "2025-10-12T17:31:58+07:00",
+    "subject": "chore: refine ui",
+    "score": 55,
+    "is_merge": false,
+    "lines": 313
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e5862769a0",
+    "date": "2025-10-12T18:34:10+07:00",
+    "subject": "feat: audio settings panel",
+    "score": 88,
+    "is_merge": false,
+    "lines": 179
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d6f5349461",
+    "date": "2025-10-12T18:36:14+07:00",
+    "subject": "chore: refine ui",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ee38183947",
+    "date": "2025-10-12T18:49:00+07:00",
+    "subject": "chore: prettier and lint",
+    "score": 60,
+    "is_merge": false,
+    "lines": 10343
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b51e79e85d",
+    "date": "2025-10-12T20:23:19+07:00",
+    "subject": "fix: check permissions on macOS",
+    "score": 60,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0d480dbcf1",
+    "date": "2025-10-12T21:12:07+07:00",
+    "subject": "feat: app theme",
+    "score": 92,
+    "is_merge": false,
+    "lines": 587
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bfeeecd65d",
+    "date": "2025-10-12T21:22:08+07:00",
+    "subject": "fix: recorder page layout shift",
+    "score": 59,
+    "is_merge": false,
+    "lines": 56
+  },
+  {
+    "repo": "screenarc",
+    "hash": "546fe846e1",
+    "date": "2025-10-12T21:29:44+07:00",
+    "subject": "chore: windows controls",
+    "score": 48,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a21964e966",
+    "date": "2025-10-12T22:17:43+07:00",
+    "subject": "fix: windows controls",
+    "score": 61,
+    "is_merge": false,
+    "lines": 94
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c534495f4a",
+    "date": "2025-10-12T22:53:51+07:00",
+    "subject": "feat: speed up",
+    "score": 92,
+    "is_merge": false,
+    "lines": 525
+  },
+  {
+    "repo": "screenarc",
+    "hash": "dc38a2b0b8",
+    "date": "2025-10-13T08:19:32+07:00",
+    "subject": "fix: export video with speedup",
+    "score": 62,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f77d53f70d",
+    "date": "2025-10-13T08:58:34+07:00",
+    "subject": "fix: move video control buttons to control bar",
+    "score": 68,
+    "is_merge": false,
+    "lines": 842
+  },
+  {
+    "repo": "screenarc",
+    "hash": "10046904d6",
+    "date": "2025-10-13T09:16:26+07:00",
+    "subject": "fix: refine speed region block ui",
+    "score": 58,
+    "is_merge": false,
+    "lines": 37
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2b341e3c5c",
+    "date": "2025-10-13T09:23:49+07:00",
+    "subject": "fix: editor window minimum dimension",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "25f867162f",
+    "date": "2025-10-13T09:57:54+07:00",
+    "subject": "fix: cursor settings ux",
+    "score": 57,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b3954331b3",
+    "date": "2025-10-13T10:14:07+07:00",
+    "subject": "fix: change banner",
+    "score": 58,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ac35b46ef3",
+    "date": "2025-10-13T10:45:16+07:00",
+    "subject": "feat: custom cursor theme",
+    "score": 89,
+    "is_merge": false,
+    "lines": 233
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e3dda6d30e",
+    "date": "2025-10-13T10:49:18+01:00",
+    "subject": "Merge pull request #10 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "381ef09604",
+    "date": "2025-10-13T11:45:55+01:00",
+    "subject": "Merge pull request #11 from tamnguyenvan/release/v1.1.4",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0dc3a8c327",
+    "date": "2025-10-13T11:58:53+01:00",
+    "subject": "Merge branch 'main' into release/v1.1.5",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c02d515071",
+    "date": "2025-10-13T12:04:39+01:00",
+    "subject": "Merge pull request #12 from tamnguyenvan/release/v1.1.5",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c21de69daa",
+    "date": "2025-10-13T12:30:43+01:00",
+    "subject": "Merge branch 'main' into fix/ci-cd",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a94cafaeea",
+    "date": "2025-10-13T12:30:50+01:00",
+    "subject": "Merge pull request #13 from tamnguyenvan/fix/ci-cd",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cc016c23ea",
+    "date": "2025-10-13T12:33:07+01:00",
+    "subject": "Merge pull request #14 from tamnguyenvan/fix/workflow",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ddbaf2b304",
+    "date": "2025-10-13T12:55:12+01:00",
+    "subject": "Merge pull request #15 from tamnguyenvan/fix/ci-cd",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b8c51e5db2",
+    "date": "2025-10-13T13:08:57+01:00",
+    "subject": "Merge pull request #16 from tamnguyenvan/fix/recording-geometry",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2dfb8e2b39",
+    "date": "2025-10-13T13:09:29+01:00",
+    "subject": "Merge pull request #17 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8db021759e",
+    "date": "2025-10-13T13:19:07+01:00",
+    "subject": "Merge pull request #18 from tamnguyenvan/fix/linting",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c4968778cf",
+    "date": "2025-10-13T13:19:50+01:00",
+    "subject": "Merge pull request #19 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f9a07b0e99",
+    "date": "2025-10-13T14:32:26+07:00",
+    "subject": "chore: editor window header",
+    "score": 50,
+    "is_merge": false,
+    "lines": 82
+  },
+  {
+    "repo": "screenarc",
+    "hash": "df2d5e308b",
+    "date": "2025-10-13T14:36:14+01:00",
+    "subject": "Merge branch 'develop' into fix/recording-geometry",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e9bd668c65",
+    "date": "2025-10-13T14:36:21+01:00",
+    "subject": "Merge pull request #20 from tamnguyenvan/fix/recording-geometry",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3a35630bf4",
+    "date": "2025-10-13T14:37:28+01:00",
+    "subject": "Merge branch 'main' into develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "608b0ae7ec",
+    "date": "2025-10-13T14:40:52+07:00",
+    "subject": "chore: cursor settings warning",
+    "score": 47,
+    "is_merge": false,
+    "lines": 32
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2f38a52fb6",
+    "date": "2025-10-13T14:41:14+01:00",
+    "subject": "Merge pull request #22 from tamnguyenvan/fix/recording-geometry",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "40ddfdf9e0",
+    "date": "2025-10-13T14:46:43+01:00",
+    "subject": "Merge branch 'develop' into fix/minor-change",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c6fb9ac186",
+    "date": "2025-10-13T14:46:53+01:00",
+    "subject": "Merge pull request #24 from tamnguyenvan/fix/minor-change",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "08edc057ba",
+    "date": "2025-10-13T14:54:15+01:00",
+    "subject": "Merge pull request #25 from tamnguyenvan/fix/linting",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0a71e1ad61",
+    "date": "2025-10-13T14:54:55+01:00",
+    "subject": "Merge pull request #26 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c12e67ad87",
+    "date": "2025-10-13T14:58:25+07:00",
+    "subject": "feat: app menus on macOS",
+    "score": 86,
+    "is_merge": false,
+    "lines": 112
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bddce112e9",
+    "date": "2025-10-13T15:04:42+01:00",
+    "subject": "Merge pull request #27 from tamnguyenvan/fix/macos-build",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "66a1c1ae65",
+    "date": "2025-10-13T15:07:47+01:00",
+    "subject": "Merge pull request #29 from tamnguyenvan/fix/macos-build-issue",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6a362b468e",
+    "date": "2025-10-13T15:08:24+01:00",
+    "subject": "Merge pull request #30 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "584d290d8e",
+    "date": "2025-10-13T15:15:06+07:00",
+    "subject": "chore: refine preview control bar ui",
+    "score": 51,
+    "is_merge": false,
+    "lines": 111
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fd8959aa2d",
+    "date": "2025-10-13T15:37:48+01:00",
+    "subject": "Merge pull request #31 from tamnguyenvan/fix/macos-build-issue-2",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "37daeae6d4",
+    "date": "2025-10-13T15:38:29+01:00",
+    "subject": "fix: linux build",
+    "score": 60,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "419d51c987",
+    "date": "2025-10-13T15:38:29+01:00",
+    "subject": "Merge pull request #32 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "14a099c7c9",
+    "date": "2025-10-13T15:45:29+07:00",
+    "subject": "fix: wrong geometry metadata while recording",
+    "score": 60,
+    "is_merge": false,
+    "lines": 65
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4436da6089",
+    "date": "2025-10-13T15:52:32+01:00",
+    "subject": "Merge pull request #33 from tamnguyenvan/fix/linux-build",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "79daceec38",
+    "date": "2025-10-13T15:53:16+01:00",
+    "subject": "Merge pull request #34 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "49bb5eabd7",
+    "date": "2025-10-13T15:59:30+01:00",
+    "subject": "Merge pull request #35 from tamnguyenvan/fix/linux-build-1",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "943ffcfdbc",
+    "date": "2025-10-13T16:00:08+01:00",
+    "subject": "Merge pull request #36 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a6e75af82a",
+    "date": "2025-10-13T16:07:58+01:00",
+    "subject": "Merge pull request #37 from tamnguyenvan/fix/linux-build-2",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ffb28ea073",
+    "date": "2025-10-13T16:08:37+01:00",
+    "subject": "Merge pull request #38 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1fe51781cf",
+    "date": "2025-10-13T16:20:26+01:00",
+    "subject": "Merge pull request #39 from tamnguyenvan/fix/linux-build-3",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "985c2e2678",
+    "date": "2025-10-13T16:20:56+01:00",
+    "subject": "Merge pull request #40 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7350c6c385",
+    "date": "2025-10-13T16:30:44+07:00",
+    "subject": "feat: add ci/cd for macOS",
+    "score": 85,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8089445200",
+    "date": "2025-10-13T16:33:54+01:00",
+    "subject": "Merge pull request #41 from tamnguyenvan/fix/linux-build-4",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2a274a0487",
+    "date": "2025-10-13T16:34:34+01:00",
+    "subject": "Merge pull request #42 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b33c706e97",
+    "date": "2025-10-13T16:48:22+07:00",
+    "subject": "chore: linting",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1430
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a669788bd9",
+    "date": "2025-10-13T16:55:38+07:00",
+    "subject": "chore(release): v1.1.4",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7e2cec21d1",
+    "date": "2025-10-13T16:57:22+01:00",
+    "subject": "Merge pull request #43 from tamnguyenvan/fix/linux-build-5",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ea9f9d2c94",
+    "date": "2025-10-13T16:58:03+01:00",
+    "subject": "Merge pull request #44 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2f0a48d4db",
+    "date": "2025-10-13T17:26:03+01:00",
+    "subject": "Merge pull request #45 from tamnguyenvan/fix/linux-build-6",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a33d75015b",
+    "date": "2025-10-13T17:26:38+01:00",
+    "subject": "Merge pull request #46 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "597f82e970",
+    "date": "2025-10-13T17:33:23+01:00",
+    "subject": "Merge pull request #47 from tamnguyenvan/fix/linux-build-7",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "95e9448628",
+    "date": "2025-10-13T17:33:54+01:00",
+    "subject": "Merge pull request #48 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d211515306",
+    "date": "2025-10-13T17:40:44+07:00",
+    "subject": "fix: ci/cd issue",
+    "score": 70,
+    "is_merge": false,
+    "lines": 15753
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f33c81e769",
+    "date": "2025-10-13T17:40:44+07:00",
+    "subject": "fix: ci/cd issue",
+    "score": 70,
+    "is_merge": false,
+    "lines": 15753
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0fbd05a91f",
+    "date": "2025-10-13T17:42:08+01:00",
+    "subject": "Merge pull request #49 from tamnguyenvan/fix/linux-build-8",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f2cc4f552c",
+    "date": "2025-10-13T17:42:26+01:00",
+    "subject": "Merge pull request #50 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c30a009d16",
+    "date": "2025-10-13T17:56:37+07:00",
+    "subject": "fix: ci/cd issue",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7d8e0e1555",
+    "date": "2025-10-13T18:25:29+07:00",
+    "subject": "fix: ci/cd issue",
+    "score": 60,
+    "is_merge": false,
+    "lines": 65
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c5e7c146bc",
+    "date": "2025-10-13T18:32:30+07:00",
+    "subject": "fix: ci/cd issue",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "51f6b29e3d",
+    "date": "2025-10-13T18:53:17+07:00",
+    "subject": "fix: ci/cd issue",
+    "score": 65,
+    "is_merge": false,
+    "lines": 358
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bbde9028e3",
+    "date": "2025-10-13T19:08:21+07:00",
+    "subject": "fix: recording geometry",
+    "score": 56,
+    "is_merge": false,
+    "lines": 20
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7a0043632d",
+    "date": "2025-10-13T19:18:17+07:00",
+    "subject": "fix: linting",
+    "score": 59,
+    "is_merge": false,
+    "lines": 55
+  },
+  {
+    "repo": "screenarc",
+    "hash": "60c80db3a9",
+    "date": "2025-10-13T20:33:41+07:00",
+    "subject": "fix: recording geometry",
+    "score": 59,
+    "is_merge": false,
+    "lines": 50
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2fbf883485",
+    "date": "2025-10-13T20:33:41+07:00",
+    "subject": "fix: recording geometry",
+    "score": 56,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "screenarc",
+    "hash": "65cfe5d10c",
+    "date": "2025-10-13T20:44:37+07:00",
+    "subject": "fix: minor changes",
+    "score": 59,
+    "is_merge": false,
+    "lines": 60
+  },
+  {
+    "repo": "screenarc",
+    "hash": "81832cbb07",
+    "date": "2025-10-13T20:44:37+07:00",
+    "subject": "fix: minor changes",
+    "score": 56,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f0c8f085ef",
+    "date": "2025-10-13T21:04:01+07:00",
+    "subject": "fix: macos build",
+    "score": 57,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "screenarc",
+    "hash": "afcb8b2338",
+    "date": "2025-10-13T21:07:02+07:00",
+    "subject": "fix: macos build issue",
+    "score": 47,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "screenarc",
+    "hash": "89e343a9af",
+    "date": "2025-10-13T21:36:20+07:00",
+    "subject": "fix: macos build issue 2",
+    "score": 58,
+    "is_merge": false,
+    "lines": 47
+  },
+  {
+    "repo": "screenarc",
+    "hash": "de030b6c92",
+    "date": "2025-10-13T21:58:37+07:00",
+    "subject": "fix: linux build 1",
+    "score": 61,
+    "is_merge": false,
+    "lines": 94
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b1c9d3580e",
+    "date": "2025-10-13T22:07:23+07:00",
+    "subject": "fix: linux build 2",
+    "score": 52,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b8684242db",
+    "date": "2025-10-13T22:19:47+07:00",
+    "subject": "fix: linux build 3",
+    "score": 59,
+    "is_merge": false,
+    "lines": 52
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3eb7e863df",
+    "date": "2025-10-13T22:33:15+07:00",
+    "subject": "fix: linux build 4",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f1269518c8",
+    "date": "2025-10-13T22:45:09+07:00",
+    "subject": "fix: linux build 5",
+    "score": 55,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "screenarc",
+    "hash": "980211de9d",
+    "date": "2025-10-13T23:25:09+07:00",
+    "subject": "fix: linux build 6",
+    "score": 58,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7b183a2adf",
+    "date": "2025-10-13T23:32:45+07:00",
+    "subject": "fix: linux build 7",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fd5bb5caa5",
+    "date": "2025-10-13T23:41:07+07:00",
+    "subject": "fix: linux build 8",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "04cf79412d",
+    "date": "2025-10-14T02:12:20+01:00",
+    "subject": "Merge pull request #51 from tamnguyenvan/fix/linux-build-9",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "868b5ab4ab",
+    "date": "2025-10-14T02:13:41+01:00",
+    "subject": "Merge pull request #53 from tamnguyenvan/fix/linux-build-10",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "91b5a3de4c",
+    "date": "2025-10-14T02:14:21+01:00",
+    "subject": "Merge pull request #54 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1bd2343508",
+    "date": "2025-10-14T02:51:25+01:00",
+    "subject": "Merge pull request #55 from tamnguyenvan/fix/linux-build-11",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bf0c37d9f3",
+    "date": "2025-10-14T02:51:47+01:00",
+    "subject": "Merge pull request #56 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ec86c17d57",
+    "date": "2025-10-14T02:55:24+01:00",
+    "subject": "Merge pull request #57 from tamnguyenvan/fix/linux-build-12",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "60870ee773",
+    "date": "2025-10-14T02:55:44+01:00",
+    "subject": "Merge pull request #58 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2604b766b4",
+    "date": "2025-10-14T03:08:43+01:00",
+    "subject": "Merge pull request #59 from tamnguyenvan/fix/linux-build-13",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "59957aaa58",
+    "date": "2025-10-14T03:09:08+01:00",
+    "subject": "Merge pull request #60 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d7d4c8cd1f",
+    "date": "2025-10-14T03:22:23+01:00",
+    "subject": "Merge pull request #61 from tamnguyenvan/fix/linux-build-14",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "793204a90f",
+    "date": "2025-10-14T03:37:06+01:00",
+    "subject": "Merge pull request #62 from tamnguyenvan/fix/linux-build-15",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2c951b5a95",
+    "date": "2025-10-14T03:48:50+01:00",
+    "subject": "Merge pull request #63 from tamnguyenvan/fix/linux-build-16",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cdc1deeaec",
+    "date": "2025-10-14T04:40:46+01:00",
+    "subject": "Merge pull request #64 from tamnguyenvan/fix/macos-build",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a823150dd7",
+    "date": "2025-10-14T06:56:08Z",
+    "subject": "chore(release): 1.0.12 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "56a851dce8",
+    "date": "2025-10-14T07:06:33Z",
+    "subject": "chore(release): 1.0.13 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fbee562757",
+    "date": "2025-10-14T07:55:18+01:00",
+    "subject": "Merge pull request #66 from tamnguyenvan/fix/cicd",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f2ae4e7131",
+    "date": "2025-10-14T08:05:44+01:00",
+    "subject": "Merge pull request #67 from tamnguyenvan/fix/linux-build",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ab72a44b03",
+    "date": "2025-10-14T08:10:57+07:00",
+    "subject": "fix: linux build 9",
+    "score": 55,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f3e2eef4d5",
+    "date": "2025-10-14T08:13:12+07:00",
+    "subject": "fix: linux build 10",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "417405ef86",
+    "date": "2025-10-14T08:50:44+07:00",
+    "subject": "fix: linux build 11",
+    "score": 66,
+    "is_merge": false,
+    "lines": 460
+  },
+  {
+    "repo": "screenarc",
+    "hash": "50861a11c1",
+    "date": "2025-10-14T08:54:57+07:00",
+    "subject": "fix: linux build 12",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2101e6b018",
+    "date": "2025-10-14T09:05:52+07:00",
+    "subject": "fix: linux build 13",
+    "score": 52,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0b28093e04",
+    "date": "2025-10-14T09:21:44+07:00",
+    "subject": "fix: linux build 14",
+    "score": 56,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "screenarc",
+    "hash": "03ed3ce9d0",
+    "date": "2025-10-14T09:36:36+07:00",
+    "subject": "fix: linux build 15",
+    "score": 54,
+    "is_merge": false,
+    "lines": 13
+  },
+  {
+    "repo": "screenarc",
+    "hash": "894a8ceccc",
+    "date": "2025-10-14T09:48:07Z",
+    "subject": "chore(release): 1.0.14 [skip ci]",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "93ace56ca7",
+    "date": "2025-10-14T09:48:26+07:00",
+    "subject": "fix: linux build 16",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "662f61586d",
+    "date": "2025-10-14T09:49:13+01:00",
+    "subject": "Merge pull request #68 from tamnguyenvan/fix/debian-icon",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "43dcf1627c",
+    "date": "2025-10-14T10:38:44+07:00",
+    "subject": "fix: macos build issue",
+    "score": 65,
+    "is_merge": false,
+    "lines": 275
+  },
+  {
+    "repo": "screenarc",
+    "hash": "833118076f",
+    "date": "2025-10-14T10:47:20+01:00",
+    "subject": "Merge pull request #70 from tamnguyenvan/fix/app-icon",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7305d56959",
+    "date": "2025-10-14T11:00:10Z",
+    "subject": "chore(release): 1.0.15 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c63d72ecf2",
+    "date": "2025-10-14T11:59:24+01:00",
+    "subject": "Merge pull request #72 from tamnguyenvan/fix/export-video",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d7b4c76b65",
+    "date": "2025-10-14T12:22:03+01:00",
+    "subject": "Merge pull request #74 from tamnguyenvan/chore/add-github-templates",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "42b8d03349",
+    "date": "2025-10-14T12:26:04+01:00",
+    "subject": "Merge pull request #75 from tamnguyenvan/chore/update-bug-report-template",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7d38058677",
+    "date": "2025-10-14T13:54:32+07:00",
+    "subject": "fix: build .deb, .rpm & .zip for Linux",
+    "score": 67,
+    "is_merge": false,
+    "lines": 605
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4673f6bffc",
+    "date": "2025-10-14T14:04:37+07:00",
+    "subject": "fix: build .deb, .rpm & .zip for Linux",
+    "score": 52,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "53b5194ff4",
+    "date": "2025-10-14T14:47:05+01:00",
+    "subject": "Merge pull request #78 from tamnguyenvan/feat/pan-video",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ea6f2ef68a",
+    "date": "2025-10-14T15:48:40+07:00",
+    "subject": "fix: debian icon",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "96ebb2c3ad",
+    "date": "2025-10-14T16:32:16+01:00",
+    "subject": "Merge pull request #81 from tamnguyenvan/chore/default-theme-style",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e81844fe11",
+    "date": "2025-10-14T16:46:39+07:00",
+    "subject": "fix: app icon",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4cc5bfac2f",
+    "date": "2025-10-14T17:57:37+07:00",
+    "subject": "fix: export video issue",
+    "score": 56,
+    "is_merge": false,
+    "lines": 23
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bb66b5e21d",
+    "date": "2025-10-14T18:20:45+07:00",
+    "subject": "chore: add github templates",
+    "score": 52,
+    "is_merge": false,
+    "lines": 138
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9efbbf1e30",
+    "date": "2025-10-14T18:23:36+07:00",
+    "subject": "chore: update bug report template",
+    "score": 54,
+    "is_merge": false,
+    "lines": 242
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d362da4273",
+    "date": "2025-10-14T20:25:38+07:00",
+    "subject": "feat: add pan video",
+    "score": 87,
+    "is_merge": false,
+    "lines": 136
+  },
+  {
+    "repo": "screenarc",
+    "hash": "de2061c2f4",
+    "date": "2025-10-14T22:13:59+07:00",
+    "subject": "chore: default theme style",
+    "score": 50,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
+    "repo": "screenarc",
+    "hash": "50742fb877",
+    "date": "2025-10-15T03:27:50+01:00",
+    "subject": "Merge pull request #82 from tamnguyenvan/chore/app-icon",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "41f2d374c5",
+    "date": "2025-10-15T04:05:05+01:00",
+    "subject": "Merge pull request #83 from tamnguyenvan/feat/cursor-drop-shadow",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "124c031cbc",
+    "date": "2025-10-15T04:20:01+01:00",
+    "subject": "Merge pull request #84 from tamnguyenvan/fix/prevent-sidepanel-tab-shift",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cee7375f22",
+    "date": "2025-10-15T04:56:29+01:00",
+    "subject": "Merge pull request #85 from tamnguyenvan/fix/show-speed-context-menu",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "81af683d6b",
+    "date": "2025-10-15T07:46:09+07:00",
+    "subject": "chore: change app icon",
+    "score": 50,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "screenarc",
+    "hash": "710f32e1a2",
+    "date": "2025-10-15T08:51:17+01:00",
+    "subject": "Merge pull request #86 from tamnguyenvan/fix/window-controls-ui",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "82be082773",
+    "date": "2025-10-15T09:26:32+01:00",
+    "subject": "Merge pull request #87 from tamnguyenvan/fix/selection-area-drawing",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9fbaf9a05f",
+    "date": "2025-10-15T10:02:18+07:00",
+    "subject": "feat: implement cursor drop shadow",
+    "score": 90,
+    "is_merge": false,
+    "lines": 304
+  },
+  {
+    "repo": "screenarc",
+    "hash": "806e99a503",
+    "date": "2025-10-15T10:18:41+07:00",
+    "subject": "fix(sidepanel): prevent tab from shifting when toggling fullscreen",
+    "score": 59,
+    "is_merge": false,
+    "lines": 57
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2b8414f6c6",
+    "date": "2025-10-15T10:39:30+01:00",
+    "subject": "Merge pull request #88 from tamnguyenvan/fix/prevent-mouse-overflow",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f6e6866efb",
+    "date": "2025-10-15T10:55:33+07:00",
+    "subject": "fix: context menu not showing when right-clicking",
+    "score": 62,
+    "is_merge": false,
+    "lines": 135
+  },
+  {
+    "repo": "screenarc",
+    "hash": "273a343e99",
+    "date": "2025-10-15T11:05:38+01:00",
+    "subject": "Merge pull request #89 from tamnguyenvan/fix/preview-stale-after-cursor-change",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6c1ce9a437",
+    "date": "2025-10-15T11:40:47+01:00",
+    "subject": "Merge pull request #91 from tamnguyenvan/fix/block-settings-when-media-disabled",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f8938ea252",
+    "date": "2025-10-15T12:24:05+01:00",
+    "subject": "Merge pull request #92 from tamnguyenvan/fix/macos-default-cursor-theme",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "26111658b4",
+    "date": "2025-10-15T14:50:32+07:00",
+    "subject": "fix: window controls ui",
+    "score": 64,
+    "is_merge": false,
+    "lines": 206
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b42ce23f79",
+    "date": "2025-10-15T15:24:59+07:00",
+    "subject": "fix: selection area not drawing on Windows",
+    "score": 58,
+    "is_merge": false,
+    "lines": 41
+  },
+  {
+    "repo": "screenarc",
+    "hash": "23dacfece5",
+    "date": "2025-10-15T15:36:45+01:00",
+    "subject": "Merge pull request #93 from tamnguyenvan/fix/cursor-frame-delay",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e1341144c7",
+    "date": "2025-10-15T15:47:37+01:00",
+    "subject": "Merge pull request #94 from tamnguyenvan/chore/enhance-ocean-blue-theme",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3e542c44dc",
+    "date": "2025-10-15T16:38:25+07:00",
+    "subject": "fix: prevent mouse overflow recording geometry",
+    "score": 59,
+    "is_merge": false,
+    "lines": 56
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7fe08ed786",
+    "date": "2025-10-15T16:44:16+01:00",
+    "subject": "Merge pull request #95 from tamnguyenvan/feat/factory-reset-settings",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "26c58a718c",
+    "date": "2025-10-15T17:04:31+07:00",
+    "subject": "fix: Preview stale after cursor theme & size change",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ddabaea57c",
+    "date": "2025-10-15T17:39:58+07:00",
+    "subject": "fix: block camera & audio settings when inputs are disabled",
+    "score": 67,
+    "is_merge": false,
+    "lines": 589
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1a76e2c75a",
+    "date": "2025-10-15T17:47:17+01:00",
+    "subject": "Merge pull request #96 from tamnguyenvan/fix/nested-buttons",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1cc4386629",
+    "date": "2025-10-15T18:23:14+07:00",
+    "subject": "fix: macos default cursor theme",
+    "score": 45,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a246922116",
+    "date": "2025-10-15T21:35:14+07:00",
+    "subject": "fix: cursor click animation and rendering out of sync with frame",
+    "score": 62,
+    "is_merge": false,
+    "lines": 118
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7efde17aa8",
+    "date": "2025-10-15T21:46:22+07:00",
+    "subject": "chore: enhance ocean blue theme",
+    "score": 52,
+    "is_merge": false,
+    "lines": 146
+  },
+  {
+    "repo": "screenarc",
+    "hash": "74470a153f",
+    "date": "2025-10-15T22:43:03+07:00",
+    "subject": "feat: implement factory reset for all settings in sidepanel",
+    "score": 92,
+    "is_merge": false,
+    "lines": 538
+  },
+  {
+    "repo": "screenarc",
+    "hash": "50a0e963ef",
+    "date": "2025-10-15T23:46:28+07:00",
+    "subject": "fix: nested buttons issue in collapse component",
+    "score": 58,
+    "is_merge": false,
+    "lines": 40
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b534932b8f",
+    "date": "2025-10-16T01:33:49+01:00",
+    "subject": "Merge pull request #97 from tamnguyenvan/fix/mouse-events-macos",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3ebd535c38",
+    "date": "2025-10-16T01:46:02+01:00",
+    "subject": "Merge pull request #98 from tamnguyenvan/fix/bibata-theme-on-macos",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7ab8800fdd",
+    "date": "2025-10-16T02:42:02+01:00",
+    "subject": "Merge pull request #99 from tamnguyenvan/fix/default-cursor-theme-name",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ed6c278821",
+    "date": "2025-10-16T02:56:37+01:00",
+    "subject": "Merge pull request #101 from tamnguyenvan/fix/collapse-ui",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4be28241f4",
+    "date": "2025-10-16T03:09:20+01:00",
+    "subject": "Merge pull request #102 from tamnguyenvan/fix/prettier-conflict",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6709d6a976",
+    "date": "2025-10-16T03:44:14Z",
+    "subject": "chore(release): 1.1.0 [skip ci]",
+    "score": 47,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1d76e7fd39",
+    "date": "2025-10-16T04:13:26+01:00",
+    "subject": "Merge pull request #103 from tamnguyenvan/fix/cancel-export",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "27e5e1a8c5",
+    "date": "2025-10-16T04:41:22+01:00",
+    "subject": "Merge pull request #104 from tamnguyenvan/docs/update-readme",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4ad04c9470",
+    "date": "2025-10-16T04:43:17+01:00",
+    "subject": "Merge pull request #105 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5becd1ff5e",
+    "date": "2025-10-16T07:31:46+07:00",
+    "subject": "fix: mouse events not firing on macOS",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0813f7513b",
+    "date": "2025-10-16T07:45:00+07:00",
+    "subject": "fix: bibata theme on macos",
+    "score": 45,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "08d9c83b46",
+    "date": "2025-10-16T08:28:00+01:00",
+    "subject": "Merge pull request #106 from tamnguyenvan/fix/minimize-instead-of-hide",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "83fc53dfda",
+    "date": "2025-10-16T08:41:13+07:00",
+    "subject": "fix: default cursor theme name",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5b5153d1a1",
+    "date": "2025-10-16T08:54:31+07:00",
+    "subject": "fix: minor change in collapse ui",
+    "score": 58,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f3cba89195",
+    "date": "2025-10-16T09:04:31+01:00",
+    "subject": "Merge pull request #107 from tamnguyenvan/style/improve-timeline-ui",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d49ccc30dc",
+    "date": "2025-10-16T09:08:14+07:00",
+    "subject": "fix: resolve prettier conflict in changelog generated by semantic-release",
+    "score": 53,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "screenarc",
+    "hash": "441a935be4",
+    "date": "2025-10-16T09:44:18+01:00",
+    "subject": "Merge pull request #108 from tamnguyenvan/perf/export-video",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f10934cf2e",
+    "date": "2025-10-16T10:12:21+07:00",
+    "subject": "fix: cancel export",
+    "score": 62,
+    "is_merge": false,
+    "lines": 115
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1d6d4e6c24",
+    "date": "2025-10-16T10:15:18+01:00",
+    "subject": "Merge pull request #109 from tamnguyenvan/fix/no-mouse-events-mac-windows",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5b2a64065a",
+    "date": "2025-10-16T10:25:03+01:00",
+    "subject": "Merge pull request #110 from tamnguyenvan/fix/cursor-animation-windows",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "98f2699af3",
+    "date": "2025-10-16T10:40:08+07:00",
+    "subject": "docs: update readme",
+    "score": 38,
+    "is_merge": false,
+    "lines": 160
+  },
+  {
+    "repo": "screenarc",
+    "hash": "750e55b8b1",
+    "date": "2025-10-16T14:16:28+01:00",
+    "subject": "Merge pull request #111 from tamnguyenvan/fix/click-animation-delay",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8015a2f620",
+    "date": "2025-10-16T14:25:23+07:00",
+    "subject": "fix: minimize recorder window instead of hiding it",
+    "score": 61,
+    "is_merge": false,
+    "lines": 110
+  },
+  {
+    "repo": "screenarc",
+    "hash": "de4b85812a",
+    "date": "2025-10-16T15:03:15+07:00",
+    "subject": "style: improve timeline ui before & after adding speed regions",
+    "score": 49,
+    "is_merge": false,
+    "lines": 51
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b6af83591b",
+    "date": "2025-10-16T15:03:25+07:00",
+    "subject": "style: coding style",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4cbe85d7c3",
+    "date": "2025-10-16T15:43:13+07:00",
+    "subject": "perf: use seek-driven approach to improve export perf",
+    "score": 69,
+    "is_merge": false,
+    "lines": 211
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6899ebbb16",
+    "date": "2025-10-16T16:13:46+07:00",
+    "subject": "fix: mouse events not fired when cursor is stationary on macOS and Windows",
+    "score": 61,
+    "is_merge": false,
+    "lines": 99
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3679db619c",
+    "date": "2025-10-16T16:23:58+07:00",
+    "subject": "fix: cursor animation on Windows",
+    "score": 57,
+    "is_merge": false,
+    "lines": 33
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f0943bd20b",
+    "date": "2025-10-16T20:15:09+07:00",
+    "subject": "fix: click animation delay",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e480e19ac0",
+    "date": "2025-10-17T01:58:54+01:00",
+    "subject": "Merge pull request #112 from tamnguyenvan/feat/improve-animation",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f7daedd382",
+    "date": "2025-10-17T02:12:52+01:00",
+    "subject": "Merge pull request #113 from tamnguyenvan/fix/remove-custom-app-theme",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f2a74d361c",
+    "date": "2025-10-17T07:57:47+07:00",
+    "subject": "feat: improve auto zoom animation",
+    "score": 88,
+    "is_merge": false,
+    "lines": 174
+  },
+  {
+    "repo": "screenarc",
+    "hash": "bf9ce624e3",
+    "date": "2025-10-17T07:59:38+01:00",
+    "subject": "Merge pull request #114 from tamnguyenvan/style/tabler-icons",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8958178bdf",
+    "date": "2025-10-17T08:11:56+07:00",
+    "subject": "fix: remove custom app theme",
+    "score": 65,
+    "is_merge": false,
+    "lines": 357
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8ca51d0d17",
+    "date": "2025-10-17T09:03:44+01:00",
+    "subject": "Merge pull request #115 from tamnguyenvan/feat/cursor-scale-animation",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5b4dfd009b",
+    "date": "2025-10-17T09:33:41+01:00",
+    "subject": "Merge pull request #116 from tamnguyenvan/fix/collapse-state-shift",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a0b6823b2b",
+    "date": "2025-10-17T09:44:45+01:00",
+    "subject": "Merge pull request #117 from tamnguyenvan/fix/region-blocks-jitter-when-dragging",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "8725acd083",
+    "date": "2025-10-17T09:51:01+01:00",
+    "subject": "Merge pull request #118 from tamnguyenvan/feat/hide-cursor-preview-fullscreen",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cab28c8c75",
+    "date": "2025-10-17T10:59:15+07:00",
+    "subject": "style: replace lucide icons with tabler icons",
+    "score": 58,
+    "is_merge": false,
+    "lines": 656
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b599dbc428",
+    "date": "2025-10-17T11:40:38Z",
+    "subject": "chore(release): 1.2.0 [skip ci]",
+    "score": 46,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fcdb05650d",
+    "date": "2025-10-17T12:36:19+01:00",
+    "subject": "Merge pull request #119 from tamnguyenvan/feat/smart-webcam-preview",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "92803b4230",
+    "date": "2025-10-17T12:39:51+01:00",
+    "subject": "Merge pull request #120 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3cd45eb1ad",
+    "date": "2025-10-17T13:07:23Z",
+    "subject": "chore(release): 1.2.1 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2ad4dec952",
+    "date": "2025-10-17T14:05:23+01:00",
+    "subject": "Merge pull request #122 from tamnguyenvan/fix/zoom-level-unused",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c68a9e87ab",
+    "date": "2025-10-17T14:06:27+01:00",
+    "subject": "Merge pull request #123 from tamnguyenvan/develop",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3487d8a608",
+    "date": "2025-10-17T15:02:43+07:00",
+    "subject": "feat: implement cursor scale animation and toggle cursor",
+    "score": 91,
+    "is_merge": false,
+    "lines": 419
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cdcc198dda",
+    "date": "2025-10-17T15:31:29+07:00",
+    "subject": "fix: collapse state shift",
+    "score": 63,
+    "is_merge": false,
+    "lines": 169
+  },
+  {
+    "repo": "screenarc",
+    "hash": "0191e69584",
+    "date": "2025-10-17T15:42:44+07:00",
+    "subject": "fix: region blocks jitter when dragging",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3b3ac217ae",
+    "date": "2025-10-17T15:50:01+07:00",
+    "subject": "feat: hide inactive cursor in preview fullscreen",
+    "score": 80,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fe02581224",
+    "date": "2025-10-17T17:48:28+07:00",
+    "subject": "feat: smart webcam preview position",
+    "score": 91,
+    "is_merge": false,
+    "lines": 391
+  },
+  {
+    "repo": "screenarc",
+    "hash": "346e25e69c",
+    "date": "2025-10-17T20:01:58+07:00",
+    "subject": "fix: zoom level unused",
+    "score": 55,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "screenarc",
+    "hash": "af7abfbab1",
+    "date": "2025-10-23T21:04:17+03:00",
+    "subject": "Fixed video rendering stuck at 0% without webcam present/enabled",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d5d2c450b3",
+    "date": "2025-10-23T21:19:22+03:00",
+    "subject": "Fixed video rendering stuck at 0% without webcam present/enabled #2",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1fbdee9f6d",
+    "date": "2025-10-26T02:38:53+03:00",
+    "subject": "fix(export): Resolve hung export process by adding timeout to seekPromise",
+    "score": 52,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d8b9ffb52a",
+    "date": "2025-12-11T15:59:35+07:00",
+    "subject": "Add background removal API promotion to README",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "588de76240",
+    "date": "2025-12-23T09:16:23Z",
+    "subject": "chore(release): 1.2.2 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4c37c107ce",
+    "date": "2025-12-23T16:15:12+07:00",
+    "subject": "Merge pull request #128 from nycalexander/main",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "62ee578487",
+    "date": "2025-12-23T16:15:28+07:00",
+    "subject": "Merge pull request #129 from dsdsdsAsd/main",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "dd648a0620",
+    "date": "2026-01-12T08:27:42-03:00",
+    "subject": "Replace demo image with video element",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "998fef3922",
+    "date": "2026-01-12T08:28:21-03:00",
+    "subject": "Update video source in README demo section",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c19f14f9db",
+    "date": "2026-01-12T08:34:12-03:00",
+    "subject": "Add files via upload",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "92701fad51",
+    "date": "2026-01-12T08:37:10-03:00",
+    "subject": "Replace video tag with demo GIF in README",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "878a1b23d2",
+    "date": "2026-01-12T08:39:23-03:00",
+    "subject": "Update README.md",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "d4be2c8656",
+    "date": "2026-01-12T22:01:35+07:00",
+    "subject": "Merge pull request #134 from extencil/main",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "14af6df6d8",
+    "date": "2026-01-15T08:30:14+07:00",
+    "subject": "Remove background removal API promotion from README",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fcf7929870",
+    "date": "2026-01-16T19:40:40+07:00",
+    "subject": "Update README with AI tools information",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "54512602db",
+    "date": "2026-03-03T07:14:07Z",
+    "subject": "chore(release): 1.2.3 [skip ci]",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "screenarc",
+    "hash": "59b8bf6748",
+    "date": "2026-03-03T09:11:56Z",
+    "subject": "chore(release): 1.2.4 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c837193360",
+    "date": "2026-03-03T10:35:58Z",
+    "subject": "chore(release): 1.2.5 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6994fb8542",
+    "date": "2026-03-03T14:12:06+07:00",
+    "subject": "Merge pull request #139 from CloudWaddie/fix/macos-esm-error",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "870fd13243",
+    "date": "2026-03-03T14:12:25+07:00",
+    "subject": "Merge pull request #140 from CloudWaddie/fix/windows-display-scaling",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "645881dff8",
+    "date": "2026-03-03T14:12:52+07:00",
+    "subject": "Merge pull request #142 from CloudWaddie/fix/audio-routing-to-screen",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "98a98e57ae",
+    "date": "2026-03-03T14:13:06+07:00",
+    "subject": "Merge pull request #144 from CloudWaddie/fix/export-progress-display",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a35cd2697b",
+    "date": "2026-03-03T14:13:19+07:00",
+    "subject": "Merge pull request #143 from CloudWaddie/fix/zoom-smooth-transition",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ab1e0c3076",
+    "date": "2026-03-03T14:37:27+10:30",
+    "subject": "fix: output electron main process as .cjs to fix macOS ESM error",
+    "score": 58,
+    "is_merge": false,
+    "lines": 41
+  },
+  {
+    "repo": "screenarc",
+    "hash": "769453a1cf",
+    "date": "2026-03-03T14:38:32+10:30",
+    "subject": "fix: account for display scaleFactor on Windows",
+    "score": 57,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
+    "repo": "screenarc",
+    "hash": "23678c9635",
+    "date": "2026-03-03T14:40:48+10:30",
+    "subject": "fix: externalize native modules for proper runtime loading",
+    "score": 58,
+    "is_merge": false,
+    "lines": 40
+  },
+  {
+    "repo": "screenarc",
+    "hash": "3e15a7fd74",
+    "date": "2026-03-03T14:53:05+10:30",
+    "subject": "fix: route audio to screen.mp4 instead of webcam.mp4",
+    "score": 59,
+    "is_merge": false,
+    "lines": 51
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4a6839fb75",
+    "date": "2026-03-03T14:54:00+10:30",
+    "subject": "fix: smooth pan transition during zoom-in phase",
+    "score": 57,
+    "is_merge": false,
+    "lines": 30
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e6edb1ae0a",
+    "date": "2026-03-03T14:54:54+10:30",
+    "subject": "fix: improve export progress display to show < 1% initially",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c8735d6aa7",
+    "date": "2026-03-03T16:11:06+07:00",
+    "subject": "Merge pull request #141 from CloudWaddie/fix/native-modules-loading",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "5c1ac61223",
+    "date": "2026-03-03T17:35:02+07:00",
+    "subject": "Merge pull request #147 from CloudWaddie/fix/bad-merge-duplicates",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b2c4210807",
+    "date": "2026-03-03T19:12:13+10:30",
+    "subject": "Merge branch 'main' into fix/native-modules-loading",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "493609c657",
+    "date": "2026-03-03T20:15:50+10:30",
+    "subject": "fix: remove duplicate code from bad merge in recording-manager, desktop handler, and transform",
+    "score": 61,
+    "is_merge": false,
+    "lines": 97
+  },
+  {
+    "repo": "screenarc",
+    "hash": "6ad5ac6a6a",
+    "date": "2026-03-06T04:48:51Z",
+    "subject": "chore(release): 1.2.6 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "7084dfae13",
+    "date": "2026-03-06T11:44:27+08:00",
+    "subject": "fix: resolve dev setup failures on macOS with Node.js 24",
+    "score": 55,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e04578c96f",
+    "date": "2026-03-06T11:48:03+07:00",
+    "subject": "Merge pull request #151 from celesteimnskirakira/fix/dev-setup-macos-node24",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "4f51529736",
+    "date": "2026-03-06T11:48:06+08:00",
+    "subject": "chore: add engines field to restrict Node.js version",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "1ed1f37e07",
+    "date": "2026-04-08T00:53:59Z",
+    "subject": "chore(release): 1.2.7 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c02573b760",
+    "date": "2026-04-08T00:57:31+06:00",
+    "subject": "fix: override package type to commonjs for macOS universal builds",
+    "score": 50,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "b74f0a3a05",
+    "date": "2026-04-08T00:57:37+06:00",
+    "subject": "chore: sync package-lock with engines field",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c962fd2912",
+    "date": "2026-04-08T07:53:13+07:00",
+    "subject": "Merge pull request #154 from rubel-sh/fix/153",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "82522dd978",
+    "date": "2026-04-23T14:59:31+07:00",
+    "subject": "Remove AI tools promotion from README",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
     "repo": "letmepost-selfhost",
     "hash": "93b9bd58a1",
     "date": "2026-04-23T23:22:36+05:30",
@@ -531,6 +4077,24 @@
     "lines": 85
   },
   {
+    "repo": "screenarc",
+    "hash": "e59b6b0550",
+    "date": "2026-04-25T21:39:10-07:00",
+    "subject": "feat(macos): record system audio into recordings",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1353
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9ba8ad4b18",
+    "date": "2026-04-25T21:39:27-07:00",
+    "subject": "fix(macos): harden system audio recording",
+    "score": 66,
+    "is_merge": false,
+    "lines": 422
+  },
+  {
     "repo": "letmepost-selfhost",
     "hash": "2bb2c07a9f",
     "date": "2026-04-25T22:15:41+05:30",
@@ -547,6 +4111,114 @@
     "score": 39,
     "is_merge": false,
     "lines": 2
+  },
+  {
+    "repo": "screenarc",
+    "hash": "c2524e07e1",
+    "date": "2026-04-26T04:09:14-07:00",
+    "subject": "fix(macos): robustness and permission fixes for system audio",
+    "score": 62,
+    "is_merge": false,
+    "lines": 149
+  },
+  {
+    "repo": "screenarc",
+    "hash": "644f3b483b",
+    "date": "2026-04-26T04:50:22-07:00",
+    "subject": "Merge branch 'main' into fix/macos-system-audio-dev-compat",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a7ab406292",
+    "date": "2026-04-26T05:19:12-07:00",
+    "subject": "Merge pull request #1 from him229/feat/macos-screencapturekit-screen-capture",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "664cd608a6",
+    "date": "2026-04-26T05:39:02-07:00",
+    "subject": "Merge pull request #2 from him229/fix/macos-mouse-tracker",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "f1586c53e4",
+    "date": "2026-04-26T06:54:19-05:00",
+    "subject": "chore(macos): rename dev Electron binary so it appears in Privacy & Security",
+    "score": 52,
+    "is_merge": false,
+    "lines": 129
+  },
+  {
+    "repo": "screenarc",
+    "hash": "be5406db41",
+    "date": "2026-04-26T06:54:30-05:00",
+    "subject": "feat(mux): add buildMacMuxArgs for WebM → MP4 transcoding",
+    "score": 88,
+    "is_merge": false,
+    "lines": 200
+  },
+  {
+    "repo": "screenarc",
+    "hash": "2d7e719d76",
+    "date": "2026-04-26T06:55:17-05:00",
+    "subject": "feat(macos): renderer-side screen capture (ScreenCaptureKit) for macOS 15",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1177
+  },
+  {
+    "repo": "screenarc",
+    "hash": "ecbc7476b2",
+    "date": "2026-04-26T07:33:24-05:00",
+    "subject": "fix(macos): replace iohook-macos with Electron screen API polling",
+    "score": 63,
+    "is_merge": false,
+    "lines": 167
+  },
+  {
+    "repo": "screenarc",
+    "hash": "9f529d3f24",
+    "date": "2026-04-26T08:13:01Z",
+    "subject": "chore(release): 1.3.0 [skip ci]",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "screenarc",
+    "hash": "26a2f20f8d",
+    "date": "2026-04-26T13:10:48Z",
+    "subject": "chore(release): 1.4.0 [skip ci]",
+    "score": 44,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "screenarc",
+    "hash": "a0651b18a3",
+    "date": "2026-04-26T15:12:15+07:00",
+    "subject": "Merge pull request #155 from him229/feat/macos-system-audio",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "efcc32dadb",
+    "date": "2026-04-26T20:09:57+07:00",
+    "subject": "Merge pull request #156 from him229/fix/macos-system-audio-dev-compat",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   },
   {
     "repo": "letmepost-selfhost",
@@ -3076,6 +6748,33 @@
     "score": 60,
     "is_merge": false,
     "lines": 19157
+  },
+  {
+    "repo": "screenarc",
+    "hash": "fc40c6af1d",
+    "date": "2026-07-21T12:29:11+05:30",
+    "subject": "fix: overwrite stale recording outputs",
+    "score": 62,
+    "is_merge": false,
+    "lines": 120
+  },
+  {
+    "repo": "screenarc",
+    "hash": "cefc586f43",
+    "date": "2026-07-22T02:36:48Z",
+    "subject": "chore(release): 1.4.1 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "screenarc",
+    "hash": "e90aba20d2",
+    "date": "2026-07-22T09:36:09+07:00",
+    "subject": "Merge pull request #158 from harichselvamc/fix/152-ffmpeg-overwrite",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   },
   {
     "repo": "letmepost-selfhost",
@@ -30474,6 +34173,15 @@
     "lines": 9
   },
   {
+    "repo": "screenarc",
+    "hash": "42982de546",
+    "date": "2026-11-09T22:55:40+05:30",
+    "subject": "fix(windows): resolve mouse tracking dependency packaging and add polling fallback (fixes #160)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
     "repo": "hamaratlabs-web",
     "hash": "c14578b9a8",
     "date": "2026-11-09T23:50:12+03:00",
@@ -37557,6 +41265,24 @@
     "lines": 1877
   },
   {
+    "repo": "screenarc",
+    "hash": "159fd640d7",
+    "date": "2026-12-05T06:56:26Z",
+    "subject": "Merge pull request #164 from asmitsharma-alt/fix/windows-mouse-tracking",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "screenarc",
+    "hash": "181810eeae",
+    "date": "2026-12-05T06:57:22Z",
+    "subject": "chore(release): 1.4.2 [skip ci]",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
     "repo": "sesver",
     "hash": "033af08f56",
     "date": "2026-12-05T19:43:00+03:00",
@@ -37645,5 +41371,41 @@
     "score": 26,
     "is_merge": false,
     "lines": 26
+  },
+  {
+    "repo": "kitabe",
+    "hash": "717600baea",
+    "date": "2026-12-05T23:18:37+03:00",
+    "subject": "F16 detay: metin sekme çipleri kendi boyama sınırında (mürekkep/seçim animasyonu bütün detay sütununu yeniden boyatmıyor). Telefon (Nothing A059P, 120 Hz, 3 dönüşümlü tur): metin sekmeleri senaryosunda UI iş parçacığı tekrar başına 3096–3146 → 1733–1761 ms (0,56×), ui p50 2,3 → 1,1 ms; görünüm aynı",
+    "score": 52,
+    "is_merge": false,
+    "lines": 150
+  },
+  {
+    "repo": "kitabe",
+    "hash": "32b7bf87fc",
+    "date": "2026-12-05T23:29:25+03:00",
+    "subject": "F16 testi: gereksiz import (flutter analyze temiz)",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "kitabe",
+    "hash": "a18068876f",
+    "date": "2026-12-05T23:55:39+03:00",
+    "subject": "F19 Ayarlar: paketteki fotoğraf sayısı aynı paket listesi için bir kez sayılır (her kurulumda iki kez ~9 000 varlık adı taranıyordu). Telefon (3 dönüşümlü tur, 6 geçiş): Ayarlar sekmesine geçiş karesi UI ortalama 24,8 → 19,7 ms; sekme senaryosu UI toplamı 969 → 934 ms; görünüm aynı",
+    "score": 50,
+    "is_merge": false,
+    "lines": 74
+  },
+  {
+    "repo": "kitabe",
+    "hash": "ced301d442",
+    "date": "2026-12-06T00:28:53+03:00",
+    "subject": "F21 ilk açılış (Düşen Kubbeler): gövde gölgeleri drawCircle ile (aynı daire; eskiden drawOval). Impeller bulanık daireyi hızlı yoldan çizer; drawOval'da en/boy kayan noktada birebir eşit çıkmayınca her gölge her karede gölge ağı olarak üçgenleniyordu. Telefon (4 dönüşümlü tur): onboarding raster p99 94,4 → 39,8 ms, en kötü kare 551 → 159 ms, >16,7 ms kare %6,9 → %5,0, SF >2 vsync %5,2 → %3,9, aynı sürede çizilen kare 907 → 1106; gölge profili aynı (zemin gövdelerinde ±0,2 düzey)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 15
   }
 ]
