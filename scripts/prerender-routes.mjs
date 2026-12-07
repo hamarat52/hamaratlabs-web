@@ -167,6 +167,22 @@ const site = await loadSiteData();
 const { seo, data } = site;
 const { spa } = siteUrls(site);
 
+// Gerçek 404 (soft 404'ü kapatır): Cloudflare Pages kökte 404.html görmezse SPA kipine geçip bilinmeyen HER yola
+// index.html'i 200 ile döner (canlıda /llms.txt, /bu-sayfa-yok, /uretiyorum/olmayan hep 200 + ana sayfa idi; Google
+// bunları soft 404 sayar). Artık sitemap'teki her rota kendi dosyasıyla sunulduğu için SPA kipine gerek yok: 404.html
+// boş SPA kabuğudur, Pages onu 404 koduyla verir, tarayıcıda React yine açılır (bilinmeyen yolda NotFoundPage,
+// listelenmemiş ürün sayfasında o sayfa). Canonical ve og:url yok (bulunamayan sayfa kendini kanonik göstermez).
+{
+  const nf = seo.NOT_FOUND_META;
+  const shell = template
+    .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${escText(nf.title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*" \/>/, () => `<meta name="description" content="${esc(nf.description)}" />`)
+    .replace(/\s*<link rel="canonical" href="[^"]*" \/>/, '')
+    .replace(/\s*<meta property="og:url" content="[^"]*" \/>/, '');
+  if (/rel="canonical"/.test(shell)) throw new Error('prerender-routes: 404.html şablonunda canonical kaldı.');
+  writeFileSync(path.join(distDir, '404.html'), shell);
+}
+
 // index.html'deki ana sayfa değerleri routeMeta.HOME_META ile aynı mı (dev sunucusu index.html'i kullanır).
 const tplTitle = /<title>([\s\S]*?)<\/title>/.exec(template)?.[1];
 const tplDesc = /<meta name="description" content="([^"]*)" \/>/.exec(template)?.[1];
