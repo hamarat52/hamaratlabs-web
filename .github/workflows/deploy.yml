@@ -18,7 +18,12 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
+      # Tam commit geçmişi (blob'suz): sitemap lastmod'u ve BlogPosting tarihleri git'ten okunur.
+      # Sığ klonda (varsayılan fetch-depth: 1) bu tarihler yazılmaz.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
       - uses: actions/setup-node@v4
         with:
           node-version: 22
