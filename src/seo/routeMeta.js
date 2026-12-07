@@ -324,7 +324,9 @@ export function metaForPath(path, data) {
     // scripts/prerender-privacy.mjs ile aynı metinler (o sayfa ayrı betikle üretilir; burada yalnız site içi gezinme için).
     return base(path, {
       title: 'Gizlilik Politikası · hamaratlabs',
-      description: 'hamaratlabs.com kişisel asistan uygulaması için gizlilik politikası.'
+      description: 'hamaratlabs.com kişisel asistan uygulaması için gizlilik politikası.',
+      // Sayfa dist/privacy/index.html: Pages /privacy'yi 308 ile /privacy/'a yönlendirir; canonical son adres.
+      canonical: `${SITE}/privacy/`
     });
   }
   return null;

@@ -65,8 +65,8 @@ html = html.replace(
   /<meta name="description" content=".*?" \/>/,
   '<meta name="description" content="hamaratlabs.com kişisel asistan uygulaması için gizlilik politikası." />'
 );
-html = html.replace(/<link rel="canonical" href=".*?" \/>/, '<link rel="canonical" href="https://hamaratlabs.com/privacy" />');
-html = html.replace(/<meta property="og:url" content=".*?" \/>/, '<meta property="og:url" content="https://hamaratlabs.com/privacy" />');
+html = html.replace(/<link rel="canonical" href=".*?" \/>/, '<link rel="canonical" href="https://hamaratlabs.com/privacy/" />');
+html = html.replace(/<meta property="og:url" content=".*?" \/>/, '<meta property="og:url" content="https://hamaratlabs.com/privacy/" />');
 
 // #root içini prerender edilmiş içerikle doldur (React mount olunca üzerine yazar).
 html = html.replace('<div id="root"></div>', () => `<div id="root">${PRIVACY_CONTENT}</div>`);

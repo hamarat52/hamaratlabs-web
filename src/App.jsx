@@ -154,7 +154,8 @@ function useHeadSync(path, notFound) {
     const meta = notFound ? null : metaForPath(path, SEO_DATA);
     const fallback = notFound ? NOT_FOUND_META : HOME_META;
     const manages = meta?.manages || [];
-    const canonical = path === '/' ? `${SITE}/` : `${SITE}${path}`;
+    // routeMeta canonical'ı önceliklidir (ör. /privacy klasör olarak /privacy/ adresinde durur).
+    const canonical = meta?.canonical || (path === '/' ? `${SITE}/` : `${SITE}${path}`);
     if (!manages.includes('title')) {
       document.title = meta?.title || fallback.title;
       setHead('meta[property="og:title"]', 'content', meta?.title || fallback.title);
