@@ -40842,6 +40842,15 @@
     "lines": 6757
   },
   {
+    "repo": "income-vs-desires",
+    "hash": "f48c88378e",
+    "date": "2026-12-01T18:52:10+03:00",
+    "subject": "fix(manifest): banka dışlama listesi BDDK/TKBB'ye göre genişletildi, ölü desen kaldırıldı",
+    "score": 65,
+    "is_merge": false,
+    "lines": 280
+  },
+  {
     "repo": "kitabe",
     "hash": "53343e7a70",
     "date": "2026-12-01T19:25:48+03:00",
@@ -41407,5 +41416,131 @@
     "score": 45,
     "is_merge": false,
     "lines": 15
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d2156c47a8",
+    "date": "2026-12-07T10:43:57+03:00",
+    "subject": "fix(composer): sahip notu doğru — «Aynı sohbet · cevap yalnız burada görünür»",
+    "score": 64,
+    "is_merge": false,
+    "lines": 249
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "803fde57e4",
+    "date": "2026-12-07T10:44:28+03:00",
+    "subject": "docs(qa): telegram-yansitma Aşama 0 doğrulaması + Aşama 1 raporu",
+    "score": 38,
+    "is_merge": false,
+    "lines": 756
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "372a867695",
+    "date": "2026-12-07T10:44:28+03:00",
+    "subject": "feat(hermes-eklenti): telegram-yansitma — WingWire turunu Telegram'a da yansıt (post_llm_call)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1329
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4ad24ec049",
+    "date": "2026-12-07T10:45:01+03:00",
+    "subject": "chore(release): 0.3.39 (versionCode 44) — Telegram'a bağlı sohbetlerde yanıltıcı «Telegram sohbetine de düşer» ipucu düzeltildi",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7a0c924431",
+    "date": "2026-12-07T10:45:01+03:00",
+    "subject": "docs(qa): owner-ipucu siberguvenlik (GEÇER)",
+    "score": 27,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0dce9e3f06",
+    "date": "2026-12-07T10:54:50+03:00",
+    "subject": "test(telegram-yansitma): tekrarlanabilir koşucu (tests/kos.sh); Hermes yoksa atlama değil kırmızı",
+    "score": 53,
+    "is_merge": false,
+    "lines": 161
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c4b52b3d2b",
+    "date": "2026-12-07T10:55:22+03:00",
+    "subject": "docs(qa): telegram-yansitma testleri temiz ortamda — 22/22 OK, atlanan 0 (kos.sh)",
+    "score": 33,
+    "is_merge": false,
+    "lines": 165
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0522857575",
+    "date": "2026-12-07T11:02:49+03:00",
+    "subject": "docs(qa): telegram-yansitma siberguvenlik 1. tur (ŞARTLI GEÇER, Ş1 ekler)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 76
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b3c90ac805",
+    "date": "2026-12-07T11:14:33+03:00",
+    "subject": "fix(telegram-yansitma): siberguvenlik Ş1 — dar ek kapısı + gönderimde yeniden doğrulama (+ D-2, D-3)",
+    "score": 65,
+    "is_merge": false,
+    "lines": 320
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2506c74ea0",
+    "date": "2026-12-07T11:14:56+03:00",
+    "subject": "docs(qa): telegram-yansitma Şart Ş1 kapanışı (+ D-1, D-2, D-3)",
+    "score": 34,
+    "is_merge": false,
+    "lines": 213
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "587f9db501",
+    "date": "2026-12-07T11:18:07+03:00",
+    "subject": "merge: Hermes eklentisi telegram-yansitma (kaynak; Ş1 kapalı; kurulum ana oturumda)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1df0cb98a7",
+    "date": "2026-12-07T11:18:07+03:00",
+    "subject": "docs(qa): telegram-yansitma siberguvenlik kontrolü (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "akce",
+    "hash": "43b9a8ae3c",
+    "date": "2026-12-07T11:23:19+03:00",
+    "subject": "fix(tanitim): canonical, og ve twitter etiketleri kaynakta",
+    "score": 57,
+    "is_merge": false,
+    "lines": 31
+  },
+  {
+    "repo": "titimer2",
+    "hash": "6b02e699b9",
+    "date": "2026-12-07T12:04:07+03:00",
+    "subject": "docs: tiTimer 2.0 başlangıcı, tasarım referansları",
+    "score": 35,
+    "is_merge": false,
+    "lines": 78
   }
 ]
