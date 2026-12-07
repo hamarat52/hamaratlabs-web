@@ -17,6 +17,7 @@
 // Ana sayfa (/) içeriği dist/index.html'e yazılır (bu dosya bilinmeyen yolların da SPA yedeğidir; bkz. JS_GUARD).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { ROOT, loadSiteData, siteUrls } from './site-urls.mjs';
 
 const distDir = path.join(ROOT, 'dist');
@@ -90,6 +91,63 @@ function renderBody(meta) {
   return out.join('');
 }
 
+// ---- Tam gövde ön-render (SSR) ----
+// Neden: yalnız h1 + kısa metin ham HTML'de ~100-900 karakter kalıyordu; JS çalıştırmayan okuyucular (yapay zekâ
+// arama tarayıcılarının çoğu, Bing'in ilk taraması, paylaşım botları) sayfanın asıl metnini görmüyordu. Google da
+// JS sayfalarında sunucu/derleme zamanı render'ı önerir (developers.google.com/search/docs/crawling-indexing/javascript).
+// Ne yapar: dist-ssr/entry-prerender.js (vite build --ssr) ile App'i her rota için react-dom/static prerender ile
+// çizer; çıktı #root içindeki gizli ön-render bloğuna girer. Tarayıcıda davranış değişmez: blok JS_GUARD ile gizli,
+// React createRoot ile #root'u baştan çizer (hydrate yok, uyumsuzluk riski yok). Bir rota Node'da çizilemezse o rota
+// eski kısa içerikle (renderBody) yazılır, build durmaz.
+const SSR_ENTRY = path.join(ROOT, 'dist-ssr', 'entry-prerender.js');
+
+// Node'da tarayıcı nesneleri yok; App'in render sırasında okuduğu kadarını taklit et. document BİLEREK yok:
+// efektler prerender'da çalışmaz, typeof document kontrolü yapan kod tarayıcı yoluna girmesin.
+const shimLocation = { pathname: '/', search: '', hash: '', href: 'https://hamaratlabs.com/', origin: 'https://hamaratlabs.com' };
+function installShim() {
+  const mq = media => ({ matches: false, media, onchange: null, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
+  const store = new Map();
+  const storage = { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: k => store.delete(k), clear: () => store.clear() };
+  const nav = { userAgent: 'Mozilla/5.0 (compatible; hamaratlabs-prerender)', platform: '', language: 'tr-TR', languages: ['tr-TR', 'tr'], maxTouchPoints: 0, onLine: true };
+  globalThis.window = {
+    location: shimLocation, navigator: nav, localStorage: storage, sessionStorage: storage, matchMedia: mq,
+    addEventListener() {}, removeEventListener() {}, dispatchEvent() { return true; }, scrollTo() {}, history: { pushState() {}, replaceState() {}, state: null },
+    innerWidth: 1440, innerHeight: 900, scrollY: 0, devicePixelRatio: 1, requestAnimationFrame: () => 0, cancelAnimationFrame() {}
+  };
+  Object.defineProperty(globalThis, 'navigator', { value: nav, configurable: true, writable: true });
+  globalThis.localStorage = storage;
+  globalThis.matchMedia = mq;
+}
+function setRoute(route) {
+  shimLocation.pathname = route;
+  shimLocation.href = `https://hamaratlabs.com${route}`;
+}
+
+// Gizli bloktaki öğeler tarayıcıda gereksiz indirme yapmasın: img lazy (önyükleme tarayıcısı lazy görselleri
+// istemez; display:none içindeki lazy görsel hiç yüklenmez), video/audio otomatik oynatma ve önyükleme kapalı,
+// iframe çıkarılır (Chrome gizli iframe'leri lazy olsa da yükler). Betikler ve React'in yukarı taşıdığı
+// <title>/<meta>/<link> etiketleri atılır (head zaten prerender'dan geliyor).
+function tidySsr(html) {
+  return html
+    .replace(/<script\b[\s\S]*?<\/script>/gi, '')
+    .replace(/<title\b[\s\S]*?<\/title>/gi, '')
+    .replace(/<(?:meta|link)\b[^>]*>/gi, '')
+    .replace(/<iframe\b[\s\S]*?<\/iframe>/gi, '')
+    .replace(/<img\b([^>]*?)\/?>/gi, (m, attrs) => `<img${attrs.replace(/\s(?:loading|fetchPriority|fetchpriority)="[^"]*"/g, '')} loading="lazy"/>`)
+    .replace(/<(video|audio)\b([^>]*)>/gi, (m, tag, attrs) => `<${tag}${attrs.replace(/\s(?:autoPlay|autoplay|preload)(?:="[^"]*")?/g, '')} preload="none">`);
+}
+
+async function ssrBody(render, route) {
+  setRoute(route);
+  await render(); // ısınma turu: lazy() bileşenlerin modülleri yüklenir, ikinci turda Suspense beklemeden satır içi çizilir
+  setRoute(route);
+  const html = await render();
+  if (/<template id="B:/.test(html)) throw new Error('Suspense sınırı tamamlanmadı');
+  return tidySsr(html);
+}
+
+const visibleText = html => html.replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+
 // Görünüm: JS çalışan tarayıcıda ön-render bloğu gizlenir; ekran bugünkü gibi React mount olana kadar boş kalır,
 // sonra React kendi tasarımını çizer (ilk karede farklı bir düzen belirip kaybolmaz, kayma olmaz). JS çalıştırmayan
 // okuyucular (ham HTML ayrıştıran tarayıcılar, önizleme botları) blok metnini okur. Ana sayfanın dist/index.html'i
@@ -115,7 +173,20 @@ if (tplTitle !== seo.HOME_META.title || tplDesc !== seo.HOME_META.description) {
   console.warn('prerender-routes: UYARI index.html title/description ile src/seo/routeMeta.js HOME_META farklı.');
 }
 
+let ssrRender = null;
+if (existsSync(SSR_ENTRY)) {
+  installShim();
+  try {
+    ({ render: ssrRender } = await import(pathToFileURL(SSR_ENTRY).href));
+  } catch (e) {
+    console.warn(`prerender-routes: UYARI SSR girişi yüklenemedi, kısa içeriğe dönülüyor: ${e.message}`);
+  }
+} else {
+  console.warn('prerender-routes: UYARI dist-ssr/entry-prerender.js yok (vite build --ssr çalışmadı); kısa içerik yazılıyor.');
+}
+
 const written = [];
+const ssrReport = [];
 for (const route of spa) {
   const meta = seo.metaForPath(route, data);
   if (!meta) throw new Error(`prerender-routes: ${route} için src/seo/routeMeta.js bilgi döndürmedi.`);
@@ -123,8 +194,21 @@ for (const route of spa) {
   if (meta.description.length > 160) throw new Error(`prerender-routes: ${route} description ${meta.description.length} karakter (en çok 160).`);
   if (route.startsWith('/ogretici/')) meta.ogType = 'article';
 
+  let body = renderBody(meta);
+  if (ssrRender) {
+    try {
+      const ssr = await ssrBody(ssrRender, route);
+      const th = meta.theme;
+      const style = th ? ` style="background:${th.bg};color:${th.fg};--ink:${th.fg}"` : '';
+      body = `<div class="prerender" data-prerender${style}>${ssr}</div>`;
+      ssrReport.push(`${route} ${visibleText(ssr).length}`);
+    } catch (e) {
+      console.warn(`prerender-routes: UYARI ${route} Node'da çizilemedi, kısa içerik: ${String(e?.message || e).slice(0, 160)}`);
+      ssrReport.push(`${route} KISA`);
+    }
+  }
   let html = applyHead(template, meta)
-    .replace('<div id="root"></div>', () => `<div id="root">${renderBody(meta)}</div>`)
+    .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
     .replace('</head>', () => `    ${JS_GUARD}\n  </head>`);
   let file;
   if (route === '/') {
@@ -139,3 +223,4 @@ for (const route of spa) {
 }
 
 console.log(`prerender-routes: ${written.length} sayfa yazıldı (${written.join(', ')}).`);
+if (ssrReport.length) console.log(`prerender-routes: tam gövde (görünür karakter): ${ssrReport.join(", ")}`);
