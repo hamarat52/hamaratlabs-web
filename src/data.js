@@ -32,7 +32,7 @@ export const FEATURED = [
     name: 'SesVer',
     stage: 'beta',
     lead: 'Ücretsiz, yerel ve açık kaynak Türkçe ses üretimi ve klonlama. Yazdığını kendi bilgisayarında sese çevirir.',
-    points: ['Hazır Türkçe sesler', 'Tarif ederek yeni ses tasarla', 'Kendi sesini klonla, referansı mikrofonla kaydet', "Klonladığın referansı ad verip Ses Kütüphanesi'ne ekle", 'Uzun metinler için üretim kuyruğu, TXT/CSV ile toplu aktarma', 'Bilgisayarında çalışır, buluta gönderilmez', 'NVIDIA ve AMD ekran kartıyla hızlanır', 'Arayüz Türkçe dahil 11 dilde', 'Ücretsiz ve açık kaynak'],
+    points: ['Hazır Türkçe sesler', 'Tarif ederek yeni ses tasarla', 'Kendi sesini klonla, referansı mikrofonla kaydet', "Klonladığın referansı ad verip Ses Kütüphanesi'ne ekle", "Windows'ta uygulamanın içinden tek tıkla güncelle", 'Uzun metinler için üretim kuyruğu, TXT/CSV ile toplu aktarma', 'Bilgisayarında çalışır, buluta gönderilmez', 'NVIDIA ve AMD ekran kartıyla hızlanır', 'Arayüz Türkçe dahil 11 dilde', 'Ücretsiz ve açık kaynak'],
     platform: 'macOS · WINDOWS',
     download: 'https://github.com/hamarat52/sesver',
     downloadLabel: "GitHub'dan indir",
@@ -81,8 +81,9 @@ export const APPS = [
       { src: asset('/ivd-screens/giderler.webp'), alt: 'Giderler sayfası: kira ayın 12 gününü alıyor, halka grafik' },
       { src: asset('/ivd-screens/ayarlar.webp'), alt: 'Eklenti paneli: maaş, para birimi, çalışma düzeni ve gösterim seçenekleri' }
     ],
-    download: 'https://github.com/hamarat52/income-vs-desires',
-    downloadLabel: "GitHub'dan indir",
+    // Chrome Web Store'da yayında (0.1.1, pm-ind 2026-12-09; mağaza sayfası curl ile 200).
+    download: 'https://chromewebstore.google.com/detail/incomevsdesires/aepcofkmmhpdcdcgbhcacpjngoppdblf',
+    downloadLabel: "Chrome'a ücretsiz ekle",
     // Ürünün kendi sitesi: 2026-11-08'den beri public/income-vs-desires/ altında düz HTML (GitHub Pages kopyası kapanıyor).
     // Statik sayfa olduğu için tam URL: '/' ile başlarsa SPA Router yakalar, dosyaya ulaşılmaz.
     visitUrl: 'https://hamaratlabs.com/income-vs-desires/',
