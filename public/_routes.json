@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/assets/*",
+    "/fonts/*",
+    "/audio/*",
+    "/video/*",
+    "/brand/*",
+    "/data/*",
+    "/downloads/*",
+    "/og/*",
+    "/poster/img/*",
+    "/ivd-screens/*",
+    "/kitabe-screens/*",
+    "/okul-projeleri-screens/*",
+    "/titimer-screens/*",
+    "/favicon.svg",
+    "/og-image.png"
+  ]
+}
