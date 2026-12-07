@@ -19,6 +19,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ROOT, loadSiteData, siteUrls } from './site-urls.mjs';
+import { jsonLdFor, ldScript } from './structured-data.mjs';
 
 const distDir = path.join(ROOT, 'dist');
 const indexPath = path.join(distDir, 'index.html');
@@ -209,7 +210,7 @@ for (const route of spa) {
   }
   let html = applyHead(template, meta)
     .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
-    .replace('</head>', () => `    ${JS_GUARD}\n  </head>`);
+    .replace('</head>', () => `    ${ldScript(jsonLdFor(route, meta, data, { site: seo.SITE, root: ROOT }))}${JS_GUARD}\n  </head>`);
   let file;
   if (route === '/') {
     file = indexPath;
