@@ -65,9 +65,19 @@ jobs:
       # dist/404.html prerender-routes.mjs üretir (boş SPA kabuğu, 404 koduyla): bilinmeyen yollar artık gerçek 404.
       # Sitemap'teki her rota kendi ön-render dosyasıyla 200 döner, SPA kipine gerek kalmadı (2026-12, seo/duzeltme).
       # Bu adımlarda 404.html'i silme ya da index.html ile ezme.
+      # IndexNow (yayından sonraki adım) için yayındaki eski sitemap: yeni sitemap'le karşılaştırılıp yalnız
+      # eklenen, lastmod'u değişen ya da çıkan adresler bildirilir. Alınamazsa IndexNow adımı gönderim yapmaz.
+      - name: IndexNow için yayındaki sitemap'i sakla
+        run: curl -fsS --retry 2 --max-time 20 https://hamaratlabs.com/sitemap.xml -o "$RUNNER_TEMP/eski-sitemap.xml" || echo "::warning::Yayındaki sitemap alınamadı; IndexNow bu yayında gönderim yapmayacak."
       - name: Cloudflare Pages'e yayınla
         uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=hamaratlabs-web --branch=main
+      # IndexNow: yayından sonra yalnız değişen sitemap adreslerini Bing ve diğer IndexNow motorlarına bildirir
+      # (api.indexnow.org; anahtar public/<anahtar>.txt, sır değil). Google IndexNow kullanmaz.
+      # Betik önce anahtar dosyasının yayında olduğunu doğrular. Başarısız olsa da yayın başarılı sayılır.
+      - name: IndexNow (değişen adresler)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs --eski "$RUNNER_TEMP/eski-sitemap.xml" --yeni dist/sitemap.xml
