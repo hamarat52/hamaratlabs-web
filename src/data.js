@@ -129,7 +129,7 @@ export const APPS = [
     // Arama sonucu başlığı (pm-kitabe SEO planı S1, 2026-12-06).
     seoTitle: "Kitabe: İstanbul'un Osmanlıca kitabeleri",
     lead: "İstanbul'daki çeşme, cami ve sebillerin kitabelerini kaynağıyla birlikte okutan, şehri okuyarak gezdiren bir rehber.",
-    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "iPhone'da Siri ile yakındaki tarihî yapılar"],
+    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda"],
     // Herkese açık yalnız Android (pm-kitabe 2026-12-06: "yalnız Android/Google Play"). iOS açılınca geri eklenir.
     platform: 'ANDROID',
     devStep: 5,
