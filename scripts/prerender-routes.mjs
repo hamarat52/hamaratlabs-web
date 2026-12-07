@@ -165,7 +165,7 @@ if (!template.includes('<div id="root"></div>')) throw new Error('prerender-rout
 
 const site = await loadSiteData();
 const { seo, data } = site;
-const { spa } = siteUrls(site);
+const { prerender: spa } = siteUrls(site);
 
 // Gerçek 404 (soft 404'ü kapatır): Cloudflare Pages kökte 404.html görmezse SPA kipine geçip bilinmeyen HER yola
 // index.html'i 200 ile döner (canlıda /llms.txt, /bu-sayfa-yok, /uretiyorum/olmayan hep 200 + ana sayfa idi; Google

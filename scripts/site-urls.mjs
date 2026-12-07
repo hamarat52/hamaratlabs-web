@@ -41,6 +41,11 @@ export async function loadSiteData() {
 // { spa: React rotaları (ön-render edilir), files: public/ veya CI'dan gelen statik sayfalar }
 export function siteUrls({ data, seo }) {
   const products = seo.listedProducts(data).map(a => `/uretiyorum/${data.slugOf(a.name)}`);
+  // Kendi sitesi olan ürünlerin mağaza detayı ön-render edilir ama sitemap'e girmez (canonical ürün sitesinde).
+  const productsCanonElsewhere = seo
+    .listedProducts(data)
+    .filter(a => seo.ownSiteUrl?.(a))
+    .map(a => `/uretiyorum/${data.slugOf(a.name)}`);
   const standalone = [...data.FEATURED, ...data.APPS].map(a => a.visitUrl).filter(u => u && u.startsWith('/'));
 
   // /skills kataloğu yalnız veri dosyası varsa.
@@ -92,5 +97,12 @@ export function siteUrls({ data, seo }) {
     if (m) lastmod['/skills'] = m[1];
   }
 
-  return { spa: [...new Set(spa)], files: [...new Set(files)], lastmod };
+  // spa: sitemap'e giren React rotaları; prerender: ön-render edilecek bütün React rotaları (spa + canonical'ı başka yerde olanlar).
+  const allSpa = [...new Set(spa)];
+  return {
+    spa: allSpa.filter(u => !productsCanonElsewhere.includes(u)),
+    prerender: allSpa,
+    files: [...new Set(files)],
+    lastmod
+  };
 }
