@@ -187,13 +187,27 @@ function productDescription(app, data) {
   return withStage && withStage.length <= DESC_MAX ? withStage : withNote;
 }
 
+// Ürünün hamaratlabs.com içindeki kendi sitesi (landing) varsa mutlak adresi: /sesver, /wingwire, /titimer ve
+// düz HTML /income-vs-desires/. Oyun dosyası (/oyunlar/...) ürün sitesi sayılmaz.
+export function ownSiteUrl(app) {
+  const v = app.visitUrl;
+  if (!v || v.includes('/oyunlar/')) return null;
+  if (v.startsWith('/')) return `${SITE}${v}`;
+  if (v.startsWith(`${SITE}/`)) return v;
+  return null;
+}
+
 function productMeta(app, data) {
   const path = `/uretiyorum/${data.slugOf(app.name)}`;
   const titleBase = app.seoTitle || (isPlaceholder(app.short) ? app.name : `${app.name}: ${app.short}`);
   const links = [];
   if (app.visitUrl) links.push({ href: app.visitUrl, label: app.visitLabel || 'Ürünü ziyaret et', external: !app.visitUrl.startsWith('/') });
   if (app.download) links.push({ href: app.download, label: app.downloadLabel || 'İndir', external: true });
+  // Yinelenen adres kararı (seo, 2026-12-07; Yusuf onayına bağlı, ayrı commit): ürünün kendi sitesi varsa mağaza
+  // detayı canonical'ını oraya verir ve sitemap'ten çıkar. Sayfa ve mağaza içi gezinme aynen kalır.
+  const own = ownSiteUrl(app);
   return base(path, {
+    ...(own ? { canonical: own } : {}),
     title: seoTitle(titleBase.length <= TITLE_MAX ? titleBase : app.name),
     // Ürünün kendi sitesi aynı lead'i kullanabilir (/titimer); çift açıklama olmasın diye geliştirme notu,
     // sığmazsa aşama etiketi (data.js STAGE_LABELS) eklenir.
