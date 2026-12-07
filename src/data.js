@@ -122,14 +122,23 @@ export const APPS = [
   },
   {
     name: 'Kitabe',
-    stage: 'dev',
+    // Android 0.1.2 Google Play'de herkese açık (Play sayfası 2026-12-06: sürüm 0.1.2, güncelleme 4 Ara 2026, ücretsiz).
+    // pm-kitabe: "açık beta"; iOS henüz herkese açık değil, tarih vaadi yazılmaz (2026-12-06).
+    stage: 'beta',
     short: "İstanbul'u okuyarak gez",
+    // Arama sonucu başlığı (pm-kitabe SEO planı S1, 2026-12-06).
+    seoTitle: "Kitabe: İstanbul'un Osmanlıca kitabeleri",
     lead: "İstanbul'daki çeşme, cami ve sebillerin kitabelerini kaynağıyla birlikte okutan, şehri okuyarak gezdiren bir rehber.",
     points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "iPhone'da Siri ile yakındaki tarihî yapılar"],
-    platform: 'ANDROID · iOS',
-    devStep: 4,
-    // 0.1.1 (yapı 5) ASC yüklemesi: kitabe 430ae9e (2026-11-11). TestFlight/inceleme durumu repoda yok, yazılmadı.
-    devNote: "iOS sürümü 0.1.1 App Store Connect'e yüklendi, henüz indirilemiyor. Google Play'e ilk yükleme sırada.",
+    // Herkese açık yalnız Android (pm-kitabe 2026-12-06: "yalnız Android/Google Play"). iOS açılınca geri eklenir.
+    platform: 'ANDROID',
+    devStep: 5,
+    devNote: "Android sürümü Google Play'de. iOS sürümü henüz herkese açık değil.",
+    // referrer: Play Console'da siteden gelen trafiği ayırmak için (utm_source=hamaratlabs, utm_medium=web,
+    // utm_campaign=kitabe_sayfa; pm-kitabe kararı). Uygulama Install Referrer okumaz, ölçüm yalnız Play Console'da.
+    download:
+      'https://play.google.com/store/apps/details?id=com.hamaratlabs.kitabe&referrer=utm_source%3Dhamaratlabs%26utm_medium%3Dweb%26utm_campaign%3Dkitabe_sayfa',
+    downloadLabel: "Google Play'den indir",
     // Test sürümünden gerçek ekran görüntüleri (docs/screenshots/ içindeki QA setinden).
     screenshots: [
       { src: asset('/kitabe-screens/home.webp'), alt: 'Kitabe ana sayfa: Günün Eseri ve Öne Çıkanlar' },

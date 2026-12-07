@@ -2,3 +2,7 @@
 # Akçe okul projesinin adı Fibi oldu (2026-11-03): eski tanıtım yolları kalıcı olarak yeni yola gider.
 /okul-projeleri/akce /okul-projeleri/fibi/ 301
 /okul-projeleri/akce/* /okul-projeleri/fibi/:splat 301
+# Kitabe'nin kendi tanıtım sayfası açılana kadar /kitabe ürün sayfasına geçici gider (302; pm-kitabe SEO planı S1, 2026-12-06).
+# Yalnız tam adres: /kitabe/gizlilik/, /privacy/, /destek/, /support/ etkilenmez.
+/kitabe /uretiyorum/kitabe 302
+/kitabe/ /uretiyorum/kitabe 302
