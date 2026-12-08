@@ -103,6 +103,7 @@ export function jsonLdFor(route, meta, data, { site, root }) {
         '@id': `${site}/#website`,
         name: 'hamaratlabs',
         alternateName: ['HamaratLabs', 'hamaratlabs.com'],
+        description: meta.description,
         url: `${site}/`,
         inLanguage: 'tr',
         publisher: { '@id': `${site}/#organization` }
