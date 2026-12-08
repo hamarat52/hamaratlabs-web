@@ -18,9 +18,12 @@ const TITLE_MAX = 65;
 const DESC_MAX = 160;
 
 // index.html'deki ana sayfa değerleriyle aynı (prerender-routes.mjs farkı build'de uyarır).
+// Başlık marka önde, 50-60 karakter: yalnız marka (11 karakter) Bing'de "Title too short" (15 altı) uyarısı veriyordu.
+// Açıklamadaki ürünler data.js FEATURED, öğretici /ogretici, araç önerileri /oneriyorum kaynaklı.
 export const HOME_META = {
-  title: 'hamaratlabs',
-  description: "Ürettiğim, anlattığım ve paylaştığım laboratuvar. Yusuf Hamarat'ın uygulamaları, eğitici içerikleri ve paylaşımları."
+  title: "hamaratlabs · Yusuf Hamarat'ın uygulamaları ve öğreticileri",
+  description:
+    "hamaratlabs, Yusuf Hamarat'ın laboratuvarı: SesVer, WingWire, tiTimer gibi uygulamalar, yapay zekâ öğreticileri ve ücretsiz araç önerileri."
 };
 
 // Kendi başlığını kendi bileşeninde koyan sayfalar. Bileşenler TITLE/DESC sabitlerini buradan alır.
