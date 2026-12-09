@@ -64,7 +64,7 @@ export const APPS = [
     internal: true,
     short: 'Ajan ekibini tarayıcıdan yönet',
     lead: "Hermes ajanlarımı tarayıcıdan yöneten panel: kendi Mac'imde çalışır, yalnız özel ağım (tailnet) üzerinden erişilir.",
-    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli'],
+    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve kaynak ağı'],
     platform: 'WEB · İÇ KULLANIM'
   },
   {
