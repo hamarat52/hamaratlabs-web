@@ -41274,6 +41274,15 @@
     "lines": 1877
   },
   {
+    "repo": "kitabe",
+    "hash": "43a95b6ad8",
+    "date": "2026-12-04T22:39:44+03:00",
+    "subject": "chore(magaza): 0.1.2 ham ekran + kısa klip hattı (harita, son baktıkların, ilk açılış, paylaş, widget)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1297
+  },
+  {
     "repo": "screenarc",
     "hash": "159fd640d7",
     "date": "2026-12-05T06:56:26Z",
@@ -41290,6 +41299,15 @@
     "score": 42,
     "is_merge": false,
     "lines": 7
+  },
+  {
+    "repo": "kitabe",
+    "hash": "50544a11d0",
+    "date": "2026-12-05T17:44:30+03:00",
+    "subject": "chore(magaza): ek ham klipler 12–24 \"Bir sokak, bir hikâye\" (VideoGen EKSIK-CEKIM)",
+    "score": 57,
+    "is_merge": false,
+    "lines": 520
   },
   {
     "repo": "sesver",
@@ -41587,6 +41605,159 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "titimer2",
+    "hash": "cbaca0c1db",
+    "date": "2026-12-08T09:42:05+03:00",
+    "subject": "docs(plan): mimari taslağı (katmanlar, durum makinesi, veri, bildirim, l10n, test)",
+    "score": 40,
+    "is_merge": false,
+    "lines": 328
+  },
+  {
+    "repo": "titimer2",
+    "hash": "a6285d00a1",
+    "date": "2026-12-08T09:42:51+03:00",
+    "subject": "docs(plan): Yuanti SC yerine font aday görseli (A/B/C, OFL)",
+    "score": 20,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "titimer2",
+    "hash": "c8cc1253be",
+    "date": "2026-12-08T09:47:23+03:00",
+    "subject": "docs(plan): kategori renk paleti ve iç içe halka yerleşim seçenekleri (PNG + ölçüm betikleri)",
+    "score": 44,
+    "is_merge": false,
+    "lines": 1023
+  },
+  {
+    "repo": "titimer2",
+    "hash": "de7c2aa52c",
+    "date": "2026-12-08T09:51:56+03:00",
+    "subject": "docs(plan): mimariye kategori başına halka, seri, renk paleti ve başarım ham verisi eklendi",
+    "score": 38,
+    "is_merge": false,
+    "lines": 177
+  },
+  {
+    "repo": "titimer2",
+    "hash": "d21ffb87fc",
+    "date": "2026-12-08T09:53:38+03:00",
+    "subject": "docs(plan): ekran listesi, durumlar, etkileşimler ve türetilen ekranlar",
+    "score": 40,
+    "is_merge": false,
+    "lines": 291
+  },
+  {
+    "repo": "titimer2",
+    "hash": "d8f7b6b499",
+    "date": "2026-12-08T09:55:24+03:00",
+    "subject": "docs(plan): titreşim eşlemesi (Android/iOS kalıpları, yedekler, ayar davranışı)",
+    "score": 37,
+    "is_merge": false,
+    "lines": 150
+  },
+  {
+    "repo": "titimer2",
+    "hash": "8b41c8b972",
+    "date": "2026-12-08T09:56:31+03:00",
+    "subject": "docs(plan): aşamalı yapım sırası ve ölçülebilir kabul ölçütleri",
+    "score": 38,
+    "is_merge": false,
+    "lines": 184
+  },
+  {
+    "repo": "titimer2",
+    "hash": "026dbf74ec",
+    "date": "2026-12-08T09:59:35+03:00",
+    "subject": "docs(plan): kaynak listesi, yerel araç zinciri bulgusu (compileSdk 36, android-37 yok)",
+    "score": 37,
+    "is_merge": false,
+    "lines": 141
+  },
+  {
+    "repo": "titimer2",
+    "hash": "d7ce8dea97",
+    "date": "2026-12-08T10:00:54+03:00",
+    "subject": "docs(plan): rapor, ölçümler, doğrulama kanıtı ve açık sorular",
+    "score": 38,
+    "is_merge": false,
+    "lines": 191
+  },
+  {
+    "repo": "titimer2",
+    "hash": "d9f5ed69f7",
+    "date": "2026-12-08T10:41:45+03:00",
+    "subject": "docs(plan): renk paleti Apple HIG sistem renklerinden dört varyantla yeniden (açık/koyu/YK), yeni renk-paleti.png",
+    "score": 44,
+    "is_merge": false,
+    "lines": 903
+  },
+  {
+    "repo": "titimer2",
+    "hash": "936b9a1924",
+    "date": "2026-12-08T10:42:16+03:00",
+    "subject": "docs(plan): iç içe halka seçenekleri yeni paletle yeniden çizildi (C koyu varyantlarla)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "titimer2",
+    "hash": "480485b7aa",
+    "date": "2026-12-08T10:44:43+03:00",
+    "subject": "docs(plan): mimariye tema kuralı (sistem açık/koyu, 4 varyant, Android kontrast düzeyi, eşikler)",
+    "score": 40,
+    "is_merge": false,
+    "lines": 310
+  },
+  {
+    "repo": "titimer2",
+    "hash": "4f9b699838",
+    "date": "2026-12-08T10:45:59+03:00",
+    "subject": "docs(plan): ekranlara 4 varyantlı renk token'ları, koyu mod türetmesi, kırmızının tek anlamı",
+    "score": 37,
+    "is_merge": false,
+    "lines": 119
+  },
+  {
+    "repo": "titimer2",
+    "hash": "9283cc7cf7",
+    "date": "2026-12-08T10:46:32+03:00",
+    "subject": "docs(plan): yapım sırasına tema kabulleri, kaynaklara Apple HIG ve Android kontrast",
+    "score": 33,
+    "is_merge": false,
+    "lines": 40
+  },
+  {
+    "repo": "titimer2",
+    "hash": "a9bcddc1ca",
+    "date": "2026-12-08T10:50:18+03:00",
+    "subject": "docs(plan): rapora Apple HIG alıntıları, 4 varyant ölçümleri, yeni sorular (7, 8)",
+    "score": 37,
+    "is_merge": false,
+    "lines": 149
+  },
+  {
+    "repo": "titimer2",
+    "hash": "10c040668b",
+    "date": "2026-12-08T11:44:37+03:00",
+    "subject": "prototip: renk önizleme ekranları (tema, palet token'ları, halkalar, A/B/C)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 5779
+  },
+  {
+    "repo": "titimer2",
+    "hash": "2e0f216158",
+    "date": "2026-12-08T12:22:57+03:00",
+    "subject": "tasarım: ana ekran widget'ı araştırması, A/B/C önizlemeleri ve uygulama notu",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2820
   },
   {
     "repo": "wingwire-app-web",
@@ -41976,6 +42147,51 @@
     "lines": 86
   },
   {
+    "repo": "kitabe",
+    "hash": "ad06e53e31",
+    "date": "2026-12-09T13:11:52+03:00",
+    "subject": "Ekran kataloğu + bağlantı haritası düzeneği (tool/ekran_katalog, ürün kodu değişmedi): lib/main.dart ile aynı açılışlı flutter_driver girişi (rota yığını/tercih komutları), adb dokunuşlu adım sürücüsü, sabit konum, widget dokunuşu, teslim/temas/harita çizimi, 134 kenarlı kenarlar.json ve rapor şablonu. Emülatör (API 34): 81 ekran, 67 kenar elle doğrulandı",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2490
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "147d549740",
+    "date": "2026-12-09T14:53:11+03:00",
+    "subject": "docs(qa): yap-is — RAPOR, fikstürler, kolaj.py",
+    "score": 38,
+    "is_merge": false,
+    "lines": 783
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "bb4306839a",
+    "date": "2026-12-09T14:53:11+03:00",
+    "subject": "feat(yapilacaklar): ajan iş kutusu (A5) — C gruplu Bugün, ayrıntı + Yaptım/Yapamam/Ertele, 10 sn Geri al, liste seçici + arşiv, sekme rozeti, İzle İŞLER/SORULAR; /me ve elle ekleme kaldırıldı",
+    "score": 95,
+    "is_merge": false,
+    "lines": 4460
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b57c534e31",
+    "date": "2026-12-09T15:17:54+03:00",
+    "subject": "docs(qa): yap-is — İzle detay bölümü, fikstürler, kolaj_izle.py",
+    "score": 39,
+    "is_merge": false,
+    "lines": 1121
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6ea41b168e",
+    "date": "2026-12-09T15:17:54+03:00",
+    "subject": "fix(izle): Masa modu ve Sinyal listesinde ayrıntı — konu, bekleme özeti, şu an, alt ajanlar; «sohbette sıra sende» ayrımı, tutarlı «seni bekliyor» sayacı, kesilmeyen pil satırı",
+    "score": 68,
+    "is_merge": false,
+    "lines": 736
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "ac38529686",
     "date": "2026-12-09T15:24:49+03:00",
@@ -42048,6 +42264,24 @@
     "lines": 19
   },
   {
+    "repo": "wingwire-android",
+    "hash": "88cae2087f",
+    "date": "2026-12-09T15:45:56+03:00",
+    "subject": "docs(qa): yap-is — Alt çubuk İzle sekmesi bölümü, sözleşme teyidi, fikstürler, kolaj_alt_cubuk.py",
+    "score": 34,
+    "is_merge": false,
+    "lines": 223
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "68480dba94",
+    "date": "2026-12-09T15:45:56+03:00",
+    "subject": "feat(izle): alt çubukta İzle sekmesi — rozet = seni bekleyen (iş + soru + sohbette sıra sende, aynı oturum bir kez), 4 bölüm + Diğer (390 dp ölçüldü), kayıtlı düzende İzle Kanban'ın soluna / dolu barda Kanban Diğer'e, yeni kurulumda varsayılan; sözleşme v1 ek alanları birebir (bekleme_t, sohbet durumu değişmez)",
+    "score": 93,
+    "is_merge": false,
+    "lines": 714
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "6667c4419f",
     "date": "2026-12-09T15:54:03+03:00",
@@ -42073,6 +42307,24 @@
     "score": 66,
     "is_merge": false,
     "lines": 415
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "fd54af63b9",
+    "date": "2026-12-09T15:58:27+03:00",
+    "subject": "docs(qa): yap-is — Kota hapı bölümü, kolaj_kota_hap.py",
+    "score": 31,
+    "is_merge": false,
+    "lines": 86
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "e2349de506",
+    "date": "2026-12-09T15:58:27+03:00",
+    "subject": "feat(kota): Model bağlantıları'na kolay erişim — İzle ve Ajanlar üst çubuğunda kota hapı («Şimdi: claude-2 · hafta %63», halka eşikleri: %70-99 sarı, dolu kırmızı; dokununca Model bağlantıları), Ayarlar ana sayfasında «Durum › Model bağlantıları»; aynı uç, öndeyken en çok 5 dk'da bir",
+    "score": 92,
+    "is_merge": false,
+    "lines": 609
   },
   {
     "repo": "wingwire-app-web",
@@ -42130,6 +42382,24 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "b64cb2a462",
+    "date": "2026-12-09T16:33:29+03:00",
+    "subject": "docs(qa): suzgec-gevset raporu + gerçek veri ölçüm betiği",
+    "score": 35,
+    "is_merge": false,
+    "lines": 348
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ca884d3307",
+    "date": "2026-12-09T16:33:29+03:00",
+    "subject": "fix(tahta): mesaj süzgecini gevşet — yalnız sır/kart/IBAN/kod; kişisel sözcük, telefon, e-posta, TC kalktı",
+    "score": 66,
+    "is_merge": false,
+    "lines": 388
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "367a2db51a",
     "date": "2026-12-09T16:42:34+03:00",
     "subject": "merge: main (izle-detay 83bef2d) → feat/yap-is; İzle sayacında iş + bekleme bir kez",
@@ -42157,6 +42427,42 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "78ee849f54",
+    "date": "2026-12-09T16:49:24+03:00",
+    "subject": "docs(qa): suzgec-gevset raporu 2. bölüm + personalassistant ölçüm betiği",
+    "score": 32,
+    "is_merge": false,
+    "lines": 141
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5704d0147e",
+    "date": "2026-12-09T16:49:24+03:00",
+    "subject": "fix(tahta): personalassistant artık gizli değil — yalnız izole + test profilleri gizli",
+    "score": 62,
+    "is_merge": false,
+    "lines": 146
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b1e52fcbfe",
+    "date": "2026-12-09T16:52:58+03:00",
+    "subject": "docs(qa): yap-is — Sohbet okunabilirliği bölümü (ölçüm + kontrast tablosu), kolaj_sohbet.py, kontrast.py",
+    "score": 34,
+    "is_merge": false,
+    "lines": 250
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "28544b12ff",
+    "date": "2026-12-09T16:52:58+03:00",
+    "subject": "feat(sohbet): okunabilirlik — mesaj ekranında yazılar +1 sp (gövde 15/22, başlık, liste, alıntı, kod, etiket, alt bilgi, araç kartı; tekli + grup), satır 1,4-1,5×, sp korunur; AA altı üç metin temadaki tokenla düzeltildi (kullanıcı balonu rol etiketi, açık temada kod yorumu / sayı)",
+    "score": 92,
+    "is_merge": false,
+    "lines": 521
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "c87f96a7bc",
     "date": "2026-12-09T16:54:06+03:00",
     "subject": "merge: Yapılacaklar = ajan iş kutusu (Varyasyon C), eklenti v2 kaynağı, İzle/Tahta İŞLER+SORULAR; kilitler kapalı; siber Ş1-Ş4",
@@ -42172,5 +42478,932 @@
     "score": 29,
     "is_merge": false,
     "lines": 53
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "173c95f3de",
+    "date": "2026-12-09T17:02:18+03:00",
+    "subject": "docs(qa): yap-is Android siber 1. tur (ŞARTLI GEÇER: Ş1 komut uyarısı + risk kalıpları)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 76
+  },
+  {
+    "repo": "kitabe",
+    "hash": "43d0b9a428",
+    "date": "2026-12-10T10:02:58+03:00",
+    "subject": "Merge chore/magaza-ham: 0.1.2 mağaza ham ekran/klip hattı (tool/magaza, test/magaza_*, lib değişmedi; periyodik disk turu 2026-12-10, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe",
+    "hash": "72d0f87387",
+    "date": "2026-12-10T10:02:58+03:00",
+    "subject": "Merge chore/ekran-katalog: ekran kataloğu + bağlantı haritası düzeneği (yalnız tool/ekran_katalog; periyodik disk turu 2026-12-10, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b7595265bf",
+    "date": "2026-12-10T11:15:56+03:00",
+    "subject": "docs(qa): ajan-logo RAPOR + 1440 ekran görüntüleri + canlı ölçüm",
+    "score": 39,
+    "is_merge": false,
+    "lines": 1123
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a1f5089518",
+    "date": "2026-12-10T11:15:56+03:00",
+    "subject": "feat(ajanlar): ajan avatarı = vd projesinin logosu (pm_profile)",
+    "score": 92,
+    "is_merge": false,
+    "lines": 612
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8559fdf3ff",
+    "date": "2026-12-10T11:31:54+03:00",
+    "subject": "fix(yap-is-sonrasi): çekimli parola cümleleri 400, personalassistant iş verir, yeni risk etiketleri",
+    "score": 65,
+    "is_merge": false,
+    "lines": 363
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "e9a08130e9",
+    "date": "2026-12-10T11:51:31+03:00",
+    "subject": "fix(yap): siber Android 1. tur Ş1 kapanışı — komutun altında koşulsuz sabit uyarı satırı (web KOMUT_UYARI), IsRisk = web RISKLER + KB (+ fix/yap-is-sonrasi: env/xargs boru, ters tırnak, indir-çalıştır, doas, dd, tccutil), risk satırları gruplu ve sınırsız; Ö2 komut her zaman LTR; Ö3 panoya EXTRA_IS_SENSITIVE; B2 alan adı ham yetkiden (%40 yanıltmaz, geçersiz adres gizlenir); 2134 test yeşil",
+    "score": 66,
+    "is_merge": false,
+    "lines": 437
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "42162d3fc1",
+    "date": "2026-12-10T11:53:31+03:00",
+    "subject": "test(izle): vi.waitFor tavanı yük altında 30 sn",
+    "score": 46,
+    "is_merge": false,
+    "lines": 26
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c2bf987e68",
+    "date": "2026-12-10T11:53:31+03:00",
+    "subject": "fix(tahta): izole ad süzgeci tam ada geçti; başlık/canlı soru gevşek kurala; /ww/agac + activity izole ad sızıntısı kapandı",
+    "score": 67,
+    "is_merge": false,
+    "lines": 513
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "69926a5f06",
+    "date": "2026-12-10T12:00:28+03:00",
+    "subject": "test(yapilacaklar-ui): yük altında kırılgan beklemeler (eski düğüm, undefined çözen waitFor)",
+    "score": 48,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "70f7461cd4",
+    "date": "2026-12-10T12:00:39+03:00",
+    "subject": "docs(qa): yap-is-sonrasi RAPOR + eski kodda kırmızı vaka listesi",
+    "score": 33,
+    "is_merge": false,
+    "lines": 184
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c0640c98c9",
+    "date": "2026-12-10T12:01:31+03:00",
+    "subject": "docs(qa): suzgec-gevset raporu 3. bölüm + ölçüm betiği",
+    "score": 33,
+    "is_merge": false,
+    "lines": 192
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "07b6f05810",
+    "date": "2026-12-10T12:02:21+03:00",
+    "subject": "chore(release): 0.3.41 (versionCode 46) — Yapılacaklar: ajanların sana verdiği işler; İzle: dolu kartlar + alt çubukta sekme; kota hapı; sohbette daha büyük yazı",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9660707e15",
+    "date": "2026-12-10T12:02:21+03:00",
+    "subject": "docs(qa): yap-is siberguvenlik (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 47
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9210dfc83b",
+    "date": "2026-12-10T12:02:21+03:00",
+    "subject": "merge: main → fix/suzgec-gevset",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c4e9a7f9f0",
+    "date": "2026-12-10T12:09:30+03:00",
+    "subject": "merge: Yapılacaklar kilit öncesi — çekimli parola 400, personalassistant iş verir, yeni risk etiketleri, UI test beklemeleri",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8865f58055",
+    "date": "2026-12-10T12:09:30+03:00",
+    "subject": "docs(qa): yap-is-sonrasi siberguvenlik kontrolü (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 46
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9b7136d4ae",
+    "date": "2026-12-10T12:14:48+03:00",
+    "subject": "docs(qa): suzgec-gevset siber 1. tur (GEÇMEZ: B1 parola değeri, B2 izole ad yapışık yazım)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 126
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a8d9e4c2b0",
+    "date": "2026-12-10T12:37:41+03:00",
+    "subject": "fix(suzgec): siber 1. tur B1 parola değeri, B2 izole ad yapışık yazım, D1/D2/D4",
+    "score": 67,
+    "is_merge": false,
+    "lines": 638
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5232eaf69d",
+    "date": "2026-12-10T12:49:40+03:00",
+    "subject": "merge: main (c4e9a7f) → fix/suzgec-gevset",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "52b25f52a7",
+    "date": "2026-12-10T12:50:07+03:00",
+    "subject": "feat(tahta,izle): Seni bekliyor › Güncelle, göreli yaş, sade başlık",
+    "score": 91,
+    "is_merge": false,
+    "lines": 397
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3c10622c9c",
+    "date": "2026-12-10T12:50:07+03:00",
+    "subject": "feat(sorular): otomatik kapanma (sohbette_cevaplandi / eski) + POST /ww/sorular/guncelle",
+    "score": 92,
+    "is_merge": false,
+    "lines": 593
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6548dfd83c",
+    "date": "2026-12-10T12:50:20+03:00",
+    "subject": "docs(qa): soru-bayat RAPOR + 1440/390 fikstür ekran görüntüleri",
+    "score": 32,
+    "is_merge": false,
+    "lines": 136
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "37555461c2",
+    "date": "2026-12-10T12:52:33+03:00",
+    "subject": "merge: main → fix/soru-bayat",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2238e3d102",
+    "date": "2026-12-10T12:56:36+03:00",
+    "subject": "docs(qa): soru-bayat siberguvenlik kontrolü (GEÇER)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 127
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "75ea051242",
+    "date": "2026-12-10T12:56:37+03:00",
+    "subject": "merge: soru kuyruğu otomatik kapanma (sohbette cevaplandı / eski) + Güncelle düğmesi + göreli yaş",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ff1000cda4",
+    "date": "2026-12-10T13:04:15+03:00",
+    "subject": "docs(qa): suzgec-gevset siber 2. tur (GEÇMEZ: B1' Türkçe parola değeri kalıpları)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 107
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "38f0c002be",
+    "date": "2026-12-10T13:23:41+03:00",
+    "subject": "docs(qa): tahta-kart RAPOR, 1440 görüntüleri, canli.mp4, başarım ölçümü",
+    "score": 33,
+    "is_merge": false,
+    "lines": 202
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f112ed6472",
+    "date": "2026-12-10T13:23:41+03:00",
+    "subject": "feat(tahta): Ağaç kartı yerinde aşağı açılır, tuvalde seçim kapalı; Tahta + Duvar canlılık katmanı",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2900
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "de31ff2892",
+    "date": "2026-12-10T13:27:18+03:00",
+    "subject": "merge: main → fix/tahta-kart",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "dc18f5d3f0",
+    "date": "2026-12-10T13:30:44+03:00",
+    "subject": "merge: Tahta kartı yerinde açılır, tuvalde seçim kapalı, canlılık katmanı (akan ışık, nabız, canlı noktası)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1e39809410",
+    "date": "2026-12-10T13:30:44+03:00",
+    "subject": "docs(qa): tahta-kart siberguvenlik kontrolü (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 69
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4687b3a2c3",
+    "date": "2026-12-10T13:36:23+03:00",
+    "subject": "docs(qa): sol panel sadeleştirme RAPOR + önce/sonra görüntüleri (1440/390, menü, halka, üst bar, liste konseptleri)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 72
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "61e7bdb76d",
+    "date": "2026-12-10T13:36:23+03:00",
+    "subject": "feat(sol-panel): sol panel sadeleştirme + çalışan ajan göstergesi + ajan listesi yeniden tasarım + İzleme modu (Alt+I)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1729
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3f3cd2315a",
+    "date": "2026-12-10T13:37:48+03:00",
+    "subject": "merge: main → fix/sol-panel",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "94bcdba594",
+    "date": "2026-12-10T13:47:05+03:00",
+    "subject": "fix(suzgec): B1' parola sözcüğü kuralı, dar 4 kavram istisnası, ayraç bölme ve D6 doğrusal kenar",
+    "score": 67,
+    "is_merge": false,
+    "lines": 507
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "45c0b5151d",
+    "date": "2026-12-10T13:47:40+03:00",
+    "subject": "merge: main → fix/suzgec-gevset",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c3aaed2cc1",
+    "date": "2026-12-10T13:52:17+03:00",
+    "subject": "docs(qa): suzgec-gevset siberguvenlik kontrolü (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6a02271591",
+    "date": "2026-12-10T13:52:18+03:00",
+    "subject": "merge: İzle/Tahta süzgeci Yusuf kararıyla gevşedi (kişisel içerik görünür, sır/kart/IBAN gizli); personalassistant görünür; agac/activity izole ad süzgeci",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7fca460e2f",
+    "date": "2026-12-10T20:14:05+03:00",
+    "subject": "docs(qa): sol-panel siberguvenlik 1. tur raporu (ŞARTLI GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f36199ef08",
+    "date": "2026-12-10T20:15:18+03:00",
+    "subject": "Merge branch 'main' into fix/ajan-logo",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3047ec48ad",
+    "date": "2026-12-10T20:15:18+03:00",
+    "subject": "feat(mobil): ajan avatarı uçları telefona açık (MOBILE_GATE faz 1, yalnız GET)",
+    "score": 90,
+    "is_merge": false,
+    "lines": 348
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0a5b803631",
+    "date": "2026-12-10T20:19:06+03:00",
+    "subject": "fix(sol-panel): siber şartı 1 — katman rotası taslağı korur, Alt+I yazı alanında tetiklenmez",
+    "score": 62,
+    "is_merge": false,
+    "lines": 144
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e62fd00304",
+    "date": "2026-12-10T20:22:38+03:00",
+    "subject": "test(tahta-grup): gruplama fikstürü + e2e (kırmızı beklenir) + 1440 önce görüntüleri",
+    "score": 56,
+    "is_merge": false,
+    "lines": 367
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "485f03b323",
+    "date": "2026-12-10T20:24:25+03:00",
+    "subject": "docs(qa): ajan-logo RAPOR §9 mobil kapı + canlı telefon ölçümü + 1440 (main birleşmiş)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 123
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e52ee60110",
+    "date": "2026-12-10T20:24:34+03:00",
+    "subject": "fix(boot): eski modülde hata ekranından önce bir kez otomatik yenile (30 sn'de en çok 1)",
+    "score": 63,
+    "is_merge": false,
+    "lines": 201
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "efc83184d4",
+    "date": "2026-12-10T20:25:34+03:00",
+    "subject": "test(e2e): İzleme modu taslak korunur — yazı alanında Alt+I yok, Alt+I/Esc dönüşünde aynı oturum + taslak (1440 görüntü)",
+    "score": 48,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "86c84f8504",
+    "date": "2026-12-10T20:28:58+03:00",
+    "subject": "fix(alt-menu): alt çubuk yine 3 bölüm + Diğer (MAX_BAR_ITEMS 4), İzle Diğer'de (defaultBar=false; 0.3.40/0.3.41 kayıtları sürüm 1 → İzle bar'dan iner, Kanban yerinden olmaz, kayıt sürüm 2), Diğer rozeti İzle'nin sayısı (acil kırmızı korunur); Diğer paneli açılınca çubuk satırı kaymaz (Santral yuvası sabit, panelde sönük Santral)",
+    "score": 67,
+    "is_merge": false,
+    "lines": 511
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ab16a76919",
+    "date": "2026-12-10T20:29:46+03:00",
+    "subject": "merge: ajan avatarı = vd proje logosu (pm_profile); avatar uçları telefona açık (yalnız GET)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e3e319fddb",
+    "date": "2026-12-10T20:29:46+03:00",
+    "subject": "docs(qa): ajan-logo siberguvenlik kontrolü (GEÇER)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 112
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c8509536f4",
+    "date": "2026-12-10T20:33:15+03:00",
+    "subject": "feat(tahta): Ağaç ajan kümesi, bitmiş iş sakin, Kaynak ağı profil başına düğüm, Grupla tercihi",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1427
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5a419259ff",
+    "date": "2026-12-10T20:43:57+03:00",
+    "subject": "fix(tahta): Sığdır sağ üst araç çubuğunun altına yerleştirir (Grupla düğmesi içeriğe binmesin) + e2e",
+    "score": 61,
+    "is_merge": false,
+    "lines": 94
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "19f8f9ca5c",
+    "date": "2026-12-10T20:45:21+03:00",
+    "subject": "feat(durt): mesaja çift tıkla → ajanı dürt; [Dürt] çipi, yarıda kaldı ipucu, 30 sn ve çalışıyor kuralı",
+    "score": 92,
+    "is_merge": false,
+    "lines": 509
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cafb3e88f2",
+    "date": "2026-12-10T20:47:11+03:00",
+    "subject": "docs(mobil-api): §27 Dürt — [Dürt] öneki, kurallar, ipucu; e2e durt.spec + fake #kes/#kod",
+    "score": 38,
+    "is_merge": false,
+    "lines": 170
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "11a3827bd6",
+    "date": "2026-12-10T20:59:14+03:00",
+    "subject": "fix(chat): tur bitince bitişsiz araç satırı «çalışıyor» kalmaz; durt e2e soğuk açılış payı",
+    "score": 55,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5c5871dc7f",
+    "date": "2026-12-10T21:01:58+03:00",
+    "subject": "test(e2e): akis fikstürü main'deki soru otomatik kapanmasına uyar — kayıtta son_gorulme, eşleşmeyen soru «is» kaynaklı",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "97c971afb7",
+    "date": "2026-12-10T21:05:22+03:00",
+    "subject": "docs(qa): sol-panel RAPOR — siber şartının kapanışı (dosya:satır, testler, doğrulama)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 80
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7e4cdfd8fe",
+    "date": "2026-12-10T21:06:09+03:00",
+    "subject": "docs(qa): durt RAPOR + 1440/390 ekran görüntüleri (ipucu, çip, zaten çalışıyor, az önce, devam)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 122
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5e366f33f7",
+    "date": "2026-12-10T21:07:13+03:00",
+    "subject": "docs(qa): tahta-grup RAPOR, 1440 önce/sonra + 390 görüntüleri, gerçek veri ölçüm betiği",
+    "score": 33,
+    "is_merge": false,
+    "lines": 177
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "efcc72e852",
+    "date": "2026-12-10T21:09:44+03:00",
+    "subject": "fix(avatar): ajan fotoğrafları — kök neden: profiles.get_asset 15 sn zaman aşımı (TimeoutCancellationException) iptal sayılıp yutuluyor, daire «boş» kalıyordu → yeniden deneme (2/5/15 sn) ve son hatada monogram; eşleşmişse ortak kaynak WingWire Web §17.7 (GET /ww/agents/avatars + /ww/agents/:ad/avatar, 401/403/404/ağ hatasında Hermes yolu, hash değişince yalnız o resim tazelenir, anahtar yalnız aynı köke ve bu yola); fake_ww avatar uçları, fake_gateway --avatar-yavas",
+    "score": 68,
+    "is_merge": false,
+    "lines": 712
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d60a2f1616",
+    "date": "2026-12-10T21:09:44+03:00",
+    "subject": "test(alt-menu): NavbarN3UiTest — Diğer paneli açılınca öğelerin x/genişliği ve Santral yuva merkezi aynı (eski «sekmeler yuvayı paylaşır» kuralı kalktı)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "eac48ee402",
+    "date": "2026-12-10T21:11:27+03:00",
+    "subject": "docs(qa): alt-menu 0.3.42 — RAPOR (3 bölüm + Diğer, İzle Diğer'de, 0.3.40/0.3.41 kayıtları, panel açılınca kayma 0 px açık+koyu, ajan fotoğrafı kök nedeni önce/sonra, Web §17.7 kaynağı, hash tazeleme, 403 → Hermes) + emülatör görüntüleri + QA sürücüleri",
+    "score": 39,
+    "is_merge": false,
+    "lines": 875
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "907c3937c2",
+    "date": "2026-12-10T21:11:32+03:00",
+    "subject": "fix(avatar): logo çevresinde çerçeve yok — kutu zemini/çizgisi kalktı, saydam kenar payı kırpılır (LogoGorsel, seffafKenarKirpma)",
+    "score": 65,
+    "is_merge": false,
+    "lines": 345
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a9b2adcbf2",
+    "date": "2026-12-10T21:14:06+03:00",
+    "subject": "fix(durt): siber B1 — çip yalnız ham metin birebir DURT_TEXT (önek değil, köken bloklu değil); mobil-api §27; testler",
+    "score": 62,
+    "is_merge": false,
+    "lines": 132
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f107f58cfc",
+    "date": "2026-12-10T21:15:35+03:00",
+    "subject": "wip(avatar-sec): önceki oturumun yarım işi",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1702
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "089578fb60",
+    "date": "2026-12-10T21:16:05+03:00",
+    "subject": "fix(avatar): resimli avatarda zemin, çerçeve, iç pay yok — şeffaf kenar payı kırpılır (IdentityMark.opaqueBounds, alfa > 8), Crop (cover) + %22 köşeli kutu kırpması; şeffaf köşeler satır zeminini gösterir (seçili satır dahil); yükleniyor kutusu çerçevesiz; monogram aynı",
+    "score": 64,
+    "is_merge": false,
+    "lines": 235
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4bef4f9f83",
+    "date": "2026-12-10T21:21:57+03:00",
+    "subject": "merge: main (ajan-logo ab16a76) → feat/avatar-sec; pm_profile ajanında seçim 409 + liste 'proje'; B7 izole proje /ww/projects'ten düşer",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c31d636bc3",
+    "date": "2026-12-10T21:41:57+03:00",
+    "subject": "feat(avatar-sec): profil başında fotoğraf seçici (AgentPhoto), logo kaynaklı ajanda bilgi; çerçevesiz ızgara/önizleme; yüklemede saydam kenar kırpma; istemci testleri; mobil-api §17.7-17.8; e2e sahte Hermes modülleri",
+    "score": 92,
+    "is_merge": false,
+    "lines": 626
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a2cee1de87",
+    "date": "2026-12-10T21:47:25+03:00",
+    "subject": "test(e2e): avatar-sec — sahte Hermes (gerçek köprü betiği) ile seçici uçtan uca, 1440 + 390 görüntüler",
+    "score": 56,
+    "is_merge": false,
+    "lines": 423
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "437e0c40d1",
+    "date": "2026-12-10T21:56:12+03:00",
+    "subject": "docs(qa): avatar çerçevesi — 4x kırpım kanıtı (yalın referansa göre max fark 1, eski görünüm kontrolü 236), 1440/390 görüntüler, RAPOR; e2e İzle Esc yeniden deneme",
+    "score": 38,
+    "is_merge": false,
+    "lines": 725
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9b0bb98161",
+    "date": "2026-12-10T21:57:20+03:00",
+    "subject": "docs(qa): durt siberguvenlik 1. tur raporu",
+    "score": 30,
+    "is_merge": false,
+    "lines": 69
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e9cfdc8c95",
+    "date": "2026-12-10T21:57:37+03:00",
+    "subject": "merge: main → fix/tahta-grup",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "498d445d6c",
+    "date": "2026-12-10T21:58:17+03:00",
+    "subject": "docs(qa): avatar-sec RAPOR + son 1440/390 görüntüler (tam doğrulama)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 115
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "582276536c",
+    "date": "2026-12-10T21:59:34+03:00",
+    "subject": "merge: Tahta Ağaç — aynı ajanın tekrar eden kartları kümede, bitmiş işler sakin, Kaynak ağı profil başına, Grupla tercihi",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "edc86eb8b3",
+    "date": "2026-12-10T21:59:34+03:00",
+    "subject": "docs(qa): tahta-grup siberguvenlik kontrolü (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 58
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "11a98cc3de",
+    "date": "2026-12-10T22:00:03+03:00",
+    "subject": "merge: main → feat/durt",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "037e4ad03e",
+    "date": "2026-12-10T22:11:13+03:00",
+    "subject": "docs(qa): alt-menu 0.3.42 §9 — avatar çerçevesi: önce (0.3.41) / sonra açık+koyu emülatör ölçümü (beklenen çizimle piksel farkı, kenar bandı 66–157 → 0–9), 4× kırpımlar, gerçek pm-wingwire / pm-hamaratlabs logoları; QA/avatar_cerceve*.py",
+    "score": 40,
+    "is_merge": false,
+    "lines": 1523
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6aed9ee4e8",
+    "date": "2026-12-10T22:14:17+03:00",
+    "subject": "merge: Ajanı dürt — mesaja çift tıkla, ajan yarım işine devam etsin (çip yalnız kendi gönderimi, yarıda kaldı ipucu, 30 sn ve çalışıyor kuralı)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "dabbb78ad0",
+    "date": "2026-12-10T22:14:17+03:00",
+    "subject": "docs(qa): durt siberguvenlik kontrolü (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 61
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "00274bdd32",
+    "date": "2026-12-10T22:15:01+03:00",
+    "subject": "merge: main → feat/avatar-sec",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d22479405f",
+    "date": "2026-12-10T22:17:42+03:00",
+    "subject": "merge: main (tahta-grup 5822765, durt 6aed9ee) → fix/sol-panel; previewText: dürt kontrolü önde + okunurBaslik",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8c2e578c0e",
+    "date": "2026-12-10T22:17:43+03:00",
+    "subject": "docs(mobil-api): §17.6 avatar görünümü — kenara kadar Crop, zemin/çerçeve/iç pay yok, saydam kenar payı seffafKenarKirpma ile kırpılır",
+    "score": 32,
+    "is_merge": false,
+    "lines": 30
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6385da28b6",
+    "date": "2026-12-10T22:24:45+03:00",
+    "subject": "fix(avatar-sec): siber Ş1 — readLogoFile sert bağ (nlink≠1) ve izole klasöre çözülen logoyu reddeder; Galeri projects[] izole projeyi düşürür (B7); yüklemede EXIF/XMP/metin meta verisi çözmeden sökülür (B2)",
+    "score": 65,
+    "is_merge": false,
+    "lines": 330
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "bc0d285d2d",
+    "date": "2026-12-10T22:25:02+03:00",
+    "subject": "feat(durt): balona çift dokunma ajanı dürter (docs/mobil-api.md §27, Web ile birebir metin) — mevcut gönderim yolu; çalışırken «Zaten çalışıyor», 30 sn «Az önce dürtüldü», hazır değil / bağlantı yok (biriktirilmez); tam eşleşmede ve köken bloğu yoksa «👉 Dürtüldü · SS:DD» çipi, liste önizlemesi; kesinti/hata sonrası «Yarıda kaldı · dokun, devam etsin»; kod bloğu, satır içi kod, bağlantı, ek dürtmez; TalkBack «Ajanı dürt»; salt okunur dökümde yok; fake_gateway kesinti/uzun/dürt istemleri",
+    "score": 92,
+    "is_merge": false,
+    "lines": 607
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4fa82bb9c7",
+    "date": "2026-12-10T22:25:02+03:00",
+    "subject": "fix(ajanlar): test profilleri (soru0a; Web shared/testProfiller.ts ile aynı sabit liste) her yerde gizli — Ajanlar, İzle/Ajan akışı, Ring seçimi ve izleyici, widget, Santral (IsolatedFilter.hidden); grupta yalnız üye düşer, oda kalır",
+    "score": 62,
+    "is_merge": false,
+    "lines": 118
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0c25f75c1f",
+    "date": "2026-12-10T22:29:37+03:00",
+    "subject": "docs(qa): sol-panel RAPOR — main birleştirmesi ve doğrulama, §17.6 notu güncel",
+    "score": 25,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2e608ab15a",
+    "date": "2026-12-10T22:35:07+03:00",
+    "subject": "docs(avatar-sec): RAPOR §7 şartın kapanışı (Ş1, B7 Galeri, B2 meta veri); mobil-api §17.1/§17.8; görüntüler yenilendi",
+    "score": 35,
+    "is_merge": false,
+    "lines": 69
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "69fef59767",
+    "date": "2026-12-10T22:35:57+03:00",
+    "subject": "merge: sol panel sadeleşti, çalışan/bekleyen halkası, İzleme modu (⌥I taslağı korur), avatar çerçevesi kalktı, açılış bekçisi bir kez kendiliğinden yeniler",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2b195fe368",
+    "date": "2026-12-10T22:35:57+03:00",
+    "subject": "docs(qa): sol-panel siberguvenlik kontrolü (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 49
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bdb12bddc4",
+    "date": "2026-12-10T22:36:36+03:00",
+    "subject": "merge: main → feat/avatar-sec",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "718aa14f1e",
+    "date": "2026-12-10T22:36:36+03:00",
+    "subject": "docs(qa): avatar-sec siberguvenlik 1. tur raporu",
+    "score": 31,
+    "is_merge": false,
+    "lines": 111
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "c6699f941f",
+    "date": "2026-12-10T22:38:47+03:00",
+    "subject": "test(ring): RingWatch kaynak denetimi yeni süzgeçle (IsolatedFilter.hidden: izole + test profili); QA/durt-emu.py emülatör sürücüsü",
+    "score": 50,
+    "is_merge": false,
+    "lines": 68
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4c9d5d9a69",
+    "date": "2026-12-10T22:39:33+03:00",
+    "subject": "docs(qa): avatar-sec siberguvenlik kontrolü (GEÇER)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 87
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "28d2261480",
+    "date": "2026-12-10T22:39:34+03:00",
+    "subject": "merge: ajan fotoğrafı seçici (proje logosu / dosya / kaldır, Hermes profiles.set_asset); izole proje listeden ve Galeri'den düşer; sert bağlı logo reddedilir",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "86ac09d44f",
+    "date": "2026-12-10T22:48:52+03:00",
+    "subject": "docs(qa): alt-menu 0.3.42 — «Dürt» ve «Test profili» bölümleri; emülatör açık+koyu: ipucu, çip (canlı + tarihçe), kod bloğu dürtmez, «Az önce dürtüldü», «Zaten çalışıyor», soru0a listede yok",
+    "score": 30,
+    "is_merge": false,
+    "lines": 77
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a5ce159f84",
+    "date": "2026-12-10T22:49:29+03:00",
+    "subject": "docs(qa): alt-menu eski siberguvenlik raporu ayrı adla (0.3.42 turu yeni rapor yazacak)",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "f20155845d",
+    "date": "2026-12-10T22:55:35+03:00",
+    "subject": "docs(qa): alt-menu siberguvenlik (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 65
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "c92f2046bd",
+    "date": "2026-12-10T22:55:36+03:00",
+    "subject": "chore(release): 0.3.42 (versionCode 47) — Alt menü yine 3 bölüm + Diğer, İzle Diğer'de; Diğer açılınca menü kaymıyor; ajan fotoğrafları geliyor, çerçevesiz; mesaja çift dokun: ajanı dürt",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "58322d69d1",
+    "date": "2026-12-10T23:15:40+03:00",
+    "subject": "test(galeri): e2e izole proje (gerçek vd kaydı, 1440 + 390) + mobil-api B9 notu",
+    "score": 52,
+    "is_merge": false,
+    "lines": 142
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be482e391c",
+    "date": "2026-12-10T23:15:40+03:00",
+    "subject": "fix(galeri): izole projenin medyası hiçbir medya ucunda yok (siber B9)",
+    "score": 68,
+    "is_merge": false,
+    "lines": 787
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "aa8f8b6822",
+    "date": "2026-12-10T23:16:36+03:00",
+    "subject": "docs(qa): galeri-izole RAPOR + 1440/390 Galeri görüntüsü (izole proje yok)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 93
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "02f925ad27",
+    "date": "2026-12-10T23:31:43+03:00",
+    "subject": "merge: Galeri'de izole projenin medyası görünmez (liste, süzgeç, dosya, telefon kapısı)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0479c20b74",
+    "date": "2026-12-10T23:31:43+03:00",
+    "subject": "docs(qa): galeri-izole siberguvenlik kontrolü (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 76
   }
 ]
