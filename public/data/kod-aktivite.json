@@ -43405,5 +43405,68 @@
     "score": 30,
     "is_merge": false,
     "lines": 76
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5cd0ba6b94",
+    "date": "2026-12-10T23:46:54+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 366
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "94f53e359e",
+    "date": "2026-12-10T23:50:59+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 97
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "58a452e2b9",
+    "date": "2026-12-10T23:53:39+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 92
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3871b83133",
+    "date": "2026-12-10T23:54:52+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6fcc6f45f0",
+    "date": "2026-12-11T00:04:25+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 143
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "48de9b1da1",
+    "date": "2026-12-11T00:09:19+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "054886ce22",
+    "date": "2026-12-11T00:09:19+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 69
   }
 ]
