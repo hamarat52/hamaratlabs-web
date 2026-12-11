@@ -45,7 +45,7 @@ export const FEATURED = [
     name: 'WingWire',
     stage: 'dev',
     lead: "Kendi yapay zekâ ajanına Android'den bağlan: sohbet et, onay ver, gerekince ajan seni arasın.",
-    points: ['Ajanınla canlı sohbet', 'Oturumlarına telefondan devam et', 'İşlemleri tek dokunuşla onayla', 'Gerekince ajan seni arar', 'Ajan akışı: önce seni bekleyenler, sonra çalışanlar ve bitenler', "Ana ekran widget'ları: kota, ajanlar, onay, hızlı mesaj", 'İzle ekranı: seni bekleyen sorular ve takılan ajanlar tek listede, oradan cevapla', 'Koyu tema istersen saate göre kendiliğinden açılır'],
+    points: ['Ajanınla canlı sohbet', 'Oturumlarına telefondan devam et', 'İşlemleri tek dokunuşla onayla', 'Gerekince ajan seni arar', 'Ajan akışı: önce seni bekleyenler, sonra çalışanlar ve bitenler', "Ana ekran widget'ları: kota, ajanlar, onay, hızlı mesaj", 'İzle ekranı: seni bekleyen sorular ve takılan ajanlar tek listede, oradan cevapla', 'Yapılacaklar: ajanların sana verdiği işler; Yaptım, Yapamam ya da Ertele', 'Ajanı dürt: mesaja çift dokun, yarım kalan işine devam etsin', 'Koyu tema istersen saate göre kendiliğinden açılır'],
     platform: 'ANDROID',
     // Ürünün kendi sitesi (/wingwire). AppPage bu alan varsa ürünün renginde ek bir CTA gösterir.
     visitUrl: '/wingwire',
@@ -64,7 +64,7 @@ export const APPS = [
     internal: true,
     short: 'Ajan ekibini tarayıcıdan yönet',
     lead: "Hermes ajanlarımı tarayıcıdan yöneten panel: kendi Mac'imde çalışır, yalnız özel ağım (tailnet) üzerinden erişilir.",
-    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve kaynak ağı'],
+    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve kaynak ağı, aynı ajanın tekrar eden kartları tek kümede', 'Ajanı dürt: mesaja çift tıkla, ajan yarım işine devam etsin'],
     platform: 'WEB · İÇ KULLANIM'
   },
   {
