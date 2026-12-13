@@ -72,9 +72,10 @@ export const APPS = [
     stage: 'beta',
     short: 'Fiyatı çalışma saatine çevir',
     lead: 'Gezinirken gördüğün fiyatları, maaşına göre kaç saat çalışman gerektiğine çevirir.',
-    points: ['"500 TL" yerine "1,8 saat" yazar', 'Rakama tıklayınca orijinal fiyat geri gelir', 'Saatlik ücretini kendin girersin', 'Giderleri TL, dolar, euro veya sterlin olarak gir', 'İstersen fiyatı, giderlerden sonra kalan maaşına göre hesaplar', "Safari sürümü (Mac, iPhone, iPad) App Store Connect'e yüklendi, henüz yayında değil"],
+    points: ['"500 TL" yerine "1,8 saat" yazar', 'Rakama tıklayınca orijinal fiyat geri gelir', 'Saatlik ücretini kendin girersin', 'Giderleri TL, dolar, euro veya sterlin olarak gir', 'İstersen fiyatı, giderlerden sonra kalan maaşına göre hesaplar', 'Banka, e-posta ve takvim sitelerinde hiç çalışmaz', "Safari sürümü (Mac, iPhone, iPad) App Store Connect'e yüklendi, henüz yayında değil"],
     platform: 'CHROME · SAFARI · WEB',
     // Safari 0.1.0: income-vs-desires 287b21a (macOS yapı 1) ve 8f4320d (iOS yapı 2), 2026-11-08. İncelemeye gönderilmedi.
+    // Banka dışlaması: income-vs-desires f48c883 (2026-12-01), manifest.json exclude_matches, BDDK/TKBB listesi; CWS listing.md 9989149'da da aynı cümle var.
     // Chrome Web Store taslağı için çekilen gerçek ekranlar (income-vs-desires repo, store-assets/).
     screenshots: [
       { src: asset('/ivd-screens/trendyol.webp'), alt: "Trendyol'da ayakkabı fiyatları gün olarak: 2 gün, 2,6 gün" },
