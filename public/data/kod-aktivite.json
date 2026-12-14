@@ -43468,5 +43468,320 @@
     "score": 30,
     "is_merge": false,
     "lines": 69
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "0510b7fc49",
+    "date": "2026-12-14T12:52:36+03:00",
+    "subject": "Yerel Docker WordPress ortamı: compose + canlı yedekten kurulum betiği",
+    "score": 52,
+    "is_merge": false,
+    "lines": 126
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "cc7066475b",
+    "date": "2026-12-14T13:08:49+03:00",
+    "subject": "zburada teması, zb-test-motoru ve zb-gecis-araci eklentileri; arşiv/yönlendirme listeleri",
+    "score": 60,
+    "is_merge": false,
+    "lines": 5281
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "dbb12ffcd4",
+    "date": "2026-12-14T13:10:51+03:00",
+    "subject": "Yerel geçiş uygulandı: duman testi, puan eşitlik testi, tr_TR dil dosyaları",
+    "score": 51,
+    "is_merge": false,
+    "lines": 103
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "4f5401e7fd",
+    "date": "2026-12-14T13:19:03+03:00",
+    "subject": "Tema: sabit V2 menüsü, lorem özet süzgeci, Saha notu etiketi, CF7/global-styles yüklenmez; form testleri",
+    "score": 53,
+    "is_merge": false,
+    "lines": 203
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "5bfae30408",
+    "date": "2026-12-14T13:23:50+03:00",
+    "subject": "Paketleme (dist/*.zip), paket kurulum testi, tema önizleme görseli, birleşik ekran görüntüsü; PHP 8.1 gereksinimi",
+    "score": 53,
+    "is_merge": false,
+    "lines": 200
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "f8a83d12e2",
+    "date": "2026-12-14T13:27:33+03:00",
+    "subject": "Geçiş aracı: arşiv/geri almada eski menülere otomatik sayfa eklenmesi engellendi; bütünlük testi; CANLI-GECIS.md runbook",
+    "score": 53,
+    "is_merge": false,
+    "lines": 187
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "2806c67aee",
+    "date": "2026-12-14T13:28:23+03:00",
+    "subject": "TESLIM.md: AŞAMA A teslim özeti, CSV sayıları, doğrulama sonuçları, açık sorular",
+    "score": 51,
+    "is_merge": false,
+    "lines": 109
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "35be035ba8",
+    "date": "2026-12-14T13:42:55+03:00",
+    "subject": "Düzeltme 1: 15577/15429/15580 gerçek etkinlik kaydı (koru, pasif 301 önerileri kaldırıldı); yeniden tarama (görsel+Elementor+Türkçe) → #2, #9684, #15600 supheli",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3228
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "bfc9f24480",
+    "date": "2026-12-14T13:43:02+03:00",
+    "subject": "QA: görsel sayım testi (canlı Elementor gerçek görselleri ↔ yeni tema, koru+supheli) ve teşhis araçları",
+    "score": 34,
+    "is_merge": false,
+    "lines": 264
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "317afb85e7",
+    "date": "2026-12-14T13:45:44+03:00",
+    "subject": "Düzeltme 2: canlıdaki gerçek görseller yeni temada — öne çıkan görsel her yazıda, Elementor'da olup gövdede olmayanlar galeri; ana sayfa 'Sahadan' (3 fotoğraf + 5 öğrenci yorumu), Etkinlikler afiş arşivi, test kartı kapakları (inc/eski-icerik.php)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 686
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "f4a2111109",
+    "date": "2026-12-14T13:47:21+03:00",
+    "subject": "QA: tam regresyon betiği; 15577/15429 yeni tema ekran görüntüsü (masaüstü+mobil)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "cd1374c0a6",
+    "date": "2026-12-14T13:48:01+03:00",
+    "subject": "TESLIM.md: düzeltme turu bölümü (commit'ler, görsel sayım tablosu, yeni supheli kalemler, güncel sayılar/sorular)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 107
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "77cc01db50",
+    "date": "2026-12-14T13:48:07+03:00",
+    "subject": "QA: arşiv tarama sonucu (son kural, 151 arsivle kalem)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "67287be4c0",
+    "date": "2026-12-14T14:45:48+03:00",
+    "subject": "Tema: eski slug yönlendirmesi yalnız yayındaki içeriğe (arşivli yazılarda 301 → ?p=ID → 404 zinciri kalktı)",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "111afeb01b",
+    "date": "2026-12-14T14:45:48+03:00",
+    "subject": "Son kararlar (Yusuf, 14 Ara): 4 şüpheli kalem arşivle, 19306 → /hukuk/ 301 aktif; runbook: SMTP ön/canlı testi, geri dönüş = Geri al + UpdraftPlus",
+    "score": 51,
+    "is_merge": false,
+    "lines": 88
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "a8c81500f4",
+    "date": "2026-12-14T14:48:09+03:00",
+    "subject": "TESLIM.md: son kararlar bölümü, güncel sayılar (arsivle 155 / koru 19 / supheli 0, 8 aktif 301), regresyon sonuçları",
+    "score": 51,
+    "is_merge": false,
+    "lines": 111
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "7bf7b1120e",
+    "date": "2026-12-14T14:56:36+03:00",
+    "subject": "Güvenlik O2: formlarda sunucu tarafı uzunluk sınırı (ad 120 / e-posta 190 / mesaj 5000), konu izinli listesi, site geneli saatlik sınır, 30 sn sınırı IP+e-posta; form testi genişletildi",
+    "score": 53,
+    "is_merge": false,
+    "lines": 200
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "2af48db4d9",
+    "date": "2026-12-14T14:58:39+03:00",
+    "subject": "Güvenlik D1: geçiş aracı verisi doğrudan indirilemez — veri/*.php (return array/string, ABSPATH korumalı), CSV/HTML kaynak olarak depo kökünde, zip'e girmez; paketlemede D1 denetimi",
+    "score": 56,
+    "is_merge": false,
+    "lines": 404
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "cf2dc376e4",
+    "date": "2026-12-14T14:59:51+03:00",
+    "subject": "Güvenlik D2: iletişim formunda Reply-To yalnız doğrulanmış e-posta adresi (ad başlığa girmez); form testinde virgüllü ad denemesi",
+    "score": 44,
+    "is_merge": false,
+    "lines": 13
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "7ca370b66b",
+    "date": "2026-12-14T15:00:01+03:00",
+    "subject": "Güvenlik D4: tema ve iki eklentiye 'Update URI: false' (wordpress.org'daki aynı adlı paketle güncelleme çakışması engellendi)",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "7b6951d1a8",
+    "date": "2026-12-14T15:00:57+03:00",
+    "subject": "QA: duman testine D1 kontrolü (geçiş aracı veri/ adresleri 403/404 ya da boş; canlıda da koşar)",
+    "score": 24,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "ed0720f3b4",
+    "date": "2026-12-14T15:00:57+03:00",
+    "subject": "CANLI-GECIS.md: geçiş sonunda zb-gecis-araci devre dışı (§8-B; kaldırma birkaç gün gözlem sonrası Yusuf onayıyla), eski eklentiler geri dönüş süresince güncel, Wordfence kullanıcı adı keşfi kontrolü (B1)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "a3a15d586a",
+    "date": "2026-12-14T15:03:40+03:00",
+    "subject": "QA: paket testine D1 (zip'ten kurulan geçiş aracında veri/ indirilemez) ve D4 (Update URI false) kontrolleri",
+    "score": 23,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "828f072d05",
+    "date": "2026-12-14T15:04:25+03:00",
+    "subject": "TESLIM.md: güvenlik düzeltmeleri bölümü (O2/D1/D2/D4 + runbook, D1 kabul kanıtı, regresyon), yeni paket hash'leri",
+    "score": 49,
+    "is_merge": false,
+    "lines": 55
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5391805346",
+    "date": "2026-12-14T15:07:44+03:00",
+    "subject": "fix(vekil): Hermes oturum anahtarı /__backend_root'a sahibe-özel dosyadan geri eklenir",
+    "score": 67,
+    "is_merge": false,
+    "lines": 525
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f7fb30ed80",
+    "date": "2026-12-14T15:12:22+03:00",
+    "subject": "docs(qa): hermes-token siberguvenlik kontrolü (ŞARTLI GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6cc40101eb",
+    "date": "2026-12-14T15:30:40+03:00",
+    "subject": "fix(vekil): Hermes oturum anahtarı vekilde kalır, istemciye hiç gitmez (seçenek 3, siberguvenlik Ş2)",
+    "score": 69,
+    "is_merge": false,
+    "lines": 920
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "597889d354",
+    "date": "2026-12-14T15:36:25+03:00",
+    "subject": "docs(qa): hermes-vekil siberguvenlik kontrolü (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 84
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "32c2a9c321",
+    "date": "2026-12-14T15:36:48+03:00",
+    "subject": "merge: Hermes oturum anahtarı vekilde kalır (Hermes 13 Ara güncellemesi sonrası bağlantı)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e98107bda2",
+    "date": "2026-12-14T17:10:03+03:00",
+    "subject": "feat(tahta): sistem haritası verisi — 7 gün penceresi, hizmet/GitHub kaynakları, cevap veren modeller",
+    "score": 92,
+    "is_merge": false,
+    "lines": 543
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "df5db00b2f",
+    "date": "2026-12-14T17:56:22+03:00",
+    "subject": "feat(tahta): Sistem haritası (konsept A · Bölgeler) Kaynak ağının yerine",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2658
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "59d5fa9b74",
+    "date": "2026-12-14T17:57:55+03:00",
+    "subject": "docs(qa): sistem haritası raporu + canlı veri ekran görüntüleri (1440 / 1920 / 390)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 134
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3a89b044bd",
+    "date": "2026-12-14T18:07:50+03:00",
+    "subject": "fix(tahta): eski «Ağaç» tercihi bir kez Sistem haritası, soru paneli durumu kalıcı, 390 rozet kırpılması",
+    "score": 62,
+    "is_merge": false,
+    "lines": 143
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "444b61375e",
+    "date": "2026-12-14T18:14:53+03:00",
+    "subject": "docs(qa): sistem haritası siberguvenlik kontrolü (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "78e7001935",
+    "date": "2026-12-14T18:15:07+03:00",
+    "subject": "merge: Tahta › Sistem haritası (konsept A, modeller ajan kartında ikon)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   }
 ]
