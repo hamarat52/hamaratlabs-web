@@ -64,7 +64,7 @@ export const APPS = [
     internal: true,
     short: 'Ajan ekibini tarayıcıdan yönet',
     lead: "Hermes ajanlarımı tarayıcıdan yöneten panel: kendi Mac'imde çalışır, yalnız özel ağım (tailnet) üzerinden erişilir.",
-    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve kaynak ağı, aynı ajanın tekrar eden kartları tek kümede', 'Ajanı dürt: mesaja çift tıkla, ajan yarım işine devam etsin'],
+    points: ['Ajanlarla sohbet ve gruplar', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve sistem haritası; ajanların dokunduğu dosyalar, hizmetler ve GitHub son 7 güne kadar tek haritada', 'Aynı ajanın tekrar eden kartları tek kümede', 'Ajanı dürt: mesaja çift tıkla, ajan yarım işine devam etsin'],
     platform: 'WEB · İÇ KULLANIM'
   },
   {
@@ -131,7 +131,8 @@ export const APPS = [
     // Arama sonucu başlığı (pm-kitabe SEO planı S1, 2026-12-06).
     seoTitle: "Kitabe: İstanbul'un Osmanlıca kitabeleri",
     lead: "İstanbul'daki çeşme, cami ve sebillerin kitabelerini kaynağıyla birlikte okutan, şehri okuyarak gezdiren bir rehber.",
-    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda"],
+    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda", "Keşif'te son baktığın kitabelerin listesi", 'Kitabe metni sadeleştirilmiş Türkçe, 719 kitabede İngilizce de (yapay zekâ yardımıyla, esas olan kaynak metin)'],
+    // 0.1.2 (35cf6b6): Son baktıkların (son_bakilan_deposu.dart), sadelestirme.json trKayit 1955 / enKayit 719, enEtiket YZ ibaresi.
     // Herkese açık yalnız Android (pm-kitabe 2026-12-06: "yalnız Android/Google Play"). iOS açılınca geri eklenir.
     platform: 'ANDROID',
     devStep: 5,
