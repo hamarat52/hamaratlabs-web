@@ -43783,5 +43783,302 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8f4ec9c5a6",
+    "date": "2026-12-15T11:18:13+03:00",
+    "subject": "test(acil-durum): sunucu + arayüz birim testleri, sahte hermes ile e2e, vekil anahtar dönüşü",
+    "score": 59,
+    "is_merge": false,
+    "lines": 970
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a68ba071c9",
+    "date": "2026-12-15T11:18:13+03:00",
+    "subject": "feat(acil-durum): Hermes'i tek düğmeyle yeniden başlat + açık oturumlara devam mesajı",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1347
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "144eafdff7",
+    "date": "2026-12-15T11:35:43+03:00",
+    "subject": "feat(acil-durum): gateway kanalı (Telegram vb.) oturumlarına devam mesajı gitmez",
+    "score": 89,
+    "is_merge": false,
+    "lines": 223
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ab156fc30c",
+    "date": "2026-12-15T11:41:27+03:00",
+    "subject": "docs(qa): acil durum siberguvenlik kontrolü (ŞARTLI GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9bef6af981",
+    "date": "2026-12-15T11:42:07+03:00",
+    "subject": "docs(qa): acil durum 1. siber turu raporu ayrı adla",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fdc89d9e6a",
+    "date": "2026-12-15T12:00:28+03:00",
+    "subject": "fix(acil-durum): siberguvenlik 1. tur şartları (B1 tekrar sınırı, B4 dosya kilidi, B2 cihaz kimliği)",
+    "score": 68,
+    "is_merge": false,
+    "lines": 776
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "970a1f2bdc",
+    "date": "2026-12-15T12:04:42+03:00",
+    "subject": "docs(qa): acil durum siberguvenlik 2. tur (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4f354e959e",
+    "date": "2026-12-15T12:04:54+03:00",
+    "subject": "merge: Acil Durum düğmesi (9231 + Hermes restart + açık oturumlara devam mesajı; kilit WW_ALLOW_ACIL_DURUM)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "dc94d77337",
+    "date": "2026-12-15T12:19:26+03:00",
+    "subject": "fix(acil-durum): bozuk kayıtta güvenli tarafa düş (siberguvenlik 2. tur Y1/Y2)",
+    "score": 67,
+    "is_merge": false,
+    "lines": 636
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "60e5cdd5da",
+    "date": "2026-12-15T12:23:19+03:00",
+    "subject": "docs(qa): acil kayıt siberguvenlik 3. tur (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "eadb51d609",
+    "date": "2026-12-15T12:23:32+03:00",
+    "subject": "merge: Acil Durum bozuk kayıtta güvenli tarafa düşer (siber Y1/Y2)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "955156e5c4",
+    "date": "2026-12-15T16:08:52+03:00",
+    "subject": "fix(tahta): sistem haritası sadeleşti — OBS normal boy, iç çalışma ayrı, ince çizgi",
+    "score": 69,
+    "is_merge": false,
+    "lines": 1072
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "150f184aa7",
+    "date": "2026-12-15T16:25:32+03:00",
+    "subject": "docs(qa): harita sadeleştirme siberguvenlik kontrolü (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 55
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c42d744fed",
+    "date": "2026-12-15T16:25:48+03:00",
+    "subject": "merge: Sistem haritası sadeleşti (OBS normal boy, iç çalışma ayrı, ince çizgi)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "53e2fe2ba3",
+    "date": "2026-12-15T18:22:25+03:00",
+    "subject": "docs(qa): hermes-vekil raporu, canlı 8443 yoklaması, istek günlükleri, maskeli ekran görüntüleri",
+    "score": 40,
+    "is_merge": false,
+    "lines": 2593
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0c01439a98",
+    "date": "2026-12-15T18:22:25+03:00",
+    "subject": "fix(hermes-vekil): eşli telefon Hermes'e WingWire vekili üzerinden bağlanır — yalnız cihaz anahtarı (X-WW-Device-Token), Hermes anahtarı/panel şifresi yok; eski panel girişi ilk WingWire yanıtında silinir; config.set onaysızken confirm alanı gönderilmez",
+    "score": 69,
+    "is_merge": false,
+    "lines": 993
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b8b7a5e1dc",
+    "date": "2026-12-15T18:34:24+03:00",
+    "subject": "fix(ws): prompt.submit isteğe bağlı submission_id'yi geçirir (W1)",
+    "score": 62,
+    "is_merge": false,
+    "lines": 149
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a93f97ede6",
+    "date": "2026-12-15T18:43:53+03:00",
+    "subject": "docs(qa): ws-submission siberguvenlik kontrolü (GEÇER)",
+    "score": 26,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "413da22147",
+    "date": "2026-12-15T18:44:03+03:00",
+    "subject": "merge: WS vekili prompt.submit submission_id'yi geçirir (telefon Sıraya al)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3da656400e",
+    "date": "2026-12-15T18:44:20+03:00",
+    "subject": "docs(qa): hermes-vekil siberguvenlik (GEÇER, Ö1 öneri: anahtar yönlendirmeyi izliyor)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 48
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b3ce258c4f",
+    "date": "2026-12-15T18:44:50+03:00",
+    "subject": "chore(release): 0.3.43 (versionCode 48) — Telefon Hermes'e artık WingWire üzerinden bağlanıyor (Hermes güncellemesinden sonra açılmayan bağlantı düzeldi); telefonda Hermes şifresi tutulmuyor.",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2a06cffb0b",
+    "date": "2026-12-15T20:42:25+03:00",
+    "subject": "docs(obs-gonder): mobil-api §28 sözleşme + QA raporu ve kanıtları",
+    "score": 44,
+    "is_merge": false,
+    "lines": 1137
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b5045b97cc",
+    "date": "2026-12-15T20:42:25+03:00",
+    "subject": "feat(obs-gonder): Sistem haritası OBS kartında «Gönder» düğmesi + pencere",
+    "score": 92,
+    "is_merge": false,
+    "lines": 612
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d9c5734080",
+    "date": "2026-12-15T20:42:25+03:00",
+    "subject": "feat(obs-gonder): OBS kasasını GitHub'a gönder ucu (sunucu + sözleşme)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1605
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "31cc984e11",
+    "date": "2026-12-15T20:49:59+03:00",
+    "subject": "docs(qa): obs-gonder siberguvenlik kontrolü (ŞARTLI GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 60
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "887df106d0",
+    "date": "2026-12-15T20:50:40+03:00",
+    "subject": "docs(qa): obs-gonder 1. siber turu raporu ayrı adla",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2ed1c705f8",
+    "date": "2026-12-15T21:02:43+03:00",
+    "subject": "fix(obs-gonder): siber şartı O1 + D1 + D2 kapanışı",
+    "score": 66,
+    "is_merge": false,
+    "lines": 443
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4e76d12e70",
+    "date": "2026-12-15T21:08:44+03:00",
+    "subject": "docs(qa): obs-gonder siberguvenlik 2. tur (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 56
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4e09f30f94",
+    "date": "2026-12-15T21:08:57+03:00",
+    "subject": "merge: OBS kasasını GitHub'a gönder düğmesi (Sistem haritası OBS kartı)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3a066b6c1c",
+    "date": "2026-12-15T21:20:37+03:00",
+    "subject": "docs(qa): obs-gonder D3 raporu (kırmızı→yeşil, git öznitelik yoklaması)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 138
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b1109cec90",
+    "date": "2026-12-15T21:20:37+03:00",
+    "subject": "fix(obs-gonder): siber D3 — .gitattributes sır taramasını kör edemez",
+    "score": 62,
+    "is_merge": false,
+    "lines": 139
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3f55f859ea",
+    "date": "2026-12-15T21:23:19+03:00",
+    "subject": "docs(qa): obs-gonder D3 siberguvenlik kapanışı (GEÇER)",
+    "score": 27,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b7f8b7fe1f",
+    "date": "2026-12-15T21:23:28+03:00",
+    "subject": "merge: OBS gönder, .gitattributes sır taramasını kör edemez (siber D3)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   }
 ]
