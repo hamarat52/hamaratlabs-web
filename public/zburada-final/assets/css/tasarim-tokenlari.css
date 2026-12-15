@@ -1,0 +1,34 @@
+
+:root{
+  
+  --krem:#FFF7E8;
+  --krem-2:#FFEFD2;
+  --murekkep:#111111;
+  --gri:#4A4A4A;
+  --beyaz:#FFFFFF;
+  --mavi:#004aad;      
+  --limon:#ffc700;      
+  --lila:color-mix(in srgb, #06028f 18%, white); 
+  --lacivert-vurgu:#06028f; 
+  --mercan:#87bba3;     
+  --gok:#87bba3;        
+  --nane:#87bba3;       
+  --kirmizi:#B3261E;
+
+  
+  --cizgi:2.5px;
+  --r-s:12px;
+  --r:18px;
+  --r-l:28px;
+  --golge:4px 4px 0 var(--murekkep);
+  --golge-l:7px 7px 0 var(--murekkep);
+
+  
+  --f-baslik:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --f-govde:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",monospace;
+
+  
+  --yay:cubic-bezier(.34,1.56,.64,1);
+  --kap:min(1200px, 100% - 2.5rem);
+}
