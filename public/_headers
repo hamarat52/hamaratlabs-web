@@ -52,3 +52,7 @@
 /agent-market/*
   Cache-Control: no-cache
   X-Robots-Tag: noindex
+
+# zBurada final: müşteri markasının sunum kopyası, listelenmemiş; arama sonuçlarına girmez
+/zburada-final/*
+  X-Robots-Tag: noindex, nofollow
