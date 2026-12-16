@@ -532,10 +532,21 @@ select:focus {
   overflow: hidden;
 }
 
-/* Hero'nun altında, iki sütunu da kaplar. */
-.hero > .video {
+/* Hero'nun altında, iki sütunu da kaplar; altında kaynak notu. */
+.hero > .video-fig {
   grid-column: 1 / -1;
   margin: 0;
+}
+
+.video-fig > .video {
+  margin: 0;
+}
+
+.video-fig figcaption {
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
 }
 
 .video > button,
