@@ -99,14 +99,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<p>İlerlemen görünür, sonuç anında bir kariyer kartına dönüşür. Kayıt ya da e-posta gerekmez; sonucun senin.</p>
 			</div>
 			<ul>
-				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevap anahtarı sunucuda; sayfa kaynağında görünmez.</li>
+				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevapların hiçbir yere gönderilmez; sonuç tarayıcında hesaplanır.</li>
 				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Yarıda bırakırsan kaldığın yerden devam edersin.</li>
-				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Klavyeyle de çözülür: 1–4 ile seç, ← ile geri dön.</li>
+				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Klavyeyle de çalışır: 1–4 ile seç, ← ile geri dön.</li>
 				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevapların kaydedilmez; yalnız puanlamak için kullanılır.</li>
 			</ul>
 		</div>
 
 		<div class="oyun gorun" id="oyun" data-test="hukuk" aria-labelledby="oyun-etiket">
+			<script type="application/json" class="zb-test-veri">{"test":"hukuk","ad":"Hukuk","sorular":[{"metin":"Sınıfta bir arkadaşın haksız yere suçlanıyor. İlk ne yaparsın?","secenekler":["Olayı baştan sona not alır, kim ne zaman ne dedi çıkarırım.","Öğretmenle konuşup arkadaşımı savunurum.","Kuralın herkese eşit uygulanıp uygulanmadığını sorgularım.","Karışmam; büyükler halleder."]},{"metin":"Bir münazarada sana savunması zor bir taraf düştü. Ne hissedersin?","secenekler":["Heyecanlanırım; zor tarafı ikna edici kılmak tam bana göre.","Karşı tarafın argümanlarını tek tek çürütecek bir tablo hazırlarım.","İki tarafın da haklı olduğu noktaları dürüstçe söylerim.","Tartışmalar bana göre değil; arka planda kalmayı tercih ederim."]},{"metin":"Hangi gün sana daha “iyi geçmiş” gibi gelir?","secenekler":["Karmaşık bir bulmacayı çözdüğüm gün.","Birini fikrini değiştirmeye ikna ettiğim gün.","Haksızlığa uğrayan birine yardım edebildiğim gün.","Elimle bir şey ürettiğim ya da tasarladığım gün."]},{"metin":"Hukukta işin büyük kısmı uzun metin okumak ve yazmaktır. Bu sana nasıl geliyor?","secenekler":["Sorun değil; uzun metinler beni yormaz, hatta severim.","Detayların arasındaki çelişkiyi yakalamak hoşuma gider.","Amacını bilirsem sabrederim; hele mesele adaletse.","Açıkçası uzun okumalar beni çabuk sıkar."]},{"metin":"Bir dosyada zaman daralıyor ve hızlı karar vermen gerekiyor. Sen…","secenekler":["Elimdeki bilgileri hızla sıralar, en tutarlı seçeneği bulurum.","Sakin kalır, karşımdakini ikna edecek cümleyi kurarım.","Doğru olanı yapmak benim için hızdan önemlidir.","Biraz zaman isterim; araştırmadan karar vermem."]},{"metin":"Bir hukuk simülasyonunda hangi rolü seçerdin?","secenekler":["Savcı: delilleri birleştirip olayı kurarım.","Avukat: müvekkilimi sonuna kadar savunurum.","Hâkim: iki tarafı dinleyip adil kararı veririm.","Bilirkişi: dosyayı en ince ayrıntısına kadar incelerim."]}]}</script>
+<script type="application/json" class="zb-test-puan">{"ad":"Hukuk","boyutlar":{"ANL":"Analiz","IKN":"İkna","ETK":"Adalet duyarlılığı","ARS":"Araştırma sabrı"},"profiller":{"ANL":{"ad":"Dosya Dedektifi","rol":"Savcı","metin":"Delilleri birleştirir, olayın resmini sen kurarsın. Ceza hukuku ve savcılık seni heyecanlandırabilir.","sonraki":"Savcı rolünde delilleri birleştir, iddianameyi ekibinle kur."},"IKN":{"ad":"Kürsü Hatibi","rol":"Avukat","metin":"Sözün gücünü biliyorsun ve karşındakini dinleyerek ikna ediyorsun. Avukatlık, arabuluculuk ve dava stratejisi sana uygun alanlar olabilir.","sonraki":"Avukat rolünde müvekkilini savun; baskı altında ikna edici bir savunma kur."},"ETK":{"ad":"Adalet Pusulası","rol":"Hâkim","metin":"İki tarafı da dinler, adil olanı ararsın. Hâkimlik ve insan hakları hukuku ilgini çekebilir.","sonraki":"Hâkim rolünde iki tarafı dinle, delilleri tart ve kararı sen ver."},"ARS":{"ad":"Kütüphane Stratejisti","rol":"Bilirkişi","metin":"Ayrıntıda kaybolmaz, kaynağı bulursun. Akademik hukuk, şirket hukuku ve bilirkişilik sana göre olabilir.","sonraki":"Dosyanın en ince ayrıntısını incele; davanın seyrini değiştirecek bilgiyi sen bul."}},"sorular":[{"secenekler":[{"puan":{"ANL":2,"ARS":1}},{"puan":{"IKN":2,"ETK":1}},{"puan":{"ETK":2}},{"puan":{}}]},{"secenekler":[{"puan":{"IKN":2,"ANL":1}},{"puan":{"ANL":2,"ARS":1}},{"puan":{"ETK":2}},{"puan":{}}]},{"secenekler":[{"puan":{"ANL":2}},{"puan":{"IKN":2}},{"puan":{"ETK":2}},{"puan":{}}]},{"secenekler":[{"puan":{"ARS":2}},{"puan":{"ANL":2,"ARS":1}},{"puan":{"ETK":1,"ARS":1}},{"puan":{}}]},{"secenekler":[{"puan":{"ANL":2}},{"puan":{"IKN":2}},{"puan":{"ETK":2}},{"puan":{"ARS":2}}]},{"secenekler":[{"puan":{"ANL":2,"IKN":1}},{"puan":{"IKN":2,"ETK":1}},{"puan":{"ETK":2,"ANL":1}},{"puan":{"ARS":2,"ANL":1}}]}]}</script>
 			<div class="oyun__cubuk">
 				<span class="mkart__ikon" style="width:40px;height:40px"><svg class="ikon" aria-hidden="true"><use href="#i-terazi"/></svg></span>
 				<span class="etiket" id="oyun-etiket">Hukuk sana ne kadar uyuyor?</span>
@@ -121,7 +123,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<h3 tabindex="-1">Hukuk sana ne kadar uyuyor?</h3>
 				<p>6 kısa durumda ne yapacağını seç. Doğru ya da yanlış cevap yok; analiz, ikna, adalet duyarlılığı ve araştırma sabrı açısından tarzını göreceğiz.</p>
 				<div class="seviye__ciplar"><span class="chip">6 soru</span><span class="chip">~4 dk</span><span class="chip">Kayıt gerekmez</span></div>
-				<div class="ekran__alt zb-statik-test"><p class="not" style="margin:0;flex:1 1 100%">Bu bir sunum kopyası. Testi çözmek için zburada.com.tr'ye geç.</p><a class="btn btn--mavi" href="https://zburada.com.tr/meslek-testleri/hukuk-testi/">zburada.com.tr'de çöz <svg class="ikon" aria-hidden="true"><use href="#i-ok"/></svg></a></div>
+				<div class="ekran__alt"><button class="btn btn--mavi" type="button" id="basla">Başla <svg class="ikon" aria-hidden="true"><use href="#i-ok"/></svg></button></div>
 			</div>
 
 			<div class="ekran" data-ekran="soru" hidden>
@@ -217,5 +219,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
 <script data-wp-strategy="defer" defer id="zb-ortak-js" src="/zburada-final/assets/js/ortak.js"></script>
+<script data-wp-strategy="defer" defer id="zb-test-js" src="/zburada-final/assets/js/zb-test-statik.js"></script>
 </body>
 </html>

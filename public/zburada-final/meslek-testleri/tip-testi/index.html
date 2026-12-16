@@ -99,14 +99,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<p>İlerlemen görünür, sonuç anında bir kariyer kartına dönüşür. Kayıt ya da e-posta gerekmez; sonucun senin.</p>
 			</div>
 			<ul>
-				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevap anahtarı sunucuda; sayfa kaynağında görünmez.</li>
+				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevapların hiçbir yere gönderilmez; sonuç tarayıcında hesaplanır.</li>
 				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Yarıda bırakırsan kaldığın yerden devam edersin.</li>
-				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Klavyeyle de çözülür: 1–4 ile seç, ← ile geri dön.</li>
+				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Klavyeyle de çalışır: 1–4 ile seç, ← ile geri dön.</li>
 				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevapların kaydedilmez; yalnız puanlamak için kullanılır.</li>
 			</ul>
 		</div>
 
 		<div class="oyun gorun" id="oyun" data-test="tip" aria-labelledby="oyun-etiket">
+			<script type="application/json" class="zb-test-veri">{"test":"tip","ad":"Tıp","sorular":[{"metin":"Acil serviste aynı anda üç hasta geldi. İlk tepkin?","secenekler":["Kimin daha acil olduğuna hızla karar veririm, panik yapmam.","Önce hepsiyle kısaca konuşup nasıl hissettiklerini anlarım.","Vital bulguları tek tek, hiç atlamadan kontrol ederim.","Üçünün de hikâyesini anlamaya çalışırım, bağlantı ararım."]},{"metin":"Bir hastan tedaviyi uygulamak istemiyor. Ne yaparsın?","secenekler":["Nedenini sabırla dinler, onun diliyle anlatırım.","Riskleri net ve kısa biçimde anlatır, kararı ona bırakırım.","Literatürde benzer vakalarda ne yapıldığını araştırırım.","Dosyasını yeniden, en baştan ayrıntılı incelerim."]},{"metin":"Hangi ortam sana daha enerjik gelir?","secenekler":["Hızlı, değişken, her an farklı bir şey olan acil servis.","Aynı hastalarla uzun süre ilişki kurduğun bir klinik.","Sessiz, odaklanmayı gerektiren bir ameliyathane ya da laboratuvar.","Yeni bir sorunun kaynağını araştırdığın bir araştırma merkezi."]},{"metin":"Kan ve müdahale sahneleri sana nasıl geliyor?","secenekler":["Rahatsız olmam; işin doğal bir parçası diye bakarım.","Önce hastanın korkusunu azaltmaya odaklanırım.","Dikkatimi tamamen işleme veririm, el becerimi kullanırım.","Merak ederim; neden böyle bir müdahale gerektiğini anlamak isterim."]},{"metin":"Bir meslektaşın senden ikinci bir görüş istiyor. Sen…","secenekler":["Hızla vakayı özetler, net bir öneri veririm.","Hastanın duygusal durumunu da sorarım.","Dosyadaki tüm verileri yeniden, satır satır gözden geçiririm.","Benzer vakalar hakkında güncel araştırmaları hatırlamaya çalışırım."]},{"metin":"Bir tıp simülasyonunda hangi rolü seçerdin?","secenekler":["Acil tıp hekimi: triyaj yapar, hızlı karar veririm.","Pratisyen hekim: hastanın hikâyesini dinler, takip ederim.","Cerrah: planı adım adım, titizlikle uygularım.","Araştırmacı hekim: vakanın nedenini laboratuvarda araştırırım."]}]}</script>
+<script type="application/json" class="zb-test-puan">{"ad":"Tıp","boyutlar":{"SOG":"Soğukkanlılık","EMP":"Empati","DKK":"Dikkat ve hassasiyet","MRK":"Merak"},"profiller":{"SOG":{"ad":"Kriz Pusulası","rol":"Acil tıp hekimi","metin":"Baskı arttıkça daha net düşünüyorsun. Hızlı karar, triyaj ve acil servis temposu seni yıpratmıyor, besliyor.","sonraki":"Acil serviste bir vardiya: saniyeler içinde öncelik belirle, ekibi yönlendir."},"EMP":{"ad":"Yanındaki Doktor","rol":"Pratisyen hekim","metin":"Hastayı dinlemek, güven kurmak senin doğal yönün. Aile hekimliği ve uzun süreli takip sana uygun olabilir.","sonraki":"Pratisyen hekim rolünde bir hastanın hikâyesini baştan sona dinle, tanıya birlikte ulaş."},"DKK":{"ad":"El İşçiliği Ustası","rol":"Cerrah","metin":"Detaya ve hassasiyete yatkınsın; planlı, adım adım ilerleyen işler seni çekiyor. Cerrahi branşlar ilgini çekebilir.","sonraki":"Ameliyathanede bir vaka: adım adım prosedürü ekibinle uygula."},"MRK":{"ad":"Laboratuvar Kâşifi","rol":"Araştırmacı hekim","metin":"“Neden böyle oluyor?” sorusu seni rahat bırakmıyor. Akademik tıp ve araştırma sana göre olabilir.","sonraki":"Bir vakanın nedenini laboratuvar verileriyle birlikte araştır."}},"sorular":[{"secenekler":[{"puan":{"SOG":2}},{"puan":{"EMP":2}},{"puan":{"DKK":2}},{"puan":{"MRK":1,"EMP":1}}]},{"secenekler":[{"puan":{"EMP":2}},{"puan":{"SOG":1,"DKK":1}},{"puan":{"MRK":2}},{"puan":{"DKK":2}}]},{"secenekler":[{"puan":{"SOG":2}},{"puan":{"EMP":2}},{"puan":{"DKK":1,"MRK":1}},{"puan":{"MRK":2}}]},{"secenekler":[{"puan":{"SOG":1,"DKK":1}},{"puan":{"EMP":2}},{"puan":{"DKK":2}},{"puan":{"MRK":2}}]},{"secenekler":[{"puan":{"SOG":2}},{"puan":{"EMP":2}},{"puan":{"DKK":2}},{"puan":{"MRK":2}}]},{"secenekler":[{"puan":{"SOG":2,"DKK":1}},{"puan":{"EMP":2}},{"puan":{"DKK":2,"SOG":1}},{"puan":{"MRK":2}}]}]}</script>
 			<div class="oyun__cubuk">
 				<span class="mkart__ikon" style="width:40px;height:40px"><svg class="ikon" aria-hidden="true"><use href="#i-steto"/></svg></span>
 				<span class="etiket" id="oyun-etiket">Tıp sana ne kadar uyuyor?</span>
@@ -121,7 +123,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<h3 tabindex="-1">Tıp sana ne kadar uyuyor?</h3>
 				<p>Acil servisten laboratuvara: baskı altında karar vermek, insanlarla çalışmak ve uzun soluklu takip sana nasıl geliyor? 6 durum, doğru/yanlış yok.</p>
 				<div class="seviye__ciplar"><span class="chip">6 soru</span><span class="chip">~4 dk</span><span class="chip">Kayıt gerekmez</span></div>
-				<div class="ekran__alt zb-statik-test"><p class="not" style="margin:0;flex:1 1 100%">Bu bir sunum kopyası. Testi çözmek için zburada.com.tr'ye geç.</p><a class="btn btn--mavi" href="https://zburada.com.tr/meslek-testleri/tip-testi/">zburada.com.tr'de çöz <svg class="ikon" aria-hidden="true"><use href="#i-ok"/></svg></a></div>
+				<div class="ekran__alt"><button class="btn btn--mavi" type="button" id="basla">Başla <svg class="ikon" aria-hidden="true"><use href="#i-ok"/></svg></button></div>
 			</div>
 
 			<div class="ekran" data-ekran="soru" hidden>
@@ -217,5 +219,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
 <script data-wp-strategy="defer" defer id="zb-ortak-js" src="/zburada-final/assets/js/ortak.js"></script>
+<script data-wp-strategy="defer" defer id="zb-test-js" src="/zburada-final/assets/js/zb-test-statik.js"></script>
 </body>
 </html>

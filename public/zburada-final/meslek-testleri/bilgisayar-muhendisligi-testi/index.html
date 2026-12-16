@@ -99,14 +99,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<p>İlerlemen görünür, sonuç anında bir kariyer kartına dönüşür. Kayıt ya da e-posta gerekmez; sonucun senin.</p>
 			</div>
 			<ul>
-				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevap anahtarı sunucuda; sayfa kaynağında görünmez.</li>
+				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevapların hiçbir yere gönderilmez; sonuç tarayıcında hesaplanır.</li>
 				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Yarıda bırakırsan kaldığın yerden devam edersin.</li>
-				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Klavyeyle de çözülür: 1–4 ile seç, ← ile geri dön.</li>
+				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Klavyeyle de çalışır: 1–4 ile seç, ← ile geri dön.</li>
 				<li><svg class="ikon" aria-hidden="true"><use href="#i-tik"/></svg>Cevapların kaydedilmez; yalnız puanlamak için kullanılır.</li>
 			</ul>
 		</div>
 
 		<div class="oyun gorun" id="oyun" data-test="bilgisayar-muhendisligi" aria-labelledby="oyun-etiket">
+			<script type="application/json" class="zb-test-veri">{"test":"bilgisayar-muhendisligi","ad":"Bilgisayar Mühendisliği","sorular":[{"metin":"Kodun hata veriyor. İlk ne yaparsın?","secenekler":["Hata mesajını satır satır okur, problemi küçük parçalara bölerim.","Hemen birkaç şey değiştirip deneyerek neyin işe yaradığını görürüm.","Ekip arkadaşıma danışır, birlikte bakarız.","Önce kullanıcının bunu nasıl fark ettiğini düşünürüm."]},{"metin":"Yeni bir proje başlıyor. Hangi görevi seçerdin?","secenekler":["Sistemin genel mimarisini ve veri akışını planlamak.","Yeni, denenmemiş bir teknolojiyi araştırıp denemek.","Ekip içi görev dağılımını ve iletişimi koordine etmek.","Arayüzün kullanıcı için ne kadar anlaşılır olduğunu test etmek."]},{"metin":"Bir gece boyu tek başına çalışman gerekse en çok ne seni motive eder?","secenekler":["Karmaşık bir algoritmanın verimliliğini artırmak.","Daha önce hiç kullanmadığım bir araçla bir şey inşa etmek.","Yalnız olmak pek tarzım değil; birlikte çalışmayı tercih ederim.","Küçük bir detayı, görünümü mükemmelleştirmek."]},{"metin":"Bir kod incelemesinde (code review) nasıl davranırsın?","secenekler":["Mantık hatalarını ve performans sorunlarını ararım.","“Bunu şöyle de denesek?” diye alternatif yaklaşım önveririm.","Yapıcı geri bildirimi nazikçe, ekip uyumunu bozmadan veririm.","Kod okunabilirliğini ve isimlendirmeyi dikkatle kontrol ederim."]},{"metin":"Bir ürün özelliği kullanıcıdan kötü geri bildirim aldı. Ne yaparsın?","secenekler":["Sistemdeki mantık hatasını bulup düzeltirim.","Farklı bir çözüm denemek için hızla prototip hazırlarım.","Kullanıcıyla ve ekiple konuşup gerçek ihtiyacı anlarım.","Arayüzün/akışın nerede kafa karıştırdığını incelerim."]},{"metin":"Bir yazılım simülasyonunda hangi rolü seçerdin?","secenekler":["Backend geliştirici: sistemin mantığını kurarım.","Veri bilimci: veride kalıp ararım.","Ürün mühendisi: ekip ve kullanıcı arasında köprü kurarım.","Güvenlik mühendisi: sistemin açıklarını test ederim."]}]}</script>
+<script type="application/json" class="zb-test-puan">{"ad":"Bilgisayar Mühendisliği","boyutlar":{"MNT":"Mantık ve sistematik düşünme","MRK":"Merak ve deneme","TKM":"Takım çalışması","TSR":"Tasarım duyarlılığı"},"profiller":{"MNT":{"ad":"Algoritma Avcısı","rol":"Yazılım geliştirici","metin":"Problemi küçük parçalara bölüp adım adım çözüyorsun. Sistem tasarımı ve backend geliştirme sana uygun olabilir.","sonraki":"Bir hata ayıklama görevinde kodun neden çöktüğünü adım adım bul."},"MRK":{"ad":"Deneme-Yanılma Kâşifi","rol":"Veri bilimci","metin":"Önce dener, sonra anlarsın. Veriyle oynamak, yeni bir kütüphaneyi denemek seni heyecanlandırır.","sonraki":"Bir veri setinde gizli kalıpları keşfetmeye çalış."},"TKM":{"ad":"Ekip Senkronu","rol":"Ürün mühendisi","metin":"Kod yazmak kadar ekiple iletişim kurmak da seni çekiyor. Ürün mühendisliği ve takım liderliği sana göre olabilir.","sonraki":"Bir ürün özelliğini ekiple birlikte uçtan uca tasarla ve teslim et."},"TSR":{"ad":"Arayüz Gözlemcisi","rol":"Siber güvenlik / güvenlik mühendisi","metin":"Ayrıntıyı, potansiyel açığı ve kullanıcı deneyimini aynı anda görüyorsun. Güvenlik mühendisliği ve kalite sana uygun olabilir.","sonraki":"Bir sistemdeki güvenlik açığını adım adım test et ve raporla."}},"sorular":[{"secenekler":[{"puan":{"MNT":2}},{"puan":{"MRK":2}},{"puan":{"TKM":2}},{"puan":{"TSR":2}}]},{"secenekler":[{"puan":{"MNT":2}},{"puan":{"MRK":2}},{"puan":{"TKM":2}},{"puan":{"TSR":2}}]},{"secenekler":[{"puan":{"MNT":2}},{"puan":{"MRK":2}},{"puan":{"TKM":1}},{"puan":{"TSR":2}}]},{"secenekler":[{"puan":{"MNT":2}},{"puan":{"MRK":2}},{"puan":{"TKM":2}},{"puan":{"TSR":2}}]},{"secenekler":[{"puan":{"MNT":2}},{"puan":{"MRK":2}},{"puan":{"TKM":2}},{"puan":{"TSR":2}}]},{"secenekler":[{"puan":{"MNT":2}},{"puan":{"MRK":2}},{"puan":{"TKM":2}},{"puan":{"TSR":2}}]}]}</script>
 			<div class="oyun__cubuk">
 				<span class="mkart__ikon" style="width:40px;height:40px"><svg class="ikon" aria-hidden="true"><use href="#i-kod"/></svg></span>
 				<span class="etiket" id="oyun-etiket">Bilgisayar Mühendisliği sana ne kadar uyuyor?</span>
@@ -121,7 +123,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<h3 tabindex="-1">Bilgisayar Mühendisliği sana ne kadar uyuyor?</h3>
 				<p>Problemi parçalara bölmek mi, hemen denemek mi? 6 durumla kod dünyasındaki çalışma tarzını bul. Doğru/yanlış cevap yok.</p>
 				<div class="seviye__ciplar"><span class="chip">6 soru</span><span class="chip">~4 dk</span><span class="chip">Kayıt gerekmez</span></div>
-				<div class="ekran__alt zb-statik-test"><p class="not" style="margin:0;flex:1 1 100%">Bu bir sunum kopyası. Testi çözmek için zburada.com.tr'ye geç.</p><a class="btn btn--mavi" href="https://zburada.com.tr/meslek-testleri/bilgisayar-muhendisligi-testi/">zburada.com.tr'de çöz <svg class="ikon" aria-hidden="true"><use href="#i-ok"/></svg></a></div>
+				<div class="ekran__alt"><button class="btn btn--mavi" type="button" id="basla">Başla <svg class="ikon" aria-hidden="true"><use href="#i-ok"/></svg></button></div>
 			</div>
 
 			<div class="ekran" data-ekran="soru" hidden>
@@ -217,5 +219,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
 <script data-wp-strategy="defer" defer id="zb-ortak-js" src="/zburada-final/assets/js/ortak.js"></script>
+<script data-wp-strategy="defer" defer id="zb-test-js" src="/zburada-final/assets/js/zb-test-statik.js"></script>
 </body>
 </html>
