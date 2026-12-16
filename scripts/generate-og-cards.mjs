@@ -191,7 +191,7 @@ const ivdAna = sayfa('income-vs-desires/index.html');
 // "Ücretsiz Chrome eklentisi." ana sayfanın meta description'ının son cümlesi.
 if (!ivdAna.desc.includes('Ücretsiz Chrome eklentisi')) throw new Error('IVD açıklaması değişmiş, sağ alt yazıyı kontrol et.');
 const ivdAdres = 'hamaratlabs.com/income-vs-desires';
-const baslikTitle = (p) => p.title.replace(/\s*\|\s*IncomeVsDesires$/, '');
+const baslikTitle = (p) => p.title.replace(/\s*\|\s*Income ?vs ?Desires$/i, '');
 
 mkdirSync(OUT, { recursive: true });
 
