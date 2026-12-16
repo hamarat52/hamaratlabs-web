@@ -44080,5 +44080,680 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9c3b29927b",
+    "date": "2026-12-16T12:11:00+03:00",
+    "subject": "docs(qa): baglanti-f0 raporu (kırmızı→yeşil, ayrı port gerçek veri, 1440+390)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 1012
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "132cf4523e",
+    "date": "2026-12-16T12:11:00+03:00",
+    "subject": "fix(baglanti-f0): Anahtarlar ve YouTube rozeti gerçeği gösterir",
+    "score": 70,
+    "is_merge": false,
+    "lines": 1256
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "03b380a283",
+    "date": "2026-12-16T12:33:58+03:00",
+    "subject": "docs(qa): baglanti-f0 siber güvenlik kontrolü (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a3aafca53b",
+    "date": "2026-12-16T12:34:12+03:00",
+    "subject": "merge: Bağlantılar F0, Anahtarlar ve YouTube rozeti gerçeği gösterir (tsc 0, ilgili 156/156, tam vitest 7136/1 bilinen hybrid-bridge-py)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7dca8641b3",
+    "date": "2026-12-16T12:43:02+03:00",
+    "subject": "feat(baglanti-f1): telefon sözleşmesi — shared tipler, mobil-api §29, MOBILE_GATE özet ucu (faz 1) + Mac'te bağla (faz 2, kapalı)",
+    "score": 92,
+    "is_merge": false,
+    "lines": 565
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9cccccc346",
+    "date": "2026-12-16T13:01:34+03:00",
+    "subject": "feat(baglanti-f1): tek sunucu modeli GET /ww/baglantilar + sağlık motoru + bildirim + telefon özeti",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2636
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "40c59c1e43",
+    "date": "2026-12-16T13:14:53+03:00",
+    "subject": "feat(baglanti-f1): Ayarlar › Bağlantılar ekranı (A tablosu + B şeridi + C çekmecesi)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1204
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6b6781e340",
+    "date": "2026-12-16T13:21:11+03:00",
+    "subject": "docs(qa): gonder-resume raporu (kök neden kanıtı, eski kodda kırmızı, e2e 1440+390, tam vitest 7151/1 bilinen hybrid-bridge-py)",
+    "score": 33,
+    "is_merge": false,
+    "lines": 166
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ad9b2b19fd",
+    "date": "2026-12-16T13:21:11+03:00",
+    "subject": "fix(sohbet): gönderim profili taşır + abonelik reddinde resume ve aynı submission_id ile tek yeniden deneme",
+    "score": 69,
+    "is_merge": false,
+    "lines": 1071
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5ce061cd48",
+    "date": "2026-12-16T13:27:02+03:00",
+    "subject": "fix(baglanti-f1): görsel QA bulguları + e2e",
+    "score": 63,
+    "is_merge": false,
+    "lines": 176
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2a6939db7a",
+    "date": "2026-12-16T13:27:11+03:00",
+    "subject": "docs(qa): gonder-resume siberguvenlik raporu (GEÇER)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 44
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9d5c1206cc",
+    "date": "2026-12-16T13:27:29+03:00",
+    "subject": "merge: sohbet gönderimi profil taşır + abonelik reddinde resume ve tek yeniden deneme (tsc 0, ilgili 20/20, tam vitest 7151/1 bilinen hybrid-bridge-py)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "244fb655c0",
+    "date": "2026-12-16T13:50:33+03:00",
+    "subject": "docs(qa): baglanti-merkezi raporu + ölçülemeyen satırın dürüst nedeni + letmepost hesap okumasının son değeri",
+    "score": 37,
+    "is_merge": false,
+    "lines": 609
+  },
+  {
+    "repo": "kitabe",
+    "hash": "a0575d2477",
+    "date": "2026-12-16T14:20:37+03:00",
+    "subject": "Mağaza parçaları + 3× tam ekranlar (yalnız test/ ve tool/magaza; lib ve pubspec değişmedi): render alt ağacını geçici OffsetLayer'a boyayan saydam parça yakalayıcı (4,2×, dış gölge 0, piksel ızgarasına yuvarlama), magaza_bilesen_test (TR+EN 51'er parça: sekme çubuğu/metin paneli K1370+K2425, galeri, Günün Eseri, Öne Çıkanlar, arama satırları, harita paneli, ana eser başlığı, üst/alt çubuklar, paylaşım kartları gerçek boyutta), android-telefon-3x hedefi (1296×2880 @3,15, aynı düzen), MAGAZA_KLASOR/MAGAZA_KARO_EKSIK, bilesen_liste.py (PIL ölçümlü LISTE.md)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 927
+  },
+  {
+    "repo": "kitabe",
+    "hash": "f48cd527b2",
+    "date": "2026-12-16T14:25:30+03:00",
+    "subject": "Parça bölgeleri: iki yanda 4 dp saydam pay (glif ucu kesilmesin), paylaşım hedeflerinde pay yok",
+    "score": 45,
+    "is_merge": false,
+    "lines": 15
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0fb334e7dc",
+    "date": "2026-12-16T14:26:23+03:00",
+    "subject": "feat(ajanlar): ajana tıklayınca ana sohbet açılır + sohbet geçişi",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1481
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "563a058309",
+    "date": "2026-12-16T14:26:24+03:00",
+    "subject": "docs(qa): ana-sohbet raporu (Organizatör → 20261214_111006_23ba6ddd, gerçek veri 1440+390, tsc 0, build geçti, tam vitest 7176/1 bilinen hybrid-bridge-py)",
+    "score": 33,
+    "is_merge": false,
+    "lines": 179
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "200ecd7591",
+    "date": "2026-12-16T14:34:26+03:00",
+    "subject": "docs(qa): ana-sohbet siberguvenlik raporu (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 83
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "014216db30",
+    "date": "2026-12-16T14:34:43+03:00",
+    "subject": "merge: ajana tıklayınca ana sohbet + sohbet geçişi (tsc 0, tam vitest 7176/1 bilinen hybrid-bridge-py)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e3e5b2efcd",
+    "date": "2026-12-16T14:46:02+03:00",
+    "subject": "feat(baglanti-f1): kurulum adımları — katalog + Test et ve kaydet + kasa önkoşulu + ilerleme",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1892
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "c46fea876f",
+    "date": "2026-12-16T14:58:58+03:00",
+    "subject": "fix(ana-sohbet): ajana dokununca ana sohbet açılır + sohbet geçişi (§29 /ww/agents/ana-sohbet)",
+    "score": 70,
+    "is_merge": false,
+    "lines": 1608
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b0f5af0d4c",
+    "date": "2026-12-16T15:21:47+03:00",
+    "subject": "fix(ana-sohbet): geç gelen ana sohbet yanıtı satıra uygulanır; başlıkta ajan adı önce, «Ana» kısa rozet",
+    "score": 60,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "855c8d4a1c",
+    "date": "2026-12-16T15:25:59+03:00",
+    "subject": "feat(baglanti-f1): kategoriler ayrı — K2 genel bakış + sekmeler, telefonda K1 liste; «Bağlantı» → «Hermes sunucusu»",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1261
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "485e8c6fdc",
+    "date": "2026-12-16T15:32:13+03:00",
+    "subject": "docs(qa): ana-sohbet raporu, emülatör görüntüleri (sahte vekil + §29), kırmızı/yeşil kanıt; yok → yeni oturum yok UI testi",
+    "score": 36,
+    "is_merge": false,
+    "lines": 402
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "162ee596f8",
+    "date": "2026-12-16T15:36:26+03:00",
+    "subject": "docs(qa): ana-sohbet siberguvenlik yayın öncesi kontrolü (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 73
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b27c8b1aaa",
+    "date": "2026-12-16T15:36:42+03:00",
+    "subject": "chore(release): 0.3.44 (versionCode 49) — Ajana dokununca artık ana sohbet açılıyor; sohbet ekranından ajanın öbür sohbetlerine geçiş ve «Ana sohbete dön».",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c5cf9dbb12",
+    "date": "2026-12-16T15:47:08+03:00",
+    "subject": "fix(baglanti-f1): Gemini etiketi — testi olan servis «test yok» demez; QA betiği gerçek sır dosyasına bağlanmaz",
+    "score": 65,
+    "is_merge": false,
+    "lines": 286
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d7b53db6f2",
+    "date": "2026-12-16T15:51:02+03:00",
+    "subject": "merge: main (ana sohbet) → feat/baglanti-merkezi; mobil-api §29 ana sohbet, Bağlantı Merkezi §30",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cc81e94ebf",
+    "date": "2026-12-16T16:06:48+03:00",
+    "subject": "docs(qa): baglanti-merkezi siberguvenlik yayın öncesi kontrol (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e5008d1d02",
+    "date": "2026-12-16T16:07:10+03:00",
+    "subject": "merge: Bağlantı Merkezi (K2 kategoriler + kurulum adımları + sağlık motoru + telefon özeti); tam vitest 7237/3: hybrid-bridge-py bilinen, config-snapshot + agent-avatar-hermes yük kaynaklı (tek başına yeşil)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1352838057",
+    "date": "2026-12-16T16:59:20+03:00",
+    "subject": "feat(baglantilar): Ayarlar › Bağlantılar — web Bağlantı Merkezi'nin telefon özeti (mobil-api §30, salt okuma)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1480
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "db49ae9000",
+    "date": "2026-12-16T16:59:21+03:00",
+    "subject": "docs(qa): baglantilar raporu, emülatör görüntüleri (sahte §30), canlı 8443 salt GET denetimi, izole/lint betikleri",
+    "score": 37,
+    "is_merge": false,
+    "lines": 618
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "176488102b",
+    "date": "2026-12-16T17:03:49+03:00",
+    "subject": "docs(qa): baglantilar siberguvenlik yayın öncesi kontrolü (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 74
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "30b84efdaa",
+    "date": "2026-12-16T17:04:08+03:00",
+    "subject": "chore(release): 0.3.45 (versionCode 50) — Ayarlar › Bağlantılar: bağlantıların durumu kategori kategori, senden beklenenler ve kısa kurulum adımları (salt okuma; kurulum Mac'te).",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "kitabe",
+    "hash": "4a99278537",
+    "date": "2026-12-16T17:25:39+03:00",
+    "subject": "Merge chore/magaza-bilesen: mağaza arayüz parçaları + 3× tam ekran hattı (yalnız test/ ve tool/magaza; lib/pubspec değişmedi; disk turu 2026-12-16, push yok)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a928bc7f66",
+    "date": "2026-12-16T18:02:32+03:00",
+    "subject": "fix(akis): «Senden bekliyor» soru kartı Ayrıntı'da yerinde cevaplanır",
+    "score": 68,
+    "is_merge": false,
+    "lines": 798
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "12f24da4e2",
+    "date": "2026-12-16T18:06:13+03:00",
+    "subject": "docs(qa): soru-cevap siberguvenlik yayın öncesi kontrol (GEÇER)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 102
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "02fca1139e",
+    "date": "2026-12-16T18:06:29+03:00",
+    "subject": "merge: Akış ayrıntısında soru kartı yerinde cevaplanır (tsc 0, tam vitest 7245/1 bilinen hybrid-bridge-py)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "40883d837d",
+    "date": "2026-12-16T18:19:34+03:00",
+    "subject": "fix(akis): iletilen soru kartı «Kuyrukta kaydı yok» demez",
+    "score": 65,
+    "is_merge": false,
+    "lines": 294
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b2ba1ce705",
+    "date": "2026-12-16T18:25:55+03:00",
+    "subject": "fix(akis): Akış ayrıntısındaki «Senden bekliyor» soru kartı cevaplanır — İzle'nin cevap sayfası ve deposu (kuyrukta kaydı yoksa yalnız gösterilir); sahte /ww/sorular + FAKE_AGAC=soru",
+    "score": 69,
+    "is_merge": false,
+    "lines": 1021
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e048c2c457",
+    "date": "2026-12-16T18:35:11+03:00",
+    "subject": "feat(baglantilar): K3 eklenti dili — sakin iki sütun liste, sağlık şeridi, tam sayfa detay",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3976
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "84c8d6d511",
+    "date": "2026-12-16T18:41:03+03:00",
+    "subject": "docs(qa): iletilen soru kartı durumu siberguvenlik yayın öncesi kontrol (GEÇER)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 70
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d8407acf10",
+    "date": "2026-12-16T18:41:18+03:00",
+    "subject": "merge: iletilen soru kartı «Ajana iletildi» der (tam vitest 7246/2: hybrid-bridge-py bilinen, config-snapshot yük kaynaklı, tek başına yeşil)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2d8e343a7f",
+    "date": "2026-12-16T18:41:59+03:00",
+    "subject": "merge: main → feat/baglanti-k3",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "eb805280af",
+    "date": "2026-12-16T18:48:46+03:00",
+    "subject": "docs(qa): baglanti-k3 siberguvenlik yayın öncesi kontrol (GEÇER)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 99
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2df7ee2920",
+    "date": "2026-12-16T18:49:01+03:00",
+    "subject": "merge: Bağlantılar K3 eklenti dili — sakin liste, sağlık şeridi, tam sayfa detay (tam vitest 7247/1 bilinen hybrid-bridge-py)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7fb4d2a119",
+    "date": "2026-12-16T18:52:57+03:00",
+    "subject": "fix(qa): siber B1 + B2 — ~/.hermes bağ/kopya/yönlendirme yakalanır, QA_SCRATCH ~/.hermes altını reddeder",
+    "score": 61,
+    "is_merge": false,
+    "lines": 97
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a975ee1112",
+    "date": "2026-12-16T18:56:54+03:00",
+    "subject": "docs(qa): soru-cevap raporu — birim/UI testleri (eski kodda kırmızı), sahte /ww/sorular ile emülatör görüntüleri (kart, sayfa, cevap sonrası), lint eşlemesi; fake_agac dusur=0",
+    "score": 35,
+    "is_merge": false,
+    "lines": 294
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b5f8eddadc",
+    "date": "2026-12-16T19:10:05+03:00",
+    "subject": "fix(ui): katlanır «Son testler» (+ Analiz «Veri kaynakları») ok ve klavye odağı; RAPOR §9",
+    "score": 61,
+    "is_merge": false,
+    "lines": 103
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2816a74031",
+    "date": "2026-12-16T19:13:25+03:00",
+    "subject": "docs(qa): baglanti-k3 siberguvenlik 2 — ok + QA betiği koruması (GEÇER; B1/B2 kapandı, B3 bilgi)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6aa300f983",
+    "date": "2026-12-16T19:13:34+03:00",
+    "subject": "merge: katlanır bölüm oku + QA betiği ~/.hermes koruması (tsc 0, ilgili 37/37, e2e 21+12)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "fc6b4f3ae8",
+    "date": "2026-12-16T19:28:22+03:00",
+    "subject": "fix(oturum): not_found — tek sessiz session.resume + yeniden deneme; açılamayan sohbet kendi ekranında insan diliyle (Tekrar dene), Ajanlar listesinde kalıcı kırmızı satır yok; yeniden bağlanma sohbetin kendi profiliyle",
+    "score": 68,
+    "is_merge": false,
+    "lines": 668
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a28a4c5550",
+    "date": "2026-12-16T19:30:43+03:00",
+    "subject": "feat(marketing): Analiz B «video akışı» — kapaklı video kartları, Tümü/Sorunlu/Okunan, kart eylemleri, katlı alt bölüm",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2494
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "98a2c884ba",
+    "date": "2026-12-16T19:34:07+03:00",
+    "subject": "docs(qa): analiz-b siberguvenlik yayın öncesi kontrolü (GEÇER)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "5a9de2921a",
+    "date": "2026-12-16T19:34:22+03:00",
+    "subject": "chore(release): 0.3.46 (versionCode 51) — Marketing › Analiz yenilendi: kapaklı video kartları, Tümü/Sorunlu/Okunan süzgeci, YouTube'da aç, Galeri ve «Haberci'ye sor» (taslak açar, kendiliğinden göndermez).",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9be0f94e57",
+    "date": "2026-12-16T19:38:11+03:00",
+    "subject": "docs(qa): not_found raporu — kök neden (session.resume reddi + küresel openError), eski kodda 8/8 kırmızı, sahte gw /qa/notfound ile emülatör kanıtı (eski APK satırı, sessiz kurtarma, sohbet ekranında Tekrar dene, yeniden bağlanma)",
+    "score": 34,
+    "is_merge": false,
+    "lines": 239
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "2c2c60cdc9",
+    "date": "2026-12-16T20:37:23+03:00",
+    "subject": "docs(qa): Galeri önizleme — ağ bir kez iniyor (soğuk/sıcak/Yenile/arka plan ölçümü), emülatörde 199 karede önce/sonra boş kare sayımı (geri dönüş 149→0, sıcak sonrası 193→0), değişen updatedAt yalnız o kareyi indirir",
+    "score": 34,
+    "is_merge": false,
+    "lines": 266
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9309202345",
+    "date": "2026-12-16T20:37:23+03:00",
+    "subject": "fix(galeri): önizleme kareleri geri dönüşte boş görünmez — karoya kırpılmış 240x300 RGB_565 çözme, bellek önbelleği bellek sınıfına göre (192 MB → 32 MB ≈ 233 kare), diskten önceden ısıtma (ağa çıkmaz), onTrimMemory; sahte WW --galeri 196,7,8",
+    "score": 66,
+    "is_merge": false,
+    "lines": 482
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6d0dcb0bd5",
+    "date": "2026-12-16T20:56:43+03:00",
+    "subject": "docs(qa): not_found 2 raporu — çağrı grupları tablosu (resume+yeniden gönder / resume, gönderme, Tekrar dene), eski kodda 15/15 davranış kırmızısı + yeni API derleme kırmızısı, 2307 test yeşil, lint yeni hata yok",
+    "score": 33,
+    "is_merge": false,
+    "lines": 183
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "81c2ac539f",
+    "date": "2026-12-16T20:56:43+03:00",
+    "subject": "fix(oturum): not_found 2 — bileşenden açma sohbetin kendi profiliyle (eski bileşen verisi ana sohbet ucundan çözülür); steer/redirect/sıraya alma/ekler tek sessiz resume + bir yeniden deneme, onay resume edilir ama yeniden gönderilmez (bildirim kartı tekrar sunar); session.create hatası Ajanlar listesinde değil (sohbet satırı ya da Toast); hata metinlerinde ham kod yok",
+    "score": 68,
+    "is_merge": false,
+    "lines": 681
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "586eccec02",
+    "date": "2026-12-16T20:56:55+03:00",
+    "subject": "docs(qa): not_found raporunda kapanan üç açık noktaya not_found 2 bağlantısı",
+    "score": 21,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "27a6dff306",
+    "date": "2026-12-16T21:02:39+03:00",
+    "subject": "Merge branch 'main' into fix/soru-cevap — 0.3.46 (Analiz B) alındı; QA/fake_ww.py çakışması birleşimle çözüldü (--galeri + /ww/sorular ve --analiz-b/--kapak sahte uçlarının hepsi kalır)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "581085b150",
+    "date": "2026-12-16T21:07:12+03:00",
+    "subject": "docs(qa): siberguvenlik yayın öncesi kontrol 0.3.47: GEÇER (soru kartı, not_found, Galeri önizleme)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 85
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "f3f1c573a2",
+    "date": "2026-12-16T21:07:32+03:00",
+    "subject": "chore(release): 0.3.47 (versionCode 52) — Akış'taki soru kartları cevaplanır; «Oturum açılamadı: not_found» kendiliğinden toparlanır (kalıcı kırmızı satır yok); Galeri önizlemeleri geri kaydırınca boş görünmez.",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a205abb27a",
+    "date": "2026-12-16T21:52:39+03:00",
+    "subject": "docs(qa): kararsız testler — kök neden kodda (aynı bağlantıda ikinci resume), eski kodda 5/5 kırmızı, yük altında (load 26–81) 20/20 yeşil, 2327 test",
+    "score": 33,
+    "is_merge": false,
+    "lines": 203
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "82fa4fcb4d",
+    "date": "2026-12-16T21:52:39+03:00",
+    "subject": "fix(oturum): kararsız testlerin kök nedeni — ilk bağlantının geç kalan dönem toplayıcısı sohbeti AYNI bağlantıda ikinci kez resume ediyordu (doğrulanan tur ve aradaki onay kartı düşüyordu); dönem başına tek resume, geçmişte olmayan turlar (doğrulanıyor / Tekrar dene) yeniden eşitlemede korunur, yanıtı beklenen gönderim düşürülmez; testler yavaş ilk session.list ile belirlenimli",
+    "score": 63,
+    "is_merge": false,
+    "lines": 185
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "8e533928d8",
+    "date": "2026-12-16T21:56:37+03:00",
+    "subject": "docs(qa): siberguvenlik ek kontrol 0.3.47 yarış düzeltmesi (f3f1c57..a205abb): GEÇER",
+    "score": 30,
+    "is_merge": false,
+    "lines": 75
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f92e0fb23a",
+    "date": "2026-12-16T22:15:36+03:00",
+    "subject": "feat(mobil): Paylaşımlar + Lansman uçları telefona; Analiz «Kaydı düzelt» / «Bağlantı ekle» (§31)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2406
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0ee9535b0d",
+    "date": "2026-12-16T22:20:54+03:00",
+    "subject": "feat(marketing): Paylaşımlar + Lansman telefonda, Analiz proje/kanal süzgeci, «Kaydı düzelt»",
+    "score": 95,
+    "is_merge": false,
+    "lines": 4811
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d1fa844781",
+    "date": "2026-12-16T22:22:59+03:00",
+    "subject": "docs(qa): mobil-paylasim siberguvenlik: GEÇER (B1 düşük, telefonda DELETE X-WW-Client)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 103
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "82eb316c33",
+    "date": "2026-12-16T22:23:22+03:00",
+    "subject": "merge: telefona Paylaşımlar + Lansman uçları (§31); Analiz Kaydı düzelt / Bağlantı ekle (tsc 0, vitest 7284, e2e 20/20)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "10bdc64c6a",
+    "date": "2026-12-16T23:27:25+03:00",
+    "subject": "fix(marketing): emülatör QA bulguları + Paylaşımlar/Lansman QA raporu",
+    "score": 65,
+    "is_merge": false,
+    "lines": 307
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "99e38c772e",
+    "date": "2026-12-16T23:29:17+03:00",
+    "subject": "Merge branch 'main' into feat/paylasim-lansman — 0.3.47 alındı (çakışmasız)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "907d3122a4",
+    "date": "2026-12-16T23:35:39+03:00",
+    "subject": "docs(qa): siberguvenlik yayın öncesi kontrol paylasim-lansman (0ee9535..99e38c7): GEÇER",
+    "score": 29,
+    "is_merge": false,
+    "lines": 52
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "88f6bb31fb",
+    "date": "2026-12-16T23:35:56+03:00",
+    "subject": "chore(release): 0.3.48 (versionCode 53) — Paylaşımlar ve Lansman telefonda (planlı gönderi düzenle/zaman/iptal, lansman takibi ve metin kiti); Analiz'de proje/kanal süzgeci; YouTube'da bulunamayan videoya «Düzelt».",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
   }
 ]
