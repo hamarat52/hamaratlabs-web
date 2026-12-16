@@ -47,6 +47,11 @@ export function siteUrls({ data, seo }) {
     .filter(a => seo.ownSiteUrl?.(a))
     .map(a => `/uretiyorum/${data.slugOf(a.name)}`);
   const standalone = [...data.FEATURED, ...data.APPS].map(a => a.visitUrl).filter(u => u && u.startsWith('/'));
+  // Listede olmayan ürün detayları (iç araç: WingWire Web; fikir aşamasındaki kartlar): mağazadan bağlantı verildiği
+  // için doğrudan açılınca da 200 dönsün diye ön-render edilir, ama sitemap'e girmez ve noindex taşır
+  // (Yusuf kararı 2026-12-16; 2026-12-07'deki gerçek 404 düzeltmesinden beri bu adresler yenilenince 404 veriyordu).
+  const listed = new Set(seo.listedProducts(data));
+  const unlisted = [...data.FEATURED, ...data.APPS].filter(a => !listed.has(a)).map(a => `/uretiyorum/${data.slugOf(a.name)}`);
 
   // /skills kataloğu yalnız veri dosyası varsa.
   const skillsPath = path.join(ROOT, 'src', 'data', 'skills.json');
@@ -102,7 +107,8 @@ export function siteUrls({ data, seo }) {
   const allSpa = [...new Set(spa)];
   return {
     spa: allSpa.filter(u => !productsCanonElsewhere.includes(u)),
-    prerender: allSpa,
+    prerender: [...new Set([...allSpa, ...unlisted])],
+    noindex: unlisted.filter(u => !allSpa.includes(u)),
     files: [...new Set(files)],
     lastmod
   };
