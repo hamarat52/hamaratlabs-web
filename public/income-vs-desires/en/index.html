@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Income vs Desires: Chrome extension that converts prices to work hours</title>
+    <meta
+      name="description"
+      content="Enter your take-home pay and work schedule, and every price on the web shows how many hours of work it costs you. Free Chrome extension, no account, no tracking."
+    />
+    <link rel="canonical" href="https://hamaratlabs.com/income-vs-desires/en/" />
+    <link rel="alternate" hreflang="tr" href="https://hamaratlabs.com/income-vs-desires/" />
+    <link rel="alternate" hreflang="en" href="https://hamaratlabs.com/income-vs-desires/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://hamaratlabs.com/income-vs-desires/en/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:site_name" content="Income vs Desires" />
+    <meta property="og:title" content="Income vs Desires: Chrome extension that converts prices to work hours" />
+    <meta
+      property="og:description"
+      content="A free Chrome extension that shows every price as the hours of work it costs you."
+    />
+    <meta property="og:url" content="https://hamaratlabs.com/income-vs-desires/en/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" content="https://hamaratlabs.com/og/income-vs-desires-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Income vs Desires: Not $79.99. 2.8 hours. A Chrome extension that converts prices to work hours" />
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Income vs Desires",
+        "alternateName": "IncomeVsDesires",
+        "url": "https://hamaratlabs.com/income-vs-desires/en/",
+        "installUrl": "https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?hl=en",
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/income-vs-desires-prices/aepcofkmmhpdcdcgbhcacpjngoppdblf",
+          "https://github.com/hamarat52/income-vs-desires"
+        ],
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome",
+        "softwareVersion": "0.1.1",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "inLanguage": "en",
+        "description": "A Chrome extension that converts prices on the web into the hours of work they cost you, based on your take-home pay."
+      }
+    </script>
+    <script src="../theme.js"></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="wrap topbar">
+      <a class="brand" href="./">income<span>vs</span>desires</a>
+      <nav class="topnav">
+        <a href="#calculate">Calculate</a>
+        <a href="#tests">Tests</a>
+        <a href="../" class="lang-link" lang="tr" hreflang="tr">Türkçe</a>
+        <a href="#install" class="mono" style="color: var(--stamp)">Install →</a>
+        <button type="button" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">☾</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="wrap hero ruled">
+        <div>
+          <h1>Not $79.99.<br />2.8 hours.</h1>
+          <p class="lede">
+            Price tags speak in money. You live in hours. This extension shows
+            every price as your work time.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?hl=en" target="_blank" rel="noopener" data-store-link>Add to Chrome, free</a>
+            <a class="btn ghost" href="#calculate">See my hourly rate</a>
+          </div>
+
+          <p class="hero-note">
+            No account · no server · no tracking
+          </p>
+        </div>
+
+        <div>
+          <div class="receipt">
+            <div class="receipt-head">
+              <span>Cart</span>
+              <span>work time</span>
+            </div>
+
+            <div class="receipt-row">
+              <span class="receipt-item">Sneakers</span>
+              <button class="tick" type="button" data-money="$79.99">
+                2.8 hours
+              </button>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-item">Earbuds</span>
+              <button class="tick" type="button" data-money="$249">
+                1.1 days
+              </button>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-item">Coffee × 30 days</span>
+              <button class="tick" type="button" data-money="$165">
+                5.8 hours
+              </button>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-item">Phone</span>
+              <button class="tick" type="button" data-money="$999">
+                4.4 days
+              </button>
+            </div>
+
+            <div class="receipt-total">
+              <span>TOTAL</span>
+              <button class="tick" type="button" data-money="$1,492.99">
+                6.6 days
+              </button>
+            </div>
+
+            <p class="receipt-hint">
+              tap to see the price ↑
+            </p>
+          </div>
+        </div>
+
+        <figure class="video">
+          <button type="button" data-youtube="9dAi2lNRbYQ" data-title="Income vs Desires: see prices as hours of work" aria-label="Play the 99-second video (loads YouTube)">
+            <picture>
+              <source media="(max-width: 720px)" srcset="/ivd-screens/en-hours-on-page-640.webp" />
+              <img src="/ivd-screens/en-hours-on-page.webp" width="1280" height="720" alt="A shop page with the extension on: lamp prices read 2.1 hours, 53 min and 1.1 hours" />
+            </picture>
+            <span class="play">▶ 1:39</span>
+          </button>
+        </figure>
+      </section>
+
+      <!-- ================= CALCULATOR ================= -->
+      <section class="section" id="calculate">
+        <div class="wrap">
+          <p class="eyebrow"><span>01 · Hourly pay calculator</span></p>
+          <h2>What is your hour worth?</h2>
+          <p class="lede" style="margin-bottom: 36px">
+            Enter your pay. See what everyday buys cost you in time.
+          </p>
+
+          <div class="calc">
+            <form id="calcForm" novalidate>
+              <label class="field">
+                <span>Monthly take-home pay ($)</span>
+                <input type="text" id="salary" inputmode="numeric" autocomplete="off" value="5000" />
+              </label>
+
+              <div class="field-row">
+                <label class="field" style="flex: 1">
+                  <span>Hours / day</span>
+                  <input type="number" id="hoursPerDay" min="1" max="24" step="any" value="8" />
+                </label>
+                <label class="field" style="flex: 1">
+                  <span>Days / month</span>
+                  <input type="number" id="daysPerMonth" min="1" max="31" step="any" value="22" />
+                </label>
+              </div>
+
+              <div class="result">
+                <div class="result-figure" id="hourly">$28.41</div>
+                <div class="result-label" id="hourlyNote">
+                  per hour · 176 hours a month
+                </div>
+              </div>
+            </form>
+
+            <div class="scroll-x">
+              <table class="examples">
+                <thead>
+                  <tr>
+                    <th scope="col">Item</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Work time</th>
+                  </tr>
+                </thead>
+                <tbody id="examples"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= WHAT IT DOES ================= -->
+      <section class="section">
+        <div class="wrap">
+          <p class="eyebrow"><span>02 · What it does</span></p>
+          <h2>Four things, all inside your browser</h2>
+
+          <div class="rows">
+            <div class="row">
+              <span class="row-num">001</span>
+              <span class="row-title">Turns prices into time</span>
+              <p>
+                Prices on the page show as work time; click one and the price
+                comes back. Dollar, euro, pound and lira prices convert to your
+                currency at the day's rate.
+              </p>
+            </div>
+            <div class="row">
+              <span class="row-num">002</span>
+              <span class="row-title">Speaks in your units</span>
+              <p>
+                "1 day" is one workday, "1 month" one paycheck. Working time,
+                not calendar time. On $5,000 for 22 workdays a month, $1,000 is
+                4.4 workdays.
+              </p>
+            </div>
+            <div class="row">
+              <span class="row-num">003</span>
+              <span class="row-title">Weighs your fixed costs</span>
+              <p>
+                Rent, phone plan, subscriptions… A donut chart shows how many
+                days of your month each one takes. Yearly bills are split
+                monthly.
+              </p>
+            </div>
+            <div class="row">
+              <span class="row-num">004</span>
+              <span class="row-title">Sends nothing</span>
+              <p>
+                No server, no account, no tracking. Your pay stays in Chrome's
+                own storage, synced only by Chrome if you turn sync on. The one
+                outgoing request: daily European Central Bank exchange rates.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTS ================= -->
+      <section class="section" id="tests">
+        <div class="wrap">
+          <p class="eyebrow"><span>03 · Tests</span></p>
+          <h2>Not a screenshot. A measurement.</h2>
+          <p class="lede" style="margin-bottom: 32px">
+            Real pages, one by one: how many prices it caught, how many
+            milliseconds it took.
+          </p>
+
+          <div class="scroll-x">
+            <table class="proof">
+              <caption>Measured on October 28, 2026</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Test</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Large Turkish shopping sites</th><td class="ok">10</td></tr>
+                <tr><th scope="row">Price comparison page</th><td class="ok">1</td></tr>
+                <tr><th scope="row">Most prices on one page</th><td class="ok">145</td></tr>
+                <tr><th scope="row">Scan took 50 ms or less</th><td class="ok">10 of 11 pages</td></tr>
+                <tr><th scope="row">US stores, prices in dollars</th><td class="ok">2, worked</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p style="margin-top: 24px; color: var(--ink-2)">
+            No site list: it reads how prices are written, so it works on
+            untested sites too. Missed a price? Report it from the extension.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= INSTALL ================= -->
+      <section class="section" id="install">
+        <div class="wrap">
+          <p class="eyebrow"><span>04 · Install</span></p>
+          <h2>Three steps, two minutes</h2>
+
+          <div class="rows">
+            <div class="row">
+              <span class="row-num">01</span>
+              <span class="row-title">Add the extension</span>
+              <p>Free from the Chrome Web Store.</p>
+            </div>
+            <div class="row">
+              <span class="row-num">02</span>
+              <span class="row-title">Enter your pay</span>
+              <p>
+                Monthly take-home pay, hours a day, days a month. Three fields,
+                that's it.
+              </p>
+            </div>
+            <div class="row">
+              <span class="row-num">03</span>
+              <span class="row-title">Go shopping</span>
+              <p>Prices now speak in hours. Watch your mind change.</p>
+            </div>
+          </div>
+
+          <div class="hero-actions" style="margin-top: 36px">
+            <a class="btn" href="https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?hl=en" target="_blank" rel="noopener" data-store-link>Add to Chrome, free</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section foot">
+      <div class="wrap foot-grid">
+        <div>
+          <strong>Income vs Desires</strong>
+          Turns prices into your working time.
+        </div>
+        <div>
+          <strong>Site</strong>
+          <a href="./privacy">Privacy</a>
+          <a href="./support">Support</a>
+          <a href="../" lang="tr" hreflang="tr">Türkçe</a>
+        </div>
+        <div>
+          <strong>hamaratlabs</strong>
+          <a href="/">hamaratlabs.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../calc.js"></script>
+  </body>
+</html>

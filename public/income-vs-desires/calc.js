@@ -3,12 +3,59 @@
  *
  * 1. Fiş satırları: rakama dokununca para ↔ süre. Eklentinin kendi hareketi.
  * 2. Saatlik ücret hesaplayıcı + örnek tablosu.
+ * 3. Tanıtım videosu: kapak tıklanınca YouTube yüklenir (öncesinde dış istek yok).
  *
  * Süre biçimlendirmesi eklentideki `formatDuration` ile birebir aynı kuralı
  * izler: dk → saat → gün (bir mesai) → ay (bir aylık mesai).
+ *
+ * İngilizce sayfa (en/) aynı dosyayı kullanır: dil <html lang>'dan okunur,
+ * para birimi, sepet ve metinler ona göre seçilir (theme.js ile aynı yol).
  */
 (function () {
   'use strict';
+
+  const EN = /^en\b/.test(document.documentElement.lang);
+
+  const L = EN
+    ? {
+        locale: 'en-US',
+        currency: 'USD',
+        tickLabel: (time, money) => `${time}, that is ${money}. Click to switch.`,
+        empty: 'fill in all three fields',
+        note: (day, hours) => `per hour · ${day} per workday · ${hours} hours a month`,
+        // Eklentinin _locales/en metinleri: "12 min", "1 hour", "2.8 hours", "1.1 days".
+        units: { min: 'min', hour: ['hour', 'hours'], day: ['day', 'days'], month: ['month', 'months'], year: ['year', 'years'] },
+        /** Sayfayı ziyaret edenin tanıyacağı, gerçekçi kalemler (USD). */
+        basket: [
+          { name: 'Coffee', price: 5.5 },
+          { name: 'Movie ticket', price: 15 },
+          { name: 'Weekly groceries', price: 150 },
+          { name: 'Sneakers', price: 79.99 },
+          { name: 'Earbuds', price: 249 },
+          { name: 'Monthly rent', price: 1800 },
+          { name: 'Phone', price: 999 },
+          { name: 'Car', price: 35000 },
+        ],
+      }
+    : {
+        locale: 'tr-TR',
+        currency: 'TRY',
+        tickLabel: (time, money) => `${time}, yani ${money}. Değiştirmek için tıkla.`,
+        empty: 'üç alanı da doldur',
+        note: (day, hours) => `bir saatin · bir mesain ${day} · ayda ${hours} saat çalışıyorsun`,
+        units: { min: 'dk', hour: ['saat', 'saat'], day: ['gün', 'gün'], month: ['ay', 'ay'], year: ['yıl', 'yıl'] },
+        /** Sayfayı ziyaret edenin tanıyacağı, gerçekçi kalemler. */
+        basket: [
+          { name: 'Bir fincan kahve', price: 90 },
+          { name: 'Sinema bileti', price: 350 },
+          { name: 'Haftalık market', price: 3500 },
+          { name: 'Spor ayakkabı', price: 2499 },
+          { name: 'Kablosuz kulaklık', price: 1899 },
+          { name: 'Ortalama İstanbul kirası', price: 25000 },
+          { name: 'Telefon', price: 49999 },
+          { name: 'Otomobil', price: 1850000 },
+        ],
+      };
 
   // --- 1. Fiş: para ↔ süre --------------------------------------------------
 
@@ -17,11 +64,27 @@
     const money = tick.dataset.money;
     let showingTime = true;
 
-    tick.setAttribute('aria-label', `${time}, yani ${money}. Değiştirmek için tıkla.`);
+    tick.setAttribute('aria-label', L.tickLabel(time, money));
 
     tick.addEventListener('click', () => {
       showingTime = !showingTime;
       tick.textContent = showingTime ? time : money;
+    });
+  });
+
+  // --- 3. Video: tıklayınca yüklenir ----------------------------------------
+
+  document.querySelectorAll('[data-youtube]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${button.dataset.youtube}?autoplay=1&rel=0`;
+      frame.title = button.dataset.title || '';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      // Referer'sız YouTube gömmesi "Error 153" verir.
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      button.replaceWith(frame);
+      frame.focus();
     });
   });
 
@@ -43,19 +106,9 @@
     examples: document.getElementById('examples'),
   };
 
-  /** Sayfayı ziyaret edenin tanıyacağı, gerçekçi kalemler. */
-  const BASKET = [
-    { name: 'Bir fincan kahve', price: 90 },
-    { name: 'Sinema bileti', price: 350 },
-    { name: 'Haftalık market', price: 3500 },
-    { name: 'Spor ayakkabı', price: 2499 },
-    { name: 'Kablosuz kulaklık', price: 1899 },
-    { name: 'Ortalama İstanbul kirası', price: 25000 },
-    { name: 'Telefon', price: 49999 },
-    { name: 'Otomobil', price: 1850000 },
-  ];
+  const BASKET = L.basket;
 
-  // Maaşı yazarken binlik ayracı: "1000" yerine "1.000".
+  // Maaşı yazarken binlik ayracı: "1000" yerine "1.000" (EN: "1,000").
   attachThousandSeparator(ui.salary);
 
   form.addEventListener('input', render);
@@ -69,7 +122,7 @@
   function attachThousandSeparator(input) {
     const format = (raw) => {
       const digits = String(raw).replace(/\D/g, '').replace(/^0+(?=\d)/, '');
-      return digits ? Number(digits).toLocaleString('tr-TR') : '';
+      return digits ? Number(digits).toLocaleString(L.locale) : '';
     };
 
     input.addEventListener('input', () => {
@@ -101,7 +154,7 @@
 
     if (!salary || !hoursPerDay || !daysPerMonth) {
       ui.hourly.textContent = '·';
-      ui.hourlyNote.textContent = 'üç alanı da doldur';
+      ui.hourlyNote.textContent = L.empty;
       ui.examples.replaceChildren();
       return;
     }
@@ -110,9 +163,7 @@
     const perHour = salary / hoursPerMonth;
 
     ui.hourly.textContent = money(perHour);
-    ui.hourlyNote.textContent =
-      `bir saatin · bir mesain ${money(perHour * hoursPerDay)} · ` +
-      `ayda ${number(hoursPerMonth)} saat çalışıyorsun`;
+    ui.hourlyNote.textContent = L.note(money(perHour * hoursPerDay), number(hoursPerMonth));
 
     ui.examples.replaceChildren(
       ...BASKET.map((item) => {
@@ -137,22 +188,30 @@
   /** dk → saat → gün (bir mesai) → ay (bir aylık mesai) → yıl (12 ay) */
   function duration(hours, hoursPerDay, hoursPerMonth) {
     if (!Number.isFinite(hours) || hours <= 0) return '·';
-    if (hours < 1) return `${Math.round(hours * 60)} dk`;
-    if (hours < hoursPerDay) return `${number(hours)} saat`;
-    if (hours < hoursPerMonth) return `${number(hours / hoursPerDay)} gün`;
-    if (hours < hoursPerMonth * 12) return `${number(hours / hoursPerMonth)} ay`;
-    return `${number(hours / (hoursPerMonth * 12))} yıl`;
+    if (hours < 1) return `${Math.round(hours * 60)} ${L.units.min}`;
+    if (hours < hoursPerDay) return unit(hours, L.units.hour);
+    if (hours < hoursPerMonth) return unit(hours / hoursPerDay, L.units.day);
+    if (hours < hoursPerMonth * 12) return unit(hours / hoursPerMonth, L.units.month);
+    return unit(hours / (hoursPerMonth * 12), L.units.year);
+  }
+
+  /** "1 day" / "1.2 days": tekil yalnız yuvarlanmış değer tam 1 iken (eklentideki kural). */
+  function unit(value, [one, many]) {
+    return `${number(value)} ${round(value) === 1 ? one : many}`;
+  }
+
+  function round(value) {
+    return value < 10 ? Math.round(value * 10) / 10 : Math.round(value);
   }
 
   function number(value) {
-    const rounded = value < 10 ? Math.round(value * 10) / 10 : Math.round(value);
-    return rounded.toLocaleString('tr-TR', { maximumFractionDigits: 1 });
+    return round(value).toLocaleString(L.locale, { maximumFractionDigits: 1 });
   }
 
   function money(value) {
-    return value.toLocaleString('tr-TR', {
+    return value.toLocaleString(L.locale, {
       style: 'currency',
-      currency: 'TRY',
+      currency: L.currency,
       maximumFractionDigits: value % 1 === 0 ? 0 : 2,
     });
   }
