@@ -222,7 +222,7 @@ mkdirSync(OUT, { recursive: true });
   await ivdKart('income-vs-desires-blog', { kicker: 'YAZILAR', baslik: p.h1, alt: baslikTitle(p), adres: `${ivdAdres}/blog` });
 }
 // Blog yazıları: üst etiket yazının tarih/süre satırı, başlık h1.
-for (const slug of ['durtusel-alisveristen-kurtulmak', 'kira-maasin-yuzde-kaci-olmali', 'saatlik-ucret-nasil-hesaplanir', 'asgari-ucretle-kac-saat']) {
+for (const slug of ['durtusel-alisveristen-kurtulmak', 'kira-maasin-yuzde-kaci-olmali', 'saatlik-ucret-nasil-hesaplanir', 'asgari-ucretle-kac-saat', 'alisveris-sitelerinde-fiyatlari-saate-cevirdik']) {
   const p = sayfa(`income-vs-desires/blog/${slug}.html`);
   await ivdKart(`income-vs-desires-${slug}`, { kicker: buyuk(p.meta, 'tr'), baslik: p.h1, adres: `${ivdAdres}/blog` });
 }

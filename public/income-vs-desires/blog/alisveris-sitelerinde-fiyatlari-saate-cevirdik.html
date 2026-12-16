@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <!-- Bu dosya üretilir: scripts/ivd-saha.mjs (veri: scripts/ivd-saha/saha-testi-2026-10-28.json). Elle düzenleme; npm run ivd:saha -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>10 alışveriş sitesinde fiyatları saate çevirdik: saha testi</title>
+    <meta name="description" content="28 Ekim 2026 tarihinde Income vs Desires eklentisini 11 gerçek alışveriş sayfasında ölçtük: tek sayfada 145'e kadar fiyat, 11 sayfanın 10'unda tarama 50 ms ya da altı. Yöntem ve ham veri açık." />
+    <link rel="canonical" href="https://hamaratlabs.com/income-vs-desires/blog/alisveris-sitelerinde-fiyatlari-saate-cevirdik" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="10 alışveriş sitesinde fiyatları saate çevirdik: saha testi" />
+    <meta property="og:description" content="28 Ekim 2026 tarihinde Income vs Desires eklentisini 11 gerçek alışveriş sayfasında ölçtük: tek sayfada 145'e kadar fiyat, 11 sayfanın 10'unda tarama 50 ms ya da altı. Yöntem ve ham veri açık." />
+    <meta property="og:site_name" content="Income vs Desires" />
+    <meta property="og:image" content="https://hamaratlabs.com/og/income-vs-desires-alisveris-sitelerinde-fiyatlari-saate-cevirdik.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Income vs Desires yazısı: 10 alışveriş sitesinde fiyatları saate çevirdik" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="../style.css" />
+    <style>
+      .article .saha caption { caption-side: top; text-align: left; font-size: 12px; color: var(--muted); padding-bottom: 10px; }
+      .saha tbody th { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--ink); border-bottom-color: var(--rule-soft); }
+      .saha small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); letter-spacing: 0; text-transform: none; }
+      .saha td { white-space: nowrap; vertical-align: top; text-align: right; }
+      .saha thead th:nth-child(n + 2) { text-align: right; }
+      .saha td.asim { color: var(--stamp); }
+      .saha-not { font-size: 14px; color: var(--muted); }
+      .saha-fig { margin: 32px 0; }
+      .saha-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--rule-soft); }
+      .saha-etiket { margin: 14px 0 6px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+      .saha-fig figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+      @media (max-width: 480px) {
+        .article .saha { font-size: 13px; }
+        .saha th, .saha td { padding: 10px 5px; }
+        .saha th:first-child { padding-left: 0; }
+        .saha td:last-child, .saha th:last-child { padding-right: 0; }
+      }
+    </style>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "10 alışveriş sitesinde fiyatları saate çevirdik: saha testi",
+        "description": "28 Ekim 2026 tarihinde Income vs Desires eklentisini 11 gerçek alışveriş sayfasında ölçtük: tek sayfada 145'e kadar fiyat, 11 sayfanın 10'unda tarama 50 ms ya da altı. Yöntem ve ham veri açık.",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-17",
+        "inLanguage": "tr",
+        "image": "https://hamaratlabs.com/og/income-vs-desires-alisveris-sitelerinde-fiyatlari-saate-cevirdik.png",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammed Yusuf Hamarat",
+          "alternateName": "Yusuf Hamarat",
+          "url": "https://hamaratlabs.com/",
+          "sameAs": [
+            "https://www.instagram.com/m.yusuf_hamarat/"
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://hamaratlabs.com/#organization",
+          "name": "hamaratlabs",
+          "url": "https://hamaratlabs.com/"
+        },
+        "mainEntityOfPage": "https://hamaratlabs.com/income-vs-desires/blog/alisveris-sitelerinde-fiyatlari-saate-cevirdik",
+        "isBasedOn": "https://github.com/hamarat52/income-vs-desires/blob/main/docs/qa/saha-testi-2026-10-28.json"
+      }
+    </script>
+    <script src="../theme.js"></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">İçeriğe geç</a>
+
+    <header class="wrap topbar">
+      <a class="brand" href="../">income<span>vs</span>desires</a>
+      <nav class="topnav">
+        <a href="../blog/">Yazılar</a>
+        <a href="../saatlik-ucret-hesaplama">Hesapla</a>
+        <a href="../#kur" style="color: var(--stamp)">Kur →</a>
+        <button type="button" class="theme-toggle" aria-label="Karanlık görünüme geç" aria-pressed="false">☾</button>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap article">
+      <header>
+        <p class="meta">
+          <time datetime="2026-12-17">17 Aralık 2026</time> · Ölçüm: <time datetime="2026-10-28">28 Ekim 2026</time> · 5 dakika
+        </p>
+        <h1 style="font-size: clamp(28px, 4.5vw, 44px)">10 alışveriş sitesinde fiyatları saate çevirdik</h1>
+        <p class="lede">
+          Income vs Desires, alışveriş sitelerindeki fiyatı maaşına göre çalışma süresine çeviren ücretsiz bir Chrome
+          eklentisi. "Gerçekten çalışıyor mu, hangi sitelerde, sayfayı yavaşlatır mı?" sorusuna iddiayla değil ölçümle
+          cevap vermek için 28 Ekim 2026'da, eklentinin 0.1.0 sürümüyle büyük alışveriş sitelerinin arama
+          sayfalarını tek tek açtık. Tablo ve yöntem aşağıda, ham veri GitHub'da.
+        </p>
+      </header>
+
+      <div class="callout">
+        <p>
+          <strong>Kısa cevap:</strong> 10 alışveriş sitesi ve bir fiyat karşılaştırma sayfası, toplam 11 sayfanın
+          hepsinde fiyatlar çalışma süresine çevrildi; toplam <strong>785 fiyat</strong>. Tek sayfada en çok
+          <strong>145</strong> fiyat çevrildi. Eklentinin sayfayı baştan taraması 11 sayfanın
+          <strong>10'unda 50 milisaniye ya da daha kısa</strong> sürdü; tek istisna testin en kalabalık sayfası
+          olan Amazon.com.tr oldu (124,4 ms).
+        </p>
+      </div>
+
+      <h2>11 sayfa, kaç fiyat, kaç milisaniye?</h2>
+
+      <div class="scroll-x">
+        <table class="saha">
+          <caption>28 Ekim 2026 · eklenti 0.1.0 · masaüstü Chrome, 1280×800 pencere · süre 5 taramanın medyanı</caption>
+          <thead>
+            <tr><th scope="col">Site ve sayfa</th><th scope="col">Çevrilen fiyat</th><th scope="col">Tarama</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">LC Waikiki<small>&quot;t-shirt&quot; araması</small></th><td>145</td><td>34,1 ms<small>7.594 element</small></td></tr>
+            <tr><th scope="row">Trendyol<small>&quot;spor ayakkabı&quot; araması</small></th><td>143</td><td>33,3 ms<small>6.937 element</small></td></tr>
+            <tr><th scope="row">n11<small>&quot;spor ayakkabı&quot; araması</small></th><td>93</td><td>25,1 ms<small>4.412 element</small></td></tr>
+            <tr><th scope="row">Hepsiburada<small>&quot;spor ayakkabı&quot; araması</small></th><td>90</td><td>49,9 ms<small>6.642 element</small></td></tr>
+            <tr><th scope="row">Amazon.com.tr<small>&quot;kulaklık&quot; araması</small></th><td>79</td><td class="asim">124,4 ms<small>11.093 element</small></td></tr>
+            <tr><th scope="row">Google Alışveriş<small>&quot;spor ayakkabı&quot; araması</small></th><td>62</td><td>41,0 ms<small>8.725 element</small></td></tr>
+            <tr><th scope="row">Migros<small>&quot;süt&quot; araması</small></th><td>51</td><td>31,3 ms<small>3.648 element</small></td></tr>
+            <tr><th scope="row">Teknosa<small>&quot;kulaklık&quot; araması</small></th><td>49</td><td>35,3 ms<small>6.817 element</small></td></tr>
+            <tr><th scope="row">Çiçeksepeti<small>&quot;orkide&quot; araması</small></th><td>45</td><td>11,8 ms<small>1.965 element</small></td></tr>
+            <tr><th scope="row">Sahibinden<small>otomobil ilanları</small></th><td>20</td><td>37,6 ms<small>3.282 element</small></td></tr>
+            <tr><th scope="row">MediaMarkt<small>&quot;kulaklık&quot; araması</small></th><td>8<small>kaydırmadan</small></td><td>29,2 ms<small>5.684 element</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="saha-not">
+        "Çevrilen fiyat", eklentinin o sayfada süreye çevirdiği tutar sayısı: ürün fiyatı, üstü çizili eski fiyat ve
+        sayfada yazan filtre aralıkları dahil. Sayfalar kaydırılmadı; kaydırdıkça ürün yükleyen sitelerde sayı ilk
+        yüklenen kartlarla sınırlı. "Tarama", eklentinin sayfayı baştan tarayıp fiyatları yeniden çevirmesinin süresi.
+      </p>
+
+      <h2>Maaş 50.000 TL olsaydı</h2>
+
+      <p>
+        Test sırasında eklentide 50.000 TL net maaş, günde 8 saat ve ayda 22 gün ayarlıydı.
+        Bu ayarla bir saatlik çalışma 284,09 TL eder. Eklentinin o gün sayfalarda yazdığı birkaç örnek:
+      </p>
+
+      <ul>
+        <li>Migros, &quot;süt&quot; araması: 43,25 TL → <strong>9 dk</strong></li>
+        <li>LC Waikiki, &quot;t-shirt&quot; araması: 299,99 TL → <strong>1,1 saat</strong></li>
+        <li>Trendyol, &quot;spor ayakkabı&quot; araması: 1.899,99 TL → <strong>6,7 saat</strong></li>
+        <li>n11, &quot;spor ayakkabı&quot; araması: 7.499 TL → <strong>3,3 gün</strong></li>
+        <li>Sahibinden, otomobil ilanları: 1.428.950 TL → <strong>2,4 yıl</strong></li>
+      </ul>
+
+      <p>
+        "Gün" bir iş günü (8 saat), "ay" bir aylık mesai (176 saat) demek; yıl da on iki aylık mesai.
+        Süreye tıklayınca fiyat geri gelir. Aynı hesabı kendi maaşınla
+        <a href="../saatlik-ucret-hesaplama">saatlik ücret hesaplama</a> sayfasında yapabilirsin.
+      </p>
+
+      <figure class="saha-fig">
+        <p class="saha-etiket">Eklenti kapalı</p>
+        <img src="../img/saha-trendyol-kapali.webp" width="960" height="416" loading="lazy" decoding="async"
+          alt="Trendyol spor ayakkabı aramasında iki ürün kartı, eklenti kapalıyken: fiyatlar TL olarak yazıyor." />
+        <p class="saha-etiket">Eklenti açık</p>
+        <img src="../img/saha-trendyol-acik.webp" width="960" height="416" loading="lazy" decoding="async"
+          alt="Aynı iki ürün kartı eklenti açıkken: fiyatların yerinde çalışma saati yazıyor, üstü çizili eski fiyat da saate çevrilmiş." />
+        <figcaption>
+          Ölçüm günü, aynı Trendyol araması ve aynı sayfa yüklemesi; maaş ayarı testtekiyle aynı. Kareler mağaza görselleri
+          için ayrı bir tarayıcı oturumunda çekildi, tablodaki sayılar bu karelerden gelmiyor. Gri yazılı ikinci tutar
+          sitenin üstü çizili eski fiyatı.
+        </figcaption>
+      </figure>
+
+      <h2>Eklenti sayfayı yavaşlatır mı?</h2>
+
+      <p>
+        Ölçtüğümüz şey eklentinin kendi işi: sayfadaki çevrilmiş fiyatları geri alıp bütün sayfayı baştan taraması.
+        Bu, eklenti panelindeki "Sayfayı yeniden tara" düğmesinin yaptığı iş; ilk açılıştaki taramadan farkı, önce
+        geri alma adımını da içermesi. Medyan süreler 11,8 ms
+        (Çiçeksepeti, 1.965 element) ile 124,4 ms
+        (Amazon.com.tr, 11.093 element) arasında.
+      </p>
+
+      <p>
+        Neden 50 milisaniye? Tarayıcılar ana iş parçacığını 50 milisaniye ya da daha uzun meşgul eden işi
+        <a href="https://developer.mozilla.org/en-US/docs/Web/API/PerformanceLongTaskTiming">"uzun görev"</a> sayar; uzun görevler tıklama ve kaydırmaya cevabı geciktirebilir.
+        11 sayfanın 10'u bu çizginin altında kaldı; Hepsiburada 49,9 ms ile sınırdaydı.
+      </p>
+
+      <p>
+        Çizgiyi geçen tek sayfa Amazon.com.tr. Sayfa 11.093 elementle testin en kalabalık sayfasıydı
+        (ikincisi 8.725 elementle Google Alışveriş) ve beş tekrarın süresi 80,8 ms
+        ile 401,9 ms arasında oynadı. Yavaşlığın nedenini ayrıca ölçmedik; elimizdeki tek ipucu sayfanın büyüklüğü.
+      </p>
+
+      <p>
+        Bu süreler eklentiye giden mesajın gidiş dönüşünü de içeriyor; boş bir mesajla ölçülen bu ek yük sayfa başına
+        0,4 ile 1,7 ms arasında. Sayfanın toplam açılış hızını
+        (Lighthouse, Core Web Vitals) bu testte ölçmedik.
+      </p>
+
+      <h2>Nasıl ölçtük?</h2>
+
+      <ol>
+        <li><strong>Tarih ve sürüm:</strong> 28 Ekim 2026, ölçümler 10:09 ile 15:32 arasında. Income vs Desires 0.1.0, kaynak koddan yüklü.</li>
+        <li><strong>Tarayıcı:</strong> masaüstü Google Chrome, ayrı bir test profili; başsız (headless) mod değil. Pencere 1280×800 piksele sabitlendi.</li>
+        <li><strong>Sayfa:</strong> her sitenin arama ya da liste sayfası (tablodaki sorgu). Sayfa yüklendikten sonra geç gelen ürün kartları için 8 saniye beklendi, kaydırma yapılmadı.</li>
+        <li><strong>Sayım ve süre:</strong> eklentiye "sayfayı yeniden tara" mesajı gönderildi, eklenti çevirdiği fiyat sayısıyla cevap verdi. Süre bu mesajın gidiş dönüşü; 0,8 saniye arayla 5 tekrar, tabloda medyanı.</li>
+        <li><strong>Element:</strong> sayfadaki bütün HTML elementlerinin sayısı, eklentinin eklediği etiketler dahil.</li>
+        <li><strong>Ayar:</strong> 50.000 TL net maaş, günde 8 saat, ayda 22 gün. Ayar yalnız fiyatın kaç saat yazacağını belirler.</li>
+      </ol>
+
+      <h2>Aksayanlar ve sınırlar</h2>
+
+      <ul>
+        <li><strong>Boyner:</strong> arama sayfası açıldı ama ürün kartları test tarayıcısında yüklenmedi, kaydırınca da gelmedi. Eklentinin bulduğu 5 tutar sayfanın sabit metinleriydi, ürün fiyatı değil. Sonuç bilinmiyor; bu yüzden tabloya ve özete katmadık.</li>
+        <li><strong>MediaMarkt:</strong> ürünleri kaydırdıkça yüklüyor. Kaydırmadan 8 fiyat vardı; ayrı bir denemede 3 kez 800 piksel kaydırınca 33 fiyat çevrildi.</li>
+        <li><strong>Amazon:</strong> ilk arama (spor ayakkabı) sitenin "Üzgünüz" hata sayfasına düştü: 21 element, 0 fiyat. Aynı gün kulaklık aramasıyla yeniden ölçtük; tablodaki o.</li>
+        <li><strong>n11:</strong> ilk denemede bizim test aracımızın sekme açma komutu zaman aşımına uğradı; aynı adres öğleden sonra ölçüldü.</li>
+        <li><strong>Trendyol:</strong> ilk yüklemede 188 fiyat çevrildi, baştan taramada 143. Fark ekranda boyutu sıfır olan, görünmeyen fiyat kopyaları; görünen sonucu değiştirmiyor. Sonuç sayfası yüklemeden yüklemeye de değişiyor.</li>
+        <li><strong>Hepsiburada ve Teknosa:</strong> sayılan fiyatların bir kısmı filtre aralıkları (500 TL, 2.000 TL gibi); sayfada görünen fiyat metni oldukları için sayıldı.</li>
+        <li><strong>Genel:</strong> tek gün, tek tarayıcı, tek pencere boyutu. Siteler tasarımlarını sık değiştiriyor; bugün aynı sayfa farklı sonuç verebilir. Test 0.1.0 ile yapıldı, mağazadaki sürüm daha yeni olabilir. Telefon tarayıcısı denenmedi; eklenti masaüstü Chrome için.</li>
+        <li><strong>Çalışmadığı yerler:</strong> eklenti, gizlilik için bankaların internet sitelerinde ve e-posta, belge gibi bazı servislerde hiç çalışmaz.</li>
+      </ul>
+
+      <h2>Ham veri</h2>
+
+      <p>
+        Ölçümün bütün alanları (site başına beş tekrarın süreleri, ilk ve sonraki sayım, örnek çeviriler, notlar)
+        açık kaynak depoda: <a href="https://github.com/hamarat52/income-vs-desires/blob/main/docs/qa/saha-testi-2026-10-28.json">saha-testi-2026-10-28.json</a>. Eklentinin kodu ve yöntemin kısa hali
+        <a href="https://github.com/hamarat52/income-vs-desires">GitHub'da</a>.
+      </p>
+
+      <p>
+        Net asgari ücretle örnekler için <a href="../blog/asgari-ucretle-kac-saat">asgari ücretle bir mont kaç saat?</a>
+        yazısına bak.
+      </p>
+
+      <p style="margin-top: 36px">
+        <a class="btn" href="https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?utm_source=site&amp;utm_medium=blog&amp;utm_campaign=saha-testi">Chrome'a ücretsiz ekle</a>
+        <a class="btn ghost" href="../saatlik-ucret-hesaplama">Maaşınla hesapla</a>
+      </p>
+
+      <hr style="border: 0; border-top: 1px solid var(--rule); margin: 48px 0 24px" />
+
+      <p class="meta">Devamı</p>
+      <ul>
+        <li><a href="../blog/asgari-ucretle-kac-saat">Asgari ücretle bir mont kaç saat?</a></li>
+        <li><a href="../blog/saatlik-ucret-nasil-hesaplanir">Saatlik ücret nasıl hesaplanır? 225 saat mi, 176 saat mi?</a></li>
+      </ul>
+    </main>
+
+    <footer class="section foot">
+      <div class="wrap foot-grid">
+        <div>
+          <strong>Income vs Desires</strong>
+          Fiyatları mesaine çevirir.
+        </div>
+        <div>
+          <strong>Site</strong>
+          <a href="../">Ana sayfa</a>
+          <a href="../blog/">Yazılar</a>
+          <a href="../gizlilik">Gizlilik</a>
+        </div>
+        <div>
+          <strong>hamaratlabs</strong>
+          <a href="/">hamaratlabs.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
