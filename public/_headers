@@ -56,3 +56,10 @@
 # zBurada final: müşteri markasının sunum kopyası, listelenmemiş; arama sonuçlarına girmez
 /zburada-final/*
   X-Robots-Tag: noindex, nofollow
+
+# RICAMBIO (landing + /app/): Okul Projeleri'nde kartı durur ama arama sonuçlarına girmez (Yusuf kararı 2026-12-16).
+# CI'da dış repodan derlenir; landing HTML'ine ayrıca robots meta eklenir (scripts/seo-ricambio.mjs). Sitemap'te yok.
+/okul-projeleri/ricambio
+  X-Robots-Tag: noindex, nofollow
+/okul-projeleri/ricambio/*
+  X-Robots-Tag: noindex, nofollow

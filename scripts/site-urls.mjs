@@ -87,8 +87,9 @@ export function siteUrls({ data, seo }) {
           : []
     );
   if (existsSync(ivdDir)) files.push(...ivdPages(ivdDir).sort());
-  // CI'da dist'e başka repolardan kopyalanan Okul Projeleri sayfaları (bkz. .github/workflows/deploy.yml).
-  files.push('/okul-projeleri/ricambio/');
+  // RICAMBIO (/okul-projeleri/ricambio/, CI'da dış repodan derlenir) bilerek sitemap'te YOK: arama motorlarına
+  // kapalı (Yusuf kararı 2026-12-16; public/_headers X-Robots-Tag + scripts/seo-ricambio.mjs robots meta).
+  // Okul Projeleri sayfasındaki kartı ve bağlantıları durur.
 
   // lastmod: /skills için katalog verisinin oluşturulma tarihi (skills.json → meta.olusturma), diğerleri bugün.
   const lastmod = {};
