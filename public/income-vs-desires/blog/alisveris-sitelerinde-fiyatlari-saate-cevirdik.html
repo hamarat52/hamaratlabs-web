@@ -93,7 +93,7 @@
     <main id="main" class="wrap article">
       <header>
         <p class="meta">
-          <time datetime="2026-12-17">17 Aralık 2026</time> · Ölçüm: <time datetime="2026-10-28">28 Ekim 2026</time> · 5 dakika
+          <time datetime="2026-12-17">17 Aralık 2026</time> · Ölçüm: <time datetime="2026-10-28">28 Ekim 2026</time> · 6 dakika
         </p>
         <h1 style="font-size: clamp(28px, 4.5vw, 44px)">10 alışveriş sitesinde fiyatları saate çevirdik</h1>
         <p class="lede">
@@ -230,6 +230,23 @@
         <li><strong>Genel:</strong> tek gün, tek tarayıcı, tek pencere boyutu. Siteler tasarımlarını sık değiştiriyor; bugün aynı sayfa farklı sonuç verebilir. Test 0.1.0 ile yapıldı, mağazadaki sürüm daha yeni olabilir. Telefon tarayıcısı denenmedi; eklenti masaüstü Chrome için.</li>
         <li><strong>Çalışmadığı yerler:</strong> eklenti, gizlilik için bankaların internet sitelerinde ve e-posta, belge gibi bazı servislerde hiç çalışmaz.</li>
       </ul>
+
+      <h2>ABD'de dolar fiyatlar (ayrı deneme)</h2>
+
+      <p>
+        Aynı gün İngilizce mağaza görselleri için dolar fiyatlı sayfa ararken eklentiyi ABD'deki 13 mağaza
+        sayfasında da denedik. Açılan iki sayfada dolar ($) yazılı fiyatlar çalışma süresine çevrildi: IKEA ABD'de
+        "desk lamp" aramasında 40, Zappos'un spor ayakkabı sayfasında 283 fiyat. Target açıldı ama
+        sayfada dolar yazılı fiyat yoktu; kalan 10 sayfa bot doğrulaması, erişim engeli, hata ya da ülke seçimi
+        sayfasına düştü.
+      </p>
+
+      <p class="saha-not">
+        Bu deneme tablonun yöntemiyle yapılmadı: başsız (headless) Chrome, geçici bir profil; sayılan şey sayfada
+        süreye çevrilen fiyat sayısı, süre ölçülmedi. Bu yüzden tabloya ve özete katmadık. Ham çıktı:
+        <a href="https://github.com/hamarat52/income-vs-desires/blob/main/store/raw/probe-en-2026-10-28.jsonl">probe-en-2026-10-28.jsonl</a>; yöntem notu <a href="https://github.com/hamarat52/income-vs-desires/blob/main/store/raw/README.md">store/raw/README.md</a>
+        ("Saha notu").
+      </p>
 
       <h2>Ham veri</h2>
 
