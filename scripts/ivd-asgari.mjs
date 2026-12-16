@@ -2,7 +2,7 @@
 //
 //   node scripts/ivd-asgari.mjs                      sayfayı ve blog dizinindeki kartı yazar
 //   node scripts/ivd-asgari.mjs --kontrol            dosyalar veriyle aynı mı (fark varsa çıkış 1)
-//   node scripts/ivd-asgari.mjs --sosyal <yol.md>    aynı tablonun düz metin hali (sosyal medya)
+//   node scripts/ivd-asgari.mjs --sosyal <yol.md>    aynı tablonun düz metin hali (sosyal medya; --kanal x --bicim y UTM'si)
 //   node scripts/ivd-asgari.mjs --veri <json> --cikti <klasör>   deneme: başka veriyle, başka yere yaz
 //
 // Veri: scripts/ivd-asgari/veri.json. Karar günü yalnız asgari["2027"] ve yazi.guncelleme doldurulur;
@@ -67,6 +67,30 @@ const acik = Number.isFinite(y27.net) && y27.net > 0;
 if (acik && (!y27.aciklanma || !y27.kaynak || !V.yazi.guncelleme)) {
   throw new Error('2027 net girildi ama asgari["2027"].aciklanma / kaynak ya da yazi.guncelleme boş.');
 }
+
+// Elle girilen alanlar için sigorta (siberguvenlik Ö1, 2026-12-17): bağlantılar yalnız https,
+// tarihler YYYY-AA-GG, adres parçası küçük harf-rakam-tire. Yanlış yapıştırma sayfaya girmeden durur.
+function httpsMi(alan, deger) {
+  let u;
+  try {
+    u = new URL(deger);
+  } catch {
+    throw new Error(`${alan}: geçerli bir adres değil (${deger})`);
+  }
+  if (u.protocol !== 'https:' || !String(deger).startsWith('https://')) throw new Error(`${alan}: https:// ile başlamalı (${deger})`);
+}
+const tarihMi = (alan, deger) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(deger) || Number.isNaN(Date.parse(`${deger}T00:00:00Z`))) throw new Error(`${alan}: YYYY-AA-GG olmalı (${deger})`);
+};
+if (!/^[a-z0-9-]+$/.test(slug)) throw new Error(`yazi.slug: yalnız a-z, 0-9 ve tire (${slug})`);
+httpsMi('magaza', V.magaza);
+httpsMi('asgari["2026"].kaynak', y26.kaynak);
+if (y27.kaynak != null) httpsMi('asgari["2027"].kaynak', y27.kaynak);
+V.urunler.forEach((u, i) => httpsMi(`urunler[${i}].url`, u.url));
+tarihMi('yazi.yayin', V.yazi.yayin);
+tarihMi('fiyatTarihi', V.fiyatTarihi);
+if (V.yazi.guncelleme != null) tarihMi('yazi.guncelleme', V.yazi.guncelleme);
+if (y27.aciklanma != null) tarihMi('asgari["2027"].aciklanma', y27.aciklanma);
 const saatlik = (net) => net / ayMesai;
 const s26 = saatlik(y26.net);
 const s27 = acik ? saatlik(y27.net) : null;
@@ -309,7 +333,7 @@ const sayfa = `<!DOCTYPE html>
     />
 
     <script type="application/ld+json">
-${JSON.stringify(ld, null, 2).replace(/^/gm, '      ')}
+${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c').replace(/^/gm, '      ')}
     </script>
     <script src="../theme.js"></script>
   </head>
@@ -374,7 +398,15 @@ function dizinYaz(html) {
   return html.replace(liste, `${liste}\n        ${kart}`);
 }
 
-// Sosyal medya: aynı tablo düz metin.
+// Sosyal medya: aynı tablo düz metin. UTM yalnız kendi linklerimizde (hamaratlabs.com, CWS; pm-ind 2026-12-17);
+// kanal ve biçim paylaşılacak yere göre: --kanal instagram --bicim reel (şema: buyume/PLAN.md).
+function sosyalUtm(url) {
+  const kanal = arg('--kanal') || 'social';
+  const bicim = arg('--bicim') || 'post';
+  if (!/^[a-z0-9-]+$/.test(kanal) || !/^[a-z0-9-]+$/.test(bicim)) throw new Error('--kanal / --bicim: yalnız a-z, 0-9 ve tire');
+  const kampanya = new URL(V.magaza).searchParams.get('utm_campaign') || 'asgari-2027';
+  return `${url}?utm_source=${kanal}&utm_medium=${bicim}&utm_campaign=${kampanya}`;
+}
 function sosyal() {
   const ust = acik
     ? `Yeni asgari ücretle (${tl(y27.net)} net) 10 ürün kaç saat?`
@@ -388,8 +420,9 @@ function sosyal() {
     '',
     `Saatlik ücret = net asgari ücret ÷ (${saatGun} saat × ${gunAy} gün). 2026: ${tl2(s26)}${acik ? `, 2027: ${tl2(s27)}` : ''}.`,
     `Gün = ${saatGun} saatlik iş günü, ay = ${ayMesai} saatlik mesai. Fiyatlar ${tarih(V.fiyatTarihi)}, ürün sayfalarından.`,
-    `Kendi maaşınla: ${SITE}/income-vs-desires/saatlik-ucret-hesaplama`,
-    `Yazı ve kaynaklar: ${sayfaUrl}`,
+    `Kendi maaşınla: ${sosyalUtm(`${SITE}/income-vs-desires/saatlik-ucret-hesaplama`)}`,
+    `Chrome eklentisi: ${sosyalUtm(V.magaza.split('?')[0])}`,
+    `Yazı ve kaynaklar: ${sosyalUtm(sayfaUrl)}`,
     '',
   ].join('\n');
 }
