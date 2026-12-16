@@ -11,6 +11,7 @@
     "lint": "eslint .",
     "og:kartlar": "node scripts/generate-og-cards.mjs",
     "ivd:asgari": "node scripts/ivd-asgari.mjs",
+    "ivd:saha": "node scripts/ivd-saha.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
