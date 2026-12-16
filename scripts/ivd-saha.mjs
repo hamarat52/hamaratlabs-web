@@ -27,6 +27,17 @@ if (createHash('sha1').update(ham).digest('hex') !== VERI_SHA1) {
 }
 const D = JSON.parse(ham.toString('utf8'));
 
+// İkinci kaynak: aynı gün ABD mağazalarında ayrı deneme (IvD store/raw/probe-en-2026-10-28.jsonl kopyası).
+// Yöntemi tablodan farklı (başsız Chrome, geçici profil, yalnız çip sayısı; süre yok: IvD store/raw/README.md
+// "Nasıl çekildi" ve "Saha notu"); yazıda ayrı paragrafta durur, tabloya ve özete girmez.
+const PROBE = path.join(ROOT, 'scripts', 'ivd-saha', 'probe-en-2026-10-28.jsonl');
+const PROBE_SHA1 = '01378de2857cbd225ecd0fff5181f8a371c3310b';
+const probeHam = readFileSync(PROBE);
+if (createHash('sha1').update(probeHam).digest('hex') !== PROBE_SHA1) {
+  throw new Error('probe-en JSONL değişmiş: IvD reposundaki dosyayla karşılaştır, PROBE_SHA1\'i güncelle.');
+}
+const P = probeHam.toString('utf8').split('\n').filter(Boolean).map((s, i) => ({ ...JSON.parse(s), i }));
+
 const blogDir = arg('--cikti') || path.join(ROOT, 'public', 'income-vs-desires', 'blog');
 const SITE = 'https://hamaratlabs.com';
 const YAZI = {
@@ -38,6 +49,8 @@ const sayfaUrl = `${SITE}/income-vs-desires/blog/${YAZI.slug}`;
 const MAGAZA = 'https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?utm_source=site&utm_medium=blog&utm_campaign=saha-testi';
 const GH = 'https://github.com/hamarat52/income-vs-desires';
 const GH_VERI = `${GH}/blob/main/docs/qa/saha-testi-2026-10-28.json`;
+const GH_PROBE = `${GH}/blob/main/store/raw/probe-en-2026-10-28.jsonl`;
+const GH_PROBE_NOT = `${GH}/blob/main/store/raw/README.md`;
 const MDN_UZUN = 'https://developer.mozilla.org/en-US/docs/Web/API/PerformanceLongTaskTiming';
 const ESIK_MS = 50; // tarayıcının "uzun görev" eşiği (MDN); ölçüm değil, karşılaştırma çizgisi
 
@@ -138,6 +151,27 @@ const boynerNot = not('Boyner');
 // Ölçüm saat aralığı (tablodaki ölçümler + Boyner, aynı gün)
 const saatler = [...sonOlcum.values()].map((s) => s.measured_at).sort();
 sart(saatler.every((t) => t.startsWith(D.date)), 'bütün ölçümler aynı gün');
+
+// ABD denemesi (ikinci kaynak)
+const enP = P.filter((r) => r.lang === 'en');
+const host = (r) => new URL(r.requested).hostname.replace(/^www\./, '');
+const enAcik = enP.filter((r) => r.chips > 0);
+sart(enAcik.length === 2 && enAcik.map(host).join(',') === 'ikea.com,zappos.com', 'ABD denemesinde fiyat çevrilen iki sayfa IKEA ve Zappos');
+const ikea = enAcik[0];
+const zappos = enAcik[1];
+const target = enP.find((r) => host(r) === 'target.com');
+sart(target && target.chips === 0 && target.dollarTexts === 0 && /Target/.test(target.title), 'Target açıldı, dolar metni yok');
+const engel = enP.filter((r) => r.chips === 0 && r !== target);
+const ENGEL = /Just a moment|Access Denied|Access to this page|Robot or human|Attention Required|Error Page|Select your Country/;
+sart(engel.every((r) => ENGEL.test(r.title) || r.url.startsWith('chrome-error:')), 'diğer sıfır sayfalar engel/hata/ülke seçimi');
+sart(enP.every((r) => new Date(r.at).toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' }) === D.date), 'ABD denemesi aynı gün (İstanbul saati)');
+const ikeaQ = new URL(ikea.requested).searchParams.get('q');
+sart(ikeaQ === 'desk lamp', 'IKEA sorgusu');
+alan(enP.length, String(enP.length), `probe-en: lang=en satır sayısı`);
+alan(ikea.chips, String(ikea.chips), `probe-en satır ${ikea.i}.chips (ikea)`);
+alan(zappos.chips, String(zappos.chips), `probe-en satır ${zappos.i}.chips (zappos)`);
+alan(engel.length, String(engel.length), 'probe-en: chips=0, Target hariç; başlık bot/engel/hata/ülke seçimi');
+alan(enP[0].at, tarih(D.date), 'probe-en at (UTC) İstanbul saatinde date ile aynı gün');
 
 // Örnek çeviriler (JSON sample_conversions'tan, olduğu gibi)
 const ornekSec = [
@@ -342,6 +376,23 @@ ${ornekListe}
         <li><strong>Genel:</strong> tek gün, tek tarayıcı, tek pencere boyutu. Siteler tasarımlarını sık değiştiriyor; bugün aynı sayfa farklı sonuç verebilir. Test ${D.extension_version} ile yapıldı, mağazadaki sürüm daha yeni olabilir. Telefon tarayıcısı denenmedi; eklenti masaüstü Chrome için.</li>
         <li><strong>Çalışmadığı yerler:</strong> eklenti, gizlilik için bankaların internet sitelerinde ve e-posta, belge gibi bazı servislerde hiç çalışmaz.</li>
       </ul>
+
+      <h2>ABD'de dolar fiyatlar (ayrı deneme)</h2>
+
+      <p>
+        Aynı gün İngilizce mağaza görselleri için dolar fiyatlı sayfa ararken eklentiyi ABD'deki ${enP.length} mağaza
+        sayfasında da denedik. Açılan iki sayfada dolar ($) yazılı fiyatlar çalışma süresine çevrildi: IKEA ABD'de
+        "${esc(ikeaQ)}" aramasında ${ikea.chips}, Zappos'un spor ayakkabı sayfasında ${zappos.chips} fiyat. Target açıldı ama
+        sayfada dolar yazılı fiyat yoktu; kalan ${engel.length} sayfa bot doğrulaması, erişim engeli, hata ya da ülke seçimi
+        sayfasına düştü.
+      </p>
+
+      <p class="saha-not">
+        Bu deneme tablonun yöntemiyle yapılmadı: başsız (headless) Chrome, geçici bir profil; sayılan şey sayfada
+        süreye çevrilen fiyat sayısı, süre ölçülmedi. Bu yüzden tabloya ve özete katmadık. Ham çıktı:
+        <a href="${GH_PROBE}">probe-en-2026-10-28.jsonl</a>; yöntem notu <a href="${GH_PROBE_NOT}">store/raw/README.md</a>
+        ("Saha notu").
+      </p>
 
       <h2>Ham veri</h2>
 
