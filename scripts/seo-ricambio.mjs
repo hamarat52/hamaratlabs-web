@@ -1,5 +1,5 @@
 // CI'da (deploy.yml) RICAMBIO kopyalandıktan sonra çalışır: dist/okul-projeleri/ricambio/index.html'e
-// canonical ve paylaşım kartı (og:image, twitter:card) ekler ve ham HTML'de <h1> yoksa #root içine sayfanın kendi başlığıyla bir <h1> koyar.
+// canonical, robots noindex ve paylaşım kartı (og:image, twitter:card) ekler ve ham HTML'de <h1> yoksa #root içine sayfanın kendi başlığıyla bir <h1> koyar.
 // RICAMBIO landing'i ayrı bir repodan (hamarat52/ricambio-landing, güvenlik kontrollü sabit commit) derlendiği
 // için o repoya dokunmadan yayın kopyası burada düzeltilir. React (createRoot) mount olunca #root'un içini
 // kendi içeriğiyle değiştirir; <h1> yalnız JS çalıştırmayan tarayıcılar ve ham HTML okuyan araçlar içindir.
@@ -23,6 +23,13 @@ const changes = [];
 if (!/<link[^>]+rel=["']canonical["']/i.test(html)) {
   html = html.replace(/<\/head>/i, () => `  <link rel="canonical" href="${CANONICAL}" />\n  </head>`);
   changes.push('canonical');
+}
+
+// Arama motorlarına kapalı (Yusuf kararı 2026-12-16): public/_headers X-Robots-Tag'e ek olarak ham HTML'de de.
+// Sitemap'te yok (scripts/site-urls.mjs); paylaşım kartı ve canonical durur.
+if (!/<meta[^>]+name=["']robots["']/i.test(html)) {
+  html = html.replace(/<\/head>/i, () => '  <meta name="robots" content="noindex, nofollow" />\n  </head>');
+  changes.push('robots noindex');
 }
 
 // Paylaşım kartı: public/og/ricambio.png (scripts/generate-og-cards.mjs üretir, bu repoda sabit dosya).
