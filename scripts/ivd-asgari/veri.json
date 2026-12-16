@@ -1,0 +1,40 @@
+{
+  "_aciklama": "Asgari ücret yazısının TEK veri kaynağı. Karar günü yalnız asgari.2027 alanlarını ve yazi.guncelleme'yi doldur, sonra: npm run ivd:asgari. Sayfa: public/income-vs-desires/blog/asgari-ucretle-kac-saat.html (elle düzenleme, üretilir).",
+  "asgari": {
+    "2026": {
+      "net": 28075.50,
+      "brut": 33030.00,
+      "kaynak": "https://csgb.gov.tr/tr/poco-pages/asgari-ucret",
+      "kaynakAdi": "Çalışma ve Sosyal Güvenlik Bakanlığı"
+    },
+    "2027": {
+      "net": null,
+      "brut": null,
+      "aciklanma": null,
+      "kaynak": null,
+      "kaynakAdi": null
+    }
+  },
+  "calisma": { "saatGun": 8, "gunAy": 22 },
+  "yazi": {
+    "slug": "asgari-ucretle-kac-saat",
+    "yayin": "2026-12-17",
+    "guncelleme": null,
+    "kararBeklenen": "Asgari Ücret Tespit Komisyonu 9 ve 15 Aralık'ta toplandı; 2027 rakamının Aralık sonuna kadar açıklanması bekleniyor. Yeni ücret 1 Ocak 2027'de yürürlüğe girer."
+  },
+  "magaza": "https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?utm_source=site&utm_medium=blog&utm_campaign=asgari-2027",
+  "fiyatTarihi": "2026-12-17",
+  "fiyatKurali": "Ürün sayfasında herkese gösterilen fiyat; sepette ya da sepet tutarına bağlı indirimler hariç.",
+  "urunler": [
+    { "ad": "Koşu ayakkabısı (erkek)", "model": "adidas Runblaze M", "fiyat": 3749.00, "magaza": "FLO", "url": "https://www.flo.com.tr/urun/adidas-runblaze-m-siyah-erkek-kosu-ayakkabisi-102264115", "not": "Sepette 2.811,75 TL (1.500 TL üzeri %25)" },
+    { "ad": "Kürklü bot (kadın)", "model": "Lumberjack Capri Hi", "fiyat": 3599.99, "magaza": "FLO", "url": "https://www.flo.com.tr/urun/lumberjack-capri-hi-bej-kadin-kurklu-bot-102707051", "not": null },
+    { "ad": "Şişme mont (erkek)", "model": "Koton kadife kışlık şişme mont", "fiyat": 3999.99, "magaza": "Koton", "url": "https://www.koton.com/dik-yaka-uzun-kollu-cepli-fermuarli-fitilli-kadife-kislik-sisme-mont-siyah-4143322/", "not": null },
+    { "ad": "Jean pantolon (erkek)", "model": "LTB Sawyer, dar paça", "fiyat": 1799.99, "magaza": "LTB", "url": "https://www.ltbjeans.com/tr-TR/sawyer-p-dar-paca-orta-bel-dark-indigo-jean-pantolon-p-74752", "not": "İndirimli; etiket 2.399,99 TL" },
+    { "ad": "Sweatshirt (erkek)", "model": "DeFacto polo yaka basic sweatshirt", "fiyat": 1299.99, "magaza": "DeFacto", "url": "https://www.defacto.com.tr/boxy-fit-serit-detayli-polo-yaka-basic-sweatshirt-3503984", "not": "Sepette 779,99 TL" },
+    { "ad": "Telefon (iPhone 17, 256 GB)", "model": "iPhone 17 256 GB", "fiyat": 99999.00, "magaza": "Apple", "url": "https://www.apple.com/tr/shop/buy-iphone/iphone-17", "not": "Başlangıç fiyatı" },
+    { "ad": "Kablosuz kulaklık", "model": "JBL Tune 510BT", "fiyat": 2189.00, "magaza": "Vatan", "url": "https://www.vatanbilgisayar.com/jbl-jb-jblt510btblkeu-tune-510bt-multi-connect-wireless-kulaklik-siyah.html", "not": null },
+    { "ad": "Ayçiçek yağı, 5 L", "model": "Migros Ayçiçek Yağı 5 L", "fiyat": 479.95, "magaza": "Migros", "url": "https://www.migros.com.tr/migros-aycicek-yagi-5-l-p-3ec039", "not": "Sepette 349 TL (500 TL üzeri)" },
+    { "ad": "Dizi ve film aboneliği, aylık", "model": "Netflix Standart plan", "fiyat": 389.99, "magaza": "Netflix", "url": "https://help.netflix.com/tr/node/24926", "not": null },
+    { "ad": "Müzik aboneliği, aylık", "model": "Spotify Premium Bireysel", "fiyat": 115.00, "magaza": "Spotify", "url": "https://www.spotify.com/tr-tr/premium/", "not": "Yeni üyeye ilk 3 ay ücretsiz" }
+  ]
+}
