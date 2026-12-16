@@ -165,7 +165,7 @@ if (!template.includes('<div id="root"></div>')) throw new Error('prerender-rout
 
 const site = await loadSiteData();
 const { seo, data } = site;
-const { prerender: spa } = siteUrls(site);
+const { prerender: spa, noindex } = siteUrls(site);
 
 // Gerçek 404 (soft 404'ü kapatır): Cloudflare Pages kökte 404.html görmezse SPA kipine geçip bilinmeyen HER yola
 // index.html'i 200 ile döner (canlıda /llms.txt, /bu-sayfa-yok, /uretiyorum/olmayan hep 200 + ana sayfa idi; Google
@@ -227,6 +227,8 @@ for (const route of spa) {
   let html = applyHead(template, meta)
     .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
     .replace('</head>', () => `    ${ldScript(jsonLdFor(route, meta, data, { site: seo.SITE, root: ROOT }))}${JS_GUARD}\n  </head>`);
+  // Listede olmayan ürün detayı: sayfa açılır ama arama sonuçlarına girmez (sitemap'te de yok, bkz. site-urls.mjs).
+  if (noindex.includes(route)) html = html.replace('</head>', () => '    <meta name="robots" content="noindex" />\n  </head>');
   let file;
   if (route === '/') {
     file = indexPath;
