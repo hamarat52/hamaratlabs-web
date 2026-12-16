@@ -205,6 +205,17 @@ mkdirSync(OUT, { recursive: true });
     adres: ivdAdres, sagAlt: 'Ücretsiz Chrome eklentisi',
   });
 }
+// İngilizce ana sayfa: aynı düzen; h1 iki satır ("Not $79.99." / "2.8 hours."), alt yazı <title>'ın ikinci yarısı.
+{
+  const p = sayfa('income-vs-desires/en/index.html');
+  const [ilk, ikinci] = p.h1Satirlar;
+  const altYazi = p.title.split(': ')[1];
+  await ivdKart('income-vs-desires-en', {
+    baslik: ilk, vurgu: ikinci,
+    alt: altYazi.charAt(0).toUpperCase() + altYazi.slice(1),
+    adres: `${ivdAdres}/en`, sagAlt: 'Free Chrome extension',
+  });
+}
 // Blog dizini: üst etiket menüdeki "Yazılar", başlık h1, alt yazı <title>.
 {
   const p = sayfa('income-vs-desires/blog/index.html');
