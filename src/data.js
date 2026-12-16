@@ -191,31 +191,6 @@ export const APPS = [
 
 export const LOG = [
   {
-    // sesver v1.4.4 (2026-12-04) + v1.4.5 (2026-12-05), sürüm notları; pm-sesver 2026-12-09. Mac DMG hâlâ 1.4.0 (Apple onayı bekleniyor).
-    tag: 'ARALIK 2026 · SESVER',
-    text: "SesVer 1.4.4 ve 1.4.5 yayında. Windows'ta uygulama artık kendi içinden güncelleniyor: Ayarlar › Güncellemeler › «Şimdi güncelle»; inen kurulum dosyası çalıştırılmadan önce doğrulanıyor, sesler ve ayarlar yerinde kalıyor. Ses Klonlama'da referans ses tek kart oldu, adım sayısı 3'ten 2'ye indi; kayıt «Kütüphaneye ekle» ile doğrudan Seslerim'e kaydediliyor. Ses Kütüphanesi'nde 30 dillik «Okuma dili» seçici var. Ürün sayfası yeni tasarımıyla yayında. Mac dosyası Apple onayına kadar 1.4.0."
-  },
-  {
-    // income-vs-desires 0.1.1 Chrome Web Store'da herkese açık (pm-ind 2026-12-09, mağaza sayfası curl 200).
-    tag: 'ARALIK 2026 · INCOME VS DESIRES',
-    text: "Chrome eklentisi Chrome Web Store'da yayında: «Income vs Desires: Prices in Work Hours», sürüm 0.1.1. Sitedeki «Chrome'a ücretsiz ekle» düğmesi doğrudan mağazaya gidiyor."
-  },
-  {
-    // kitabe 0.1.2 (7) Google Play herkese açık 2026-12-04 (35cf6b6); mağaza başlıkları hl=tr/en curl 2026-12-09; teşekkür ekranı 17de062, performans 94f0502 (pm-kitabe 2026-12-09).
-    tag: 'ARALIK 2026 · KİTABE',
-    text: "Android sürümü 0.1.2 Google Play'de herkese açık. Mağaza sayfası artık İngilizce de var: «Kitabe: Ottoman Inscriptions». İlk açılışta beta katılımcılarına teşekkür ekranı çıkıyor; arama, harita paneli ve açılış animasyonu daha akıcı."
-  },
-  {
-    // wingwire-android v0.3.38 (5c22f88, 2026-12-05) + v0.3.40 (c017ebf / 12a7bc8, 2026-12-09); pm-wingwire 2026-12-09. Herkese açık indirme yok.
-    tag: 'ARALIK 2026 · WINGWIRE',
-    text: "0.3.38 ile koyu tema saate göre kendiliğinden açılıp kapanabiliyor; varsayılan 19:00-07:00, saatler değiştirilebiliyor. 0.3.40'ta İzle ekranı geldi: bekleyen sorular, takılan ve çalışan ajanlar tek listede, soru oradan cevaplanıyor. Masa modunda telefon yatay duruyor ve şarjdayken ekran açık kalıyor."
-  },
-  {
-    // wingwire-app-web c232893 (#izle) + d1d2b21 (#tahta), 2026-12-08 canlıda; pm-wingwire 2026-12-09. İç kullanım, görsel yok (kişisel veri denetimi yapılmadı).
-    tag: 'ARALIK 2026 · WINGWIRE WEB',
-    text: "İki yeni panel: İzleyici bütün ajanları tek bir duvarda gösteriyor; Beyaz tahta ajan ağacını ve kaynak ağını çiziyor."
-  },
-  {
     // sesver v1.4.3 (GitHub sürümü 2026-11-30, Latest), CHANGELOG 1.4.3. Sürüm notuna göre Mac DMG hâlâ 1.4.0.
     tag: 'KASIM 2026 · SESVER',
     text: "SesVer 1.4.3 yayında. Aynı anda tek ses çalıyor: başka bir oynatıcıda oynata basınca önceki ses duruyor. Yeniden üretilen ses eski yerden değil baştan başlıyor. 900-1100 px genişliğindeki küçük pencerede düzen bozulmuyor. Ayarlar'da donanım taranırken kısa bir «Donanım taranıyor…» iletisi çıkıyor. Windows kurulum dosyası 1.4.3, Mac dosyası Apple onayına kadar 1.4.0."
