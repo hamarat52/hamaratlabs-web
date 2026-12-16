@@ -10,6 +10,7 @@
     "build": "vite build && vite build --ssr src/entry-prerender.jsx --outDir dist-ssr --emptyOutDir && node scripts/prerender-privacy.mjs && node scripts/prerender-routes.mjs && node scripts/generate-sitemap.mjs && node scripts/generate-og-image.mjs && node scripts/seo-kontrol.mjs",
     "lint": "eslint .",
     "og:kartlar": "node scripts/generate-og-cards.mjs",
+    "ivd:asgari": "node scripts/ivd-asgari.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
