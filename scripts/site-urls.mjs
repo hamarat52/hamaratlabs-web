@@ -38,6 +38,10 @@ export async function loadSiteData() {
   }
 }
 
+// Okul Projeleri'nde kartı olup arama motorlarına kapalı statik klasörler (noindex: sayfa meta + public/_headers).
+// siirde-hakikat: sunum + analizler; şiirlerin tam metni ve modellerin doğrulanmamış iddiaları var (2026-12-17).
+const SCHOOL_NOINDEX = new Set(['siirde-hakikat']);
+
 // { spa: React rotaları (ön-render edilir), files: public/ veya CI'dan gelen statik sayfalar }
 export function siteUrls({ data, seo }) {
   const products = seo.listedProducts(data).map(a => `/uretiyorum/${data.slugOf(a.name)}`);
@@ -78,6 +82,7 @@ export function siteUrls({ data, seo }) {
   const schoolDir = path.join(ROOT, 'public', 'okul-projeleri');
   if (existsSync(schoolDir)) {
     for (const d of readdirSync(schoolDir, { withFileTypes: true })) {
+      if (SCHOOL_NOINDEX.has(d.name)) continue;
       if (d.isDirectory() && existsSync(path.join(schoolDir, d.name, 'index.html'))) files.push(`/okul-projeleri/${d.name}/`);
     }
   }

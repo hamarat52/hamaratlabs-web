@@ -299,6 +299,17 @@ export const INSPIRATION = [
 // note: düğmenin altındaki küçük not. image: public/okul-projeleri-screens/ altındaki gerçek ekran görüntüsü.
 export const SCHOOL_PROJECTS = [
   {
+    name: 'Şiirde Hakikat, Zekâda Yapaylık',
+    lead: 'ÖzÜ Edebiyat ve Yapay Zekâ Kulübü ortak etkinliği (17 Aralık 2026): dört şiir, sekiz yapay zekâ modeli, canlı izleyici kelime bulutu ve modellerin derin analizleri.',
+    image: { src: asset('/okul-projeleri-screens/siirde-hakikat-720.webp'), srcSet: `${asset('/okul-projeleri-screens/siirde-hakikat-720.webp')} 720w, ${asset('/okul-projeleri-screens/siirde-hakikat-1200.webp')} 1200w`, width: 1200, height: 750, alt: 'Sunumun kapağı: "Şiirde Hakikat, Zekâda Yapaylık" başlığı altında Didem Madak, Birhan Keskin ve Nilgün Marmara portreleri, 17 Aralık 13:00' },
+    links: [
+      // Statik sunum: public/okul-projeleri/siirde-hakikat/ (Projeler/siirde-hakikat-sunum kaynak/yayin/sunum kopyası).
+      // Analizler: .../analizler/ (workspace/siirde-hakikat/analizler-yap.mjs ile üretilir). İkisi de noindex, sitemap'te yok.
+      { label: 'Sunum', url: '/okul-projeleri/siirde-hakikat/' },
+      { label: 'Analizler', url: '/okul-projeleri/siirde-hakikat/analizler/' }
+    ]
+  },
+  {
     name: 'KADER',
     lead: 'Amstrad CPC için bir hayat simülasyonu. Oyuncu karakteri yönetmez, kaderi oynar: niyet karakterin, sonuç kaderin (retroISTANBUL 2026).',
     image: { src: asset('/okul-projeleri-screens/kader-640.webp'), srcSet: `${asset('/okul-projeleri-screens/kader-640.webp')} 640w, ${asset('/okul-projeleri-screens/kader-1280.webp')} 1280w`, width: 1280, height: 800, alt: 'KADER başlık görseli: yandan görünen, yüzük parmağı kesik bir kuklacı eli; dört ip aşağı inip karanlıkta soluyor' },
