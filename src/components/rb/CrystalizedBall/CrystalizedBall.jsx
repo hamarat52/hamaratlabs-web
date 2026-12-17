@@ -4,6 +4,9 @@ import { useEffect, useRef } from 'react';
 
 import './CrystalizedBall.css';
 
+// Küre ekrana bu kadar yaklaşınca WebGL kurulur (bkz. efekt).
+const NEAR_MARGIN = '600px 0px';
+
 const reducedMotion = () =>
   typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -128,132 +131,156 @@ export default function CrystalizedBall({
   useEffect(() => {
     const host = ref.current;
     if (!host) return undefined;
-    const canvas = document.createElement('canvas');
-    host.appendChild(canvas);
-    const gl = canvas.getContext('webgl', { premultipliedAlpha: true, alpha: true, antialias: true });
-    if (!gl || !gl.getExtension) {
-      host.classList.add('crystal-ball--fallback');
-      return () => canvas.remove();
+    // WebGL bağlamı ve shader'lar küre ekrana NEAR_MARGIN kadar yaklaşınca kurulur (ana sayfada küre ilk ekranın
+    // ~4.600 px altında; yüklemede kurulması ~100 ms ana iş parçacığı yiyordu). Kutunun boyutu CSS'ten gelir,
+    // tuval sonradan eklenince yerleşim kaymaz. IntersectionObserver yoksa hemen kurulur.
+    let teardown = null;
+    if (typeof IntersectionObserver === 'undefined') {
+      teardown = setup(host);
+      return () => teardown?.();
     }
-    const vs = compile(gl, gl.VERTEX_SHADER, VERT);
-    // WebGL1'de transpose yok; kendi yardımcımızı ekleriz.
-    const fs = compile(
-      gl,
-      gl.FRAGMENT_SHADER,
-      FRAG.replace(
-        'mat3 rotY',
-        'mat3 transpose(mat3 m){ return mat3(m[0][0],m[1][0],m[2][0], m[0][1],m[1][1],m[2][1], m[0][2],m[1][2],m[2][2]); }\nmat3 rotY'
-      )
+    const near = new IntersectionObserver(
+      entries => {
+        if (!entries.some(e => e.isIntersecting)) return;
+        near.disconnect();
+        teardown = setup(host);
+      },
+      { rootMargin: NEAR_MARGIN }
     );
-    if (!vs || !fs) {
-      host.classList.add('crystal-ball--fallback');
-      return () => canvas.remove();
-    }
-    const prog = gl.createProgram();
-    gl.attachShader(prog, vs);
-    gl.attachShader(prog, fs);
-    gl.linkProgram(prog);
-    gl.useProgram(prog);
-    const buf = gl.createBuffer();
-    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-    const loc = gl.getAttribLocation(prog, 'p');
-    gl.enableVertexAttribArray(loc);
-    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-    const U = name => gl.getUniformLocation(prog, name);
-    const u = {
-      res: U('uRes'), time: U('uTime'), tilt: U('uTilt'), a: U('uA'), b: U('uB'), ink: U('uInk'), facets: U('uFacets'), light: U('uLight')
-    };
-    gl.enable(gl.BLEND);
-    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
-
-    const still = reducedMotion();
-    let raf = 0;
-    let visible = true;
-    let t = 0;
-    let last = 0;
-    const tilt = { x: 0, y: 0, tx: 0, ty: 0 };
-
-    const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, maxDevicePixelRatio);
-      const r = host.getBoundingClientRect();
-      canvas.width = Math.max(1, Math.round(r.width * dpr));
-      canvas.height = Math.max(1, Math.round(r.height * dpr));
-      gl.viewport(0, 0, canvas.width, canvas.height);
-    };
-
-    const draw = () => {
-      const p = propsRef.current;
-      gl.uniform2f(u.res, canvas.width, canvas.height);
-      gl.uniform1f(u.time, t);
-      gl.uniform2f(u.tilt, tilt.x, tilt.y);
-      gl.uniform3fv(u.a, hexToRgb(p.color));
-      gl.uniform3fv(u.b, hexToRgb(p.secondaryColor));
-      gl.uniform3fv(u.ink, hexToRgb(p.inkColor));
-      gl.uniform1f(u.facets, Math.max(6, Math.min(64, p.facets)));
-      gl.uniform1f(u.light, p.light);
-      gl.clearColor(0, 0, 0, 0);
-      gl.clear(gl.COLOR_BUFFER_BIT);
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
-    };
-
-    const loop = now => {
-      raf = 0;
-      if (!visible) return;
-      const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
-      last = now;
-      t += dt * propsRef.current.speed;
-      tilt.x += (tilt.tx - tilt.x) * 0.06;
-      tilt.y += (tilt.ty - tilt.y) * 0.06;
-      draw();
-      raf = requestAnimationFrame(loop);
-    };
-    const start = () => {
-      if (still) {
-        draw();
-        return;
-      }
-      if (!raf && visible) {
-        last = 0;
-        raf = requestAnimationFrame(loop);
-      }
-    };
-
-    resize();
-    start();
-    const ro = new ResizeObserver(() => {
-      resize();
-      if (still) draw();
-    });
-    ro.observe(host);
-    const io = new IntersectionObserver(([e]) => {
-      visible = e.isIntersecting;
-      if (visible) start();
-    });
-    io.observe(host);
-
-    const onMove = ev => {
-      if (!propsRef.current.interactive) return;
-      const r = host.getBoundingClientRect();
-      tilt.tx = ((ev.clientX - r.left) / r.width - 0.5) * 1.6;
-      tilt.ty = ((ev.clientY - r.top) / r.height - 0.5) * 1.2;
-    };
-    const onLeave = () => {
-      tilt.tx = 0;
-      tilt.ty = 0;
-    };
-    host.addEventListener('pointermove', onMove);
-    host.addEventListener('pointerleave', onLeave);
-
+    near.observe(host);
     return () => {
-      cancelAnimationFrame(raf);
-      ro.disconnect();
-      io.disconnect();
-      host.removeEventListener('pointermove', onMove);
-      host.removeEventListener('pointerleave', onLeave);
-      gl.getExtension('WEBGL_lose_context')?.loseContext();
-      canvas.remove();
+      near.disconnect();
+      teardown?.();
     };
+
+    function setup() {
+      const canvas = document.createElement('canvas');
+      host.appendChild(canvas);
+      const gl = canvas.getContext('webgl', { premultipliedAlpha: true, alpha: true, antialias: true });
+      if (!gl || !gl.getExtension) {
+        host.classList.add('crystal-ball--fallback');
+        return () => canvas.remove();
+      }
+      const vs = compile(gl, gl.VERTEX_SHADER, VERT);
+      // WebGL1'de transpose yok; kendi yardımcımızı ekleriz.
+      const fs = compile(
+        gl,
+        gl.FRAGMENT_SHADER,
+        FRAG.replace(
+          'mat3 rotY',
+          'mat3 transpose(mat3 m){ return mat3(m[0][0],m[1][0],m[2][0], m[0][1],m[1][1],m[2][1], m[0][2],m[1][2],m[2][2]); }\nmat3 rotY'
+        )
+      );
+      if (!vs || !fs) {
+        host.classList.add('crystal-ball--fallback');
+        return () => canvas.remove();
+      }
+      const prog = gl.createProgram();
+      gl.attachShader(prog, vs);
+      gl.attachShader(prog, fs);
+      gl.linkProgram(prog);
+      gl.useProgram(prog);
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(prog, 'p');
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      const U = name => gl.getUniformLocation(prog, name);
+      const u = {
+        res: U('uRes'), time: U('uTime'), tilt: U('uTilt'), a: U('uA'), b: U('uB'), ink: U('uInk'), facets: U('uFacets'), light: U('uLight')
+      };
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+
+      const still = reducedMotion();
+      let raf = 0;
+      let visible = false; // IntersectionObserver ilk cevabıyla belirlenir
+      let t = 0;
+      let last = 0;
+      const tilt = { x: 0, y: 0, tx: 0, ty: 0 };
+
+      const resize = () => {
+        const dpr = Math.min(window.devicePixelRatio || 1, maxDevicePixelRatio);
+        const r = host.getBoundingClientRect();
+        canvas.width = Math.max(1, Math.round(r.width * dpr));
+        canvas.height = Math.max(1, Math.round(r.height * dpr));
+        gl.viewport(0, 0, canvas.width, canvas.height);
+      };
+
+      const draw = () => {
+        const p = propsRef.current;
+        gl.uniform2f(u.res, canvas.width, canvas.height);
+        gl.uniform1f(u.time, t);
+        gl.uniform2f(u.tilt, tilt.x, tilt.y);
+        gl.uniform3fv(u.a, hexToRgb(p.color));
+        gl.uniform3fv(u.b, hexToRgb(p.secondaryColor));
+        gl.uniform3fv(u.ink, hexToRgb(p.inkColor));
+        gl.uniform1f(u.facets, Math.max(6, Math.min(64, p.facets)));
+        gl.uniform1f(u.light, p.light);
+        gl.clearColor(0, 0, 0, 0);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+      };
+
+      const loop = now => {
+        raf = 0;
+        if (!visible) return;
+        const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
+        last = now;
+        t += dt * propsRef.current.speed;
+        tilt.x += (tilt.tx - tilt.x) * 0.06;
+        tilt.y += (tilt.ty - tilt.y) * 0.06;
+        draw();
+        raf = requestAnimationFrame(loop);
+      };
+      const start = () => {
+        if (still) {
+          draw();
+          return;
+        }
+        if (!raf && visible) {
+          last = 0;
+          raf = requestAnimationFrame(loop);
+        }
+      };
+
+      resize();
+      draw(); // ilk kare (t = 0) hemen: küre görünür alana girdiği karede boş tuval görünmez
+      const ro = new ResizeObserver(() => {
+        resize();
+        if (still) draw();
+      });
+      ro.observe(host);
+      const io = new IntersectionObserver(([e]) => {
+        visible = e.isIntersecting;
+        if (visible) start();
+      });
+      io.observe(host);
+
+      const onMove = ev => {
+        if (!propsRef.current.interactive) return;
+        const r = host.getBoundingClientRect();
+        tilt.tx = ((ev.clientX - r.left) / r.width - 0.5) * 1.6;
+        tilt.ty = ((ev.clientY - r.top) / r.height - 0.5) * 1.2;
+      };
+      const onLeave = () => {
+        tilt.tx = 0;
+        tilt.ty = 0;
+      };
+      host.addEventListener('pointermove', onMove);
+      host.addEventListener('pointerleave', onLeave);
+
+      return () => {
+        cancelAnimationFrame(raf);
+        ro.disconnect();
+        io.disconnect();
+        host.removeEventListener('pointermove', onMove);
+        host.removeEventListener('pointerleave', onLeave);
+        gl.getExtension('WEBGL_lose_context')?.loseContext();
+        canvas.remove();
+      };
+    }
   }, [maxDevicePixelRatio]);
 
   return (

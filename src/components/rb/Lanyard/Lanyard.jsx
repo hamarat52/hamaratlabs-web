@@ -200,13 +200,22 @@ export default function Lanyard({
       const vx = center.x - center.px;
       const tiltY = Math.max(-38, Math.min(38, vx * 2.4));
       card.style.transform = `translate3d(${(center.x - cw / 2).toFixed(1)}px, ${(center.y - ch / 2).toFixed(1)}px, 0) rotate(${(-angle).toFixed(4)}rad) rotateY(${tiltY.toFixed(2)}deg)`;
-      if (sheenRef.current) sheenRef.current.style.setProperty('--ly-sheen', `${(50 + tiltY * 1.6 + angle * 60).toFixed(1)}%`);
       // Holografik pul katmanı: aynı eğim/açıdan türeyen iki değişken (fiziğe dokunmaz, yalnız CSS'i besler).
       // --ly-foil ≈ -1…1: desenin kayma yönü + renk dönüşü; --ly-foil-glow 0…1: eğim büyüdükçe parlaklık.
-      if (sheenRef.current) {
-        sheenRef.current.style.setProperty('--ly-foil', (tiltY / 38 + angle * 1.6).toFixed(3));
-        sheenRef.current.style.setProperty('--ly-foil-glow', Math.min(1, Math.abs(tiltY) / 26 + Math.abs(angle) * 1.4).toFixed(3));
+      // Değişkenler yalnız yazılı değerleri değişince yazılır (kart dururken her karede aynı değeri yeniden
+      // yazıp maske + filtre katmanının stilini boşuna geçersiz kılmasın; çıktı aynı).
+      const face = sheenRef.current;
+      if (face) {
+        setVar(face, '--ly-sheen', `${(50 + tiltY * 1.6 + angle * 60).toFixed(1)}%`);
+        setVar(face, '--ly-foil', (tiltY / 38 + angle * 1.6).toFixed(3));
+        setVar(face, '--ly-foil-glow', Math.min(1, Math.abs(tiltY) / 26 + Math.abs(angle) * 1.4).toFixed(3));
       }
+    };
+    const written = {};
+    const setVar = (el, name, value) => {
+      if (written[name] === value) return;
+      written[name] = value;
+      el.style.setProperty(name, value);
     };
 
     // Kaydırma itkisi: kare başına bir kez, sınırlı (bkz. KICK_* / SWAY_* açıklaması). Sürüklerken uygulanmaz.
@@ -359,7 +368,7 @@ export default function Lanyard({
           <span className="lanyard__clip" aria-hidden="true" />
           <span className="lanyard__hole" aria-hidden="true" />
           <div className="lanyard__body">
-            {children || (image ? <img src={image} alt="" draggable="false" /> : null)}
+            {children || (image ? <img src={image} alt="" draggable="false" fetchPriority="high" /> : null)}
           </div>
           <div className="lanyard__meta" aria-hidden="true">
             <span>{label}</span>

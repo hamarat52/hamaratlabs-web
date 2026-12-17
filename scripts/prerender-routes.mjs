@@ -101,6 +101,8 @@ function renderBody(meta) {
 // React createRoot ile #root'u baştan çizer (hydrate yok, uyumsuzluk riski yok). Bir rota Node'da çizilemezse o rota
 // eski kısa içerikle (renderBody) yazılır, build durmaz.
 const SSR_ENTRY = path.join(ROOT, 'dist-ssr', 'entry-prerender.js');
+// src/App.jsx Breath: Lanyard image={asset('/brand/yusuf-kart-kesilmis.webp')} (BASE_PATH vite.config.js ile aynı).
+const HOME_LCP_IMAGE = `${(process.env.BASE_PATH || '/').replace(/\/$/, '')}/brand/yusuf-kart-kesilmis.webp`;
 
 // Node'da tarayıcı nesneleri yok; App'in render sırasında okuduğu kadarını taklit et. document BİLEREK yok:
 // efektler prerender'da çalışmaz, typeof document kontrolü yapan kod tarayıcı yoluna girmesin.
@@ -227,6 +229,9 @@ for (const route of spa) {
   let html = applyHead(template, meta)
     .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
     .replace('</head>', () => `    ${ldScript(jsonLdFor(route, meta, data, { site: seo.SITE, root: ROOT }))}${JS_GUARD}\n  </head>`);
+  // Ana sayfanın LCP öğesi açılış kartındaki fotoğraf; React çizene kadar belgede görünmediği için tarayıcı onu
+  // geç keşfediyordu (Lighthouse lcp-discovery). Yalnız / için erken ve öncelikli indirilsin.
+  if (route === '/') html = html.replace('</head>', () => `    <link rel="preload" as="image" href="${esc(HOME_LCP_IMAGE)}" fetchpriority="high" />\n  </head>`);
   // Listede olmayan ürün detayı: sayfa açılır ama arama sonuçlarına girmez (sitemap'te de yok, bkz. site-urls.mjs).
   if (noindex.includes(route)) html = html.replace('</head>', () => '    <meta name="robots" content="noindex" />\n  </head>');
   let file;
