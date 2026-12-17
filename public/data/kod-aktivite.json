@@ -44658,6 +44658,15 @@
     "lines": 4
   },
   {
+    "repo": "income-vs-desires",
+    "hash": "e8efea694d",
+    "date": "2026-12-16T21:18:40+03:00",
+    "subject": "docs(readme): kurulum satırı en üstte Chrome Web Mağazası; geliştirme adımları \"Geliştirici kurulumu\" başlığıyla aşağıda",
+    "score": 30,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
     "repo": "wingwire-android",
     "hash": "a205abb27a",
     "date": "2026-12-16T21:52:39+03:00",
@@ -44755,5 +44764,1121 @@
     "score": 41,
     "is_merge": false,
     "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1fbdb093cc",
+    "date": "2026-12-17T00:26:34+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "2c605db03a",
+    "date": "2026-12-17T00:27:28+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 31
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "776d47a708",
+    "date": "2026-12-17T00:28:00+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "817b5276d2",
+    "date": "2026-12-17T00:34:18+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4a5515282e",
+    "date": "2026-12-17T00:36:53+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "f191752c6b",
+    "date": "2026-12-17T00:39:22+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 1057
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "d4af49c51d",
+    "date": "2026-12-17T00:44:39+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "2e94e8b9eb",
+    "date": "2026-12-17T00:44:47+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 7040
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e7f9ae5702",
+    "date": "2026-12-17T00:53:54+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "69dafddcfe",
+    "date": "2026-12-17T00:55:14+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3f7a082de2",
+    "date": "2026-12-17T00:56:12+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a403b795a7",
+    "date": "2026-12-17T01:09:41+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3549
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e9220c5538",
+    "date": "2026-12-17T01:38:26+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1655
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3b597f9c70",
+    "date": "2026-12-17T01:42:36+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 181
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "cbaceca793",
+    "date": "2026-12-17T01:42:49+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "24c17ac82c",
+    "date": "2026-12-17T01:46:00+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "81eca0a59d",
+    "date": "2026-12-17T01:49:12+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 141
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9801643eec",
+    "date": "2026-12-17T01:50:12+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 23
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e8c091fcc1",
+    "date": "2026-12-17T01:50:17+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "c344f13754",
+    "date": "2026-12-17T01:51:23+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "ce5fd3fd65",
+    "date": "2026-12-17T01:52:32+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "55db8dc42c",
+    "date": "2026-12-17T02:06:56+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "62e0d0f3ff",
+    "date": "2026-12-17T02:14:55+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "154045ce62",
+    "date": "2026-12-17T03:09:51+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "7cdd6dc88e",
+    "date": "2026-12-17T08:03:55+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 40
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "262a1c3b45",
+    "date": "2026-12-17T08:09:34+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 10576
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4644bd2b37",
+    "date": "2026-12-17T08:15:12+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "ddd544bbdc",
+    "date": "2026-12-17T08:15:41+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1731
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6ffd6eb0bb",
+    "date": "2026-12-17T08:21:27+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 607
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "b9d59b12f1",
+    "date": "2026-12-17T08:26:47+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 132
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "834bf9867a",
+    "date": "2026-12-17T08:36:19+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 609
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "48b0ffbe91",
+    "date": "2026-12-17T08:36:37+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2993
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e3b0d9e209",
+    "date": "2026-12-17T08:36:44+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 41
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4d31847fbb",
+    "date": "2026-12-17T08:38:19+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 152
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "c09f201bdc",
+    "date": "2026-12-17T08:40:29+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "50e661c085",
+    "date": "2026-12-17T08:42:44+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 47
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1c7ec109c5",
+    "date": "2026-12-17T08:44:09+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "146f6c04e1",
+    "date": "2026-12-17T08:44:09+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 245
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9f47ff387c",
+    "date": "2026-12-17T08:45:42+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 197
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e5623d8c8a",
+    "date": "2026-12-17T08:47:07+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "86e0223e81",
+    "date": "2026-12-17T08:48:37+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "12109e5576",
+    "date": "2026-12-17T08:49:52+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 67
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "bced0171b9",
+    "date": "2026-12-17T08:54:49+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 312
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0e6762f8fa",
+    "date": "2026-12-17T08:55:02+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "79a4c0535c",
+    "date": "2026-12-17T08:59:20+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "244b495dd4",
+    "date": "2026-12-17T08:59:26+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e94fdb53df",
+    "date": "2026-12-17T09:01:04+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 32
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "51f9eb3280",
+    "date": "2026-12-17T09:01:32+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6897b6880f",
+    "date": "2026-12-17T09:01:32+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a1f0054ab8",
+    "date": "2026-12-17T09:10:42+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "f2761ff537",
+    "date": "2026-12-17T09:10:52+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9613c3b436",
+    "date": "2026-12-17T09:12:06+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "98ef79f1f3",
+    "date": "2026-12-17T09:13:05+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "48c8c19c2f",
+    "date": "2026-12-17T09:14:00+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0616d9837d",
+    "date": "2026-12-17T09:14:12+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 623
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a2cef9c224",
+    "date": "2026-12-17T09:14:33+03:00",
+    "subject": "",
+    "score": 53,
+    "is_merge": false,
+    "lines": 171
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "55853309d4",
+    "date": "2026-12-17T09:15:43+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a50747107d",
+    "date": "2026-12-17T09:19:25+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "265d553715",
+    "date": "2026-12-17T09:19:52+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 104
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "70f30245bb",
+    "date": "2026-12-17T09:23:31+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a6990b3e1e",
+    "date": "2026-12-17T09:23:42+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "36dc2e0327",
+    "date": "2026-12-17T09:24:34+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a051afd76e",
+    "date": "2026-12-17T09:26:25+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3c4d91a198",
+    "date": "2026-12-17T09:26:39+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1c96f6b7de",
+    "date": "2026-12-17T09:28:34+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "89c0593b77",
+    "date": "2026-12-17T09:28:45+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "34ed1dfda2",
+    "date": "2026-12-17T09:29:50+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "55d03147fc",
+    "date": "2026-12-17T09:34:43+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "db6b512cce",
+    "date": "2026-12-17T09:35:28+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a1feee21ab",
+    "date": "2026-12-17T09:40:02+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "aec7a5818a",
+    "date": "2026-12-17T09:40:02+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4143f14d8c",
+    "date": "2026-12-17T09:53:09+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1465
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "5c0327252c",
+    "date": "2026-12-17T10:00:30+03:00",
+    "subject": "",
+    "score": 70,
+    "is_merge": false,
+    "lines": 3253
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6a90b9d868",
+    "date": "2026-12-17T10:06:15+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9ce7ac180d",
+    "date": "2026-12-17T10:06:30+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "17771d610a",
+    "date": "2026-12-17T10:19:01+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2488
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0085af8d57",
+    "date": "2026-12-17T10:20:13+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 379
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "ea77c6f563",
+    "date": "2026-12-17T10:22:05+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "c6f6a745dc",
+    "date": "2026-12-17T10:23:06+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "83266ad7f7",
+    "date": "2026-12-17T10:23:06+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9fcddb042d",
+    "date": "2026-12-17T10:26:12+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "cf4556d46d",
+    "date": "2026-12-17T10:31:20+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "2f9832242a",
+    "date": "2026-12-17T10:33:09+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "5f63e592cc",
+    "date": "2026-12-17T10:37:20+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0b84d805f2",
+    "date": "2026-12-17T10:44:40+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6b0c779c15",
+    "date": "2026-12-17T10:48:12+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "140f366fe3",
+    "date": "2026-12-17T10:48:12+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "fcb419b681",
+    "date": "2026-12-17T10:49:15+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "68a9ba92e8",
+    "date": "2026-12-17T10:50:29+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "44db9011f6",
+    "date": "2026-12-17T10:50:29+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "letmepost-selfhost",
+    "hash": "69463becdf",
+    "date": "2026-12-17T11:14:02+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1507
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "258cdde8fe",
+    "date": "2026-12-17T11:14:12+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2505
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3c9262431a",
+    "date": "2026-12-17T11:22:36+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 99
+  },
+  {
+    "repo": "letmepost-selfhost",
+    "hash": "a028225834",
+    "date": "2026-12-17T11:29:20+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 172
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bf18401dcb",
+    "date": "2026-12-17T11:29:30+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 82
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2b19207710",
+    "date": "2026-12-17T11:30:07+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 59
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "18125d46b6",
+    "date": "2026-12-17T11:34:19+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 72
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "11361f1b42",
+    "date": "2026-12-17T11:34:40+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "letmepost-selfhost",
+    "hash": "e987832b93",
+    "date": "2026-12-17T11:35:12+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "da106625a1",
+    "date": "2026-12-17T11:59:05+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4a373c2e28",
+    "date": "2026-12-17T12:02:05+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 44
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "910f4385fb",
+    "date": "2026-12-17T12:05:15+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 216
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "8460d507c7",
+    "date": "2026-12-17T12:06:14+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "f5463b51ee",
+    "date": "2026-12-17T12:06:14+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 128
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "77750cd656",
+    "date": "2026-12-17T12:06:29+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6c4b57f7a3",
+    "date": "2026-12-17T12:08:42+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "154cf2e2c3",
+    "date": "2026-12-17T12:09:56+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "bdd18f5b8c",
+    "date": "2026-12-17T12:13:23+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 103
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "45e59302f7",
+    "date": "2026-12-17T12:15:36+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1284b5e680",
+    "date": "2026-12-17T12:21:02+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "d20c523b19",
+    "date": "2026-12-17T12:25:04+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3d2b892c1f",
+    "date": "2026-12-17T12:29:45+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "24da251e3d",
+    "date": "2026-12-17T12:41:46+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "99b82ccaa8",
+    "date": "2026-12-17T12:47:52+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "dc437f9b96",
+    "date": "2026-12-17T12:48:13+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 112
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "8c430bff30",
+    "date": "2026-12-17T15:21:45+03:00",
+    "subject": "",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "48ee876de6",
+    "date": "2026-12-17T16:34:41+03:00",
+    "subject": "",
+    "score": 33,
+    "is_merge": false,
+    "lines": 44
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "2d84f98518",
+    "date": "2026-12-17T16:35:53+03:00",
+    "subject": "",
+    "score": 26,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "9f9de014d7",
+    "date": "2026-12-17T16:38:59+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "c92a681d8a",
+    "date": "2026-12-17T17:06:00+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 1927
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "e15bec169e",
+    "date": "2026-12-17T17:06:36+03:00",
+    "subject": "",
+    "score": 25,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e41a4c6531",
+    "date": "2026-12-17T17:12:59+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1898
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d1eada1628",
+    "date": "2026-12-17T17:17:40+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b1bf66741e",
+    "date": "2026-12-17T17:18:00+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   }
 ]
