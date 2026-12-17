@@ -63,3 +63,12 @@
   X-Robots-Tag: noindex, nofollow
 /okul-projeleri/ricambio/*
   X-Robots-Tag: noindex, nofollow
+
+# Şiirde Hakikat, Zekâda Yapaylık (sunum + analizler): Okul Projeleri'nde kartı var ama arama sonuçlarına girmez
+# (şiirlerin tam metni ve modellerin doğrulanmamış iddiaları içerir). Sitemap'te yok (scripts/site-urls.mjs).
+# Sunum varlık adları sürümsüz: tarayıcı her açılışta sorsun (değişmediyse 304).
+/okul-projeleri/siirde-hakikat
+  X-Robots-Tag: noindex, nofollow
+/okul-projeleri/siirde-hakikat/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
