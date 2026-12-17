@@ -7,6 +7,49 @@
 
 export const POSTS = [
   {
+    slug: 'gece-ajanlar',
+    title: "Gece 1'de Ben Yatıyorum, Ajanlarım Çalışıyor",
+    sub: 'Hermes Agent + Obsidian + WingWire: kendi AI ajan ekibim ve kurulum prompt\'u',
+    description:
+      'Bilgisayarımda her biri ayrı işten sorumlu yapay zeka ajanları çalışıyor. Sistemin parçaları, kırmızı çizgiler ve Claude Code ya da Codex ile kendi ajan ekibini kurman için hazır prompt.',
+    kind: 'NASIL YAPTIK',
+    date: 'ARALIK 2026',
+    cover: '/ogretici/gece-ajanlar/ajan-agi.jpg',
+    // TODO(Yusuf): Instagram post linki gelince '#' yerine yaz.
+    instagram: '#',
+    figures: {
+      kanca: {
+        type: 'compare',
+        items: [
+          { src: '/ogretici/gece-ajanlar/gece-1-kanca.jpg', width: 720, height: 1280, alt: 'Kilit ekranında saat 00:57; üstte "Gece 1. Ben yatıyorum, ajanlarım çalışıyor." yazısı.', caption: '0 sn · saat 00:57' },
+          { src: '/ogretici/gece-ajanlar/ajan-agi.jpg', width: 720, height: 1280, alt: 'WingWire ajan haritası: soldaki kasa, projeler ve araçlardan sağdaki ajanlara uzanan renkli bağlantılar.', caption: 'WingWire ajan haritası' }
+        ],
+        caption: 'Videonun açılışı ve WingWire ajan haritası.'
+      },
+      ag: {
+        type: 'compare',
+        items: [
+          { src: '/ogretici/gece-ajanlar/dis-hizmetler.jpg', width: 720, height: 1280, alt: 'Dış hizmetler paneli: GitHub, Telegram, web arama, tarayıcı, siteler ve API, ElevenLabs.', caption: 'Ajanların kullandığı dış hizmetler' },
+          { src: '/ogretici/gece-ajanlar/emulator.jpg', width: 720, height: 1280, alt: 'Ekranda Android emülatöründe test edilen uygulama ve yanda ajan uygulaması.', caption: 'Mobil ajan emülatörde test ediyor' }
+        ],
+        caption: 'Hangi ajan hangi araca bağlı, ve o sırada yaptığı iş.'
+      },
+      hizmetler: {
+        type: 'image',
+        src: '/ogretici/gece-ajanlar/kontak.jpg',
+        width: 2160,
+        height: 960,
+        alt: 'Videodan 4 saniyede bir alınmış 16 kare: ajan haritası, dış hizmetler, emülatör ve tarayıcı ekranları.',
+        caption: 'Videonun her 4 saniyesinden bir kare (0-60 sn).'
+      }
+    },
+    prompt: {
+      file: '/ogretici/gece-ajanlar/kendi-ajan-ekibini-kur-prompt.md',
+      name: 'kendi-ajan-ekibini-kur-prompt.md',
+      title: 'Kendi ajan ekibini kur'
+    }
+  },
+  {
     slug: 'motion-video',
     title: 'Nasıl Yaptık: "Bu Motion Videolar Aslında Video Değil"',
     sub: 'Kod → görünmez tarayıcı → 683 kare → MP4',
