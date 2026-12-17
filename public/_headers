@@ -72,3 +72,6 @@
 /okul-projeleri/siirde-hakikat/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
