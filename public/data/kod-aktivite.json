@@ -44658,6 +44658,15 @@
     "lines": 4
   },
   {
+    "repo": "income-vs-desires",
+    "hash": "e8efea694d",
+    "date": "2026-12-16T21:18:40+03:00",
+    "subject": "docs(readme): kurulum satırı en üstte Chrome Web Mağazası; geliştirme adımları \"Geliştirici kurulumu\" başlığıyla aşağıda",
+    "score": 30,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
     "repo": "wingwire-android",
     "hash": "a205abb27a",
     "date": "2026-12-16T21:52:39+03:00",
@@ -44755,5 +44764,1121 @@
     "score": 41,
     "is_merge": false,
     "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1fbdb093cc",
+    "date": "2026-12-17T00:26:34+03:00",
+    "subject": "kaynak: poster ve is tanimi",
+    "score": 48,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "2c605db03a",
+    "date": "2026-12-17T00:27:28+03:00",
+    "subject": "is tanimi: tek siir + canli kelime bulutu",
+    "score": 47,
+    "is_merge": false,
+    "lines": 31
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "776d47a708",
+    "date": "2026-12-17T00:28:00+03:00",
+    "subject": "is tanimi: YZ model karsilastirma bolumu",
+    "score": 45,
+    "is_merge": false,
+    "lines": 17
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "817b5276d2",
+    "date": "2026-12-17T00:34:18+03:00",
+    "subject": "ek-1: yayin, model matrisi, metafor, dorduncu siir",
+    "score": 45,
+    "is_merge": false,
+    "lines": 18
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4a5515282e",
+    "date": "2026-12-17T00:36:53+03:00",
+    "subject": "ek-2: siirler, tema, sure",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "f191752c6b",
+    "date": "2026-12-17T00:39:22+03:00",
+    "subject": "siir metinleri + yz betigi + ek-3",
+    "score": 59,
+    "is_merge": false,
+    "lines": 1057
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "d4af49c51d",
+    "date": "2026-12-17T00:44:39+03:00",
+    "subject": "ek-4: sure, siir kaydirma, yz dagilim",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "2e94e8b9eb",
+    "date": "2026-12-17T00:44:47+03:00",
+    "subject": "iskelet: sunum motoru, canli sunucu, kelime bulutu, mobil sayfa",
+    "score": 60,
+    "is_merge": false,
+    "lines": 7040
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e7f9ae5702",
+    "date": "2026-12-17T00:53:54+03:00",
+    "subject": "tunel: QUIC bu agda calismiyor, http2 zorla",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "69dafddcfe",
+    "date": "2026-12-17T00:55:14+03:00",
+    "subject": "ek-5: arkadas siiri",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3f7a082de2",
+    "date": "2026-12-17T00:56:12+03:00",
+    "subject": "ek-6: canli test bulgulari",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a403b795a7",
+    "date": "2026-12-17T01:09:41+03:00",
+    "subject": "EK-1..6: metafor, model matrisi/dagilim/dizeler, siir okuma sayfasi, 4. siir, yayin derlemesi, QR buyuk/kucuk, aktar.mjs",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3549
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e9220c5538",
+    "date": "2026-12-17T01:38:26+03:00",
+    "subject": "canli: tunel dogrulama 1.1.1.1, --temiz, QR buyuk/kucuk (EK-6), cin modelleri, testler, RAPOR, ekran goruntuleri",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1655
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3b597f9c70",
+    "date": "2026-12-17T01:42:36+03:00",
+    "subject": "EK-2: hizli mod (K / konusmaci dugmesi), plan sureleri hizli moda gore, gezinme testleri",
+    "score": 53,
+    "is_merge": false,
+    "lines": 181
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "cbaceca793",
+    "date": "2026-12-17T01:42:49+03:00",
+    "subject": "rapor: sure toplamlari",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "24c17ac82c",
+    "date": "2026-12-17T01:46:00+03:00",
+    "subject": "EK-4: sure hedefleri ~10 dk (SURE tablosu), hizli mod istege bagli",
+    "score": 51,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "81eca0a59d",
+    "date": "2026-12-17T01:49:12+03:00",
+    "subject": "EK-5: Kapak.tsx ayri dosya (tasarim taslagi icin), kapanista dort sair",
+    "score": 52,
+    "is_merge": false,
+    "lines": 141
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9801643eec",
+    "date": "2026-12-17T01:50:12+03:00",
+    "subject": "yz: tek kelime yerine derin analiz sorusu",
+    "score": 46,
+    "is_merge": false,
+    "lines": 23
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e8c091fcc1",
+    "date": "2026-12-17T01:50:17+03:00",
+    "subject": "ek-7: derin analiz ve degerlendirme",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "c344f13754",
+    "date": "2026-12-17T01:51:23+03:00",
+    "subject": "ek-8: okuma A",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "ce5fd3fd65",
+    "date": "2026-12-17T01:52:32+03:00",
+    "subject": "EK-6: buyuk QR %55 (594 px) ortada, QR/sayac olcum testi (araclar/qr-test.mjs)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 100
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "55db8dc42c",
+    "date": "2026-12-17T02:06:56+03:00",
+    "subject": "ek-9: arsiv animasyonu",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "62e0d0f3ff",
+    "date": "2026-12-17T02:14:55+03:00",
+    "subject": "ek-10: akis siir-insan-yz-hoca, 10 satir bolum",
+    "score": 47,
+    "is_merge": false,
+    "lines": 35
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "154045ce62",
+    "date": "2026-12-17T03:09:51+03:00",
+    "subject": "ek-10: sabit adres",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "7cdd6dc88e",
+    "date": "2026-12-17T08:03:55+03:00",
+    "subject": "ek-7..10 birlesik",
+    "score": 48,
+    "is_merge": false,
+    "lines": 40
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "262a1c3b45",
+    "date": "2026-12-17T08:09:34+03:00",
+    "subject": "yz: derin analizler + cin modelleri + degerlendirme",
+    "score": 60,
+    "is_merge": false,
+    "lines": 10576
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4644bd2b37",
+    "date": "2026-12-17T08:15:12+03:00",
+    "subject": "ek-11: fatih kara cercevesi",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "ddd544bbdc",
+    "date": "2026-12-17T08:15:41+03:00",
+    "subject": "EK-7/EK-10: derin analiz aktarimi (cikti-analiz, cin, degerlendirme), akis siir-insan-yz-hoca, oz kartlari, bulusma+alinti isisi, puan tablosu, uydurma avi",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1731
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6ffd6eb0bb",
+    "date": "2026-12-17T08:21:27+03:00",
+    "subject": "EK-8: okuma sayfasi taslak A (kagit yaklasir, mini harita, neredeyiz), analiz edilen bolum isareti, hoca yorumu; testler yeni akisa gore",
+    "score": 57,
+    "is_merge": false,
+    "lines": 607
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "b9d59b12f1",
+    "date": "2026-12-17T08:26:47+03:00",
+    "subject": "EK-10 sabit adres (DIS_ADRES/--adres, npm run etkinlik), degerlendirme v2 (dogrulanamayan), analiz slayt cilasi",
+    "score": 52,
+    "is_merge": false,
+    "lines": 132
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "834bf9867a",
+    "date": "2026-12-17T08:36:19+03:00",
+    "subject": "EK-9: arsiv metaforu yeniden (parcalar akar, blok sikisir, kesim noktasi, donmus arsiv, disarida kalanlar, internet hatti); benzer/internet metaforu derin analiz verisinden",
+    "score": 57,
+    "is_merge": false,
+    "lines": 609
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "48b0ffbe91",
+    "date": "2026-12-17T08:36:37+03:00",
+    "subject": "degerlendirme v2 (internetle dogrulanmis)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2993
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e3b0d9e209",
+    "date": "2026-12-17T08:36:44+03:00",
+    "subject": "testler: derin analiz bolum/tam kapsami, degerlendirme eslesmesi",
+    "score": 48,
+    "is_merge": false,
+    "lines": 41
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4d31847fbb",
+    "date": "2026-12-17T08:38:19+03:00",
+    "subject": "RAPOR: EK-7..10 akis, sabit adres, slayt listesi, dogrulama; baslat-canli sabit adresle",
+    "score": 52,
+    "is_merge": false,
+    "lines": 152
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "c09f201bdc",
+    "date": "2026-12-17T08:40:29+03:00",
+    "subject": "ek-12: mini harita kaydirma, sonraki dugmesi",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "50e661c085",
+    "date": "2026-12-17T08:42:44+03:00",
+    "subject": "EK-11: Fatih Kara cercevesi (kunye var, siir uzerine yazi yok); metaforda kunye internetten gelir, siir disarida kalir",
+    "score": 48,
+    "is_merge": false,
+    "lines": 47
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1c7ec109c5",
+    "date": "2026-12-17T08:44:09+03:00",
+    "subject": "ek-12'ye ek-13 eklendi",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "146f6c04e1",
+    "date": "2026-12-17T08:44:09+03:00",
+    "subject": "alinti dogrulama: noktalama farki uydurma degil (29 duzeltme) + ek-13",
+    "score": 54,
+    "is_merge": false,
+    "lines": 245
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9f47ff387c",
+    "date": "2026-12-17T08:45:42+03:00",
+    "subject": "EK-12: mini harita tikla/surukle, Onceki/Sonraki dugmeleri + N / Shift+ok, kagit ust/alt bantlarin arasinda (metin basligin arkasindan gecmez); gezinme testi",
+    "score": 53,
+    "is_merge": false,
+    "lines": 197
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e5623d8c8a",
+    "date": "2026-12-17T08:47:07+03:00",
+    "subject": "RAPOR: EK-11/12; metafor ekran goruntuleri guncel",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "86e0223e81",
+    "date": "2026-12-17T08:48:37+03:00",
+    "subject": "ek-14: uydurma yalniz dogrulanmis siniftan",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "12109e5576",
+    "date": "2026-12-17T08:49:52+03:00",
+    "subject": "EK-13: alinti esleme siki normallestirme (NFC, tr kucuk harf, noktalama/bosluk/tirnak yok sayilir); noktalama farki uydurma avinda gorunmez, isi haritasina girer; test",
+    "score": 50,
+    "is_merge": false,
+    "lines": 67
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "bced0171b9",
+    "date": "2026-12-17T08:54:49+03:00",
+    "subject": "EK-14: uydurma yalniz uydurma-final.json (sinif UYDURMA, gerekceli); hatali aktarim notr; dosya yokken 'Dogrulaniyor' ve puan tablosunda uydurma yok; test",
+    "score": 55,
+    "is_merge": false,
+    "lines": 312
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0e6762f8fa",
+    "date": "2026-12-17T08:55:02+03:00",
+    "subject": "RAPOR: EK-11 satiri EK-14 ile uyumlu",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "79a4c0535c",
+    "date": "2026-12-17T08:59:20+03:00",
+    "subject": "ek-15: hocanin cerceve basliklari",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "244b495dd4",
+    "date": "2026-12-17T08:59:26+03:00",
+    "subject": "ek-12'ye ek-15",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "e94fdb53df",
+    "date": "2026-12-17T09:01:04+03:00",
+    "subject": "EK-11/14 dogrulama: uydurma-final.json degerlendirme sanilmiyor; final maddeleri degerlendiricinin siir alanina gore (madakbolum/madak karismaz); cin/madak__, cin/keskin__ bolum analizi (v2 bolum degerlendirmesiyle) -> madak/keskin 6 model",
+    "score": 47,
+    "is_merge": false,
+    "lines": 32
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "51f9eb3280",
+    "date": "2026-12-17T09:01:32+03:00",
+    "subject": "ek-12'ye ek-16",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6897b6880f",
+    "date": "2026-12-17T09:01:32+03:00",
+    "subject": "ek-16: arsiv animasyonu hizlanan akis + GB/TB/PB",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a1f0054ab8",
+    "date": "2026-12-17T09:10:42+03:00",
+    "subject": "ek-17: tam model adlari, gorsel makine slayti, canli oncelik",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "f2761ff537",
+    "date": "2026-12-17T09:10:52+03:00",
+    "subject": "ek-15-17 birlesik",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9613c3b436",
+    "date": "2026-12-17T09:12:06+03:00",
+    "subject": "ek-18: adim cubugu kalkar",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "98ef79f1f3",
+    "date": "2026-12-17T09:13:05+03:00",
+    "subject": "ek-19: 1-3 kelime",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "48c8c19c2f",
+    "date": "2026-12-17T09:14:00+03:00",
+    "subject": "ek-20: min font kurali",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0616d9837d",
+    "date": "2026-12-17T09:14:12+03:00",
+    "subject": "EK-15: Cerceve slayti (Murat Narci basliklari birebir, nabiz/kesik cizgi), ana soru metaforda, kapanista 2 ve 3; EK-16: arsiv akisi canvas ile hizlanir, KB->PB sayaci + dolan cizgi, blok kapanir, 'analizi internette yok'",
+    "score": 57,
+    "is_merge": false,
+    "lines": 623
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a2cef9c224",
+    "date": "2026-12-17T09:14:33+03:00",
+    "subject": "veri: uydurma-final.json (personalassistant siniflandirmasi; canli worktree derlemesi icin)",
+    "score": 53,
+    "is_merge": false,
+    "lines": 171
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "55853309d4",
+    "date": "2026-12-17T09:15:43+03:00",
+    "subject": "ek-22: siir sonu bos ekran",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a50747107d",
+    "date": "2026-12-17T09:19:25+03:00",
+    "subject": "ek-23: fatih kara kunyesi",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "265d553715",
+    "date": "2026-12-17T09:19:52+03:00",
+    "subject": "EK-19: izleyici 1-3 kelime (ober tek oge, 4+ kelime 'En fazla 3 kelime', 40 karakter); soru metni her yerde; bulutta uzun ober yalniz kendisi kuculur; sahte-gonder ober ornekleri; test",
+    "score": 51,
+    "is_merge": false,
+    "lines": 104
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "70f30245bb",
+    "date": "2026-12-17T09:23:31+03:00",
+    "subject": "ek-24: etiket temizligi, puan duzlemi",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a6990b3e1e",
+    "date": "2026-12-17T09:23:42+03:00",
+    "subject": "EK-18: siir bolumlerinde 4 adimli kisim cubugu kaldirildi; etkilesim alt basligi 'Insanlarin yorumu · <siir>' (tutarli)",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "36dc2e0327",
+    "date": "2026-12-17T09:24:34+03:00",
+    "subject": "ek-25/26: duzlem animasyon sirasi, kapanis",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a051afd76e",
+    "date": "2026-12-17T09:26:25+03:00",
+    "subject": "ek-27: test verisi yok, sifirla",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3c4d91a198",
+    "date": "2026-12-17T09:26:39+03:00",
+    "subject": "EK-17.1: model adlari tam (Claude Sonnet 5, Claude Haiku 4.5, Claude Opus 5.5, Gemini 4 Neon, GPT, DeepSeek R1 8B, Qwen3 8B, GLM-4.7-Flash); MODELLER tek yerde (saglayici, calisma, dusunme, kimlik); kartta saglayici; konusmaci notunda tam liste",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1c96f6b7de",
+    "date": "2026-12-17T09:28:34+03:00",
+    "subject": "ek-28: tartisma bolumu",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "89c0593b77",
+    "date": "2026-12-17T09:28:45+03:00",
+    "subject": "ek-son",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "34ed1dfda2",
+    "date": "2026-12-17T09:29:50+03:00",
+    "subject": "EK-17.3: canli etkilesim hatasi duzeltildi (sayfa dogrudan etkilesim slaytinda acilinca/yenilenince etkin oturum bildirilmiyordu; telefonlar yanlis siire gonderiyordu); uctan uca canli-test (QR adresi, 4 kelime reddi, ober normalleşme, bulutta tek parca, gecikme, ayni cihaz 409, iki telefon)",
+    "score": 52,
+    "is_merge": false,
+    "lines": 124
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "55d03147fc",
+    "date": "2026-12-17T09:34:43+03:00",
+    "subject": "ek-28: kesin soru listesi",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "db6b512cce",
+    "date": "2026-12-17T09:35:28+03:00",
+    "subject": "kontrol listesi",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "a1feee21ab",
+    "date": "2026-12-17T09:40:02+03:00",
+    "subject": "kontrol 27",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "aec7a5818a",
+    "date": "2026-12-17T09:40:02+03:00",
+    "subject": "ek-29: acilis sorulari, sair tercihi, tek tek soru",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4143f14d8c",
+    "date": "2026-12-17T09:53:09+03:00",
+    "subject": "EK-20 (ilk tur): yazilar >=40 px (etiket >=32), oz tek model buyuk (64/54 px), puan D/B/U kare matris, bulusma 40 px + uzun siirde en cok alintilanan 10 satir, okuma 64/60/56 px, bulut koyu ton; font-denetim.mjs (4593 -> denetimde); EK-17.2: Yontem cizimli (sayfa -> model rozetleri -> 2x2 kosul, sayi veriden); MODELLER yalniz derin analizden",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1465
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "5c0327252c",
+    "date": "2026-12-17T10:00:30+03:00",
+    "subject": "fix(sohbet): oturum çağrıları sohbetin profilini taşır; gönderilmeyen mesaj kaybolmaz",
+    "score": 70,
+    "is_merge": false,
+    "lines": 3253
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6a90b9d868",
+    "date": "2026-12-17T10:06:15+03:00",
+    "subject": "docs(qa): siberguvenlik yayın öncesi kontrol telegram-resume (main...5c03272): GEÇER",
+    "score": 30,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9ce7ac180d",
+    "date": "2026-12-17T10:06:30+03:00",
+    "subject": "chore(release): 0.3.49 (versionCode 54) — Acil düzeltme: telefondan ajanlara mesaj gitmiyordu («Sohbet yeniden açılamadı»); gönderilmeyen mesaj artık kaybolmaz.",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "17771d610a",
+    "date": "2026-12-17T10:19:01+03:00",
+    "subject": "degerlendirme: opus+gpt dahil",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2488
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0085af8d57",
+    "date": "2026-12-17T10:20:13+03:00",
+    "subject": "EK-20 tamam: font-denetim 0 ihlal (119 adim); model/sair renkleri 4.5:1; uydurma avi sutun basina 2 madde (tamami konusmaci notunda), etiket cipleri 10; RAPOR EK-15..20",
+    "score": 56,
+    "is_merge": false,
+    "lines": 379
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "ea77c6f563",
+    "date": "2026-12-17T10:22:05+03:00",
+    "subject": "haberci sulu boya is tanimi",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "c6f6a745dc",
+    "date": "2026-12-17T10:23:06+03:00",
+    "subject": "kontrol 28-29",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "83266ad7f7",
+    "date": "2026-12-17T10:23:06+03:00",
+    "subject": "ek-30: timeline kesim noktasi",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "9fcddb042d",
+    "date": "2026-12-17T10:26:12+03:00",
+    "subject": "aktarim: degerlendirmede model adi '-yerel' eksiz (qwen3-8b, deepseek-r1-8b) eslesir; Madak/Keskin yine 8 model; uydurma-final anahtari ayni",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "cf4556d46d",
+    "date": "2026-12-17T10:31:20+03:00",
+    "subject": "EK-27: bos bulutta 'Ilk cevap bekleniyor…' (ornek veri yok), konusmaci tunelden acilinca yonetim dugmeleri pasif + yol; sifirla-test (konusmaci -> sunum 0,46 sn); EK-22: siir sonunda son dize pencerenin %62'sinde durur, metin ekrandan cikmaz; sigan siirde mini harita gizli",
+    "score": 50,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "2f9832242a",
+    "date": "2026-12-17T10:33:09+03:00",
+    "subject": "EK-23: Fatih Kara okumasinda sair adi ustte yok (siirin sonunda); kod/notlarda 'yayimlanmamis' kelimesi kalmadi; EK-26: kapanis cumlesi yer tutucusu kaldirildi, '...GELECEK]' yer tutucusu yok",
+    "score": 47,
+    "is_merge": false,
+    "lines": 29
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "5f63e592cc",
+    "date": "2026-12-17T10:37:20+03:00",
+    "subject": "EK-24.1: etiket <=3 kelime/30 karakter, parantez ici atilir, uzun/cumle rozet olmaz; font-denetim 0 ihlal; RAPOR: EK-21..27 durumu ve kalanlar (puan duzlemi yapilmadi)",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "0b84d805f2",
+    "date": "2026-12-17T10:44:40+03:00",
+    "subject": "ek-30: mart 2026",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6b0c779c15",
+    "date": "2026-12-17T10:48:12+03:00",
+    "subject": "kontrol 30",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "140f366fe3",
+    "date": "2026-12-17T10:48:12+03:00",
+    "subject": "ek-31: yontem bosluk + logolar",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "fcb419b681",
+    "date": "2026-12-17T10:49:15+03:00",
+    "subject": "ek-30b: zip kapanma ani",
+    "score": 42,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "68a9ba92e8",
+    "date": "2026-12-17T10:50:29+03:00",
+    "subject": "kontrol 31-32",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "44db9011f6",
+    "date": "2026-12-17T10:50:29+03:00",
+    "subject": "ek-32: okuma alt bar sade, baslik cakismasi",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "letmepost-selfhost",
+    "hash": "69463becdf",
+    "date": "2026-12-17T11:14:02+03:00",
+    "subject": "feat(accounts): API anahtarıyla hesap bağlama bileti + iki adımlı kaldırma (WingWire)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1507
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "258cdde8fe",
+    "date": "2026-12-17T11:14:12+03:00",
+    "subject": "feat(marketing): Hesaplar'dan hesap bağla / kaldır + paylaşım gönderim günlüğü (lmp-baglama)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2505
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3c9262431a",
+    "date": "2026-12-17T11:22:36+03:00",
+    "subject": "docs(qa): lmp-baglama siberguvenlik: ŞARTLI GEÇER (Ş1 letmepost kaldırma uçları açma ayarından bağımsız)",
+    "score": 31,
+    "is_merge": false,
+    "lines": 99
+  },
+  {
+    "repo": "letmepost-selfhost",
+    "hash": "a028225834",
+    "date": "2026-12-17T11:29:20+03:00",
+    "subject": "fix(accounts): API anahtarıyla kaldırma ayrı, varsayılan kapalı ayara bağlandı (siberguvenlik Ş1)",
+    "score": 63,
+    "is_merge": false,
+    "lines": 172
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bf18401dcb",
+    "date": "2026-12-17T11:29:30+03:00",
+    "subject": "fix(marketing): letmepost kaldırmayı kapalı döndürürse «Kaldırma letmepost’ta kapalı» (siberguvenlik Ş1)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 82
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2b19207710",
+    "date": "2026-12-17T11:30:07+03:00",
+    "subject": "docs(qa): lmp-baglama siberguvenlik Ş1 kapanışı (letmepost a028225, WingWire bf18401)",
+    "score": 29,
+    "is_merge": false,
+    "lines": 59
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "18125d46b6",
+    "date": "2026-12-17T11:34:19+03:00",
+    "subject": "docs(qa): lmp-baglama siberguvenlik 2. tur: GEÇER (Ş1 kapandı; letmepost a028225 DB'li 106/106, WingWire bf18401 64/64, tsc 0)",
+    "score": 30,
+    "is_merge": false,
+    "lines": 72
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "11361f1b42",
+    "date": "2026-12-17T11:34:40+03:00",
+    "subject": "merge: Marketing › Hesaplar'dan hesap bağla/kaldır + gönderim günlüğü (letmepost biletli bağlama)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "letmepost-selfhost",
+    "hash": "e987832b93",
+    "date": "2026-12-17T11:35:12+03:00",
+    "subject": "merge: feat/wingwire-baglama — WingWire'dan biletli hesap bağlama + iki adımlı kaldırma (siber GEÇER: wingwire-app-web docs/qa/lmp-baglama/SIBERGUVENLIK.md)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "da106625a1",
+    "date": "2026-12-17T11:59:05+03:00",
+    "subject": "acil son tur",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "4a373c2e28",
+    "date": "2026-12-17T12:02:05+03:00",
+    "subject": "ek-32: okuma alt bar ipuclari kalkti, yazisiz ok dugmeleri, kagit basliklarin altindan baslar, alt solma kenardan once",
+    "score": 48,
+    "is_merge": false,
+    "lines": 44
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "910f4385fb",
+    "date": "2026-12-17T12:05:15+03:00",
+    "subject": "ek-28: Tartisalim (Maciejewska alintisi + 5 soru tek tek), tesekkurden once",
+    "score": 54,
+    "is_merge": false,
+    "lines": 216
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "8460d507c7",
+    "date": "2026-12-17T12:06:14+03:00",
+    "subject": "acil-2 sulu boya",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "f5463b51ee",
+    "date": "2026-12-17T12:06:14+03:00",
+    "subject": "sulu boya lekeleri (haberci)",
+    "score": 52,
+    "is_merge": false,
+    "lines": 128
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "77750cd656",
+    "date": "2026-12-17T12:06:29+03:00",
+    "subject": "ek-29.2: siir sorusu 'Bu siir sizde hangi duygulari uyandirdi? 1-3 kelimeyle yazin.'",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "6c4b57f7a3",
+    "date": "2026-12-17T12:08:42+03:00",
+    "subject": "ek-31: slayt 3 sutun boslugu + model rozetlerinde sirket logolari (simple-icons CC0, yoksa bas harf dairesi)",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "154cf2e2c3",
+    "date": "2026-12-17T12:09:56+03:00",
+    "subject": "ek-31: logolar oz kartlari ve puan tablosunda da",
+    "score": 43,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "bdd18f5b8c",
+    "date": "2026-12-17T12:13:23+03:00",
+    "subject": "ek-30: arsiv alt cizgisi zaman cizelgesi (1990-bugun), imlec Mart 2026 kesiminde durur, sonrasi kesik",
+    "score": 51,
+    "is_merge": false,
+    "lines": 103
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "45e59302f7",
+    "date": "2026-12-17T12:15:36+03:00",
+    "subject": "ek-30b: zip ani (ezilme + basinc halkasi + fermuar + .zip)",
+    "score": 50,
+    "is_merge": false,
+    "lines": 66
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "1284b5e680",
+    "date": "2026-12-17T12:21:02+03:00",
+    "subject": "rapor 11: acil son tur durumu, font denetimi 0 ihlal (38 slayt)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 19
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "d20c523b19",
+    "date": "2026-12-17T12:25:04+03:00",
+    "subject": "canli: sunum baska bilgisayardan (dis adres) acilinca aktif siir bildirilebilsin",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "3d2b892c1f",
+    "date": "2026-12-17T12:29:45+03:00",
+    "subject": "rakamlar lining (10 io gibi gorunuyordu)",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "24da251e3d",
+    "date": "2026-12-17T12:41:46+03:00",
+    "subject": "ek: puan duzlemi tek is",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "99b82ccaa8",
+    "date": "2026-12-17T12:47:52+03:00",
+    "subject": "hocanin sorulari: Baslarken (2 soru) + sair sorusu, yazi olarak",
+    "score": 46,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "dc437f9b96",
+    "date": "2026-12-17T12:48:13+03:00",
+    "subject": "puan duzlemi: her siirde tablodan sonra ek slayt (EK-24 m2, EK-25)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 112
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "8c430bff30",
+    "date": "2026-12-17T15:21:45+03:00",
+    "subject": "etkinlik bulut sonuclari kaydedildi",
+    "score": 37,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "48ee876de6",
+    "date": "2026-12-17T16:34:41+03:00",
+    "subject": "docs: Kitabe web sitesi ortak ürün gerçekleri (pm-kitabe)",
+    "score": 33,
+    "is_merge": false,
+    "lines": 44
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "2d84f98518",
+    "date": "2026-12-17T16:35:53+03:00",
+    "subject": "docs: web sürümü kararı (tek site = SEO sayfaları + tarayıcıda uygulama, girişsiz)",
+    "score": 26,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "9f9de014d7",
+    "date": "2026-12-17T16:38:59+03:00",
+    "subject": "docs: pm-hamaratlabs danışma cevabı ve altyapı gerçekleri",
+    "score": 34,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "c92a681d8a",
+    "date": "2026-12-17T17:06:00+03:00",
+    "subject": "docs(seo): SEO/GEO site planı, anahtar kelimeler, sayfa türleri (seo profili)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 1927
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "e15bec169e",
+    "date": "2026-12-17T17:06:36+03:00",
+    "subject": "docs: alan adı kararı kitabe.hamaratlabs.com (Yusuf)",
+    "score": 25,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e41a4c6531",
+    "date": "2026-12-17T17:12:59+03:00",
+    "subject": "feat(rehber): «Nereden alınır» rehberleri tıkla-yap biçiminde (tek kaynak shared/rehber.ts)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1898
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d1eada1628",
+    "date": "2026-12-17T17:17:40+03:00",
+    "subject": "docs(qa): tikla-yap siberguvenlik yayın öncesi kontrol: GEÇER",
+    "score": 30,
+    "is_merge": false,
+    "lines": 64
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b1bf66741e",
+    "date": "2026-12-17T17:18:00+03:00",
+    "subject": "merge: «Nereden alınır» rehberleri tıkla-yap biçiminde (tek kaynak shared/rehber.ts)",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   }
 ]
