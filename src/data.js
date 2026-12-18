@@ -300,13 +300,14 @@ export const INSPIRATION = [
 export const SCHOOL_PROJECTS = [
   {
     name: 'Şiirde Hakikat, Zekâda Yapaylık',
-    lead: 'ÖzÜ Edebiyat ve Yapay Zekâ Kulübü ortak etkinliği (17 Aralık 2026): dört şiir, sekiz yapay zekâ modeli, canlı izleyici kelime bulutu ve modellerin derin analizleri.',
-    image: { src: asset('/okul-projeleri-screens/siirde-hakikat-720.webp'), srcSet: `${asset('/okul-projeleri-screens/siirde-hakikat-720.webp')} 720w, ${asset('/okul-projeleri-screens/siirde-hakikat-1200.webp')} 1200w`, width: 1200, height: 750, alt: 'Sunumun kapağı: "Şiirde Hakikat, Zekâda Yapaylık" başlığı altında Didem Madak, Birhan Keskin ve Nilgün Marmara portreleri, 17 Aralık 13:00' },
+    lead: 'ÖzÜ Edebiyat ve Yapay Zekâ Kulübü ortak etkinliği (17 Aralık 2026): dört şiir, salonun kelime bulutu ve sekiz yapay zekâ modelinin okuması. Fotoğraflar, sunum ve araştırma tek yazıda.',
+    image: { src: asset('/okul-projeleri-screens/siirde-hakikat-salon-720.webp'), srcSet: `${asset('/okul-projeleri-screens/siirde-hakikat-salon-720.webp')} 720w, ${asset('/okul-projeleri-screens/siirde-hakikat-salon-1200.webp')} 1200w`, width: 1200, height: 750, alt: 'ÖzÜ B27 salonu: perdede "Şiirde Hakikat, Zekâda Yapaylık" kapak slaytı, solda mikrofonla konuşan Murat Narcı, sahnede Yusuf Hamarat' },
     links: [
-      // Statik sunum: public/okul-projeleri/siirde-hakikat/ (Projeler/siirde-hakikat-sunum kaynak/yayin/sunum kopyası).
-      // Analizler: .../analizler/ (workspace/siirde-hakikat/analizler-yap.mjs ile üretilir). İkisi de noindex, sitemap'te yok.
-      { label: 'Sunum', url: '/okul-projeleri/siirde-hakikat/' },
-      { label: 'Analizler', url: '/okul-projeleri/siirde-hakikat/analizler/' }
+      // Yazı sayfası (fotoğraflar, gömülü sunum, araştırma): public/okul-projeleri/siirde-hakikat/index.html.
+      // Sunum .../sunum/ (Projeler/siirde-hakikat-sunum kaynak/yayin/sunum kopyası), analizler .../analizler/
+      // (workspace/siirde-hakikat/analizler-yap.mjs ile üretilir). Hepsi noindex, sitemap'te yok.
+      { label: 'Yazıyı oku', url: '/okul-projeleri/siirde-hakikat/' },
+      { label: 'Sunum', url: '/okul-projeleri/siirde-hakikat/sunum/' }
     ]
   },
   {

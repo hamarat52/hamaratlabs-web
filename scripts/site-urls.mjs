@@ -39,7 +39,7 @@ export async function loadSiteData() {
 }
 
 // Okul Projeleri'nde kartı olup arama motorlarına kapalı statik klasörler (noindex: sayfa meta + public/_headers).
-// siirde-hakikat: sunum + analizler; şiirlerin tam metni ve modellerin doğrulanmamış iddiaları var (2026-12-17).
+// siirde-hakikat: yazı + sunum + analizler; şiirlerin tam metni ve modellerin doğrulanmamış iddiaları var (2026-12-17, yazı 2026-12-18).
 const SCHOOL_NOINDEX = new Set(['siirde-hakikat']);
 
 // { spa: React rotaları (ön-render edilir), files: public/ veya CI'dan gelen statik sayfalar }
