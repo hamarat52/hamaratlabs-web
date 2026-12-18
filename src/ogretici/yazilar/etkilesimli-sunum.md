@@ -4,6 +4,8 @@
 
 ::figure kapak
 
+Sunumun kendisi yayında, tıklayıp ok tuşlarıyla baştan sona gezebilirsin: [Şiirde Hakikat, Zekâda Yapaylık sunumunu aç ↗](https://hamaratlabs.com/okul-projeleri/siirde-hakikat/)
+
 ### Sunumun üç ekranı
 
 1. **Sunum ekranı.** Projeksiyona yansıyan, tam ekran, adım adım ilerleyen slaytlar. Ok tuşuna her bastığımda bir sonraki adım geliyor. Her slaytın kendi animasyonu var ve animasyon süs için değil, bir şey anlatmak için var.
@@ -11,6 +13,8 @@
 3. **Kontrolcü ekranı.** Asıl en çok işime yarayan kısım bu. Sunumu yaparken tahtada sunum açık, benim bilgisayarımda kontrolcü açık. İkisi senkron çalışıyor.
 
 ::figure etkilesim
+
+::figure bulut
 
 ### Kontrolcü ekranında ne var
 
@@ -65,4 +69,4 @@ Dosyayı iki farklı konuyla denedik: 7. sınıflara "Güneş sistemi ve ölçek
 
 ::prompt
 
-Bu sunumun yayındaki hâline buradan bakabilirsin: hamaratlabs.com/okul-projeleri/siirde-hakikat
+Bu sunumun yayındaki hâline buradan bakabilirsin: [Şiirde Hakikat, Zekâda Yapaylık sunumunu aç ↗](https://hamaratlabs.com/okul-projeleri/siirde-hakikat/)

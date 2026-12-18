@@ -22,7 +22,7 @@ Ben de onları kendi hallerine bırakıp yatıyorum. Bir şey takılırsa ya da 
 1. **Ajan çatısı: Hermes Agent.** Nous Research'ün geliştirdiği bir ajan çatısı. Bana en çok yarayan dört özelliği var: kalıcı hafıza, işi yaptıkça biriken "skill" (yöntem) dosyaları, her uzman için ayrı profil ve zamanlanmış işler. Telegram gibi mesaj uygulamalarına da bağlanabiliyor. Her ajanın bir `SOUL.md` dosyası var: görevi, üslubu ve asla yapmayacağı işler orada yazılı.
 2. **Ortak hafıza: Obsidian kasası.** Kararlar, proje notları ve "öğrendiklerim" dosyaları düz Markdown olarak burada duruyor. Bir ajan bir hata yapıp ders çıkarınca o dersi buraya yazıyor, böylece diğer ajanlar aynı hatayı tekrarlamıyor.
 3. **Uzmanlar ve iş dağıtımı.** Basit işleri asistan kendisi yapıyor. Uzmanlık isteyen işi doğru ajana devrediyor: video işini video ajanına, web işini web ajanına veriyor. Sonucu da kendisi kontrol ediyor. "Bitti" demeden önce dosyayı açıp gerçekten çalıştığını doğrulaması bir kural.
-4. **Kontrol: Telegram ve WingWire.** Ajanlarla günlük yazışmayı Telegram'dan yapıyorum; Telegram'da ajan yalnız mesaj atıyor, arama yapmıyor. Sesli arama, geliştirdiğim Android uygulaması WingWire'ın bir özelliği: sohbet ediyorum, onay bekleyen işleri tek dokunuşla onaylıyorum, gerekirse ajan beni arıyor. Uygulama henüz herkese açık değil, geliştirme aşamasında; ayrıntıları WingWire sayfasında: hamaratlabs.com/wingwire
+4. **Kontrol: Telegram ve WingWire.** Ajanlarla günlük yazışmayı Telegram'dan yapıyorum; Telegram'da ajan yalnız mesaj atıyor, arama yapmıyor. Sesli arama, geliştirdiğim Android uygulaması WingWire'ın bir özelliği: sohbet ediyorum, onay bekleyen işleri tek dokunuşla onaylıyorum, gerekirse ajan beni arıyor. Uygulama henüz herkese açık değil, geliştirme aşamasında; ayrıntıları [WingWire sayfasında](/wingwire)
 
 ::figure hizmetler
 
@@ -46,5 +46,5 @@ Aşağıdaki prompt'u kopyalayıp bilgisayarında çalışan bir kodlama ajanın
 ### Bağlantılar
 
 - Hermes Agent belgeleri: hermes-agent.nousresearch.com/docs
-- WingWire: hamaratlabs.com/wingwire
+- WingWire: [hamaratlabs.com/wingwire](/wingwire)
 - Obsidian: obsidian.md

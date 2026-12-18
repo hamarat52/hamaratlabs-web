@@ -14,12 +14,24 @@ const BODIES = Object.fromEntries(
 );
 
 // ---------- Küçük markdown okuyucu: yalnız yazılarda kullanılan biçimler ----------
-// **kalın**, `kod`, # başlık, ### ara başlık, 1. / - listeler, --- çizgi, ::figure <ad>, ::prompt
+// **kalın**, `kod`, [metin](adres), # başlık, ### ara başlık, 1. / - listeler, --- çizgi, ::figure <ad>, ::prompt
 function inline(text, keyBase = 'i') {
-  return text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).map((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\))/g).map((part, i) => {
     const key = `${keyBase}-${i}`;
     if (part.startsWith('**') && part.endsWith('**')) return <strong key={key}>{part.slice(2, -2)}</strong>;
     if (part.startsWith('`') && part.endsWith('`')) return <code key={key}>{part.slice(1, -1)}</code>;
+    const lm = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (lm) {
+      const [, label, href] = lm;
+      if (href.startsWith('/')) return <Link key={key} to={href} className="ogr__link">{label}</Link>;
+      if (/^https?:\/\//.test(href))
+        return (
+          <a key={key} href={href} className="ogr__link" target="_blank" rel="noopener noreferrer">
+            {label}
+          </a>
+        );
+      return label;
+    }
     return part;
   });
 }
@@ -111,6 +123,52 @@ function Img({ item, eager = false }) {
 
 function Figure({ fig, first }) {
   if (!fig) return null;
+  if (fig.type === 'video')
+    return (
+      <figure className="ogr__fig ogr__fig--wide">
+        <video
+          ref={v => {
+            if (!v || v.dataset.hazir) return;
+            v.dataset.hazir = '1';
+            v.muted = true;
+            const oynat = () => v.play().catch(() => {});
+            if ('IntersectionObserver' in window) {
+              new IntersectionObserver(([e]) => (e.isIntersecting ? oynat() : v.pause()), { threshold: 0.25 }).observe(v);
+            } else oynat();
+          }}
+          className="ogr__video"
+          src={asset(fig.src)}
+          poster={fig.poster ? asset(fig.poster) : undefined}
+          width={fig.width}
+          height={fig.height}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label={fig.alt}
+        />
+        {fig.caption && <figcaption>{fig.caption}</figcaption>}
+      </figure>
+    );
+  if (fig.type === 'demos')
+    return (
+      <figure className="ogr__fig ogr__fig--wide">
+        <div className="ogr__demos">
+          {fig.items.map(it => (
+            <a key={it.href} className="ogr__demo" href={asset(it.href)} target="_blank" rel="noopener">
+              <img src={asset(it.img)} alt={it.alt} width={it.width} height={it.height} loading="lazy" decoding="async" />
+              <span className="ogr__demo-text">
+                <strong>{it.title}</strong>
+                <span className="muted">{it.desc}</span>
+                <span className="ogr__demo-cta mono">Sunumu aç ↗</span>
+              </span>
+            </a>
+          ))}
+        </div>
+        {fig.caption && <figcaption>{fig.caption}</figcaption>}
+      </figure>
+    );
   if (fig.type === 'compare')
     return (
       <figure className="ogr__fig ogr__fig--wide">
