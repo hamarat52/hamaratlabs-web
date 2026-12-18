@@ -44901,6 +44901,15 @@
     "lines": 4
   },
   {
+    "repo": "income-vs-desires",
+    "hash": "9015c819db",
+    "date": "2026-12-17T01:43:46+03:00",
+    "subject": "release(0.1.2): tek seferlik mağaza yorumu daveti, panel başlığı \"Income vs Desires\", açıklamada \"(IncomeVsDesires)\"",
+    "score": 57,
+    "is_merge": false,
+    "lines": 628
+  },
+  {
     "repo": "siirde-hakikat-sunum",
     "hash": "24c17ac82c",
     "date": "2026-12-17T01:46:00+03:00",
@@ -44908,6 +44917,15 @@
     "score": 51,
     "is_merge": false,
     "lines": 100
+  },
+  {
+    "repo": "income-vs-desires",
+    "hash": "4d85472ea7",
+    "date": "2026-12-17T01:46:36+03:00",
+    "subject": "fix(0.1.2): araç çubuğu ipucu ve Giderler sekme başlığı \"Income vs Desires\"",
+    "score": 55,
+    "is_merge": false,
+    "lines": 15
   },
   {
     "repo": "siirde-hakikat-sunum",
@@ -45876,6 +45894,267 @@
     "repo": "wingwire-app-web",
     "hash": "b1bf66741e",
     "date": "2026-12-17T17:18:00+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "2dab35f308",
+    "date": "2026-12-18T15:49:27+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3365
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "8fce956d99",
+    "date": "2026-12-18T15:55:53+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 121
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "d7dfd3f412",
+    "date": "2026-12-18T16:03:52+03:00",
+    "subject": "",
+    "score": 26,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1cf11884ea",
+    "date": "2026-12-18T16:49:25+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2843
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c1adbdeabd",
+    "date": "2026-12-18T16:57:46+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 79
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "758cf0945e",
+    "date": "2026-12-18T17:07:10+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 621
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "9c17eb0fad",
+    "date": "2026-12-18T17:07:44+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 61
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "062e1f24e8",
+    "date": "2026-12-18T17:08:26+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "ce4c1c65d9",
+    "date": "2026-12-18T17:11:41+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 116
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "74abca48cd",
+    "date": "2026-12-18T17:11:59+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "80d72ff5de",
+    "date": "2026-12-18T17:25:12+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "56df342dc7",
+    "date": "2026-12-18T17:39:15+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 806
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6d914ed842",
+    "date": "2026-12-18T17:40:09+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 81
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cd6a7fb4fd",
+    "date": "2026-12-18T17:45:19+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 55
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6ec7048d47",
+    "date": "2026-12-18T17:45:38+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "65e51702a0",
+    "date": "2026-12-18T17:53:10+03:00",
+    "subject": "",
+    "score": 26,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7484c82f51",
+    "date": "2026-12-18T21:08:43+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1927
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "be1f575919",
+    "date": "2026-12-18T21:13:00+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "8ffc82d762",
+    "date": "2026-12-18T21:13:15+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4d4ca29aaa",
+    "date": "2026-12-18T21:52:03+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 623
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6c2f2f3660",
+    "date": "2026-12-18T22:07:16+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 45
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4627f8774f",
+    "date": "2026-12-18T22:07:32+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d55b982866",
+    "date": "2026-12-18T22:44:44+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2836
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "14d2b5cdbe",
+    "date": "2026-12-18T22:53:15+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 105
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "97f1953a5a",
+    "date": "2026-12-18T23:23:52+03:00",
+    "subject": "",
+    "score": 69,
+    "is_merge": false,
+    "lines": 1138
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "242f7fa251",
+    "date": "2026-12-18T23:29:50+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 289
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d4052c326c",
+    "date": "2026-12-18T23:40:40+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 158
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "89f28e8333",
+    "date": "2026-12-18T23:43:55+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 244
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8296db6d5b",
+    "date": "2026-12-18T23:44:06+03:00",
     "subject": "",
     "score": 50,
     "is_merge": true,
