@@ -43,23 +43,85 @@ export const POSTS = [
       },
       metafor: {
         type: 'video',
-        src: '/ogretici/etkilesimli-sunum/klip/siir-metafor.mp4',
-        poster: '/ogretici/etkilesimli-sunum/klip/siir-metafor.jpg',
+        src: '/ogretici/etkilesimli-sunum/klip/siir-yontem.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/siir-yontem.jpg',
         width: 1280,
         height: 720,
-        alt: 'Metafor slaytı adım adım: zaman çizgisi, KB\'den PB\'ye tırmanan sayaç, eğitim kesim noktası ve internete bağlı arama kutuları.',
-        caption: 'Gerçek sunumdan kayıt: her tıklamada bir adım. İnternetin arşivlenmesi ve eğitim kesim noktası.'
+        alt: '"Aynı şiire iki bakış" slaytı adım adım: model rozetleri dizilir, koşul ızgarası açılır; ardından "Yapay zekâ, internetin arşivlenmiş hâli gibidir" metaforu başlar.',
+        caption: 'Gerçek sunumdan, her tıklamada bir adım: modeller ve koşullar dizilir, sonra internetin arşivlenmesi metaforu başlar.'
+      },
+      okuma: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/siir-okuma.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/siir-okuma.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Şiir okuma sayfası: kâğıt ekrana yaklaşır, Didem Madak\'ın Ah\'lar Ağacı şiiri yavaşça kayar, sağda mini harita ilerler.',
+        caption: 'Şiir okuma sayfası: kâğıt yaklaşır, şiir konuşmacının hızında kayar.'
+      },
+      modeller: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/siir-modeller.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/siir-modeller.jpg',
+        width: 1280,
+        height: 720,
+        alt: '"Modeller ne okudu?" slaytı: her tıklamada bir yapay zekâ modelinin aynı şiir için yazdığı yorumun özü açılır.',
+        caption: '"Modeller ne okudu?": her tıklamada bir modelin aynı şiirden ne anladığı açılıyor.'
       },
       bulut: {
-        type: 'video',
-        src: '/ogretici/etkilesimli-sunum/klip/siir-bulut.mp4',
-        poster: '/ogretici/etkilesimli-sunum/klip/siir-bulut.jpg',
-        width: 1280,
-        height: 720,
-        alt: 'İzleyicilerin yazdığı kelimelerden oluşan kelime bulutu: çocukluk, dil, hasret, melankoli, özlem, hüzün; ardından modellerin aynı şiiri nasıl okuduğu slaytı.',
-        caption: 'Etkinlikte gelen gerçek cevaplar: 12 kişi şiir için 1-3 kelime yazdı, bulut kendini yeniden dizdi. Sonraki slaytta aynı şiiri 8 yapay zekâ modeli okuyor.'
+        type: 'image',
+        src: '/ogretici/etkilesimli-sunum/slayt-bulut.jpg',
+        width: 1600,
+        height: 900,
+        alt: 'İzleyicilerin yazdığı kelimelerden oluşan kelime bulutu: çocukluk, dil, hasret, melankoli, özlem, hüzün.',
+        caption: 'Etkinlikte gelen gerçek cevaplar: 12 kişi şiir için 1-3 kelime yazdı.'
       },
       testfen: {
+        type: 'demos',
+        items: [
+          { href: '/ogretici/etkilesimli-sunum/ornek/fen/', img: '/ogretici/etkilesimli-sunum/klip/fen-tahmin-gercek.jpg', width: 1280, height: 720, alt: 'Fen sunumu: öğrenci tahminlerinin dağılımı ve gerçek değer 23,6 m çizgisi.', title: '7. sınıf: Güneş sistemi ve ölçek', desc: '11 slayt. Kelime bulutu, tahmin dağılımı, ölçekli uzay yolculuğu.' },
+          { href: '/ogretici/etkilesimli-sunum/ornek/esnaf/', img: '/ogretici/etkilesimli-sunum/klip/esnaf-oylama.jpg', width: 1280, height: 720, alt: 'Esnaf sunumu: "Instagram\'da en son ne zaman paylaşım yaptınız?" oylama çubukları.', title: 'Esnaf eğitimi: Instagram\'da yerel işletme', desc: '14 slayt. Kelime bulutu, oylama, Hasan Usta\'nın hikâyesi.' },
+          { href: 'https://hamaratlabs.com/okul-projeleri/siirde-hakikat/', img: '/ogretici/etkilesimli-sunum/slayt-1.jpg', width: 1600, height: 900, alt: 'Şiirde Hakikat sunumunun kapağı.', title: 'Şiirde Hakikat, Zekâda Yapaylık', desc: 'Okulda yapılan asıl sunum, 40 slayt, etkinlikteki gerçek cevaplarla.' }
+        ],
+        caption: 'Yeni sekmede açılır. Ok tuşu ya da dokunarak ilerle. Örneklerde S tuşu (ya da üstteki düğme) kontrolcü ekranını açar: oradan ileri-geri git, süreyi başlat, cevap sil ya da ekle, sunum anında değişsin. Örneklerdeki cevaplar temsili.'
+      },
+      fenklip: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/fen-yolculuk.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/fen-yolculuk.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Fen sunumu: ekranda 1 piksel 1 milimetre; futbol topu Güneş\'ten 23,6 m\'deki Dünya\'ya, oradan Jüpiter\'e kamera yolculuğu.',
+        caption: 'Fen sunumu: 1 piksel = 1 milimetre. Futbol topu Güneş\'ten Dünya\'ya ve Jüpiter\'e yolculuk.'
+      },
+      fentahmin: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/fen-tahmin-gercek.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/fen-tahmin-gercek.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Öğrenci tahminleri sütunlara düşer, ardından gerçek değer 23,6 m çizgisi iner; en yakın tahmin ve ortanca yazılır.',
+        caption: 'Sonuç anı: öğrencilerin tahminleri gerçek cevapla karşılaşıyor (cevaplar temsili).'
+      },
+      esnafklip: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/esnaf-vitrin.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/esnaf-vitrin.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Esnaf sunumu: tabela zincirleriyle iner, kepenk kalkar, 9 fotoğraf karosu dolar.',
+        caption: 'Esnaf sunumu: tabela iner, kepenk kalkar, vitrin dolar.'
+      },
+      esnafoy: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/esnaf-oylama.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/esnaf-oylama.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Oylama çubukları oy geldikçe büyür; en yüksek çubuk kırmızı olur, 32 kişi oy verdi.',
+        caption: 'Sonuç anı: esnafın oyları geldikçe çubuklar büyüyor (cevaplar temsili).'
+      },
+      testfenEski: {
         type: 'image',
         src: '/ogretici/etkilesimli-sunum/test-fen.jpg',
         width: 1600,
