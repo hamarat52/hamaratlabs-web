@@ -67,7 +67,7 @@
 /okul-projeleri/ricambio/*
   X-Robots-Tag: noindex, nofollow
 
-# Şiirde Hakikat, Zekâda Yapaylık (sunum + analizler): Okul Projeleri'nde kartı var ama arama sonuçlarına girmez
+# Şiirde Hakikat, Zekâda Yapaylık (yazı + sunum/ + analizler/): Okul Projeleri'nde kartı var ama arama sonuçlarına girmez
 # (şiirlerin tam metni ve modellerin doğrulanmamış iddiaları içerir). Sitemap'te yok (scripts/site-urls.mjs).
 # Sunum varlık adları sürümsüz: tarayıcı her açılışta sorsun (değişmediyse 304).
 /okul-projeleri/siirde-hakikat
@@ -78,3 +78,7 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer
+# Sunum yazı sayfasına iframe ile gömülür: yalnız aynı kökenden çerçeveye izin (DENY kalkar, frame-ancestors 'self').
+/okul-projeleri/siirde-hakikat/sunum/*
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors 'self'

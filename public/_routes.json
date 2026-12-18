@@ -17,8 +17,9 @@
     "/okul-projeleri/fibi/sunum/varliklar/*",
     "/okul-projeleri/fibi/sunum/pazarlama/*",
     "/okul-projeleri/fibi/sunum/maskot/*",
-    "/okul-projeleri/siirde-hakikat/varliklar/*",
-    "/okul-projeleri/siirde-hakikat/gorsel/*",
+    "/okul-projeleri/siirde-hakikat/sunum/varliklar/*",
+    "/okul-projeleri/siirde-hakikat/sunum/gorsel/*",
+    "/okul-projeleri/siirde-hakikat/foto/*",
     "/titimer-screens/*",
     "/favicon.svg",
     "/og-image.png"
