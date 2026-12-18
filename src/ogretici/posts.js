@@ -7,6 +7,74 @@
 
 export const POSTS = [
   {
+    slug: 'etkilesimli-sunum',
+    title: 'Program Açmadan Etkileşimli Sunum',
+    sub: 'QR ile canlı kelime bulutu, senkron kontrolcü ekranı ve önce soru soran sunum skill\'i',
+    description:
+      'Şiirde Hakikat sunumunu PowerPoint açmadan, tarayıcıda çalışan bir web sayfası olarak hazırladım. İzleyici QR ile katılıyor, ben kontrolcü ekranından yönetiyorum. Kendi konuna kurman için skill dosyası.',
+    kind: 'NASIL YAPTIK',
+    date: 'ARALIK 2026',
+    cover: '/ogretici/etkilesimli-sunum/slayt-1.jpg',
+    instagram: 'https://www.instagram.com/reel/DhF6dFuBUT8/',
+    figures: {
+      kapak: {
+        type: 'image',
+        src: '/ogretici/etkilesimli-sunum/slayt-1.jpg',
+        width: 1600,
+        height: 900,
+        alt: 'Sunumun kapağı: "Şiirde Hakikat, Zekâda Yapaylık" başlığı altında Didem Madak, Birhan Keskin ve Nilgün Marmara portreleri.',
+        caption: 'Sunum ekranı: tarayıcıda açılan 1920×1080 sahne.'
+      },
+      etkilesim: {
+        type: 'compare',
+        items: [
+          { src: '/ogretici/etkilesimli-sunum/izleyici.jpg', width: 720, height: 1558, alt: 'İzleyicinin telefonunda açılan sayfa: tek soru ve kelime yazma kutusu.', caption: 'İzleyici sayfası (telefon)' },
+          { src: '/ogretici/etkilesimli-sunum/reel-kontrolcu.jpg', width: 720, height: 1280, alt: 'Videodan kare: kontrolcü ekranında geçen süre ve gelen kelimeler.', caption: 'Videodan: kontrolcüde gelen kelimeler' }
+        ],
+        caption: 'İzleyici QR\'ı okutur, kelimesini yazar; kelime sunum ekranına ve kontrolcüye aynı anda düşer.'
+      },
+      kontrolcu: {
+        type: 'image',
+        src: '/ogretici/etkilesimli-sunum/konusmaci.jpg',
+        width: 1600,
+        height: 900,
+        alt: 'Kontrolcü ekranı: süre sayacı, şu anki ve sonraki slayt önizlemesi, konuşmacı notu ve canlı kelime paneli.',
+        caption: 'Kontrolcü ekranı: süre, şimdiki/sonraki slayt, not ve canlı panel.'
+      },
+      metafor: {
+        type: 'image',
+        src: '/ogretici/etkilesimli-sunum/slayt-4-4.jpg',
+        width: 1600,
+        height: 900,
+        alt: 'Metafor slaytı: "Yapay zekâ, internetin arşivlenmiş hâli gibidir"; zaman çizgisi ve eğitim kesim noktası.',
+        caption: 'Anlatan animasyon: internetin arşivlenmesi ve eğitim kesim noktası.'
+      },
+      testfen: {
+        type: 'image',
+        src: '/ogretici/etkilesimli-sunum/test-fen.jpg',
+        width: 1600,
+        height: 1586,
+        alt: 'Test 1, 7. sınıf fen dersi: koyu zeminde el çizimi slaytlar; futbol topu Güneş, öğrenci tahminlerinin çubuk grafiği, ölçekli uzaklık yolculuğu.',
+        caption: 'Test 1: 7. sınıf "Güneş sistemi ve ölçek" (11 slayt, adım adım).'
+      },
+      testesnaf: {
+        type: 'image',
+        src: '/ogretici/etkilesimli-sunum/test-esnaf.jpg',
+        width: 1600,
+        height: 986,
+        alt: 'Test 2, esnaf eğitimi: krem zeminde yeşil dükkân tentesi, profil kontrol listesi, oylama çubukları ve çetele defteri.',
+        caption: 'Test 2: belediye esnaf eğitimi "Instagram\'da yerel işletme" (14 slayt).'
+      }
+    },
+    prompt: {
+      file: '/ogretici/etkilesimli-sunum/etkilesimli-sunum-skill.md',
+      name: 'etkilesimli-sunum-skill.md',
+      title: 'Etkileşimli sunum skill\'i',
+      zip: '/ogretici/etkilesimli-sunum/etkilesimli-sunum-skill.zip',
+      cta: 'Skill dosyası'
+    }
+  },
+  {
     slug: 'gece-ajanlar',
     title: "Gece 1'de Ben Yatıyorum, Ajanlarım Çalışıyor",
     sub: 'Hermes Agent + Obsidian + WingWire: kendi AI ajan ekibim ve kurulum prompt\'u',

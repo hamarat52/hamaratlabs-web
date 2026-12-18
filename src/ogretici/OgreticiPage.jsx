@@ -180,6 +180,11 @@ function PromptBox({ prompt }) {
           <a className="ogr__btn ogr__btn--ghost" href={asset(prompt.file)} download={prompt.name}>
             .md indir ↓
           </a>
+          {prompt.zip && (
+            <a className="ogr__btn ogr__btn--ghost" href={asset(prompt.zip)} download>
+              Skill klasörü .zip ↓
+            </a>
+          )}
         </div>
       </div>
       <pre className="ogr__code" tabIndex={0}>
@@ -233,7 +238,7 @@ function Post({ post }) {
           <InstagramCta href={post.instagram} />
           {post.prompt && (
             <a className="ogr__btn ogr__btn--line" href="#agent-prompt">
-              Agent prompt'u <span aria-hidden="true">↓</span>
+              {post.prompt.cta || "Agent prompt'u"} <span aria-hidden="true">↓</span>
             </a>
           )}
         </div>
