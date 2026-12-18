@@ -32,6 +32,12 @@ Yapay zekâ ile animasyon yaparken en büyük fark nasıl tarif ettiğinde. "Ba�
 
 ::figure metafor
 
+Aynı fikir okuma sayfasında da var: şiir ekranda bir kâğıt gibi yaklaşıyor ve ben konuşurken kendi hızımda kayıyor. Yapay zekâ bölümünde ise her tıklamada bir modelin aynı şiirden ne anladığı açılıyor, izleyici modelleri tek tek karşılaştırıyor.
+
+::figure okuma
+
+::figure modeller
+
 Kafandaki mesajı nasıl aktaracağını biliyorsan yapay zekâ bunun için harika bir araç. Kafanda bir şey yoksa ya da anlatamıyorsan, yapay zekâ seni anlamaz ve çıkan iş "yapay zekâ işi" gibi görünür.
 
 ### Bu yüzden skill önce soru soruyor
@@ -49,9 +55,17 @@ Cevaplarına göre önce bir hikâye planı çıkarıyor: her slaytta ne olacağ
 
 Dosyayı iki farklı konuyla denedik: 7. sınıflara "Güneş sistemi ve ölçek" dersi ve belediye esnaf eğitiminde "Instagram'da yerel işletme". Kullanıcı cevaplarını her ikisinde de ayrı ayrı verdik, gerisini ajan yaptı. İki sunum birbirine hiç benzemedi. Fen dersi koyu zeminde defter çizimi gibi çıktı: Güneş futbol topu oluyor, Dünya 23,6 metre ötedeki bir toplu iğne başı, öğrencilerin tahminleri gerçek cevabın yanına diziliyor. Esnaf eğitimi ise dükkân tentesi ve el yazısı fiyat etiketiyle bir mahalle vitrini gibi: profil kontrol listesi, "Hikâyede gördüm" diye gelen müşterilerin çetele defteri ve haftalık fotoğraf planı.
 
-::figure testfen
+::figure fenklip
 
-::figure testesnaf
+::figure fentahmin
+
+::figure esnafklip
+
+::figure esnafoy
+
+### Örnek sunumları kendin dene
+
+::figure testfen
 
 ### Ne gerekiyor
 

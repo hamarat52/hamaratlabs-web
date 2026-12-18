@@ -156,7 +156,7 @@ function Figure({ fig, first }) {
       <figure className="ogr__fig ogr__fig--wide">
         <div className="ogr__demos">
           {fig.items.map(it => (
-            <a key={it.href} className="ogr__demo" href={asset(it.href)} target="_blank" rel="noopener">
+            <a key={it.href} className="ogr__demo" href={/^https?:/.test(it.href) ? it.href : asset(it.href)} target="_blank" rel="noopener">
               <img src={asset(it.img)} alt={it.alt} width={it.width} height={it.height} loading="lazy" decoding="async" />
               <span className="ogr__demo-text">
                 <strong>{it.title}</strong>
