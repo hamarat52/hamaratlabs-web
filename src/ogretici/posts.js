@@ -42,12 +42,22 @@ export const POSTS = [
         caption: 'Kontrolcü ekranı: süre, şimdiki/sonraki slayt, not ve canlı panel.'
       },
       metafor: {
-        type: 'image',
-        src: '/ogretici/etkilesimli-sunum/slayt-4-4.jpg',
-        width: 1600,
-        height: 900,
-        alt: 'Metafor slaytı: "Yapay zekâ, internetin arşivlenmiş hâli gibidir"; zaman çizgisi ve eğitim kesim noktası.',
-        caption: 'Anlatan animasyon: internetin arşivlenmesi ve eğitim kesim noktası.'
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/siir-metafor.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/siir-metafor.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Metafor slaytı adım adım: zaman çizgisi, KB\'den PB\'ye tırmanan sayaç, eğitim kesim noktası ve internete bağlı arama kutuları.',
+        caption: 'Gerçek sunumdan kayıt: her tıklamada bir adım. İnternetin arşivlenmesi ve eğitim kesim noktası.'
+      },
+      bulut: {
+        type: 'video',
+        src: '/ogretici/etkilesimli-sunum/klip/siir-bulut.mp4',
+        poster: '/ogretici/etkilesimli-sunum/klip/siir-bulut.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'İzleyicilerin yazdığı kelimelerden oluşan kelime bulutu: çocukluk, dil, hasret, melankoli, özlem, hüzün; ardından modellerin aynı şiiri nasıl okuduğu slaytı.',
+        caption: 'Etkinlikte gelen gerçek cevaplar: 12 kişi şiir için 1-3 kelime yazdı, bulut kendini yeniden dizdi. Sonraki slaytta aynı şiiri 8 yapay zekâ modeli okuyor.'
       },
       testfen: {
         type: 'image',

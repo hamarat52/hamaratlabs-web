@@ -115,6 +115,14 @@
 .ogr__fig--wide:has(.ogr__compare) figcaption { max-width: 760px; margin-left: auto; margin-right: auto; }
 .ogr__compare-item { display: flex; flex-direction: column; gap: 10px; }
 .ogr__compare-item img { border-radius: 18px; }
+.ogr__video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--paper); }
+.ogr__demos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.ogr__demo { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; color: inherit; text-decoration: none; transition: transform 0.2s, border-color 0.2s; }
+.ogr__demo:hover { transform: translateY(-2px); border-color: var(--ink); }
+.ogr__demo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 0; }
+.ogr__demo-text { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px; }
+.ogr__demo-text strong { font-size: 18px; }
+.ogr__demo-cta { margin-top: 6px; font-size: 13px; font-weight: 700; min-height: 24px; }
 .ogr__strip { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
 .ogr__strip-scroll { overflow-x: auto; border-radius: 14px; overscroll-behavior-x: contain; }
 .ogr__strip-scroll img { border-radius: 14px; min-width: 900px; }
@@ -164,3 +172,5 @@
 @media (prefers-reduced-motion: reduce) {
   .ogr__btn { transition: none; }
 }
+.ogr__link { color: inherit; text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 700; }
+.ogr__link:hover { text-decoration-color: currentColor; }
