@@ -45,7 +45,8 @@ export const FEATURED = [
     name: 'WingWire',
     stage: 'dev',
     lead: "Kendi yapay zekâ ajanına Android'den bağlan: sohbet et, onay ver, gerekince ajan seni arasın.",
-    points: ['Ajanınla canlı sohbet', 'Oturumlarına telefondan devam et', 'Ajana dokununca ana sohbeti açılır, öbür sohbetlerine oradan geç', 'İşlemleri tek dokunuşla onayla', 'Gerekince ajan seni arar', 'Ajan akışı: önce seni bekleyenler, sonra çalışanlar ve bitenler; soru kartlarını oradan cevapla', "Ana ekran widget'ları: kota, ajanlar, onay, hızlı mesaj", 'İzle ekranı: seni bekleyen sorular ve takılan ajanlar tek listede, oradan cevapla', 'Yapılacaklar: ajanların sana verdiği işler; Yaptım, Yapamam ya da Ertele', 'Ajanı dürt: mesaja çift dokun, yarım kalan işine devam etsin', 'Koyu tema istersen saate göre kendiliğinden açılır', 'Ayarlar › Bağlantılar: bağlı servislerin durumu, senden beklenenler ve kurulum adımları (kurulum Mac\'te yapılır)', 'Telefon Hermes\'e WingWire üzerinden bağlanır, Hermes şifresi telefonda tutulmaz'],
+    points: ['Ajanınla canlı sohbet', 'Oturumlarına telefondan devam et', 'Ajana dokununca ana sohbeti açılır, öbür sohbetlerine oradan geç', 'İşlemleri tek dokunuşla onayla', 'Gerekince ajan seni arar', 'Ajan akışı: önce seni bekleyenler, sonra çalışanlar ve bitenler; soru kartlarını oradan cevapla', "Ana ekran widget'ları: kota, ajanlar, onay, hızlı mesaj", 'İzle ekranı: seni bekleyen sorular ve takılan ajanlar tek listede, oradan cevapla', 'Yapılacaklar: ajanların sana verdiği işler; Yaptım, Yapamam ya da Ertele', 'Ajanı dürt: mesaja çift dokun, yarım kalan işine devam etsin', 'Koyu tema istersen saate göre kendiliğinden açılır', 'Ayarlar › Bağlantılar: bağlı servislerin durumu, senden beklenenler ve kurulum adımları (kurulum Mac\'te yapılır)', 'Telefon Hermes\'e WingWire üzerinden bağlanır, Hermes şifresi telefonda tutulmaz', "Galeri'de «Video ekle»: birden çok videoyu tek seferde gönder; her biri ayrı iptal edilir ya da yeniden denenir, uygulama kapansa da sıra kaybolmaz", 'Bağlantı durumu üst barda yazıyla: «● bağlı», «Yeniden bağlanıyor»'],
+    // 0.3.50 (74abca4, özellik 2dab35f) çoklu video kuyruğu; 0.3.51 (8ffc82d, özellik 7484c82) yeni üst bar. 2026-12-18.
     platform: 'ANDROID',
     // Ürünün kendi sitesi (/wingwire). AppPage bu alan varsa ürünün renginde ek bir CTA gösterir.
     visitUrl: '/wingwire',
@@ -64,7 +65,7 @@ export const APPS = [
     internal: true,
     short: 'Ajan ekibini tarayıcıdan yönet',
     lead: "Hermes ajanlarımı tarayıcıdan yöneten panel: kendi Mac'imde çalışır, yalnız özel ağım (tailnet) üzerinden erişilir.",
-    points: ['Ajanlarla sohbet ve gruplar', 'Ajana tıklayınca ana sohbeti açılır; öbür sohbetlerine geçiş ve «Ana sohbete dön»', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor; bekleyen soruyu oradan cevapla', 'Bağlantı Merkezi: servisler kategori kategori, sağlık durumu, adım adım kurulum ve «Test et ve kaydet»', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve sistem haritası; ajanların dokunduğu dosyalar, hizmetler ve GitHub son 7 güne kadar tek haritada', 'Aynı ajanın tekrar eden kartları tek kümede', 'Ajanı dürt: mesaja çift tıkla, ajan yarım işine devam etsin'],
+    points: ['Ajanlarla sohbet ve gruplar', 'Ajana tıklayınca ana sohbeti açılır; öbür sohbetlerine geçiş ve «Ana sohbete dön»', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor; bekleyen soruyu oradan cevapla', 'Bağlantı Merkezi: servisler kategori kategori, sağlık durumu, adım adım kurulum ve «Test et ve kaydet»', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', "Ajanlar › «Yeni ajan»: yeni Hermes ajanını panelden oluştur", 'Galeriye birden çok dosyayı tek seferde yükle', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'Sosyal hesapları panelden bağla ya da kaldır, paylaşımların gönderim günlüğünü gör', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve sistem haritası; ajanların dokunduğu dosyalar, hizmetler ve GitHub son 7 güne kadar tek haritada', 'Aynı ajanın tekrar eden kartları tek kümede', 'Ajanı dürt: mesaja çift tıkla, ajan yarım işine devam etsin'],
     platform: 'WEB · İÇ KULLANIM'
   },
   {
@@ -82,7 +83,7 @@ export const APPS = [
       { src: asset('/ivd-screens/giderler.webp'), alt: 'Giderler sayfası: kira ayın 12 gününü alıyor, halka grafik' },
       { src: asset('/ivd-screens/ayarlar.webp'), alt: 'Eklenti paneli: maaş, para birimi, çalışma düzeni ve gösterim seçenekleri' }
     ],
-    // Chrome Web Store'da yayında (0.1.1, pm-ind 2026-12-09; mağaza sayfası curl ile 200).
+    // Chrome Web Store'da yayında (0.1.1, pm-ind 2026-12-09; 0.1.2 2026-12-17, mağaza sayfası "0.1.2", income-vs-desires 9015c81).
     download: 'https://chromewebstore.google.com/detail/incomevsdesires/aepcofkmmhpdcdcgbhcacpjngoppdblf',
     downloadLabel: "Chrome'a ücretsiz ekle",
     // Ürünün kendi sitesi: 2026-11-08'den beri public/income-vs-desires/ altında düz HTML (GitHub Pages kopyası kapanıyor).
@@ -131,12 +132,14 @@ export const APPS = [
     // Arama sonucu başlığı (pm-kitabe SEO planı S1, 2026-12-06).
     seoTitle: "Kitabe: İstanbul'un Osmanlıca kitabeleri",
     lead: "İstanbul'daki çeşme, cami ve sebillerin kitabelerini kaynağıyla birlikte okutan, şehri okuyarak gezdiren bir rehber.",
-    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda", "Keşif'te son baktığın kitabelerin listesi", 'Kitabe metni sadeleştirilmiş Türkçe, 719 kitabede İngilizce de (yapay zekâ yardımıyla, esas olan kaynak metin)'],
+    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda", "Keşif'te son baktığın kitabelerin listesi", 'Kitabe metni sadeleştirilmiş Türkçe, 719 kitabede İngilizce de (yapay zekâ yardımıyla, esas olan kaynak metin)', "Uygulamasız da okunur: kitabe.hamaratlabs.com'da 50 yapının 531 kitabesi, konumu ve kaynağıyla"],
     // 0.1.2 (35cf6b6): Son baktıkların (son_bakilan_deposu.dart), sadelestirme.json trKayit 1955 / enKayit 719, enEtiket YZ ibaresi.
+    // Web sitesi: kitabe-web 0a143f0 + 0086c7c, yayında 2026-12-18 (65e5170, Yusuf onayı). Sayı canlı sayfanın açıklamasından: "50 yapı, 531 kitabe".
+    // Kart CTA'sını yeni siteye bağlamak ayrı onay (kitabe-web docs/ortak-urun-gercekleri.md); burada yalnız metin.
     // Herkese açık yalnız Android (pm-kitabe 2026-12-06: "yalnız Android/Google Play"). iOS açılınca geri eklenir.
     platform: 'ANDROID',
     devStep: 5,
-    devNote: "Android sürümü Google Play'de. iOS sürümü henüz herkese açık değil.",
+    devNote: "Android sürümü Google Play'de, seçme kitabeler kitabe.hamaratlabs.com'da tarayıcıda da okunuyor. iOS sürümü henüz herkese açık değil.",
     // referrer: Play Console'da siteden gelen trafiği ayırmak için (utm_source=hamaratlabs, utm_medium=web,
     // utm_campaign=kitabe_sayfa; pm-kitabe kararı). Uygulama Install Referrer okumaz, ölçüm yalnız Play Console'da.
     download:
