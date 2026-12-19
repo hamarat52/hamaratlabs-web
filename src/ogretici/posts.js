@@ -7,6 +7,40 @@
 
 export const POSTS = [
   {
+    slug: 'instagram-yorum-ajani',
+    title: '540 Yoruma Ajanım Cevap Verdi, 0 Lira Ödedim',
+    sub: 'Açık kaynak LetMePost + Instagram API ile yorum yazana otomatik DM, kurallarıyla',
+    description:
+      'Bir videom 500\'ü aşkın yorum aldı. Ücretli DM aracı yerine kendi bilgisayarımda LetMePost çalıştırdım, ajanım anahtar kelimeyi yazan herkese onaylı metinle DM gönderdi. Kurallar, Instagram sınırları ve kurulum prompt\'u.',
+    kind: 'NASIL YAPTIK',
+    date: 'ARALIK 2026',
+    cover: '/ogretici/instagram-yorum-ajani/kanca.jpg',
+    instagram: 'https://www.instagram.com/reel/DhI8mLjxti2/',
+    figures: {
+      kanca: {
+        type: 'image',
+        src: '/ogretici/instagram-yorum-ajani/kanca.jpg',
+        width: 720,
+        height: 1280,
+        alt: 'Videonun açılışı: profil ızgarasında 542 yorumlu video; üstte "540 yorum. 0 lira. Ajanım cevapladı." yazısı.',
+        caption: 'Videonun açılışı: 540 yorum.'
+      },
+      panel: {
+        type: 'image',
+        src: '/ogretici/instagram-yorum-ajani/panel.jpg',
+        width: 720,
+        height: 1280,
+        alt: 'WingWire ajan paneli: Haberci ajanının bağlı olduğu araçlar.',
+        caption: 'Haberci ajanı, gönderimleri bu panelden izlediğim ekibin bir parçası.'
+      }
+    },
+    prompt: {
+      file: '/ogretici/instagram-yorum-ajani/instagram-yorum-ajani-prompt.md',
+      name: 'instagram-yorum-ajani-prompt.md',
+      title: 'Instagram yorumlarına ajanla cevap'
+    }
+  },
+  {
     slug: 'etkilesimli-sunum',
     title: 'Program Açmadan Etkileşimli Sunum',
     sub: 'QR ile canlı kelime bulutu, senkron kontrolcü ekranı ve önce soru soran sunum skill\'i',
