@@ -11,7 +11,7 @@ Gece 1'de çektiğim ajan videosu bir günde 500'ü aşkın yorum aldı. Videonu
 ### Sistem nasıl çalışıyor
 
 1. **Instagram bağlantısı.** Hesabım profesyonel bir hesap ve Meta'nın resmî Instagram API'sine bağlı. Mesajlar ve yorum cevapları bu API üzerinden gidiyor; tarayıcıda hesaba giriş yapan bir bot yok.
-2. **LetMePost.** Açık kaynak (Apache-2.0) bir sosyal medya paylaşım API'si. Kendi Mac'imde, kendi veritabanıyla çalışıyor; bulut hesabı ya da aylık ücret yok.
+2. **LetMePost.** Açık kaynak (Apache-2.0) bir sosyal medya paylaşım API'si. Kendi Mac'imde, kendi veritabanıyla çalışıyor; Docker, bulut hesabı ya da aylık ücret yok. Postgres, Redis ve yerel bir S3 deposuyla birlikte yalnız gerektiğinde açılıp kapanıyor. Bizim kurulumun teknik ayrıntıları (bileşenler, sıra, karşılaştığımız tuzaklar) aşağıdaki prompt dosyasının sonunda.
 3. **Ajanın betiği.** Haberci ajanım, Instagram'ın "private reply" özelliğini kullanan küçük bir betik yazdı. Betik gönderinin yorumlarını okuyor, anahtar kelimeyi yazanları buluyor, onaylanmış metinlerden birini DM olarak gönderiyor ve yorumun altına "DM'den yazdım" diye cevap bırakıyor.
 4. **Zamanlama.** Betik iki saatte bir kendiliğinden çalışıyor. Yalnız yeni bir şey gönderdiğinde ya da bir hata çıktığında bana haber veriyor.
 

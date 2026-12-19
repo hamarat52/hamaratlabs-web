@@ -75,3 +75,35 @@ Cevaplarıma göre en fazla bir sayfalık plan yaz ve onayımı bekle: kullanıl
 6. Zamanlama: periyodik çalıştırmayı kur, yalnız iş yapınca ya da hata olunca haber versin.
 
 Her adımdan sonra tek satır yaz: yapılan iş, doğrulama, sonuç.
+
+---
+
+## EK A: Bizim kurulumumuz (teknik referans)
+
+Kullanıcı 8. soruda LetMePost'u da istediyse bu bölümü kullan. Bizde Docker ve bulut yok; her şey bir Mac'te (Apple Silicon), yalnız 127.0.0.1'de çalışıyor. Komutları ezbere uygulama, repodaki güncel `DEPLOY.md` ve `apps/api/.env.example` ile karşılaştır.
+
+**Bileşenler (Homebrew):**
+- PostgreSQL 16 (`postgresql@16`), Redis, Garage (S3 uyumlu yerel nesne deposu, medya için `letmepost-media` bucket'ı).
+- Node 24 (fnm ile), pnpm (corepack ile).
+
+**Kurulum sırası:**
+1. `git clone https://github.com/letmepost/letmepost.dev` → `pnpm install`.
+2. Postgres'te veritabanı ve kullanıcı aç; Redis'i yalnız 127.0.0.1'de, kalıcılık kapalı çalıştır; Garage'da bucket ve erişim anahtarı oluştur.
+3. `apps/api/.env` dosyasını `.env.example`'dan üret (izin 600, git dışı). Doldurulacaklar: `DATABASE_URL`, `REDIS_URL`, `KEK_MASTER` ve `BETTER_AUTH_SECRET` (`openssl rand` ile yeni üret, ekrana basma), `PUBLIC_API_BASE_URL`, `DASHBOARD_URL`, medya için S3 değişkenleri. Platform kimlikleri (`META_APP_ID`, `INSTAGRAM_CLIENT_ID` vb.) yalnız panelden OAuth ile hesap bağlanacaksa gerekir.
+4. API'yi derle, migration'ları çalıştır (`pnpm --filter @letmepost/api ...`; doğru betik adlarını `apps/api/package.json`'dan oku).
+5. Üç süreç: API (`node dist/server.js`), kuyruk işçisi (`node dist/queue/worker.js`), isteğe bağlı panel (`apps/dashboard`, `next start -H 127.0.0.1`). 3000 portu doluysa API'yi başka porta al (bizde 3110, panel 3001). `/health` 200 dönmeden "kuruldu" deme.
+6. Bir aç/kapa betiği yaz (`up`, `down`, `status`, `run -- <komut>`): Mac boştayken hiçbir şey çalışmasın, zamanlanmış iş `run --` ile açıp kapatsın. Süreç kimliklerini (pid) bir klasörde tut.
+
+**Karşılaştığımız tuzaklar:**
+- Postgres, `LC_ALL` tanımlı değilse "postmaster became multithreaded during startup" hatasıyla açılmıyor: betikte `LC_ALL=en_US.UTF-8` ayarla.
+- `(cd dir && nohup cmd &)` alt kabuğun pid'ini verir, node yetim kalır. `cd dir || exit; nohup cmd &` kullan; Next.js alt sürecini kapatmak için `pkill -P <pid>`.
+- Yukarı akış (upstream) kod S3 için özel uç nokta (Garage) desteklemiyorsa küçük bir yama gerekir; bizde ayrı bir dalda tutuluyor, ana dala dokunulmadı.
+- Yerel depodaki medya internetten okunamaz. Instagram'a video/görsel paylaşmak için medyanın herkese açık HTTPS adresi olmalı (bucket'ı bir alan adı ya da tünel üzerinden yayınla). Yalnız DM ve yorum cevabı için buna gerek yok.
+
+**Instagram bağlantısı (bizim yolumuz):**
+- Panelin OAuth düğmesini kullanmadık. Meta İşletme portföyünde bir **sistem kullanıcısı** açtık, Instagram hesabını ona atadık (İçerik, Mesajlar, Topluluk etkinliği) ve süresi dolmayan bir token ürettik. İzinler: `instagram_basic`, `instagram_manage_comments`, `instagram_manage_messages`, `instagram_content_publish`, `business_management`.
+- Kişisel Instagram hesabı başka birinin portföyündeyse "Ortağa erişim ver" ile hesabı portföye bağla; Instagram şifresi gerekmez.
+- Uygulama "Development" modunda kalsa da sistem kullanıcısı token'ı rolü olmayan hesaplara private reply teslim etti; yine de ilk gönderimi test hesabıyla doğrula.
+- Token, izni 600 olan bir dosyada duruyor ve DM betiği onu buradan okuyor; aynı token LetMePost'a da hesap olarak elle eklendi. Doğrulama: `GET /{ig-user-id}?fields=username` ve `debug_token` ile izin listesi.
+
+**DM betiğinin bizdeki yeri:** LetMePost paylaşım API'si; yorumlara DM ve cevap işini aynı token'la çalışan ayrı bir betik yapıyor. Betik bir kampanya adı alıyor (ör. `KAMPANYA=ajan`): kampanyaya göre gönderi kısa kodu, anahtar kelime, ayrı log dosyası ve ayrı onaylı metin dosyası seçiliyor. Saatlik sınır bütün kampanyaların toplamı üzerinden sayılıyor.
