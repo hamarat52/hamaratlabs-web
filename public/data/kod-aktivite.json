@@ -43884,6 +43884,114 @@
     "lines": 0
   },
   {
+    "repo": "zburada-wp",
+    "hash": "5733b82555",
+    "date": "2026-12-15T12:39:26+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 644
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "b7708daa89",
+    "date": "2026-12-15T12:40:38+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 218
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "38630c712a",
+    "date": "2026-12-15T12:51:27+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 60
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "e110d9d0f1",
+    "date": "2026-12-15T12:51:27+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "5d6c30315a",
+    "date": "2026-12-15T12:51:28+03:00",
+    "subject": "",
+    "score": 34,
+    "is_merge": false,
+    "lines": 232
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "3132b90256",
+    "date": "2026-12-15T12:51:28+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "065cb02c57",
+    "date": "2026-12-15T12:57:08+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 97
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "999c25cf77",
+    "date": "2026-12-15T12:58:41+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 107
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "721bdda240",
+    "date": "2026-12-15T13:14:08+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 54
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "6278206489",
+    "date": "2026-12-15T13:14:08+03:00",
+    "subject": "",
+    "score": 33,
+    "is_merge": false,
+    "lines": 201
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "4c45e6503f",
+    "date": "2026-12-15T13:14:08+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "d708eeadd9",
+    "date": "2026-12-15T15:12:58+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 517
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "955156e5c4",
     "date": "2026-12-15T16:08:52+03:00",
@@ -44080,6 +44188,24 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "76cb765fc3",
+    "date": "2026-12-15T22:34:36+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1576
+  },
+  {
+    "repo": "zburada-wp",
+    "hash": "842e385940",
+    "date": "2026-12-16T11:33:22+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 855
   },
   {
     "repo": "wingwire-app-web",
@@ -45882,6 +46008,24 @@
     "lines": 1898
   },
   {
+    "repo": "kitabe-web",
+    "hash": "82a96be8c0",
+    "date": "2026-12-17T17:16:21+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 12015
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "e069592bf8",
+    "date": "2026-12-17T17:16:22+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 27457
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "d1eada1628",
     "date": "2026-12-17T17:17:40+03:00",
@@ -45925,6 +46069,15 @@
     "score": 26,
     "is_merge": false,
     "lines": 4
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "4b650960d3",
+    "date": "2026-12-18T16:05:39+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   },
   {
     "repo": "wingwire-app-web",
@@ -45991,6 +46144,15 @@
   },
   {
     "repo": "kitabe-web",
+    "hash": "0a143f09a2",
+    "date": "2026-12-18T17:21:22+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3889
+  },
+  {
+    "repo": "kitabe-web",
     "hash": "80d72ff5de",
     "date": "2026-12-18T17:25:12+03:00",
     "subject": "",
@@ -46015,6 +46177,15 @@
     "score": 30,
     "is_merge": false,
     "lines": 81
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "0086c7c435",
+    "date": "2026-12-18T17:42:31+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 481
   },
   {
     "repo": "wingwire-app-web",
@@ -46042,6 +46213,15 @@
     "score": 26,
     "is_merge": false,
     "lines": 5
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "eb422b67b5",
+    "date": "2026-12-18T18:01:22+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 682
   },
   {
     "repo": "wingwire-android",
@@ -46159,5 +46339,59 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "8f15e63ebc",
+    "date": "2026-12-18T23:51:06+03:00",
+    "subject": "",
+    "score": 24,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "487f5cf433",
+    "date": "2026-12-19T00:23:51+03:00",
+    "subject": "",
+    "score": 25,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "8850cd0615",
+    "date": "2026-12-19T10:04:30+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "47a8ee9058",
+    "date": "2026-12-19T10:05:11+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "6357515f5e",
+    "date": "2026-12-19T16:56:18+03:00",
+    "subject": "",
+    "score": 26,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "8fb32b82a8",
+    "date": "2026-12-19T17:01:49+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 1
   }
 ]
