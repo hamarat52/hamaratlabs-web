@@ -73,7 +73,7 @@ export const APPS = [
     stage: 'beta',
     short: 'Fiyatı çalışma saatine çevir',
     lead: 'Gezinirken gördüğün fiyatları, maaşına göre kaç saat çalışman gerektiğine çevirir.',
-    points: ['"500 TL" yerine "1,8 saat" yazar', 'Rakama tıklayınca orijinal fiyat geri gelir', 'Saatlik ücretini kendin girersin', 'Giderleri TL, dolar, euro veya sterlin olarak gir', 'İstersen fiyatı, giderlerden sonra kalan maaşına göre hesaplar', 'Banka, e-posta ve takvim sitelerinde hiç çalışmaz', "Safari sürümü (Mac, iPhone, iPad) App Store Connect'e yüklendi, henüz yayında değil"],
+    points: ['"500 TL" yerine "1,8 saat" yazar', 'Rakama tıklayınca orijinal fiyat geri gelir', 'Saatlik ücretini kendin girersin', 'Giderleri TL, dolar, euro veya sterlin olarak gir', 'İstersen fiyatı, giderlerden sonra kalan maaşına göre hesaplar', 'Banka, e-posta ve takvim sitelerinde hiç çalışmaz', 'Tanıtım sitesi Türkçe ve İngilizce; blogda saha testi: 10 alışveriş sitesinde fiyatları saate çevirdik', "Safari sürümü (Mac, iPhone, iPad) App Store Connect'e yüklendi, henüz yayında değil"],
     platform: 'CHROME · SAFARI · WEB',
     // Safari 0.1.0: income-vs-desires 287b21a (macOS yapı 1) ve 8f4320d (iOS yapı 2), 2026-11-08. İncelemeye gönderilmedi.
     // Banka dışlaması: income-vs-desires f48c883 (2026-12-01), manifest.json exclude_matches, BDDK/TKBB listesi; CWS listing.md 9989149'da da aynı cümle var.
@@ -132,7 +132,8 @@ export const APPS = [
     // Arama sonucu başlığı (pm-kitabe SEO planı S1, 2026-12-06).
     seoTitle: "Kitabe: İstanbul'un Osmanlıca kitabeleri",
     lead: "İstanbul'daki çeşme, cami ve sebillerin kitabelerini kaynağıyla birlikte okutan, şehri okuyarak gezdiren bir rehber.",
-    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda", "Keşif'te son baktığın kitabelerin listesi", 'Kitabe metni sadeleştirilmiş Türkçe, 719 kitabede İngilizce de (yapay zekâ yardımıyla, esas olan kaynak metin)', "Uygulamasız da okunur: kitabe.hamaratlabs.com'da 50 yapının 531 kitabesi, konumu ve kaynağıyla"],
+    points: ['1.957 kitabe kaydı', '839 tarihî yapı', "8.900'ü aşkın fotoğraf, internetsiz", "Ana ekran widget'ları: Günün kitabesi ve Yakınımda", "Keşif'te son baktığın kitabelerin listesi", 'Kitabe metni sadeleştirilmiş Türkçe, 719 kitabede İngilizce de (yapay zekâ yardımıyla, esas olan kaynak metin)', 'Metin ekranı iki katlı: üstte anlamı, dil menüsünden Türkçe ya da İngilizce; altta taştaki yazı, Latin harfli ya da orijinal Arap harfli', "Uygulamasız da okunur: kitabe.hamaratlabs.com'da 50 yapının 531 kitabesi, konumu ve kaynağıyla"],
+    // 0.1.3 (a586165, yazı seçici Yön E 7828a15): Play TR sayfası 2026-12-21'de "0.1.3" gösteriyor.
     // 0.1.2 (35cf6b6): Son baktıkların (son_bakilan_deposu.dart), sadelestirme.json trKayit 1955 / enKayit 719, enEtiket YZ ibaresi.
     // Web sitesi: kitabe-web 0a143f0 + 0086c7c, yayında 2026-12-18 (65e5170, Yusuf onayı). Sayı canlı sayfanın açıklamasından: "50 yapı, 531 kitabe".
     // Kart CTA'sını yeni siteye bağlamak ayrı onay (kitabe-web docs/ortak-urun-gercekleri.md); burada yalnız metin.
