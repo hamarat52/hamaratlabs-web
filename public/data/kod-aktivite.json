@@ -46350,6 +46350,15 @@
     "lines": 1138
   },
   {
+    "repo": "kitabe-web",
+    "hash": "18d3022298",
+    "date": "2026-12-18T23:27:23+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 498
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "242f7fa251",
     "date": "2026-12-18T23:29:50+03:00",
@@ -46396,12 +46405,57 @@
   },
   {
     "repo": "kitabe-web",
+    "hash": "5c08533387",
+    "date": "2026-12-18T23:53:28+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3970
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "1fd4f12829",
+    "date": "2026-12-19T00:10:21+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 851
+  },
+  {
+    "repo": "kitabe-web",
     "hash": "487f5cf433",
     "date": "2026-12-19T00:23:51+03:00",
     "subject": "",
     "score": 25,
     "is_merge": false,
     "lines": 3
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "6f52e4c518",
+    "date": "2026-12-19T00:40:39+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1654
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "70e1a878f6",
+    "date": "2026-12-19T00:44:12+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 402
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "74c9050fc8",
+    "date": "2026-12-19T00:53:35+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 86
   },
   {
     "repo": "kitabe-web",
@@ -47374,5 +47428,167 @@
     "score": 60,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "kitabe-web",
+    "hash": "672e990564",
+    "date": "2026-12-22T10:07:03+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "2a1148f202",
+    "date": "2026-12-22T11:02:02+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 630
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "26e08b31e2",
+    "date": "2026-12-22T11:05:45+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 37
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a79f66ec00",
+    "date": "2026-12-22T11:05:58+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "96b4dcdd90",
+    "date": "2026-12-22T11:09:02+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1193
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "74a16376ee",
+    "date": "2026-12-22T11:12:36+03:00",
+    "subject": "",
+    "score": 27,
+    "is_merge": false,
+    "lines": 33
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d8674be208",
+    "date": "2026-12-22T11:12:44+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "0d247b9f4b",
+    "date": "2026-12-22T14:16:04+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1604
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "54a27278e6",
+    "date": "2026-12-22T14:30:55+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1547
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "fc59463a86",
+    "date": "2026-12-22T14:35:10+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1b940185bb",
+    "date": "2026-12-22T14:35:23+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "76ae0d335e",
+    "date": "2026-12-22T21:29:15+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 700
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "571fe0f9dd",
+    "date": "2026-12-22T21:37:08+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 806
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4e0b7b597c",
+    "date": "2026-12-22T21:38:43+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 383
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "655e0d0908",
+    "date": "2026-12-22T21:46:25+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 52
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6d8ee87c6d",
+    "date": "2026-12-22T21:46:33+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "4081101213",
+    "date": "2026-12-22T21:46:57+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 52
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "17dc7f99e7",
+    "date": "2026-12-22T21:47:04+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
   }
 ]
