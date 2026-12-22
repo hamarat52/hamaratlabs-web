@@ -68,7 +68,7 @@ function buildGraph(raw) {
       i,
       repo: c.repo,
       hash: String(c.hash || ''),
-      subject: String(c.subject || '(mesaj yok)'),
+      subject: String(c.subject || ''), // özel projelerde boş gelir
       t: Date.parse(c.date) || 0,
       score,
       merge: Boolean(c.is_merge),
@@ -450,7 +450,7 @@ function createEngine(canvas, graph, { reduced, onLevel, onSelect }) {
       const r = n.r * sf;
       const x = sx(n) + r + 5;
       const y = sy(n);
-      const text = shorten(n.subject, w < 500 ? 26 : 38);
+      const text = shorten(n.subject || n.repo, w < 500 ? 26 : 38);
       const bw = ctx.measureText(text).width;
       if (!force && !free(x - 2, y - 8, bw + 4, 16)) return;
       placed.push({ x: x - 2, y: y - 8, w: bw + 4, h: 16 });
@@ -748,7 +748,7 @@ function Harita({ graph }) {
             <i style={{ background: selected.color }} />
             {selected.repo}
           </p>
-          <h2 className="akh__card-title">{selected.subject}</h2>
+          <h2 className="akh__card-title">{selected.subject || 'Özel proje, açıklama gizli'}</h2>
           <dl className="akh__card-meta">
             <div>
               <dt>TARİH</dt>
@@ -827,7 +827,7 @@ export default function AktiviteHaritasi() {
             <ol>
               {top.map(n => (
                 <li key={`${n.repo}-${n.hash}-${n.i}`}>
-                  {n.repo}: {n.subject} ({fmtDate(n.t)}, puan {n.score})
+                  {n.repo}{n.subject ? `: ${n.subject}` : ''} ({fmtDate(n.t)}, puan {n.score})
                 </li>
               ))}
             </ol>
