@@ -52234,5 +52234,125 @@
     "is_merge": false,
     "lines": 4,
     "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "akce",
+    "hash": "e6cd7ddfec",
+    "date": "2026-12-23T08:04:05+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2507,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "kader",
+    "hash": "c5cd2fcc49",
+    "date": "2026-12-23T08:04:21+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 30,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "pdf-imza",
+    "hash": "3d39f760f2",
+    "date": "2026-12-23T08:04:21+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 24,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "siirde-hakikat-sunum",
+    "hash": "479fc6b464",
+    "date": "2026-12-23T08:04:21+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 14095,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "22b92dc5e2",
+    "date": "2026-12-23T15:14:15+03:00",
+    "subject": "",
+    "score": 70,
+    "is_merge": false,
+    "lines": 2219,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "c4020fab3a",
+    "date": "2026-12-23T15:29:32+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 315,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "483f316309",
+    "date": "2026-12-23T15:41:14+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 119,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "1656afde4c",
+    "date": "2026-12-23T15:49:33+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 72,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "3ba40bf5fc",
+    "date": "2026-12-23T16:25:04+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 828,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "232987338a",
+    "date": "2026-12-23T16:25:24+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "8f8dd266e7",
+    "date": "2026-12-23T16:50:03+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 64,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a0865c5674",
+    "date": "2026-12-23T16:50:17+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Bakım yapıldı"
   }
 ]
