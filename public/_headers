@@ -82,3 +82,11 @@
 /okul-projeleri/siirde-hakikat/sunum/*
   ! X-Frame-Options
   Content-Security-Policy: frame-ancestors 'self'
+
+# "Bu sunumu yapay zekâyla nasıl hazırladık?" statik sunumu (2026-12-24): üniversite logosu ve etkinlik öncesi içerik, dizine girmez.
+/ogretici/etkilesimli-sunum/ornek/nasil/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
