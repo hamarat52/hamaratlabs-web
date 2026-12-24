@@ -38508,6 +38508,15 @@
   },
   {
     "repo": "hamaratlabs-web",
+    "hash": "a8caceec5a",
+    "date": "2026-11-12T16:59:48+03:00",
+    "subject": "feat(wingwire): tanıtım sayfası Taslak 5 ile yeniden yazıldı (Masadan kalk + canlı diyagram)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 5354
+  },
+  {
+    "repo": "hamaratlabs-web",
     "hash": "de1700cc10",
     "date": "2026-11-12T17:03:20+03:00",
     "subject": "chore(tiktok-app): TikTok geliştirici URL prefix doğrulama dosyası",
@@ -38534,6 +38543,15 @@
     "is_merge": false,
     "lines": 991,
     "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "566f024467",
+    "date": "2026-11-12T17:10:19+03:00",
+    "subject": "feat(wingwire): masaüstü tuvalinde de \"Telefonun\" -> \"Telefon\"; eşitlik kareleri yenilendi",
+    "score": 87,
+    "is_merge": false,
+    "lines": 137
   },
   {
     "repo": "sesver",
@@ -38565,12 +38583,30 @@
   },
   {
     "repo": "hamaratlabs-web",
+    "hash": "11aa04ff40",
+    "date": "2026-11-12T17:19:33+03:00",
+    "subject": "fix(site): bağımsız sayfa yükleme yedeği sayfanın kendi zeminiyle (/wingwire temaya göre, /sesver, /titimer); koyu flaş kalktı",
+    "score": 69,
+    "is_merge": false,
+    "lines": 872
+  },
+  {
+    "repo": "hamaratlabs-web",
     "hash": "76643ed0f2",
     "date": "2026-11-12T17:20:41+03:00",
     "subject": "feat(poster): Hamaratlabs Poster tanıtım, gizlilik ve kullanım şartları sayfaları (YouTube API Services açıklamalarıyla; yayın PM onayında)",
     "score": 88,
     "is_merge": false,
     "lines": 158
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "81d39697c1",
+    "date": "2026-11-12T17:31:26+03:00",
+    "subject": "feat(wingwire): desteklenen platformlar kutusunda yazı yerine yalnız 9 platform logosu (masaüstü ve telefon)",
+    "score": 93,
+    "is_merge": false,
+    "lines": 694
   },
   {
     "repo": "wingwire-android",
@@ -38612,6 +38648,15 @@
     "lines": 573
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "523b2cbb70",
+    "date": "2026-11-12T17:56:51+03:00",
+    "subject": "feat(wingwire): diyagramda Hermes'in bağlantıları: modeller (Claude, GPT, Gemini), MCP sunucuları ve CLI'lar (Claude Code, agy, Gemini CLI)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1326
+  },
+  {
     "repo": "sesver",
     "hash": "284e33ba4f",
     "date": "2026-11-12T18:01:34+03:00",
@@ -38619,6 +38664,15 @@
     "score": 63,
     "is_merge": false,
     "lines": 160
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "f494dd2266",
+    "date": "2026-11-12T18:03:37+03:00",
+    "subject": "feat(wingwire): CLI'lar kutusu: Gemini CLI çıktı, Claude Code ve agy logolarının altında komut adları (claude, agy)",
+    "score": 92,
+    "is_merge": false,
+    "lines": 534
   },
   {
     "repo": "sesver",
@@ -38693,6 +38747,15 @@
     "is_merge": false,
     "lines": 847,
     "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6957066fc1",
+    "date": "2026-11-13T03:47:59+03:00",
+    "subject": "içerik(gece): SesVer kuyruk/toplu aktarma, WingWire widget'ları, WingWire Web Yapılacaklar, Kitabe iOS 0.1.1 ve Siri; LOG Kasım kayıtları",
+    "score": 46,
+    "is_merge": false,
+    "lines": 25
   },
   {
     "repo": "pomodoro-restoran",
@@ -39330,6 +39393,15 @@
   },
   {
     "repo": "hamaratlabs-web",
+    "hash": "24465f6780",
+    "date": "2026-11-15T03:48:00+03:00",
+    "subject": "içerik(gece): tiTimer iOS TestFlight (aşama 4), Income vs Desires Safari ASC yüklemesi; LOG WingWire 0.3.4 ve paylaşım önizlemesi",
+    "score": 47,
+    "is_merge": false,
+    "lines": 30
+  },
+  {
+    "repo": "hamaratlabs-web",
     "hash": "4d2b417e68",
     "date": "2026-11-16T10:20:24+03:00",
     "subject": "fix(kuveytturk-api-portal): ödeme kartı eğik açısı kaldırıldı",
@@ -39554,6 +39626,15 @@
     "score": 55,
     "is_merge": false,
     "lines": 297
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "bed48d083a",
+    "date": "2026-11-17T03:46:40+03:00",
+    "subject": "içerik(gece): LOG WingWire Android 0.3.5 Yapılacaklar ve 0.3.6 alt bar, SesVer 1.4.0 açılış ekranı",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
   },
   {
     "repo": "wingwire-android",
@@ -39995,6 +40076,24 @@
     "ozet": "Yeni özellik eklendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "5a07826920",
+    "date": "2026-11-18T13:19:34+03:00",
+    "subject": "fix(wingwire): Tailscale kapısı alt yazısında 'tailscale serve' bölünmesin (nowrap, 13 px mono)",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5676a6a6ac",
+    "date": "2026-11-18T13:32:30+03:00",
+    "subject": "chore(wingwire): ölçüm betiklerinde mutlak yollar göreli/ortam değişkenine (siberguvenlik bulgu 1)",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
     "repo": "kitabe",
     "hash": "6af1510d99",
     "date": "2026-11-18T13:34:07+03:00",
@@ -40003,6 +40102,15 @@
     "is_merge": false,
     "lines": 949,
     "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "724b1a2700",
+    "date": "2026-11-18T13:44:03+03:00",
+    "subject": "feat(wingwire): gizlilik sayfaları /wingwire/gizlilik/ ve /wingwire/privacy/ (pm-wingwire metni, APK 0.1.1)",
+    "score": 87,
+    "is_merge": false,
+    "lines": 146
   },
   {
     "repo": "wingwire-android",
@@ -40445,6 +40553,15 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "24775a0b2e",
+    "date": "2026-11-18T20:23:02+03:00",
+    "subject": "feat(mashuk): Ma'shuk taslakları listelenmemiş önizleme olarak /mashuk/v1, v2, v3 (mashuk-bridal-web 18374b5; yalnız yol düzeltmesi ve noindex)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1441
+  },
+  {
     "repo": "wingwire-android",
     "hash": "106660060d",
     "date": "2026-11-18T20:33:25+03:00",
@@ -40635,6 +40752,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "c616e4a91b",
+    "date": "2026-11-18T23:26:19+03:00",
+    "subject": "feat(beyzadem): Beyzadem taslakları listelenmemiş önizleme olarak /beyzadem/v1, v2, v3 (beyzadem-bridal-web c10b5c8; yalnız noindex)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2011
+  },
+  {
     "repo": "wingwire-android",
     "hash": "0d57794b95",
     "date": "2026-11-18T23:44:37+03:00",
@@ -40643,6 +40769,15 @@
     "is_merge": false,
     "lines": 384,
     "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "46395a0901",
+    "date": "2026-11-18T23:50:49+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-18)",
+    "score": 57,
+    "is_merge": false,
+    "lines": 549
   },
   {
     "repo": "wingwire-android",
@@ -40693,6 +40828,15 @@
     "is_merge": false,
     "lines": 23,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a1758b8f9d",
+    "date": "2026-11-19T03:50:17+03:00",
+    "subject": "içerik(gece): WingWire Web indirme kalitesi; LOG WingWire 0.3.7-0.3.13 (alt bar, Ayarlar, indirme) ve Web Ayarlar",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6
   },
   {
     "repo": "wingwire-android",
@@ -40843,6 +40987,15 @@
     "is_merge": false,
     "lines": 51,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "fd8b5f53ef",
+    "date": "2026-11-19T23:50:04+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-19)",
+    "score": 53,
+    "is_merge": false,
+    "lines": 189
   },
   {
     "repo": "wingwire-android",
@@ -41455,6 +41608,51 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "bf8e8e807c",
+    "date": "2026-11-20T17:00:26+03:00",
+    "subject": "feat(income-vs-desires): saatlik ücret hesaplama sayfası",
+    "score": 91,
+    "is_merge": false,
+    "lines": 417
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3f86323d2a",
+    "date": "2026-11-20T17:00:26+03:00",
+    "subject": "chore(lint): npm run lint hatasız",
+    "score": 48,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "78ee9ca1cd",
+    "date": "2026-11-20T17:00:26+03:00",
+    "subject": "fix(seo): statik alt sitelere canonical, kısa title'lar, RICAMBIO h1",
+    "score": 59,
+    "is_merge": false,
+    "lines": 53
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "236a121151",
+    "date": "2026-11-20T17:00:26+03:00",
+    "subject": "feat(seo): SPA rotaları için rota başına ön-render edilmiş head ve içerik",
+    "score": 93,
+    "is_merge": false,
+    "lines": 699
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6bc9d98f51",
+    "date": "2026-11-20T17:01:44+03:00",
+    "subject": "docs(seo): SEO denemesi 1 raporu ve QA kanıtları",
+    "score": 45,
+    "is_merge": false,
+    "lines": 1394
+  },
+  {
     "repo": "wingwire-android",
     "hash": "689bb93247",
     "date": "2026-11-20T17:18:38+03:00",
@@ -41765,6 +41963,15 @@
     "ozet": "Hata düzeltildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "eae3ee147c",
+    "date": "2026-11-20T23:50:07+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-20)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 684
+  },
+  {
     "repo": "wingwire-android",
     "hash": "84ac2424db",
     "date": "2026-11-21T00:12:21+03:00",
@@ -41783,6 +41990,15 @@
     "is_merge": false,
     "lines": 636,
     "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "06ca867554",
+    "date": "2026-11-21T03:46:18+03:00",
+    "subject": "içerik(gece): LOG WingWire Android 0.3.16-0.3.21 (ekleme sayfası, Santral sesli buton, Reels tarzı izleme, alt çubuk)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
   },
   {
     "repo": "wingwire-android",
@@ -42935,6 +43151,69 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "260b972898",
+    "date": "2026-11-21T23:50:26+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-21)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 963
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "510b5ef1a7",
+    "date": "2026-11-22T12:23:16+03:00",
+    "subject": "fix(seo): geçersiz /ogretici/<slug> bulunamayan sayfa sayılır",
+    "score": 56,
+    "is_merge": false,
+    "lines": 22
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b7bab7b3e6",
+    "date": "2026-11-22T12:23:16+03:00",
+    "subject": "feat(seo): /uretiyorum/sesver, /uretiyorum/wingwire ve /aktivite ön-render + sitemap",
+    "score": 83,
+    "is_merge": false,
+    "lines": 39
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4b3cd78b3d",
+    "date": "2026-11-22T12:23:16+03:00",
+    "subject": "fix(seo): HTML eklemelerinde String.replace fonksiyon biçimi",
+    "score": 54,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d15c3e1aec",
+    "date": "2026-11-22T12:24:14+03:00",
+    "subject": "docs(seo): raporda bağımsız inceleme düzeltmeleri bölümü ve kanıtlar",
+    "score": 42,
+    "is_merge": false,
+    "lines": 605
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d6857b6470",
+    "date": "2026-11-22T13:45:45+03:00",
+    "subject": "feat(seo): statik sayfalara sayfaya özel paylaşım kartları (og:image)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1556
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "87fe16ef35",
+    "date": "2026-11-22T13:45:54+03:00",
+    "subject": "docs(seo): raporda paylaşım resimleri commit hash'i",
+    "score": 24,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
     "repo": "wingwire-android",
     "hash": "a77328a286",
     "date": "2026-11-22T15:49:05+03:00",
@@ -43013,6 +43292,15 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "aa37d8ffff",
+    "date": "2026-11-22T23:50:24+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-22)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 18
   },
   {
     "repo": "wingwire-app-web",
@@ -43433,6 +43721,42 @@
     "is_merge": false,
     "lines": 30,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "e0f7c259d6",
+    "date": "2026-11-24T16:13:51+03:00",
+    "subject": "feat(fibi-sunum): slayt 8'e QR kodu ve erişim kodu alanı (kod sayfada yok, ?k= ile tarayıcıya yazılır)",
+    "score": 81,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6bd587c544",
+    "date": "2026-11-24T16:23:06+03:00",
+    "subject": "feat(fibi-sunum): ilk dört slaytın konuşmacı notları açılış konuşmasıyla değişti, açılış notunda paragraf boşlukları",
+    "score": 81,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5331a11452",
+    "date": "2026-11-24T16:29:54+03:00",
+    "subject": "fix(fibi-sunum): sunum JS/CSS adreslerine sürüm eki ve no-cache (4 saatlik tarayıcı önbelleği eski slaytı gösteriyordu)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6e2b701b70",
+    "date": "2026-11-24T23:50:58+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-24)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 423
   },
   {
     "repo": "wingwire-app-web",
@@ -43895,6 +44219,24 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "3de9cc9640",
+    "date": "2026-11-26T23:50:28+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-26)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 896
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "01de5d27a8",
+    "date": "2026-11-27T03:46:55+03:00",
+    "subject": "content(gece): SesVer 1.4.2 mikrofonla kayıt, WingWire Ajan akışı ve yedek model zinciri",
+    "score": 44,
+    "is_merge": false,
+    "lines": 13
+  },
+  {
     "repo": "agent-pazari-landing",
     "hash": "7eee3352db",
     "date": "2026-11-27T18:28:01+03:00",
@@ -44245,6 +44587,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "a31bf1800d",
+    "date": "2026-11-27T19:58:50+03:00",
+    "subject": "Swapline (çalışma adı) sunumu ve demosu: /agent-market/deck ve /agent-market/demo (listelenmemiş)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3434
+  },
+  {
     "repo": "agent-pazari-sunum",
     "hash": "46f8ca90f1",
     "date": "2026-11-27T20:02:34+03:00",
@@ -44253,6 +44604,15 @@
     "is_merge": false,
     "lines": 44,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "bc6befeec5",
+    "date": "2026-11-27T20:04:40+03:00",
+    "subject": "Swapline: tanıtım sayfası (/agent-market/) ve tanıtım videosu",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1529
   },
   {
     "repo": "agent-pazari-demo",
@@ -44283,6 +44643,15 @@
     "is_merge": false,
     "lines": 46,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "192e4868cb",
+    "date": "2026-11-27T20:14:09+03:00",
+    "subject": "Swapline sunumu: sesli soru ajanı için imzalı adres fonksiyonu (anahtar Pages gizlisinde)",
+    "score": 47,
+    "is_merge": false,
+    "lines": 31
   },
   {
     "repo": "agent-pazari-landing",
@@ -44325,6 +44694,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "5736d3dec8",
+    "date": "2026-11-27T20:24:39+03:00",
+    "subject": "Swapline: demo SW ikinci açılış düzeltmesi, demo düğmesi metni, canlı soru ajanı durum ucu",
+    "score": 49,
+    "is_merge": false,
+    "lines": 49
+  },
+  {
     "repo": "agent-pazari-landing",
     "hash": "3cc1644ae2",
     "date": "2026-11-27T20:25:11+03:00",
@@ -44333,6 +44711,15 @@
     "is_merge": false,
     "lines": 88,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6442671282",
+    "date": "2026-11-27T20:26:33+03:00",
+    "subject": "Swapline tanıtım sayfası: Aşama 2 (B + C + Photon yapısı)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 476
   },
   {
     "repo": "agent-pazari-demo",
@@ -44363,6 +44750,15 @@
     "is_merge": false,
     "lines": 193,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3aa0f50d33",
+    "date": "2026-11-27T20:46:41+03:00",
+    "subject": "Swapline soru ajanı: varsayılan kapalı (SORU_ACIK=1 ile açılır), kredi tavanı",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
   },
   {
     "repo": "agent-pazari-sunum",
@@ -44405,6 +44801,33 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "c985643b96",
+    "date": "2026-11-27T21:11:47+03:00",
+    "subject": "Swapline demo: Aşama 2 (Kit-Mira turu, Swapline kimliği, sunumdan ?tour=1)",
+    "score": 55,
+    "is_merge": false,
+    "lines": 280
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "f637bb5e38",
+    "date": "2026-11-27T21:59:52+03:00",
+    "subject": "Okul Projeleri: Swapline (tanıtım, sunum, demo, video)",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b1be9280ec",
+    "date": "2026-11-27T22:05:27+03:00",
+    "subject": "Okul Projeleri: Swapline From Idea to Startup Hackathon birinciliği ve belgesi",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
     "repo": "agent-pazari-sunum",
     "hash": "dbcbac51b4",
     "date": "2026-11-27T22:07:15+03:00",
@@ -44413,6 +44836,24 @@
     "is_merge": false,
     "lines": 3,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "58bca5fd4f",
+    "date": "2026-11-27T23:01:47+03:00",
+    "subject": "Okul Projeleri: Swapline birincilik belgesi daha net görüntüyle",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "7f6862f805",
+    "date": "2026-11-27T23:50:27+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-27)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 468
   },
   {
     "repo": "wingwire-android",
@@ -44545,6 +44986,24 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "30c0cc3a81",
+    "date": "2026-11-28T23:50:26+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-28)",
+    "score": 49,
+    "is_merge": false,
+    "lines": 54
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8f421ed11e",
+    "date": "2026-11-29T03:46:25+03:00",
+    "subject": "content(gece): WingWire Android 0.3.37 Ajan akışı telefon düzeni",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
     "repo": "sesver",
     "hash": "707d4842c8",
     "date": "2026-11-30T09:40:01+03:00",
@@ -44591,6 +45050,69 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "5f6e740c27",
+    "date": "2026-11-30T23:50:26+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-11-30)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 108
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "bebfe2d2c3",
+    "date": "2026-12-01T03:46:18+03:00",
+    "subject": "content(gece): SesVer 1.4.3 kaydı",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "68f4615966",
+    "date": "2026-12-01T11:22:23+03:00",
+    "subject": "feat(kt-portal): 1 Aralık geri bildirimi, akiskan ve urun yönleri",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1644
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "1a3cfdbbfc",
+    "date": "2026-12-01T11:28:12+03:00",
+    "subject": "feat(kt-portal): kurulum sihirbazı tam ekran onboarding",
+    "score": 92,
+    "is_merge": false,
+    "lines": 640
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a91200724f",
+    "date": "2026-12-01T11:32:27+03:00",
+    "subject": "feat(kt-portal/docs): tek evrensel kurulum talimatı ve yeşil sihirbaz önerisi",
+    "score": 86,
+    "is_merge": false,
+    "lines": 99
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "fd8a18ab0d",
+    "date": "2026-12-01T11:39:18+03:00",
+    "subject": "fix(kt-portal): proje sayfasında \"sandbox (test) anahtarı\" yerine \"test ortamı (sandbox)\"",
+    "score": 51,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "93f6817f87",
+    "date": "2026-12-01T11:42:33+03:00",
+    "subject": "fix(kt-portal): uzun sıralı bölümler mobilde de tetiklensin",
+    "score": 52,
+    "is_merge": false,
+    "lines": 7
+  },
+  {
     "repo": "akce",
     "hash": "acaecb1e11",
     "date": "2026-12-01T11:49:01+03:00",
@@ -44619,6 +45141,33 @@
     "is_merge": false,
     "lines": 902,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "916952558e",
+    "date": "2026-12-01T11:56:23+03:00",
+    "subject": "feat(kt-portal): vaka sayfaları sadeleşti, renkli alıntı kartları (madde 20)",
+    "score": 88,
+    "is_merge": false,
+    "lines": 161
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "653c9b2417",
+    "date": "2026-12-01T12:07:18+03:00",
+    "subject": "fix(kt-portal): Ek 2, görüşme saatleri ve sihirbaz alt çubuğu",
+    "score": 58,
+    "is_merge": false,
+    "lines": 42
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3262b1c7cb",
+    "date": "2026-12-01T12:25:55+03:00",
+    "subject": "fix(kt-portal): CSS/JS sürüm parametresi (eski önbellek dev imleç gösteriyordu), imlece boyut yedeği",
+    "score": 65,
+    "is_merge": false,
+    "lines": 316
   },
   {
     "repo": "akce",
@@ -44659,6 +45208,33 @@
     "is_merge": false,
     "lines": 1323,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "724061084e",
+    "date": "2026-12-01T12:40:56+03:00",
+    "subject": "fix(kt-portal): \"Talimatı kopyala\" yeniden başlık çubuğunda sağ üstte (Ek 3)",
+    "score": 66,
+    "is_merge": false,
+    "lines": 417
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8774e2df51",
+    "date": "2026-12-01T12:44:54+03:00",
+    "subject": "fix(kt-portal): \"Elle kurmayı tercih ederim\" kartın içinde, kartla aynı hizada (Ek 4)",
+    "score": 65,
+    "is_merge": false,
+    "lines": 339
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ae7bf51dc4",
+    "date": "2026-12-01T13:37:36+03:00",
+    "subject": "feat(fibi): Design Book inceleme sayfası (listelenmemiş statik sayfa, tanıtım footer bağlantısı)",
+    "score": 92,
+    "is_merge": false,
+    "lines": 573
   },
   {
     "repo": "akce",
@@ -44711,6 +45287,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "8874b290b0",
+    "date": "2026-12-01T15:15:37+03:00",
+    "subject": "feat(fibi): Design Book güncellemesi 1 (ikon B, fotoğraf mockup revizyonu, lisans, menü ve etiket düzeltmeleri)",
+    "score": 84,
+    "is_merge": false,
+    "lines": 59
+  },
+  {
     "repo": "akce",
     "hash": "3919dd5a0f",
     "date": "2026-12-01T15:49:13+03:00",
@@ -44719,6 +45304,24 @@
     "is_merge": false,
     "lines": 156718,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4891c6f92b",
+    "date": "2026-12-01T17:02:34+03:00",
+    "subject": "feat(fibi): Design Book güncellemesi 2 (tam videolar ana öğe, aşama 1 keşif bloğu, varlık adreslerinde içerik özeti)",
+    "score": 84,
+    "is_merge": false,
+    "lines": 57
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "60ffbec338",
+    "date": "2026-12-01T17:28:25+03:00",
+    "subject": "fix(fibi): Design Book büyük görünümde görsel pencereye sığıyor, arka sayfa kaydırması kilitli (güncelleme 3)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 23
   },
   {
     "repo": "akce",
@@ -44741,6 +45344,15 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "0ff2493a15",
+    "date": "2026-12-01T17:53:09+03:00",
+    "subject": "feat(fibi): tanitim sayfasi statik kopyasi birlesik surum 1201 (canli cevaplar, grafik hareketi, Altin Gunu telefonu, yenilenen telefon gorselleri, Design Book baglantisi)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1300
+  },
+  {
     "repo": "kitabe",
     "hash": "028781b698",
     "date": "2026-12-01T18:29:09+03:00",
@@ -44758,6 +45370,42 @@
     "score": 65,
     "is_merge": false,
     "lines": 280
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "9209fd7f01",
+    "date": "2026-12-01T18:55:27+03:00",
+    "subject": "fix(kt-portal): CSS gecikince bozulmayan kartlar, koyu kaydırma çubuğu, sadeleştirme (Ek 5)",
+    "score": 70,
+    "is_merge": false,
+    "lines": 1741
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "fdf718851e",
+    "date": "2026-12-01T19:04:59+03:00",
+    "subject": "feat(kt-portal): otomatik hareket için Duraklat/Oynat (WCAG 2.2.2), \"ile çalışır\" satırı sola (Ek 6)",
+    "score": 92,
+    "is_merge": false,
+    "lines": 499
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "c51b931738",
+    "date": "2026-12-01T19:18:25+03:00",
+    "subject": "fix(kt-portal): Duraklat/Oynat düğmeleri yalnız ikon ve silik (Ek 7)",
+    "score": 65,
+    "is_merge": false,
+    "lines": 363
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4d164381f7",
+    "date": "2026-12-01T19:20:01+03:00",
+    "subject": "fix(kt-portal): Duraklat/Oynat düğmelerinden aria-pressed kaldırıldı, ad durumla değişir; ?v=20261201h",
+    "score": 65,
+    "is_merge": false,
+    "lines": 323
   },
   {
     "repo": "kitabe",
@@ -44788,6 +45436,15 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3dbb1528c5",
+    "date": "2026-12-01T23:50:27+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-01)",
+    "score": 53,
+    "is_merge": false,
+    "lines": 198
   },
   {
     "repo": "kitabe",
@@ -45080,6 +45737,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "9e3fe50114",
+    "date": "2026-12-03T16:23:21+03:00",
+    "subject": "kitabe: gizlilik sayfaları uygulama içi metinle eşitlendi (kitabe main 2a5d8e2, 28 Kasım 2026); e-posta Cloudflare gizlemesinden korundu",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28
+  },
+  {
     "repo": "kitabe",
     "hash": "a9ab0dc6b9",
     "date": "2026-12-03T16:24:59+03:00",
@@ -45200,6 +45866,42 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "7520f60b52",
+    "date": "2026-12-03T23:50:05+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-03)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 369
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "be7b4e31fd",
+    "date": "2026-12-04T14:26:55+03:00",
+    "subject": "feat(kuveytturk-api-portal): \"Üç servis, tek bağlantı\" kart çizimlerine amaçlı hareket (Ek 8)",
+    "score": 89,
+    "is_merge": false,
+    "lines": 210
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "84dc69655c",
+    "date": "2026-12-04T14:32:43+03:00",
+    "subject": "fix(kuveytturk-api-portal): Ek 8 düzeltme: Hesap kartı hiç boş görünmez, reduced-motion'da Finansman 12 ay",
+    "score": 59,
+    "is_merge": false,
+    "lines": 51
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "74ce390d7f",
+    "date": "2026-12-04T14:41:24+03:00",
+    "subject": "fix(kuveytturk-api-portal): Ek 8 finansman çubukları kalan borcu gösterir",
+    "score": 56,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
     "repo": "sesver",
     "hash": "fb65381d76",
     "date": "2026-12-04T20:50:55+03:00",
@@ -45216,6 +45918,51 @@
     "score": 91,
     "is_merge": false,
     "lines": 483
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "2a2fbc79b6",
+    "date": "2026-12-04T20:57:02+03:00",
+    "subject": "feat(sesver): üst menü ve hero indirme düğmesi sistemi algılar (Windows/Mac için indir, doğrudan dosya + kurulum adımlarına kaydırma); telefon/Linux'ta Ücretsiz indir -> #kur",
+    "score": 81,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "986bbf4495",
+    "date": "2026-12-04T21:32:09+03:00",
+    "subject": "docs(sesver-hero-v1): taslak raporu, kareler, ölçümler ve ölçüm araçları",
+    "score": 45,
+    "is_merge": false,
+    "lines": 5680
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "083c7396a5",
+    "date": "2026-12-04T21:32:09+03:00",
+    "subject": "design(sesver): ilk ekran için konuşan avatarlı 3 taslak yön (?yon=a|b|c)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1697
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ccfea961fc",
+    "date": "2026-12-04T21:51:18+03:00",
+    "subject": "fix(sesver): ilk ekran taslaklarında dalga çubuğu yok (ek karar)",
+    "score": 64,
+    "is_merge": false,
+    "lines": 220
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "e505fbc01b",
+    "date": "2026-12-04T21:51:19+03:00",
+    "subject": "docs(sesver-hero-v1): çubuksuz kareler, yeniden ölçüm, \"Ek karar: dalga çubukları\" bölümü",
+    "score": 45,
+    "is_merge": false,
+    "lines": 5126
   },
   {
     "repo": "sesver",
@@ -45235,6 +45982,33 @@
     "is_merge": false,
     "lines": 1297,
     "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4a3b18a025",
+    "date": "2026-12-04T22:48:48+03:00",
+    "subject": "design(sesver-marka-v2): font paftası (10 açık lisanslı font, Türkçe alt küme woff2) ve ölçüm araçları",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1734
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "38894abec5",
+    "date": "2026-12-04T22:48:55+03:00",
+    "subject": "design(sesver-marka-v2): üç marka yönü ve ilk ekranları (Perde, Tarif, Kutu), marka paftaları, kareler, rapor",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3371
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5bdb37e403",
+    "date": "2026-12-04T23:50:13+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-04)",
+    "score": 47,
+    "is_merge": false,
+    "lines": 27
   },
   {
     "repo": "screenarc",
@@ -45324,6 +46098,24 @@
     "lines": 0
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "1d135339dd",
+    "date": "2026-12-05T20:52:36+03:00",
+    "subject": "design(sesver-perde): ilk ekran gerçek kayıtlarla, dördüncü tasvir, çakışmasız tasvirler",
+    "score": 57,
+    "is_merge": false,
+    "lines": 493
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "97a8191d8c",
+    "date": "2026-12-05T20:52:37+03:00",
+    "subject": "design(sesver-perde): bütün sayfa taslağı, akış önerisi, tur 3 ölçümleri ve kareleri",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3241
+  },
+  {
     "repo": "wingwire-android",
     "hash": "27c8093c9b",
     "date": "2026-12-05T21:12:47+03:00",
@@ -45364,6 +46156,60 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "7277c42cd5",
+    "date": "2026-12-05T22:10:29+03:00",
+    "subject": "feat(sesver): /sesver Perde kimliğine geçti (onaylı tur 3 taslağı)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3331
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "8b1263a566",
+    "date": "2026-12-05T22:10:30+03:00",
+    "subject": "docs(sesver-marka-v2): tur 4 React raporu, taslak | React paftaları, ölçümler",
+    "score": 45,
+    "is_merge": false,
+    "lines": 6378
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5c73891e2d",
+    "date": "2026-12-05T22:11:58+03:00",
+    "subject": "chore(sesver-marka-v2): taslak ses.js kullanılmayan catch değişkeni (lint)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "d5a6715b29",
+    "date": "2026-12-05T22:29:36+03:00",
+    "subject": "fix(sesver): alt bilgiye gizlilik bağlantısı; Arapça ad hizası ölçüldü",
+    "score": 70,
+    "is_merge": false,
+    "lines": 1501
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3c180a25a1",
+    "date": "2026-12-05T22:30:08+03:00",
+    "subject": "feat(sesver): gizlilik sayfaları (TR /sesver/gizlilik/, EN /sesver/privacy/), metin pm-sesver, SesVer 1.4.5",
+    "score": 86,
+    "is_merge": false,
+    "lines": 108
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "7a1cd575f0",
+    "date": "2026-12-05T22:33:55+03:00",
+    "subject": "chore(sesver): avatar kayıtlarına 'AI ile uretildi' üst veri etiketi (ses aynı, yalnız etiket)",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0
+  },
+  {
     "repo": "kitabe",
     "hash": "717600baea",
     "date": "2026-12-05T23:18:37+03:00",
@@ -45384,6 +46230,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "06ad6acd57",
+    "date": "2026-12-05T23:50:12+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-05)",
+    "score": 51,
+    "is_merge": false,
+    "lines": 90
+  },
+  {
     "repo": "kitabe",
     "hash": "a18068876f",
     "date": "2026-12-05T23:55:39+03:00",
@@ -45402,6 +46257,51 @@
     "is_merge": false,
     "lines": 15,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6265059360",
+    "date": "2026-12-06T23:50:44+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-06)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3762
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ef3efd14af",
+    "date": "2026-12-07T03:47:09+03:00",
+    "subject": "content(gece): Income vs Desires Chrome Web Store bağlantısı, SesVer 1.4.5 uygulama içi güncelleme",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "80d9bf5f52",
+    "date": "2026-12-07T10:12:40+03:00",
+    "subject": "content(kitabe): Google Play'de (açık beta), Play bağlantısı referrer'lı, arama başlığı; /kitabe geçici 302 /uretiyorum/kitabe (pm-kitabe SEO S1)",
+    "score": 46,
+    "is_merge": false,
+    "lines": 23
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "0cca752ec4",
+    "date": "2026-12-07T10:16:05+03:00",
+    "subject": "content(gece): SesVer 1.4.4 kütüphaneye kaydet (Kitabe kısmı 1e474aa ile main'e girdi)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "401a284082",
+    "date": "2026-12-07T10:23:57+03:00",
+    "subject": "content(kitabe): Siri maddesi yerine Play metnindeki widget maddesi (kart yalnız Android; pm-kitabe)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
   },
   {
     "repo": "wingwire-android",
@@ -45454,6 +46354,15 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "45f59b0311",
+    "date": "2026-12-07T10:53:42+03:00",
+    "subject": "fix(seo): Fibi tanıtım sayfasına canonical + og etiketleri geri; build sonu seo-kontrol bekçisi",
+    "score": 59,
+    "is_merge": false,
+    "lines": 54
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "0dce9e3f06",
     "date": "2026-12-07T10:54:50+03:00",
@@ -45472,6 +46381,60 @@
     "is_merge": false,
     "lines": 165,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b6e9e3bb03",
+    "date": "2026-12-07T10:56:11+03:00",
+    "subject": "feat(seo): ön-render sayfalarına tam gövde (react-dom/static, derleme zamanı)",
+    "score": 86,
+    "is_merge": false,
+    "lines": 108
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b6f31a9f76",
+    "date": "2026-12-07T10:57:50+03:00",
+    "subject": "feat(seo): rota başına yapılandırılmış veri (WebSite, SoftwareApplication, BreadcrumbList, BlogPosting)",
+    "score": 88,
+    "is_merge": false,
+    "lines": 158
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4db32cd3fa",
+    "date": "2026-12-07T10:58:31+03:00",
+    "subject": "fix(seo): sitemap lastmod derleme günü yerine kaynağın git tarihi",
+    "score": 59,
+    "is_merge": false,
+    "lines": 52
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ef7129f22b",
+    "date": "2026-12-07T11:00:46+03:00",
+    "subject": "fix(seo): bilinmeyen adreslere gerçek 404 (soft 404 kapatıldı)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4ec1801946",
+    "date": "2026-12-07T11:01:12+03:00",
+    "subject": "fix(seo): /privacy canonical'ı yönlendiren adres yerine son adres (/privacy/)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 11
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "f4256ca9ef",
+    "date": "2026-12-07T11:02:20+03:00",
+    "subject": "seo(karar bekliyor): kendi sitesi olan ürünlerde mağaza detayının canonical'ı ürün sitesine",
+    "score": 47,
+    "is_merge": false,
+    "lines": 30
   },
   {
     "repo": "wingwire-app-web",
@@ -45522,6 +46485,15 @@
     "lines": 12
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "86ba311f8c",
+    "date": "2026-12-07T11:17:38+03:00",
+    "subject": "docs(readme): site, mağaza ve indirme bağlantıları başa (SEO: site, mağaza, GitHub birbirini göstersin)",
+    "score": 28,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "587f9db501",
     "date": "2026-12-07T11:18:07+03:00",
@@ -45561,6 +46533,15 @@
     "lines": 9
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "fabe088a9d",
+    "date": "2026-12-07T11:33:38+03:00",
+    "subject": "fix(ivd): 'Chrome'a ücretsiz ekle' düğmesi Chrome Web Store'a; SoftwareApplication'a url, installUrl, sameAs (kaynak: income-vs-desires seo/github)",
+    "score": 53,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
     "repo": "income-vs-desires",
     "hash": "9989149d68",
     "date": "2026-12-07T12:03:34+03:00",
@@ -45580,6 +46561,51 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "5cabe60f08",
+    "date": "2026-12-07T12:04:33+03:00",
+    "subject": "feat(seo): www.hamaratlabs.com -> https://hamaratlabs.com kalıcı 301 (Pages Function middleware; yol ve sorgu korunur)",
+    "score": 80,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "362e3071e7",
+    "date": "2026-12-07T12:06:32+03:00",
+    "subject": "perf(pages): _routes.json ile statik varlık klasörleri Functions dışında (www 301 middleware'inin kota yükünü azaltır; siberguvenlik önerisi)",
+    "score": 61,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "0ee41f3b12",
+    "date": "2026-12-07T12:12:35+03:00",
+    "subject": "ci(seo): yayından sonra değişen sitemap adreslerini IndexNow'a bildir",
+    "score": 43,
+    "is_merge": false,
+    "lines": 10
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "887826d617",
+    "date": "2026-12-07T12:12:35+03:00",
+    "subject": "feat(seo): IndexNow anahtar dosyası ve bildirim betiği",
+    "score": 87,
+    "is_merge": false,
+    "lines": 148
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "830fafc551",
+    "date": "2026-12-07T23:50:47+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-07)",
+    "score": 52,
+    "is_merge": false,
+    "lines": 135
+  },
+  {
     "repo": "income-vs-desires",
     "hash": "9e0ce8d222",
     "date": "2026-12-08T09:26:41+03:00",
@@ -45587,6 +46613,15 @@
     "score": 50,
     "is_merge": true,
     "lines": 0
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "434de87ce6",
+    "date": "2026-12-08T09:41:14+03:00",
+    "subject": "fix(seo): ana sayfa başlığı ve açıklaması marka önde, Türkçe, betimleyici",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
   },
   {
     "repo": "titimer2",
@@ -45677,6 +46712,15 @@
     "is_merge": false,
     "lines": 191,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "f65bd237a4",
+    "date": "2026-12-08T10:34:39+03:00",
+    "subject": "fix(seo): ana sayfa başlığı Yusuf'un seçtiği C seçeneği",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
   },
   {
     "repo": "titimer2",
@@ -46119,6 +47163,15 @@
     "ozet": "Belgeler güncellendi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "bfca94294b",
+    "date": "2026-12-08T23:50:47+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-08)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 369
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "cf916d2ad9",
     "date": "2026-12-08T23:55:00+03:00",
@@ -46187,6 +47240,24 @@
     "is_merge": false,
     "lines": 86,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "43882c25c5",
+    "date": "2026-12-09T10:03:24+03:00",
+    "subject": "content: Aralık kayıtları (SesVer 1.4.4/1.4.5, Income vs Desires Chrome Web Store, Kitabe Play, WingWire 0.3.38/0.3.40, WingWire Web panelleri); WingWire kart noktaları",
+    "score": 47,
+    "is_merge": false,
+    "lines": 27
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "1e86bb7fc1",
+    "date": "2026-12-09T10:04:09+03:00",
+    "subject": "content: WingWire Web kartına İzleyici ve Beyaz tahta (wingwire-app-web c232893, d1d2b21)",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2
   },
   {
     "repo": "kitabe",
@@ -46567,6 +47638,15 @@
     "is_merge": false,
     "lines": 76,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "19042d0d7c",
+    "date": "2026-12-09T23:50:04+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-09)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 261
   },
   {
     "repo": "kitabe",
@@ -47599,6 +48679,15 @@
     "ozet": "Hata düzeltildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "7b2e8803dc",
+    "date": "2026-12-10T23:50:06+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-10)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 1233
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "94f53e359e",
     "date": "2026-12-10T23:50:59+03:00",
@@ -47657,6 +48746,33 @@
     "is_merge": false,
     "lines": 69,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "82a9e64389",
+    "date": "2026-12-11T03:46:25+03:00",
+    "subject": "content(gece): WingWire 0.3.41/0.3.42 Yapılacaklar ve Ajanı dürt; WingWire Web dürt ve Tahta kümeleri (wingwire-android 07b6f05, c92f204; wingwire-app-web 6aed9ee, 5822765)",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "c3c914a92b",
+    "date": "2026-12-11T23:50:06+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-11)",
+    "score": 49,
+    "is_merge": false,
+    "lines": 63
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "587b16684e",
+    "date": "2026-12-13T03:48:11+03:00",
+    "subject": "content(gece): Income vs Desires banka/e-posta/takvim dışlaması (income-vs-desires f48c883)",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
   },
   {
     "repo": "zburada-wp",
@@ -48007,6 +49123,24 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6240edbcae",
+    "date": "2026-12-14T23:50:26+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-14)",
+    "score": 55,
+    "is_merge": false,
+    "lines": 315
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ea50687100",
+    "date": "2026-12-15T03:46:50+03:00",
+    "subject": "content(gece): Kitabe 0.1.2 son baktıkların ve sadeleştirilmiş/İngilizce metin; WingWire Web sistem haritası (kitabe 35cf6b6; wingwire-app-web df5db00, 78e7001)",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
   },
   {
     "repo": "wingwire-app-web",
@@ -48469,6 +49603,24 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "19f05ce8d4",
+    "date": "2026-12-15T22:35:26+03:00",
+    "subject": "zBurada final: listelenmemiş statik sunum kopyası (/zburada-final/, noindex)",
+    "score": 60,
+    "is_merge": false,
+    "lines": 6611
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "6c7a1b11d2",
+    "date": "2026-12-15T23:50:27+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-15)",
+    "score": 55,
+    "is_merge": false,
+    "lines": 297
+  },
+  {
     "repo": "zburada-wp",
     "hash": "842e385940",
     "date": "2026-12-16T11:33:22+03:00",
@@ -48477,6 +49629,15 @@
     "is_merge": false,
     "lines": 855,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "9965718304",
+    "date": "2026-12-16T11:34:23+03:00",
+    "subject": "zBurada final: testler sayfada çözülür (zburada-wp 842e385)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 264
   },
   {
     "repo": "wingwire-app-web",
@@ -48597,6 +49758,15 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ce1dc959e5",
+    "date": "2026-12-16T13:29:32+03:00",
+    "subject": "seo(ricambio): arama motorlarına kapat (X-Robots-Tag + robots meta), sitemap'ten çıkar; Okul Projeleri kartı durur",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
   },
   {
     "repo": "wingwire-app-web",
@@ -48829,6 +49999,15 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "f4237ababf",
+    "date": "2026-12-16T17:39:20+03:00",
+    "subject": "content: Aralık LOG kayıtları geri alındı (LOG sitede gösterilmiyor, 2026-12-04 kararı)",
+    "score": 46,
+    "is_merge": false,
+    "lines": 25
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "a928bc7f66",
     "date": "2026-12-16T18:02:32+03:00",
@@ -48857,6 +50036,15 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "21b15a94c5",
+    "date": "2026-12-16T18:07:21+03:00",
+    "subject": "fix(seo): listede olmayan ürün detayları (WingWire Web, Pomodoro Restoran, Duo for X) ön-render, noindex, sitemap dışı; doğrudan açılınca 404 vermesin",
+    "score": 54,
+    "is_merge": false,
+    "lines": 12
   },
   {
     "repo": "wingwire-app-web",
@@ -49128,6 +50316,24 @@
     "lines": 19
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "45823becb7",
+    "date": "2026-12-16T21:19:16+03:00",
+    "subject": "fix(seo): IvD sayfalarında marka \"Income vs Desires\", blog yazarı kişi, ana sayfadan hesaplayıcıya link",
+    "score": 60,
+    "is_merge": false,
+    "lines": 76
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "2663b57f58",
+    "date": "2026-12-16T21:24:17+03:00",
+    "subject": "fix(seo): IvD gövdesinde marka yazımı \"Income vs Desires\", blog dizini alt bilgisinden hesaplayıcıya link",
+    "score": 58,
+    "is_merge": false,
+    "lines": 38
+  },
+  {
     "repo": "wingwire-android",
     "hash": "a205abb27a",
     "date": "2026-12-16T21:52:39+03:00",
@@ -49238,6 +50444,15 @@
     "ozet": "Bakım yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "645881b6b3",
+    "date": "2026-12-16T23:50:29+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-16)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 675
+  },
+  {
     "repo": "siirde-hakikat-sunum",
     "hash": "1fbdb093cc",
     "date": "2026-12-17T00:26:34+03:00",
@@ -49298,6 +50513,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "1fcd27a6d7",
+    "date": "2026-12-17T00:41:55+03:00",
+    "subject": "feat(ivd): İngilizce tanıtım sayfası /income-vs-desires/en/ + TR↔EN hreflang",
+    "score": 92,
+    "is_merge": false,
+    "lines": 554
+  },
+  {
     "repo": "siirde-hakikat-sunum",
     "hash": "d4af49c51d",
     "date": "2026-12-17T00:44:39+03:00",
@@ -49316,6 +50540,15 @@
     "is_merge": false,
     "lines": 7040,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "1c858888af",
+    "date": "2026-12-17T00:51:11+03:00",
+    "subject": "fix(ivd): EN gizlilikte video istisnası, kapak altında \"Plays from YouTube\" (siberguvenlik K1, Ö1)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 43
   },
   {
     "repo": "siirde-hakikat-sunum",
@@ -49356,6 +50589,15 @@
     "is_merge": false,
     "lines": 3549,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "7aaff67147",
+    "date": "2026-12-17T01:38:09+03:00",
+    "subject": "feat(ivd): \"Asgari ücretle bir mont kaç saat?\" yazısı, tek veri dosyasından üretilir (taslak, yayın karar günü)",
+    "score": 93,
+    "is_merge": false,
+    "lines": 696
   },
   {
     "repo": "siirde-hakikat-sunum",
@@ -49426,6 +50668,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "ae36f24585",
+    "date": "2026-12-17T01:49:20+03:00",
+    "subject": "fix(ivd): gizlilikte yorum daveti sayacı (eklenti 0.1.2), TR/EN tek paragraf",
+    "score": 55,
+    "is_merge": false,
+    "lines": 16
+  },
+  {
     "repo": "siirde-hakikat-sunum",
     "hash": "9801643eec",
     "date": "2026-12-17T01:50:12+03:00",
@@ -49466,6 +50717,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "a1937749d2",
+    "date": "2026-12-17T01:56:23+03:00",
+    "subject": "fix(ivd): asgari yazısı üreticisinde girdi denetimi ve JSON-LD kaçışı (siberguvenlik Ö1)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 43
+  },
+  {
     "repo": "siirde-hakikat-sunum",
     "hash": "55db8dc42c",
     "date": "2026-12-17T02:06:56+03:00",
@@ -49474,6 +50734,15 @@
     "is_merge": false,
     "lines": 11,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "2bc7170e3f",
+    "date": "2026-12-17T02:13:14+03:00",
+    "subject": "feat(ivd): \"10 alışveriş sitesinde fiyatları saate çevirdik\" yazısı, saha testi ham verisinden üretilir (taslak)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1437
   },
   {
     "repo": "siirde-hakikat-sunum",
@@ -49486,6 +50755,24 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "95ebea934c",
+    "date": "2026-12-17T02:19:45+03:00",
+    "subject": "feat(ivd): ana sayfadan saha testi yazısına iç link; alt bilgi yazı listesine iki yeni yazı",
+    "score": 76,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "27e3bb9af6",
+    "date": "2026-12-17T02:19:45+03:00",
+    "subject": "feat(ivd): saha testi yazısına ABD denemesi ikinci kaynak olarak (ayrı paragraf, kendi yöntem notuyla)",
+    "score": 86,
+    "is_merge": false,
+    "lines": 89
+  },
+  {
     "repo": "siirde-hakikat-sunum",
     "hash": "154045ce62",
     "date": "2026-12-17T03:09:51+03:00",
@@ -49494,6 +50781,42 @@
     "is_merge": false,
     "lines": 3,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5b60472a5e",
+    "date": "2026-12-17T03:25:20+03:00",
+    "subject": "fix(seo): eski 2 IvD yazısında hesaplama linkleri hesaplayıcı sayfasına",
+    "score": 52,
+    "is_merge": false,
+    "lines": 6
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "5becf27792",
+    "date": "2026-12-17T03:47:31+03:00",
+    "subject": "content(gece): WingWire 0.3.43-0.3.47 ana sohbet, Bağlantılar, Akış soru kartları; WingWire Web Bağlantı Merkezi ve ana sohbet (wingwire-android b3ce258, c46fea8, 1352838, f3f1c57; wingwire-app-web 014216d, e5008d1, 2df7ee2, 02fca11)",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "12552e02d2",
+    "date": "2026-12-17T04:15:18+03:00",
+    "subject": "fix(seo): kira yazısında hesaplayıcı link metni 'Saatlik ücret hesaplayıcısına'",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "0ab1e94e9f",
+    "date": "2026-12-17T04:49:41+03:00",
+    "subject": "perf(ana-sayfa): kar worker'da (OffscreenCanvas), küre yaklaşınca kurulur, LCP görseli önyükleme",
+    "score": 75,
+    "is_merge": false,
+    "lines": 2418
   },
   {
     "repo": "siirde-hakikat-sunum",
@@ -49534,6 +50857,15 @@
     "is_merge": false,
     "lines": 1731,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3dac7fc2c7",
+    "date": "2026-12-17T08:17:13+03:00",
+    "subject": "feat(ogretici): Gece 1 ajanlar yazısı + kendi ajan ekibini kur prompt'u",
+    "score": 88,
+    "is_merge": false,
+    "lines": 167
   },
   {
     "repo": "siirde-hakikat-sunum",
@@ -50416,6 +51748,51 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "2a7e947dfe",
+    "date": "2026-12-17T15:39:17+03:00",
+    "subject": "feat(okul-projeleri): Şiirde Hakikat, Zekâda Yapaylık sunumu + analizler (noindex, sitemap dışı)",
+    "score": 95,
+    "is_merge": false,
+    "lines": 7744
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "572ab26c64",
+    "date": "2026-12-17T15:44:03+03:00",
+    "subject": "chore(headers): siirde-hakikat için nosniff, X-Frame-Options DENY, Referrer-Policy (siberguvenlik önerisi)",
+    "score": 40,
+    "is_merge": false,
+    "lines": 3
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "cf0302a30d",
+    "date": "2026-12-17T15:45:07+03:00",
+    "subject": "style(siirde-hakikat/analizler): üst bağlantılarda 44 px dokunma alanı",
+    "score": 46,
+    "is_merge": false,
+    "lines": 20
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "457614f4db",
+    "date": "2026-12-17T15:55:16+03:00",
+    "subject": "fix(aktivite): açıklama listesinde yatay kaydırma kalktı (grid minmax(0,1fr)), ince koyu kaydırma çubuğu; sayfa çubuğu koyu",
+    "score": 54,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "f16ccb936f",
+    "date": "2026-12-17T16:09:10+03:00",
+    "subject": "fix(siirde-hakikat): Kargo ve Kırmızıya Yöneliş'te izleyici etkileşimi yapılmadı notu (EK, Yusuf)",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
     "repo": "kitabe-web",
     "hash": "48ee876de6",
     "date": "2026-12-17T16:34:41+03:00",
@@ -50514,6 +51891,60 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3dabc58108",
+    "date": "2026-12-17T23:50:55+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-17)",
+    "score": 59,
+    "is_merge": false,
+    "lines": 1125
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "58e07a05cf",
+    "date": "2026-12-18T08:40:34+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-21)",
+    "score": 58,
+    "is_merge": false,
+    "lines": 792
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "940e22913d",
+    "date": "2026-12-18T08:40:34+03:00",
+    "subject": "feat(okul-projeleri): Şiirde Hakikat kartı yazı sayfasına gider (Yazıyı oku + Sunum), kapak etkinlik fotoğrafı",
+    "score": 80,
+    "is_merge": false,
+    "lines": 15
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a9e3fdb86c",
+    "date": "2026-12-18T08:40:34+03:00",
+    "subject": "fix(siirde-hakikat/analizler): üst menüde yazı ve sunum/ bağlantısı; Kargo'da Çin modellerinin 4 doğrulanmış uydurması eksikti (24 -> 28, uydurma-final.json)",
+    "score": 56,
+    "is_merge": false,
+    "lines": 24
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "29ae74a7d9",
+    "date": "2026-12-18T08:40:34+03:00",
+    "subject": "feat(siirde-hakikat): tek sayfa yazı (künye, fotoğraflar, gömülü sunum, araştırma, analizler, tartışma); sunum sunum/ alt yoluna taşındı, eski #slayt bağlantıları yönlenir; sunum/ için X-Frame-Options yerine frame-ancestors 'self'",
+    "score": 91,
+    "is_merge": false,
+    "lines": 460
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "677f8ed789",
+    "date": "2026-12-18T08:44:10+03:00",
+    "subject": "fix(siirde-hakikat): salon-yandan karesinde sağ kenardaki telefonla çeken izleyici kırpıldı (siberguvenlik N1)",
+    "score": 45,
+    "is_merge": false,
+    "lines": 0
   },
   {
     "repo": "wingwire-android",
@@ -50796,6 +52227,15 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "9139662ff6",
+    "date": "2026-12-18T22:28:45+03:00",
+    "subject": "feat(ogretici): etkileşimli sunum yazısı + skill dosyası (md + zip, 2 konu testi); gece-ajanlar: aramanın Telegram değil WingWire özelliği olduğu netleşti",
+    "score": 91,
+    "is_merge": false,
+    "lines": 432
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "d55b982866",
     "date": "2026-12-18T22:44:44+03:00",
@@ -50844,6 +52284,15 @@
     "is_merge": false,
     "lines": 13,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "c31122acad",
+    "date": "2026-12-18T23:07:11+03:00",
+    "subject": "feat(ogretici): yazılarda tıklanabilir bağlantı [metin](adres), video figürü (görünürken oynar) ve demo kartları; etkileşimli sunum: 2 animasyon kaydı + sunuma bağlantı",
+    "score": 86,
+    "is_merge": false,
+    "lines": 104
   },
   {
     "repo": "wingwire-app-web",
@@ -50904,6 +52353,24 @@
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "e47b4b3507",
+    "date": "2026-12-18T23:47:44+03:00",
+    "subject": "feat(ogretici/etkilesimli-sunum): tıklanıp denenebilen 2 örnek sunum (fen, esnaf; etkileşimli kontrolcü) + kare kare çekilmiş 7 animasyon klibi; şiir sunumundan yöntem, okuma ve modeller klipleri",
+    "score": 92,
+    "is_merge": false,
+    "lines": 556
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "a61e40447e",
+    "date": "2026-12-18T23:50:56+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-18)",
+    "score": 55,
+    "is_merge": false,
+    "lines": 279
   },
   {
     "repo": "kitabe-web",
@@ -50974,6 +52441,15 @@
     "is_merge": false,
     "lines": 86,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ebad281e29",
+    "date": "2026-12-19T03:48:29+03:00",
+    "subject": "content(gece): Kitabe web sitesi; WingWire 0.3.50-0.3.51 çoklu video ve üst bar; WingWire Web Yeni ajan, çoklu yükleme, sosyal hesaplar",
+    "score": 44,
+    "is_merge": false,
+    "lines": 13
   },
   {
     "repo": "kitabe-web",
@@ -51056,6 +52532,24 @@
     "ozet": "Bakım yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "dedd61817c",
+    "date": "2026-12-19T21:32:53+03:00",
+    "subject": "feat(ogretici): Instagram yorumlarına ajanla cevap yazısı + kurulum prompt'u (LetMePost, private reply kuralları)",
+    "score": 88,
+    "is_merge": false,
+    "lines": 163
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "10ef093a39",
+    "date": "2026-12-19T22:07:53+03:00",
+    "subject": "docs(ogretici): instagram-yorum-ajani prompt'una bizim LetMePost kurulumu (Ek A)",
+    "score": 32,
+    "is_merge": false,
+    "lines": 34
+  },
+  {
     "repo": "wingwire-android",
     "hash": "50f9cca254",
     "date": "2026-12-19T23:45:18+03:00",
@@ -51064,6 +52558,24 @@
     "is_merge": false,
     "lines": 462,
     "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "4da1db3187",
+    "date": "2026-12-19T23:50:55+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-19)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 234
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "3a7dd9df6a",
+    "date": "2026-12-20T00:05:20+03:00",
+    "subject": "merge: feat/ogretici-letmepost — Instagram yorum ajanı yazısı + kurulum prompt'u",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0
   },
   {
     "repo": "pdf-imza",
@@ -51336,6 +52848,15 @@
     "ozet": "Hata düzeltildi"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "c1ebaea8cb",
+    "date": "2026-12-20T23:50:55+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-20)",
+    "score": 53,
+    "is_merge": false,
+    "lines": 189
+  },
+  {
     "repo": "wingwire-android",
     "hash": "ff29c69926",
     "date": "2026-12-20T23:52:33+03:00",
@@ -51344,6 +52865,24 @@
     "is_merge": false,
     "lines": 4,
     "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "7d1ae2e326",
+    "date": "2026-12-21T03:46:58+03:00",
+    "subject": "content(gece): Kitabe 0.1.3 metin ekranı; Income vs Desires İngilizce site ve saha testi yazısı",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "c6820326a0",
+    "date": "2026-12-21T15:22:10+03:00",
+    "subject": "feat(okul-projeleri): Fibi final sunumu (akce feat/sunum eac4702, 19 slayt + 1 yedek, lansman paketi)",
+    "score": 85,
+    "is_merge": false,
+    "lines": 66
   },
   {
     "repo": "wingwire-android",
@@ -52236,6 +53775,42 @@
     "ozet": "Bakım yapıldı"
   },
   {
+    "repo": "hamaratlabs-web",
+    "hash": "554e888932",
+    "date": "2026-12-22T21:57:52+03:00",
+    "subject": "fix(aktivite): özel projelerin commit açıklamaları veri dosyasından kaldırıldı",
+    "score": 53,
+    "is_merge": false,
+    "lines": 8
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "390f35155c",
+    "date": "2026-12-22T23:50:21+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-22)",
+    "score": 54,
+    "is_merge": false,
+    "lines": 216
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "b7bd7acf0a",
+    "date": "2026-12-23T03:47:45+03:00",
+    "subject": "content(gece): WingWire 0.3.52-0.3.54 dosya indirme, yeni ajan, Pil; WingWire Web alt sohbet filtresi; Kitabe bilgisayar paneli; IvD asgari ücret yazısı",
+    "score": 44,
+    "is_merge": false,
+    "lines": 14
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "9e59d8b550",
+    "date": "2026-12-23T06:38:46+03:00",
+    "subject": "feat(aktivite): özel proje commit'lerinde türüne göre sabit özet yazısı gösterilir",
+    "score": 95,
+    "is_merge": false,
+    "lines": 13941
+  },
+  {
     "repo": "akce",
     "hash": "e6cd7ddfec",
     "date": "2026-12-23T08:04:05+03:00",
@@ -52354,5 +53929,1251 @@
     "is_merge": false,
     "lines": 4,
     "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "c9e81b6fd6",
+    "date": "2026-12-23T23:50:23+03:00",
+    "subject": "chore(aktivite): günlük kod aktivite verisi güncellendi (2026-12-23)",
+    "score": 52,
+    "is_merge": false,
+    "lines": 120
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "5bfc1f0a0b",
+    "date": "2026-12-24T02:00:48+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 490,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "a521a62e95",
+    "date": "2026-12-24T02:40:18+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 3914,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "20585d408d",
+    "date": "2026-12-24T02:54:15+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 307,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "fdbbaeeacc",
+    "date": "2026-12-24T02:56:22+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "9343316ed9",
+    "date": "2026-12-24T08:10:07+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 38,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "ad5c36929e",
+    "date": "2026-12-24T08:10:14+03:00",
+    "subject": "feat(ogretici): 'Bu sunumu yapay zekâyla nasıl hazırladık?' statik sunumu",
+    "score": 90,
+    "is_merge": false,
+    "lines": 280
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "1a29a426d0",
+    "date": "2026-12-24T08:15:36+03:00",
+    "subject": "fix(ogretici): sunum küçük ekranlarda ortalanır",
+    "score": 53,
+    "is_merge": false,
+    "lines": 9
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "79fc485987",
+    "date": "2026-12-24T08:15:36+03:00",
+    "subject": "",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "ee60a817fe",
+    "date": "2026-12-24T08:19:17+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "hamaratlabs-web",
+    "hash": "df67c0ee34",
+    "date": "2026-12-24T08:19:18+03:00",
+    "subject": "fix(ogretici): sunum ipucu üste alındı",
+    "score": 49,
+    "is_merge": false,
+    "lines": 2
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "bb14cf11da",
+    "date": "2026-12-24T08:31:01+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 65,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "eef8b513e4",
+    "date": "2026-12-24T08:49:51+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2649,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "fd44cc69cd",
+    "date": "2026-12-24T09:06:07+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 28,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "758429bc9c",
+    "date": "2026-12-24T09:06:07+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 826,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "e01e4ab9d3",
+    "date": "2026-12-24T09:30:11+03:00",
+    "subject": "",
+    "score": 58,
+    "is_merge": false,
+    "lines": 663,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "c4dd0b2ad9",
+    "date": "2026-12-24T09:38:11+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 54,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "2a05aa3dc9",
+    "date": "2026-12-24T09:50:27+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 50,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "6ffa20282c",
+    "date": "2026-12-24T10:23:41+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 51,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "80aae61a4a",
+    "date": "2026-12-24T10:26:15+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "d9b76b17c1",
+    "date": "2026-12-24T11:01:47+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 18359,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "e28c661a26",
+    "date": "2026-12-24T11:35:04+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 405,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "81254fe706",
+    "date": "2026-12-24T11:54:27+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 353,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "b2390ef36d",
+    "date": "2026-12-24T12:12:43+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 221,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "00da8cfc74",
+    "date": "2026-12-24T12:23:26+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 80,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "762a8f20a4",
+    "date": "2026-12-24T12:23:26+03:00",
+    "subject": "",
+    "score": 91,
+    "is_merge": false,
+    "lines": 384,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "aef396de05",
+    "date": "2026-12-24T12:29:49+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 86,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "3b89bc9e1a",
+    "date": "2026-12-24T12:33:01+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 55,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "864f6ef95f",
+    "date": "2026-12-24T12:49:23+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 235,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "71427958fd",
+    "date": "2026-12-24T12:53:04+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 82,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "e00d04a5d3",
+    "date": "2026-12-24T12:54:44+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": false,
+    "lines": 75,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "772bf4bc0c",
+    "date": "2026-12-24T13:07:15+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 133,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "31a54038b4",
+    "date": "2026-12-24T13:11:22+03:00",
+    "subject": "",
+    "score": 42,
+    "is_merge": false,
+    "lines": 6,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "c484c30072",
+    "date": "2026-12-24T13:15:21+03:00",
+    "subject": "",
+    "score": 47,
+    "is_merge": false,
+    "lines": 34,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "b4882e6864",
+    "date": "2026-12-24T13:16:54+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 53,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "c6c8c67bb6",
+    "date": "2026-12-24T13:23:01+03:00",
+    "subject": "",
+    "score": 49,
+    "is_merge": false,
+    "lines": 53,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "71f0f70360",
+    "date": "2026-12-24T13:26:39+03:00",
+    "subject": "",
+    "score": 46,
+    "is_merge": false,
+    "lines": 26,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "2a71ecbf54",
+    "date": "2026-12-24T13:29:40+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "sunum-nasil-yapilir",
+    "hash": "b26357518d",
+    "date": "2026-12-24T13:33:32+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "85cd5e98db",
+    "date": "2026-12-24T14:15:21+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "aeb6847359",
+    "date": "2026-12-24T16:16:03+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 191,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "16168f6791",
+    "date": "2026-12-24T16:56:39+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2079,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b4db62380b",
+    "date": "2026-12-24T16:57:14+03:00",
+    "subject": "",
+    "score": 21,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6046c5f90d",
+    "date": "2026-12-24T17:11:57+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 393,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b9ce3f1a74",
+    "date": "2026-12-24T17:11:57+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 991,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "006fc6ab09",
+    "date": "2026-12-24T17:11:57+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 264,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fa3a2cec92",
+    "date": "2026-12-24T17:11:57+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 648,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8bacb73a4f",
+    "date": "2026-12-24T17:26:27+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 88,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d3a5206ef8",
+    "date": "2026-12-24T17:26:39+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "887323e662",
+    "date": "2026-12-24T17:37:02+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 14,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "29341ec8e8",
+    "date": "2026-12-24T17:37:02+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 72,
+    "ozet": "Hızlandırma yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8eede5bcbe",
+    "date": "2026-12-24T18:07:28+03:00",
+    "subject": "",
+    "score": 33,
+    "is_merge": false,
+    "lines": 164,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "80542ce2dd",
+    "date": "2026-12-24T18:20:25+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 3590,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8d8dd905ab",
+    "date": "2026-12-24T18:30:52+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1215,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b22d0c666f",
+    "date": "2026-12-24T18:42:49+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 330,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "da070ddc7d",
+    "date": "2026-12-24T18:47:30+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5ddd2f9c39",
+    "date": "2026-12-24T18:51:14+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 122,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cf253e0f70",
+    "date": "2026-12-24T19:01:08+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 115,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b6b1c1e807",
+    "date": "2026-12-24T19:01:19+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "07b650e20d",
+    "date": "2026-12-24T19:04:17+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1242,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4f9ca4b860",
+    "date": "2026-12-24T19:15:35+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 777,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "61a3f0c998",
+    "date": "2026-12-24T19:15:56+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 231,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "00ebcf7e0e",
+    "date": "2026-12-24T19:17:18+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 104,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "73e42daaef",
+    "date": "2026-12-24T19:29:58+03:00",
+    "subject": "",
+    "score": 48,
+    "is_merge": false,
+    "lines": 43,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9ed783466a",
+    "date": "2026-12-24T19:33:09+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 97,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fda03d6b7a",
+    "date": "2026-12-24T19:33:21+03:00",
+    "subject": "",
+    "score": 21,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1390abef37",
+    "date": "2026-12-24T19:37:36+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 391,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "51d7864181",
+    "date": "2026-12-24T19:38:59+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 35,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e7cd9a42f0",
+    "date": "2026-12-24T19:40:42+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 12,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be34126e4f",
+    "date": "2026-12-24T19:40:42+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": false,
+    "lines": 69,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0c8f609656",
+    "date": "2026-12-24T19:44:19+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 91,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "90c0f4aa61",
+    "date": "2026-12-24T19:49:00+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1516c7869b",
+    "date": "2026-12-24T19:55:17+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 347,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9f8b2e1289",
+    "date": "2026-12-24T19:56:35+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 57,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c7859d0515",
+    "date": "2026-12-24T20:05:52+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 85,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "53d857b8aa",
+    "date": "2026-12-24T20:14:30+03:00",
+    "subject": "",
+    "score": 33,
+    "is_merge": false,
+    "lines": 172,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c0f949eeb9",
+    "date": "2026-12-24T20:24:25+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 98,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ac3dadc54d",
+    "date": "2026-12-24T20:24:25+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 998,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9f625a0d8d",
+    "date": "2026-12-24T20:28:18+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 360,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "073770fc8c",
+    "date": "2026-12-24T20:29:08+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 37,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "884d3e7314",
+    "date": "2026-12-24T20:31:26+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d199fc6916",
+    "date": "2026-12-24T20:49:33+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 72,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1abb180de8",
+    "date": "2026-12-24T20:49:41+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9326593f86",
+    "date": "2026-12-24T20:52:45+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d16064c2bc",
+    "date": "2026-12-24T20:52:45+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 5,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4ab9a5acbe",
+    "date": "2026-12-24T21:02:08+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 85,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7774e39c4d",
+    "date": "2026-12-24T21:02:08+03:00",
+    "subject": "",
+    "score": 69,
+    "is_merge": false,
+    "lines": 1081,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d1db93765b",
+    "date": "2026-12-24T21:02:27+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6523f51511",
+    "date": "2026-12-24T21:04:46+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "77e3b08619",
+    "date": "2026-12-24T21:09:09+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 80,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7dbb4d9548",
+    "date": "2026-12-24T21:09:24+03:00",
+    "subject": "",
+    "score": 21,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8f93df0894",
+    "date": "2026-12-24T21:09:34+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fcfd4aab1e",
+    "date": "2026-12-24T21:13:38+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 95,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "1144ba1f1b",
+    "date": "2026-12-24T21:13:47+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f1562c82ee",
+    "date": "2026-12-24T21:16:16+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ab11e3c29d",
+    "date": "2026-12-24T21:24:59+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 651,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cf532bb740",
+    "date": "2026-12-24T21:29:56+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 891,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3e3afe20e8",
+    "date": "2026-12-24T21:36:32+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 135,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e36fe3253c",
+    "date": "2026-12-24T21:36:32+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 53,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b7c50cb313",
+    "date": "2026-12-24T21:39:45+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1769,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9629151fb2",
+    "date": "2026-12-24T21:42:55+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 216,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8e709266e7",
+    "date": "2026-12-24T21:42:55+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 12,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "30f2e6f7e1",
+    "date": "2026-12-24T21:47:38+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 54,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "18a852cb26",
+    "date": "2026-12-24T21:47:38+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 791,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "da1abd31ec",
+    "date": "2026-12-24T21:47:38+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 280,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0cea16a334",
+    "date": "2026-12-24T21:56:32+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 310,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fed4233234",
+    "date": "2026-12-24T21:56:45+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 14,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f21efab58c",
+    "date": "2026-12-24T22:07:10+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "754580de4c",
+    "date": "2026-12-24T22:09:09+03:00",
+    "subject": "",
+    "score": 64,
+    "is_merge": false,
+    "lines": 219,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3d45c87143",
+    "date": "2026-12-24T22:13:49+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 79,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "108af457fb",
+    "date": "2026-12-24T22:14:00+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9b3cff7ddf",
+    "date": "2026-12-24T22:15:20+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 110,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c4c7c0e6dd",
+    "date": "2026-12-24T22:15:31+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 100,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "aa0f792eb9",
+    "date": "2026-12-24T22:15:52+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c19600706a",
+    "date": "2026-12-24T22:30:00+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d7f79d9c9f",
+    "date": "2026-12-24T22:35:30+03:00",
+    "subject": "",
+    "score": 65,
+    "is_merge": false,
+    "lines": 281,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c68520a0fa",
+    "date": "2026-12-24T22:49:48+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 60,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f52a29a2d5",
+    "date": "2026-12-24T22:54:10+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a94d9b859c",
+    "date": "2026-12-24T22:54:17+03:00",
+    "subject": "",
+    "score": 21,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "31eefaab61",
+    "date": "2026-12-24T22:59:04+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 127,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "65623247e7",
+    "date": "2026-12-24T22:59:10+03:00",
+    "subject": "",
+    "score": 20,
+    "is_merge": false,
+    "lines": 3,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "fecd6415d3",
+    "date": "2026-12-24T22:59:20+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "dac85bae39",
+    "date": "2026-12-24T22:59:20+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "13a2072f53",
+    "date": "2026-12-24T23:15:09+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 111,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2f21e867cd",
+    "date": "2026-12-24T23:15:21+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
   }
 ]
