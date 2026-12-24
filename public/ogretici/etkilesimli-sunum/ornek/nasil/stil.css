@@ -14,8 +14,7 @@ body.sunum-govde { background: #0d151d; overflow: hidden; }
 .tikla { position: fixed; inset: 0; cursor: default; user-select: none; -webkit-user-select: none; }
 
 /* ---- sahne ---- */
-.sahne-dis { position: fixed; inset: 0; display: grid; place-items: center; overflow: hidden; }
-.sahne-dis .sahne { flex: none; transform-origin: center; }
+.sahne-dis { position: fixed; inset: 0; overflow: hidden; }
 .sahne-kutu { position: relative; overflow: hidden; border-radius: 4px; flex: none; }
 .sahne-kutu .sahne { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .sahne { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--kagit); color: var(--murekkep);
@@ -190,4 +189,6 @@ body.konusmaci-govde { background: #10181f; color: #e8eef3; font-family: Archivo
 .konusmaci .tehlike { align-self: flex-start; background: #6d2814; } .panel-hata { color: #ffb29e; line-height: 1.35; }
 .panel-adres { font-size: 15px; display: grid; gap: 6px; overflow-wrap: anywhere; } .panel-adres select { padding: 7px; border-radius: 4px; width: 100%; }
 @media (max-width: 999px) { .konusmaci { height: auto; } .k-govde { grid-template-columns: 1fr; } .k-orta .sahne-kutu { display: none; } }
-.ipucu { position: fixed; right: 16px; top: 12px; margin: 0; padding: 6px 12px; font-size: 15px; line-height: 20px; background: #fff; color: #1b1f2a; }
+/* Ekran 1920x1080'den küçükken de tam ortada: ızgara, taşan öğeyi ortalamıyor. */
+.sahne-dis .sahne { position: absolute; left: 50%; top: 50%; margin: -540px 0 0 -960px; transform-origin: center; }
+.ipucu { font-family: Archivo, Arial, sans-serif; position: fixed; left: 50%; transform: translateX(-50%); white-space: nowrap; bottom: 8px; margin: 0; padding: 6px 12px; font-size: 15px; line-height: 20px; background: #fff; color: #1b1f2a; }
