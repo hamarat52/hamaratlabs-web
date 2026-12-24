@@ -690,6 +690,8 @@ mark {
 .apppage__shots h2 { font-family: 'Geist', var(--font); font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 20px; }
 .apppage__shots-row { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
 .apppage__shots-row img { flex: 0 0 min(560px, 86%); width: min(560px, 86%); height: auto; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--line); border-radius: 12px; scroll-snap-align: start; background: var(--line); }
+/* Dikey telefon ekranı: 16:10 kutuya kırpılmaz, kendi oranında durur. */
+.apppage__shots-row img.is-portrait { flex: 0 0 min(260px, 72%); width: min(260px, 72%); aspect-ratio: 9 / 16; }
 .channel--off { opacity: 0.55; cursor: default; }
 .topbar__contact { padding: 2px 12px; margin: -2px 0; border: 1.5px solid var(--ink); border-radius: 999px; }
 .topbar__contact:hover { background: var(--ink); color: var(--ivory); text-decoration: none !important; }

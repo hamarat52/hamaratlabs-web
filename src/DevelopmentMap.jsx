@@ -8,7 +8,7 @@ import './DevelopmentMap.css';
 // Boş günler eksende sıkıştırılır (≈ işaretiyle gösterilir), sıra ve tarihler korunur.
 
 const ORIGIN = '2026-09-26'; // 0: ilk ürünün (tiTimer) ilk commit'i
-const LAST = '2026-11-07'; // haritadaki en son istasyon (WingWire 0.2.1, SesVer kuyruk); 2026-11-08'de repolardan güncellendi
+const LAST = '2026-12-23'; // haritadaki en son istasyon (WingWire 0.3.56); 2026-12-24'te repolardan güncellendi
 const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 const dayOf = d => Math.round((Date.parse(`${d}T00:00:00Z`) - Date.parse(`${ORIGIN}T00:00:00Z`)) / 86400000);
 const fmt = d => {
@@ -45,7 +45,9 @@ const LINES = [
       s('2026-10-23', 'f0210f5', 'Safari eklentisine dönüşüm', 'major', 0),
       s('2026-10-25', '1f9c0f2', 'Dövizli giderler, yedek kur', 'feature', 0),
       s('2026-10-26', 'aad6786', 'Apple imzası + marka ikonu', 'design', 1),
-      s('2026-10-27', '1e11b7d', 'iPhone Safari eklentisi', 'release', 1)
+      s('2026-10-27', '1e11b7d', 'iPhone Safari eklentisi', 'release', 1),
+      s('2026-12-07', '9989149', '0.1.1: iki dilli mağaza', 'release', 0),
+      s('2026-12-17', '9015c81', '0.1.2 sürümü', 'release', 1)
     ]
   },
   {
@@ -69,7 +71,9 @@ const LINES = [
       s('2026-10-28', '0187b12', 'macOS imza + DMG hattı', 'release', 0),
       s('2026-10-30', 'f61a2b0', 'Hızlı Mod', 'major', 0),
       s('2026-11-07', '9afe37c', 'Üretim kuyruğu', 'major', 1),
-      s('2026-11-07', '7a8b3e4', 'Güvenlik düzeltmeleri', 'fix', 1)
+      s('2026-11-07', '7a8b3e4', 'Güvenlik düzeltmeleri', 'fix', 1),
+      s('2026-11-12', 'f5e2ed5', 'Mikrofonla ses kaydı', 'feature', 0),
+      s('2026-12-05', '033af08', 'Uygulama içi güncelleme', 'major', 1)
     ]
   },
   {
@@ -97,7 +101,16 @@ const LINES = [
       s('2026-11-05', 'd2d376b', 'Sohbet bildirimleri', 'feature', 1),
       s('2026-11-06', 'fc2f5d6', 'Konuş: sesli ajan', 'major', 1),
       s('2026-11-07', 'bfc0e9c', '0.2.0 sürümü', 'release', 0),
-      s('2026-11-07', '065774f', '0.2.1 performans', 'release', 0)
+      s('2026-11-07', '065774f', '0.2.1 performans', 'release', 0),
+      s('2026-11-08', 'b13e5c4', '0.3.0: widget’lar', 'release', 1),
+      s('2026-11-16', '58c2767', 'Yapılacaklar', 'major', 1),
+      s('2026-11-20', 'f09622e', 'Tam ekran video izleme', 'design', 0),
+      s('2026-11-26', 'eef37e0', 'Ajan akışı', 'major', 0),
+      s('2026-12-05', 'eb9de7a', 'Saate göre koyu tema', 'design', 1),
+      s('2026-12-09', '12a7bc8', 'İzle ekranı', 'major', 1),
+      s('2026-12-16', '30b84ef', 'Ajanın ana sohbeti', 'feature', 0),
+      s('2026-12-18', '74abca4', 'Çoklu video gönderme', 'feature', 0),
+      s('2026-12-23', 'a0865c5', '0.3.56: az mobil veri', 'release', 1)
     ]
   },
   {
@@ -110,7 +123,11 @@ const LINES = [
       s('2026-10-25', 'a9518c2', 'Gerçek harita (OSM)', 'major', 1),
       s('2026-10-25', '7a182b7', 'macOS + web', 'feature', 1),
       s('2026-10-26', 'a5e7c32', 'Release imzalama', 'release', 0),
-      s('2026-10-26', '2b3511f', 'Eserden kitabelere', 'feature', 0)
+      s('2026-10-26', '2b3511f', 'Eserden kitabelere', 'feature', 0),
+      s('2026-11-20', 'b1b98f6', 'Ana ekran widget’ları', 'major', 1),
+      s('2026-12-03', '35cf6b6', '0.1.2 sürümü', 'release', 1),
+      s('2026-12-18', '0a143f0', 'Kendi web sitesi', 'major', 0),
+      s('2026-12-20', 'a586165', '0.1.3: iki katlı metin', 'release', 0)
     ]
   },
   {
@@ -122,7 +139,8 @@ const LINES = [
       s('2026-10-19', '0a18db7', 'Haftalık rapor', 'feature'),
       s('2026-11-01', '2746960', 'Yazı tipleri gömüldü', 'fix', 1),
       s('2026-11-01', '39fda6e', '0.1.0 imza ayarı', 'release', 1),
-      s('2026-11-01', '25047e3', 'Marka ikonu', 'design', 1)
+      s('2026-11-01', '25047e3', 'Marka ikonu', 'design', 1),
+      s('2026-11-08', '341c7af', 'iOS TestFlight (iç)', 'release', 0)
     ]
   }
 ];
@@ -300,7 +318,7 @@ export default function DevelopmentMap() {
         <span className="mono muted">GELİŞİM HARİTASI</span>
         <h3>Her ürün bir hat</h3>
         <p className="muted">
-          26 Eylül 2026’daki ilk koddan 7 Kasım 2026’ya. Zaman alttan üste akar; istasyonlar repolardaki gerçek commit tarihleri.
+          26 Eylül 2026’daki ilk koddan 23 Aralık 2026’ya. Zaman alttan üste akar; istasyonlar repolardaki gerçek commit tarihleri.
           Boş günler sıkıştırıldı.
         </p>
       </div>
@@ -308,7 +326,7 @@ export default function DevelopmentMap() {
       <div className="dm__grid">
         <div className="dm__scroll" tabIndex={0} aria-label="Gelişim haritası, yana kaydırılabilir">
           <svg className="dm__svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="dm-title">
-            <title id="dm-title">Ürünlerin 26 Eylül - 7 Kasım 2026 gelişim haritası</title>
+            <title id="dm-title">Ürünlerin 26 Eylül - 23 Aralık 2026 gelişim haritası</title>
             <defs>
               {lines.map((line, i) => (
                 <linearGradient
@@ -396,7 +414,7 @@ export default function DevelopmentMap() {
                   </g>
                   {pts.map((p, j) => (
                     <g key={p.hash} className="dm-stop" style={{ '--i': j }}>
-                      <title>{`${fmt(p.date)} 2026 · ${line.name} · ${TYPE_LABEL[p.type]}${p.hub ? ' · ortak marka olayı' : ''}\n${p.hash} — ${p.title}`}</title>
+                      <title>{`${fmt(p.date)} 2026 · ${line.name} · ${TYPE_LABEL[p.type]}${p.hub ? ' · ortak marka olayı' : ''}\n${p.hash}: ${p.title}`}</title>
                       <Shape type={p.type} x={p.x} y={p.y} color={line.colors[1]} hub={p.hub} />
                       <text className="dm-label" x={p.x + (p.hub ? 19 : 15)} y={p.y + 4.5}>
                         {p.title}

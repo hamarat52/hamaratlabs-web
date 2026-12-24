@@ -10,6 +10,8 @@ export const LINKS = {
 
 // Paylaşıyorum'da gömülen Instagram reels'leri. Yenisini öne çıkarmak için linki buraya ekle.
 export const INSTAGRAM_POSTS = [
+  'https://www.instagram.com/reel/DhI8mLjxti2/',
+  'https://www.instagram.com/reel/DhF6dFuBUT8/',
   'https://www.instagram.com/reel/DefTpcnR46O/',
   'https://www.instagram.com/reel/Dejy2XWtqFx/',
   'https://www.instagram.com/reel/DeksxMdMZ4f/',
@@ -45,7 +47,8 @@ export const FEATURED = [
     name: 'WingWire',
     stage: 'dev',
     lead: "Kendi yapay zekâ ajanına Android'den bağlan: sohbet et, onay ver, gerekince ajan seni arasın.",
-    points: ['Ajanınla canlı sohbet', 'Oturumlarına telefondan devam et', 'Ajana dokununca ana sohbeti açılır, öbür sohbetlerine oradan geç', 'İşlemleri tek dokunuşla onayla', 'Gerekince ajan seni arar', 'Ajan akışı: önce seni bekleyenler, sonra çalışanlar ve bitenler; soru kartlarını oradan cevapla', "Ana ekran widget'ları: kota, ajanlar, onay, hızlı mesaj", 'İzle ekranı: seni bekleyen sorular ve takılan ajanlar tek listede, oradan cevapla', 'Yapılacaklar: ajanların sana verdiği işler; Yaptım, Yapamam ya da Ertele', 'Ajanı dürt: mesaja çift dokun, yarım kalan işine devam etsin', 'Koyu tema istersen saate göre kendiliğinden açılır', 'Ayarlar › Bağlantılar: bağlı servislerin durumu, senden beklenenler ve kurulum adımları (kurulum bilgisayarda yapılır)', 'Telefon Hermes\'e WingWire üzerinden bağlanır, Hermes şifresi telefonda tutulmaz', "Galeri'de «Video ekle»: birden çok videoyu tek seferde gönder; her biri ayrı iptal edilir ya da yeniden denenir, uygulama kapansa da sıra kaybolmaz", 'Bağlantı durumu üst barda yazıyla: «● bağlı», «Yeniden bağlanıyor»', 'Ajanın sohbette gönderdiği dosyayı telefona indir, istersen kopyasını başka klasöre kaydet', "Ajanlar listesinden «Yeni ajan» oluştur; Hermes Desktop'taki gruplar listede de görünür", 'Ayarlar › Pil: Anlık, Dengeli ve Tasarruf profilleri, «Yalnız uygulama açıkken» seçeneği ve seçtiğin pil yüzdesinde açılan düşük güç modu', 'Seçtiğin tarihten beri kullanılmayan alt sohbetleri gizle; ayar WingWire Web ile eşitlenir', 'Buradaki özelliklerin bir kısmı sitedeki deneme sürümünde (0.1.1) henüz yok'],
+    points: ['Ajanınla canlı sohbet', 'Oturumlarına telefondan devam et', 'Ajana dokununca ana sohbeti açılır, öbür sohbetlerine oradan geç', 'İşlemleri tek dokunuşla onayla', 'Gerekince ajan seni arar', 'Ajan akışı: önce seni bekleyenler, sonra çalışanlar ve bitenler; soru kartlarını oradan cevapla', "Ana ekran widget'ları: kota, ajanlar, onay, hızlı mesaj", 'İzle ekranı: seni bekleyen sorular ve takılan ajanlar tek listede, oradan cevapla', 'Yapılacaklar: ajanların sana verdiği işler; Yaptım, Yapamam ya da Ertele', 'Ajanı dürt: mesaja çift dokun, yarım kalan işine devam etsin', 'Koyu tema istersen saate göre kendiliğinden açılır', 'Ayarlar › Bağlantılar: bağlı servislerin durumu, senden beklenenler ve kurulum adımları (kurulum bilgisayarda yapılır)', 'Telefon Hermes\'e WingWire üzerinden bağlanır, Hermes şifresi telefonda tutulmaz', "Galeri'de «Video ekle»: birden çok videoyu tek seferde gönder; her biri ayrı iptal edilir ya da yeniden denenir, uygulama kapansa da sıra kaybolmaz", 'Bağlantı durumu üst barda yazıyla: «● bağlı», «Yeniden bağlanıyor»', 'Ajanın sohbette gönderdiği dosyayı telefona indir, istersen kopyasını başka klasöre kaydet', "Ajanlar listesinden «Yeni ajan» oluştur; Hermes Desktop'taki gruplar listede de görünür", 'Ayarlar › Pil: Anlık, Dengeli ve Tasarruf profilleri, «Yalnız uygulama açıkken» seçeneği ve seçtiğin pil yüzdesinde açılan düşük güç modu', 'Seçtiğin tarihten beri kullanılmayan alt sohbetleri gizle; ayar WingWire Web ile eşitlenir', 'Sunucu adresleri dokunana kadar gizli kalır', 'Mobil veriyi az harcar: ajan listesinde yalnız değişen ajan iner', 'Buradaki özelliklerin bir kısmı sitedeki deneme sürümünde (0.1.1) henüz yok'],
+    // 0.3.55 (4e0b7b59 adres gizleme), 0.3.56 (22b92dc5 veri tüketimi; miktar yazılmaz), 2026-12-23.
     // 0.3.52 (36200cd9, 2c7ef26c dosya indirme; ce29c2ab yeni ajan; bd15ff03 gruplar), 0.3.53 (2a1148f2 alt sohbet filtresi),
     // 0.3.54 (0d247b9f, 54a27278 Pil). Pil kazancı ölçülmedi, süre/yüzde yazılmaz. İndirilen APK hâlâ 0.1.1; yenilenince son maddeyi kaldır.
     // 0.3.50 (74abca4, özellik 2dab35f) çoklu video kuyruğu; 0.3.51 (8ffc82d, özellik 7484c82) yeni üst bar. 2026-12-18.
@@ -150,11 +153,12 @@ export const APPS = [
     download:
       'https://play.google.com/store/apps/details?id=com.hamaratlabs.kitabe&referrer=utm_source%3Dhamaratlabs%26utm_medium%3Dweb%26utm_campaign%3Dkitabe_sayfa',
     downloadLabel: "Google Play'den indir",
-    // Test sürümünden gerçek ekran görüntüleri (docs/screenshots/ içindeki QA setinden).
+    // Google Play'deki 0.1.3 mağaza görselleri (Görseller/kitabe/magaza-tam/tr/play-telefon 05, 02, 03, 06; 2026-12-20).
     screenshots: [
-      { src: asset('/kitabe-screens/home.webp'), alt: 'Kitabe ana sayfa: Günün Eseri ve Öne Çıkanlar' },
-      { src: asset('/kitabe-screens/map.webp'), alt: 'Kitabe harita: İstanbul genelinde 228 kitabe kaydı' },
-      { src: asset('/kitabe-screens/detail.webp'), alt: 'Kitabe detay sayfası: III. Ahmed Çeşmesi' }
+      { src: asset('/kitabe-screens/0.1.3-arama.webp'), portrait: true, alt: 'Kitabe arama: Süleymaniye için 38 sonuç; 839 yapı, 1.957 kitabe' },
+      { src: asset('/kitabe-screens/0.1.3-metin.webp'), portrait: true, alt: 'Kitabe metin ekranı: üstte bugünkü Türkçesi, altta taştaki yazı ve dil menüsü' },
+      { src: asset('/kitabe-screens/0.1.3-harita.webp'), portrait: true, alt: 'Kitabe harita: Süleymaniye Külliyesi, 5 yapı ve 20 kitabe' },
+      { src: asset('/kitabe-screens/0.1.3-hat.webp'), portrait: true, alt: 'Kitabe metin ekranı: taştaki satır Arap harfleriyle ve Latin harfli okunuşuyla' }
     ]
   },
   {

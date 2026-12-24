@@ -117,7 +117,7 @@ export default function AppPage({ app }) {
           <h2>Ekran görüntüleri</h2>
           <div className="apppage__shots-row">
             {shots.map(shot => (
-              <img key={shot.src} src={shot.src} alt={shot.alt || `${app.name} ekran görüntüsü`} loading="lazy" />
+              <img key={shot.src} className={shot.portrait ? 'is-portrait' : undefined} src={shot.src} alt={shot.alt || `${app.name} ekran görüntüsü`} loading="lazy" />
             ))}
           </div>
         </section>
