@@ -191,4 +191,4 @@ body.konusmaci-govde { background: #10181f; color: #e8eef3; font-family: Archivo
 @media (max-width: 999px) { .konusmaci { height: auto; } .k-govde { grid-template-columns: 1fr; } .k-orta .sahne-kutu { display: none; } }
 /* Ekran 1920x1080'den küçükken de tam ortada: ızgara, taşan öğeyi ortalamıyor. */
 .sahne-dis .sahne { position: absolute; left: 50%; top: 50%; margin: -540px 0 0 -960px; transform-origin: center; }
-.ipucu { font-family: Archivo, Arial, sans-serif; position: fixed; left: 50%; transform: translateX(-50%); white-space: nowrap; bottom: 8px; margin: 0; padding: 6px 12px; font-size: 15px; line-height: 20px; background: #fff; color: #1b1f2a; }
+.ipucu { font-family: Archivo, Arial, sans-serif; position: fixed; left: 50%; transform: translateX(-50%); white-space: nowrap; top: 8px; margin: 0; padding: 6px 12px; font-size: 15px; line-height: 20px; background: #fff; color: #1b1f2a; }
