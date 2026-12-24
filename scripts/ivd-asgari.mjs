@@ -1,6 +1,6 @@
 // "Asgari ücretle bir ürün kaç saat?" yazısını tek veri dosyasından üretir.
 //
-//   node scripts/ivd-asgari.mjs                      sayfayı ve blog dizinindeki kartı yazar
+//   node scripts/ivd-asgari.mjs                      sayfayı, blog dizinindeki kartı ve saatlik ücret yazısındaki asgari ücret bölümünü yazar
 //   node scripts/ivd-asgari.mjs --kontrol            dosyalar veriyle aynı mı (fark varsa çıkış 1)
 //   node scripts/ivd-asgari.mjs --sosyal <yol.md>    aynı tablonun düz metin hali (sosyal medya; --kanal x --bicim y UTM'si)
 //   node scripts/ivd-asgari.mjs --veri <json> --cikti <klasör>   deneme: başka veriyle, başka yere yaz
@@ -64,8 +64,8 @@ function sureAyrinti(saat) {
 const y26 = V.asgari['2026'];
 const y27 = V.asgari['2027'];
 const acik = Number.isFinite(y27.net) && y27.net > 0;
-if (acik && (!y27.aciklanma || !y27.kaynak || !V.yazi.guncelleme)) {
-  throw new Error('2027 net girildi ama asgari["2027"].aciklanma / kaynak ya da yazi.guncelleme boş.');
+if (acik && (!y27.brut || !y27.aciklanma || !y27.kaynak || !y27.hesapTablosu || !V.yazi.guncelleme)) {
+  throw new Error('2027 net girildi ama asgari["2027"].brut / aciklanma / kaynak / hesapTablosu ya da yazi.guncelleme boş.');
 }
 
 // Elle girilen alanlar için sigorta (siberguvenlik Ö1, 2026-12-17): bağlantılar yalnız https,
@@ -85,7 +85,9 @@ const tarihMi = (alan, deger) => {
 if (!/^[a-z0-9-]+$/.test(slug)) throw new Error(`yazi.slug: yalnız a-z, 0-9 ve tire (${slug})`);
 httpsMi('magaza', V.magaza);
 httpsMi('asgari["2026"].kaynak', y26.kaynak);
+httpsMi('asgari["2026"].hesapTablosu', y26.hesapTablosu);
 if (y27.kaynak != null) httpsMi('asgari["2027"].kaynak', y27.kaynak);
+if (y27.hesapTablosu != null) httpsMi('asgari["2027"].hesapTablosu', y27.hesapTablosu);
 V.urunler.forEach((u, i) => httpsMi(`urunler[${i}].url`, u.url));
 tarihMi('yazi.yayin', V.yazi.yayin);
 tarihMi('fiyatTarihi', V.fiyatTarihi);
@@ -119,19 +121,48 @@ const title = acik
   ? '2027 asgari ücretiyle bir ürün kaç saat? 10 ürünlük tablo'
   : 'Asgari ücretle bir ürün kaç saat? 10 ürünlük tablo (2026)';
 const h1 = acik ? 'Yeni asgari ücretle bir mont kaç saat?' : 'Asgari ücretle bir mont kaç saat?';
-const aciklama = `${yil} net asgari ücreti ${tl(net)}; saatlik karşılığı ${tl2(sAktif)}. Mont, ayakkabı, telefon, market ve abonelik dahil 10 ürünün fiyatını çalışma saatine çevirdik.`;
+const aciklama = `${yil} net asgari ücreti ${tl(net)}; çalışılan saat başına ${tl2(sAktif)}. Mont, ayakkabı, telefon, market ve abonelik: 10 ürünün fiyatını çalışma saatine çevirdik.`;
 const kartOzet = acik
   ? `${tl(y27.net)} net asgari ücretle 10 gündelik ürün kaç saat tutuyor? 2026 rakamıyla yan yana.`
   : `${tl(y26.net)} net asgari ücretle 10 gündelik ürün kaç saat tutuyor? 2027 rakamı açıklanınca güncellenir.`;
 
-const lede = acik
-  ? `2027 net asgari ücreti ${tl(y27.net)} oldu. Günde ${saatGun} saat, ayda ${gunAy} gün çalışan biri için bu, saatte ${tl2(s27)} demek. 10 gündelik ürünün bugünkü fiyatını bu saate çevirdik; yanına 2026 rakamıyla süresini de koyduk.`
-  : `2026 net asgari ücreti ${tl(y26.net)}. Günde ${saatGun} saat, ayda ${gunAy} gün çalışan biri için bu, saatte ${tl2(s26)} demek. 10 gündelik ürünün bugünkü fiyatını bu saate çevirdik. 2027 rakamı açıklandığında tablo yeni rakamla güncellenir.`;
+// Fiyat cümlesi "bugün" demez, fiyatın tarihini yazar: sayfa geç yayınlansa da doğru kalır.
+const lede =
+  `${tl(mont.fiyat)}'lik bir şişme mont ${yil} net asgari ücretiyle <strong>${sure(hAktif(mont))}</strong>, bir iPhone 17 <strong>${sure(hAktif(tel))}</strong> çalışma. ` +
+  `10 gündelik ürünün ${tarih(V.fiyatTarihi)} tarihli fiyatını saate çevirdik` +
+  (acik ? '; yanına 2026 rakamıyla süresini de koyduk.' : '. 2027 rakamı açıklandığında tablo yeni rakamla güncellenir.');
 
-const kisaCevap =
-  `<strong>Kısa cevap:</strong> ${yil} net asgari ücretiyle bir saatlik çalışma <strong>${tl2(sAktif)}</strong>, bir iş günü ${tl2(sAktif * saatGun)} eder. ` +
-  `${tl(mont.fiyat)}'lik bir şişme mont <strong>${sure(hAktif(mont))}</strong>, bir iPhone 17 <strong>${sure(hAktif(tel))}</strong> çalışma.` +
-  (acik ? ` 2026 rakamıyla aynı mont ${sure(mont.h26)} tutuyordu.` : '');
+// Tek başına alıntılanınca da anlaşılan cevap: iki yaygın hesap da adıyla yazılır. Bordro hesabı
+// (225 saat) arama sonuçlarındaki yaygın cevap; yazıdaki süreler fiilen çalışılan saate dayanır.
+const { bordroSaatAy } = V.calisma;
+const soru = `${yil} asgari ücreti saatlik ne kadar?`;
+const cevap =
+  `${yil} asgari ücretinin saatlik karşılığı bordro hesabıyla (ayda ${bordroSaatAy} saat) net <strong>${tl2(net / bordroSaatAy)}</strong>, brüt ${tl2((acik ? y27 : y26).brut / bordroSaatAy)}. ` +
+  `Fiilen çalışılan süreyle, yani günde ${saatGun} saat ve ayda ${gunAy} günle, bir saat net <strong>${tl2(sAktif)}</strong> eder.`;
+
+const yillar = acik ? [['2027', y27], ['2026', y26]] : [['2026', y26]];
+const ozetSatir = (ad, ayrinti, deger) =>
+  `            <tr><th scope="row">${ad}${ayrinti ? `<small>${ayrinti}</small>` : ''}</th>${yillar.map(([, y]) => `<td>${tl2(deger(y))}</td>`).join('')}</tr>`;
+const ozetTablo = `      <div class="scroll-x">
+        <table class="asg asg-ozet">
+          <caption>
+            Kaynak: ${esc(y26.kaynakAdi)}, net ve brüt hesabı ${yillar.map(([ad, y]) => `<a href="${esc(y.hesapTablosu)}">${ad}</a>`).join(', ')} (PDF). Saatlik ve günlük tutarlar bu rakamlardan hesaplandı.
+          </caption>
+          <thead>
+            <tr><th scope="col">Asgari ücret</th>${yillar.map(([ad]) => `<th scope="col">${ad}<small>1 Ocak - 31 Aralık</small></th>`).join('')}</tr>
+          </thead>
+          <tbody>
+${[
+  ozetSatir('Aylık net', '', (y) => y.net),
+  ozetSatir('Aylık brüt', '', (y) => y.brut),
+  ozetSatir('Saatlik net, bordro', `${bordroSaatAy} saat`, (y) => y.net / bordroSaatAy),
+  ozetSatir('Saatlik brüt, bordro', `${bordroSaatAy} saat`, (y) => y.brut / bordroSaatAy),
+  ozetSatir('Saatlik net, çalışılan', `${gunAy} gün × ${saatGun} saat`, (y) => saatlik(y.net)),
+  ozetSatir('Bir iş günü, net', `${saatGun} saat`, (y) => y.net / gunAy),
+].join('\n')}
+          </tbody>
+        </table>
+      </div>`;
 
 const kolon = (y, n) => `<th scope="col">${y} ile<small>${tl(n)} net</small></th>`;
 const hucre = (h) => `<td>${sure(h)}${sureAyrinti(h) ? `<small>${sureAyrinti(h)}</small>` : ''}</td>`;
@@ -168,7 +199,9 @@ const zamBolumu = acik
         Fiyatlar da artarsa kısalma o kadar azalır.
       </p>`;
 
-const kaynak27 = acik ? ` 2027 rakamı: <a href="${esc(y27.kaynak)}">${esc(y27.kaynakAdi)}</a>, ${tarih(y27.aciklanma)}.` : '';
+const duyuru = acik
+  ? `2027 rakamı: <a href="${esc(y27.kaynak)}">Bakanlık duyurusu</a>, ${tarih(y27.aciklanma)}.`
+  : `2026 rakamı: <a href="${esc(y26.kaynak)}">Bakanlık duyurusu</a>.`;
 
 const govde = `      <header>
         <p class="meta">
@@ -182,11 +215,15 @@ const govde = `      <header>
         </p>
       </header>
 
+      <h2>${soru}</h2>
+
       <div class="callout">
         <p>
-          ${kisaCevap}
+          ${cevap}
         </p>
       </div>
+
+${ozetTablo}
 
       <h2>10 ürün, kaç saat?</h2>
 
@@ -230,8 +267,7 @@ ${zamBolumu}
       </p>
 
       <p>
-        Net asgari ücret, brüt ücretten SGK ve işsizlik sigortası primi düşülmüş tutardır. 2026 rakamı
-        (brüt ${tl(y26.brut)}, net ${tl(y26.net)}): <a href="${esc(y26.kaynak)}">${esc(y26.kaynakAdi)}</a>.${kaynak27}
+        Net asgari ücret, brüt ücretten SGK ve işsizlik sigortası primi düşülmüş tutardır. ${duyuru}
       </p>
 
       <h2>Kendi maaşınla bak</h2>
@@ -320,6 +356,7 @@ const sayfa = `<!DOCTYPE html>
       .asg small a { color: var(--muted); }
       .asg td { white-space: nowrap; vertical-align: top; }
       .asg-not { font-size: 14px; color: var(--muted); }
+      .asg-ozet caption { caption-side: bottom; padding-top: 12px; text-align: left; font-size: 12px; color: var(--muted); }
       @media (max-width: 480px) {
         .article .asg { font-size: 13px; }
         .asg th, .asg td { padding: 10px 5px; }
@@ -398,6 +435,37 @@ function dizinYaz(html) {
   return html.replace(liste, `${liste}\n        ${kart}`);
 }
 
+// "Saatlik ücret nasıl hesaplanır" yazısındaki asgari ücret bölümü: rakamlar aynı veriden gelsin diye
+// işaretler arası buradan yazılır; yazının geri kalanı elle tutulur. 2027 girilmemişse bölüme dokunulmaz.
+const SAAT_BAS = '<!-- asgari-saatlik:bas (scripts/ivd-asgari.mjs) -->';
+const SAAT_SON = '<!-- asgari-saatlik:son -->';
+function saatlikYaz(html) {
+  if (!acik) return html;
+  const [i, j] = [html.indexOf(SAAT_BAS), html.indexOf(SAAT_SON)];
+  if (i === -1 || j < i) throw new Error('saatlik-ucret-nasil-hesaplanir.html içinde asgari-saatlik işaretleri yok.');
+  const dk = Math.round((V.sinemaBileti / s27) * 60);
+  if (dk < 80 || dk > 130) throw new Error(`Sinema bileti ${dk} dk tutuyor; "neredeyse bir film süresi" cümlesini gözden geçir.`);
+  const bolum = `${SAAT_BAS}
+      <h2>Peki asgari ücretle ne oluyor?</h2>
+
+      <p>
+        Brüt asgari ücret 31 Aralık 2026'ya kadar ${tl(y26.brut)}, 1 Ocak 2027'den itibaren
+        ${tl(y27.brut)}. Yasal ${bordroSaatAy} saate bölününce 2027'nin saatlik brütü ${tl2(y27.brut / bordroSaatAy)},
+        kesintiler sonrası neti ${tl2(y27.net / bordroSaatAy)} ediyor. 2026'da bu rakamlar ${tl2(y26.brut / bordroSaatAy)}
+        ve ${tl2(y26.net / bordroSaatAy)}.
+      </p>
+
+      <p>
+        Fiilen çalışılan ${ayMesai} saate bölününce 2027'de bir saat net ${tl2(s27)}. Asgari ücretle
+        çalışan biri için ${tl(V.sinemaBileti)}'lik bir sinema bileti yaklaşık
+        <strong>${Math.floor(dk / 60)} saat ${dk % 60} dakikalık</strong> çalışma demek; neredeyse bir film süresi.
+        Mont, telefon ve market için:
+        <a href="../blog/${slug}">${esc(h1.replace(/\?$/, ''))}</a>.
+      </p>
+      `;
+  return html.slice(0, i) + bolum + html.slice(j);
+}
+
 // Sosyal medya: aynı tablo düz metin. UTM yalnız kendi linklerimizde (hamaratlabs.com, CWS; pm-ind 2026-12-17);
 // kanal ve biçim paylaşılacak yere göre: --kanal instagram --bicim reel (şema: buyume/PLAN.md).
 function sosyalUtm(url) {
@@ -432,20 +500,25 @@ const sayfaYolu = path.join(blogDir, `${slug}.html`);
 const dizinYolu = path.join(blogDir, 'index.html');
 const dizinKaynak = arg('--cikti') ? path.join(ROOT, 'public', 'income-vs-desires', 'blog', 'index.html') : dizinYolu;
 const dizin = dizinYaz(readFileSync(dizinKaynak, 'utf8'));
+const SAATLIK = 'saatlik-ucret-nasil-hesaplanir.html';
+const saatlikYolu = path.join(blogDir, SAATLIK);
+const saatlikSayfa = saatlikYaz(readFileSync(path.join(path.dirname(dizinKaynak), SAATLIK), 'utf8'));
 
 if (process.argv.includes('--kontrol')) {
   const farklar = [];
   if (readFileSync(sayfaYolu, 'utf8') !== sayfa) farklar.push(path.relative(ROOT, sayfaYolu));
   if (readFileSync(dizinYolu, 'utf8') !== dizin) farklar.push(path.relative(ROOT, dizinYolu));
+  if (readFileSync(saatlikYolu, 'utf8') !== saatlikSayfa) farklar.push(path.relative(ROOT, saatlikYolu));
   if (farklar.length) {
     console.error(`ivd-asgari: veriyle uyuşmuyor, npm run ivd:asgari çalıştır: ${farklar.join(', ')}`);
     process.exit(1);
   }
-  console.log('ivd-asgari: sayfa ve blog dizini veriyle aynı.');
+  console.log('ivd-asgari: sayfa, blog dizini ve saatlik ücret yazısındaki bölüm veriyle aynı.');
 } else {
   mkdirSync(blogDir, { recursive: true });
   writeFileSync(sayfaYolu, sayfa);
   writeFileSync(dizinYolu, dizin);
+  writeFileSync(saatlikYolu, saatlikSayfa);
   console.log(`ivd-asgari: ${sayfaYolu.startsWith(ROOT) ? path.relative(ROOT, sayfaYolu) : sayfaYolu} yazıldı (${acik ? '2027 açıklandı' : '2027 bekleniyor'}, ${dakika} dk, saatlik ${tl2(sAktif)}).`);
 }
 const sosyalYolu = arg('--sosyal');

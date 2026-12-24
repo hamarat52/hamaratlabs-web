@@ -1,10 +1,11 @@
 {
-  "_aciklama": "Asgari ücret yazısının TEK veri kaynağı. Karar günü yalnız asgari.2027 alanlarını ve yazi.guncelleme'yi doldur, sonra: npm run ivd:asgari. Sayfa: public/income-vs-desires/blog/asgari-ucretle-kac-saat.html (elle düzenleme, üretilir).",
+  "_aciklama": "Asgari ücret yazısının TEK veri kaynağı. Karar günü yalnız asgari.2027 alanlarını ve yazi.guncelleme'yi doldur, sonra: npm run ivd:asgari. Sayfa: public/income-vs-desires/blog/asgari-ucretle-kac-saat.html (elle düzenleme, üretilir). saatlik-ucret-nasil-hesaplanir.html içindeki asgari ücret bölümü de buradan yazılır. hesapTablosu: Bakanlığın o yıla ait net/brüt hesabı PDF'i.",
   "asgari": {
     "2026": {
       "net": 28075.50,
       "brut": 33030.00,
       "kaynak": "https://www.csgb.gov.tr/haberler/2026-yilinda-gecerli-olacak-yeni-asgari-ucret-28-bin-75-lira-olarak-belirlendi/",
+      "hesapTablosu": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
       "kaynakAdi": "Çalışma ve Sosyal Güvenlik Bakanlığı"
     },
     "2027": {
@@ -12,10 +13,12 @@
       "brut": 42966.00,
       "aciklanma": "2026-12-22",
       "kaynak": "https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+      "hesapTablosu": "https://www.csgb.gov.tr/Media/5o0gwuqm/asgari-%C3%BCcret-2027.pdf",
       "kaynakAdi": "Çalışma ve Sosyal Güvenlik Bakanlığı"
     }
   },
-  "calisma": { "saatGun": 8, "gunAy": 22 },
+  "calisma": { "saatGun": 8, "gunAy": 22, "bordroSaatAy": 225 },
+  "sinemaBileti": 350,
   "yazi": {
     "slug": "asgari-ucretle-kac-saat",
     "yayin": "2026-12-17",
