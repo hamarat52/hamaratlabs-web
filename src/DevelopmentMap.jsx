@@ -108,7 +108,7 @@ const LINES = [
       s('2026-11-26', 'eef37e0', 'Ajan akışı', 'major', 0),
       s('2026-12-05', 'eb9de7a', 'Saate göre koyu tema', 'design', 1),
       s('2026-12-09', '12a7bc8', 'İzle ekranı', 'major', 1),
-      s('2026-12-16', '30b84ef', 'Ajanın ana sohbeti', 'feature', 0),
+      s('2026-12-16', 'b27c8b1', 'Ajanın ana sohbeti', 'feature', 0),
       s('2026-12-18', '74abca4', 'Çoklu video gönderme', 'feature', 0),
       s('2026-12-23', 'a0865c5', '0.3.56: az mobil veri', 'release', 1)
     ]
