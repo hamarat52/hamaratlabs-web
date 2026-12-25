@@ -10,3 +10,5 @@
 # Yalnız tam adres: /kitabe/gizlilik/, /privacy/, /destek/, /support/ etkilenmez.
 /kitabe /uretiyorum/kitabe 302
 /kitabe/ /uretiyorum/kitabe 302
+# WingWire APK'sı siteden kaldırıldı (2026-12-25): eski indirme bağlantısı tanıtım sayfasına gider.
+/downloads/wingwire-0.1.1.apk /wingwire 302

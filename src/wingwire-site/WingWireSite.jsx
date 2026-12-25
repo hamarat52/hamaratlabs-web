@@ -30,8 +30,7 @@ import paylasKoyu from './img/u-paylas-koyu.webp';
 // Hareket: CSS geçişleri, tek WAAPI (bildirimin uçuşu) ve diyagram motoru (diyagram.js). WebGL/Canvas yok.
 // Hareket azaltmada bildirim metnin altında durur, telefon sohbeti gösterir, hüzme kurulmaz; içerik eksiksiz.
 
-// Android APK: public/downloads/'taki dosyayla aynı kalmalı (bkz. o klasördeki README.md). Sürüm şu an güncellenmiyor.
-const APK_URL = asset('/downloads/wingwire-0.1.1.apk');
+// Herkese açık APK yok (Yusuf, 2026-12-25): uygulama kapalı betada, dosya siteye konmaz.
 const { title: TITLE, description: DESC } = PAGE_META['/wingwire'];
 const ZEMIN = { acik: '#F7F5F0', koyu: '#0B0F14' };
 
@@ -63,12 +62,6 @@ function Simgeler() {
 const Ik = ({ ad }) => (
   <svg className="ik" aria-hidden="true">
     <use href={`#i-${ad}`} />
-  </svg>
-);
-
-const IndirSimge = () => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" />
   </svg>
 );
 
@@ -255,11 +248,7 @@ function Acilis({ az }) {
             <h1>Masadan kalk.</h1>
             <p className="hero__alt">Ajanın bilgisayarında çalışmaya devam eder. Haberi cebine gelir.</p>
             <div className="indir">
-              <a className="dg" href={APK_URL} download>
-                <IndirSimge />
-                APK indir
-              </a>
-              <span className="meta">Android · 64 bit · deneme sürümü</span>
+              <span className="meta">Android · kapalı beta</span>
             </div>
             {az && <Bildirim az bRef={bRef} />}
           </div>
@@ -599,7 +588,7 @@ function Kurulum() {
         <div>
           <h2 id="b-kur">Üç adım</h2>
           <ol>
-            <li>APK'yı kur.</li>
+            <li>Uygulamayı kur.</li>
             <li>Uygulamadaki kurulum metnini Claude Code ya da Codex'e ver.</li>
             <li>Adres, kullanıcı adı, şifre. Bağlan.</li>
           </ol>
@@ -612,10 +601,6 @@ function Kurulum() {
             <br />
             64 bit Android 8.0 ve üstü.
           </p>
-          <a className="dg" href={APK_URL} download>
-            <IndirSimge />
-            APK indir
-          </a>
         </div>
       </div>
     </section>
