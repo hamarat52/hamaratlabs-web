@@ -19,11 +19,11 @@ const DESC_MAX = 160;
 
 // index.html'deki ana sayfa değerleriyle aynı (prerender-routes.mjs farkı build'de uyarır).
 // Başlık marka önde, 65 karakter (TITLE_MAX sınırında; Yusuf'un seçimi): yalnız marka (11 karakter) Bing'de "Title too short" (15 altı) uyarısı veriyordu.
-// Açıklamadaki ürünler data.js FEATURED, öğretici /ogretici, araç önerileri /oneriyorum kaynaklı.
+// Açıklamadaki ürünler data.js FEATURED ve APPS, öğretici /ogretici, araç önerileri /oneriyorum kaynaklı.
 export const HOME_META = {
   title: "hamaratlabs: Yusuf Hamarat'ın uygulama ve yapay zekâ laboratuvarı",
   description:
-    "hamaratlabs, Yusuf Hamarat'ın laboratuvarı: SesVer, WingWire, tiTimer gibi uygulamalar, yapay zekâ öğreticileri ve ücretsiz araç önerileri."
+    "hamaratlabs, Yusuf Hamarat'ın laboratuvarı: SesVer, WingWire, Kitabe gibi uygulamalar, yapay zekâ öğreticileri ve ücretsiz araç önerileri."
 };
 
 // Kendi başlığını kendi bileşeninde koyan sayfalar. Bileşenler TITLE/DESC sabitlerini buradan alır.
@@ -41,8 +41,9 @@ export const PAGE_META = {
   },
   // src/titimer-site/TiTimerSite.jsx
   '/titimer': {
-    title: 'tiTimer: Odaklan. Mola ver. Tekrarla.',
-    description: 'Neye ne kadar zaman ayırdığını sakin biçimde gösteren, tamamen telefonunda çalışan odak ve mola sayacı.'
+    title: 'tiTimer rafa kalktı · hamaratlabs',
+    description:
+      'tiTimer rafa kalktı. Neye ne kadar zaman ayırdığını gösteren bir odak sayacıydı. Hiçbir mağazada yayımlanmadı, yeni sürüm planı yok.'
   },
   // src/SkillsPage.jsx
   '/skills': {
@@ -292,9 +293,8 @@ export function metaForPath(path, data) {
       description: PAGE_META[path].description,
       manages: ['title', 'description'],
       // Metinler: TiTimerSite.jsx → Hero
-      h1: 'Odaklan. Mola ver. Tekrarla.',
-      lead: 'tiTimer, neye ne kadar zaman ayırdığını sakin biçimde gösteren bir odak sayacı. Hesap yok, internet yok; her şey telefonunda kalır.',
-      paragraphs: ['Henüz indirilemiyor. Mağazaya çıkınca bağlantılar burada olacak.'],
+      h1: 'tiTimer rafa kalktı.',
+      lead: 'Neye ne kadar zaman ayırdığını sakin biçimde gösteren bir odak sayacıydı. Hiçbir mağazada yayımlanmadı, yeni sürüm planı yok.',
       points: app ? app.points : [],
       theme: { bg: '#f8f7f3', fg: '#1d3a42' } // titimer.css --paper, --ink
     });

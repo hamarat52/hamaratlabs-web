@@ -25,7 +25,7 @@ const TYPES = [
   ['idea', 'Fikir (henüz iş yok)']
 ];
 const TYPE_LABEL = Object.fromEntries(TYPES);
-const STAGE_LABEL = { idea: 'fikir', dev: 'geliştirmede', beta: 'açık beta', live: 'yayında' };
+const STAGE_LABEL = { idea: 'fikir', dev: 'geliştirmede', beta: 'açık beta', live: 'yayında', shelved: 'rafa kalktı' };
 
 // s(tarih, hash, başlık, tür, şerit, ek) — şerit (lane) hattın 45° kırılması içindir.
 const s = (date, hash, title, type, lane = 0, extra = {}) => ({ date, hash, title, type, lane, ...extra });
@@ -488,7 +488,7 @@ export default function DevelopmentMap() {
           </div>
           <div className="dm-legend__group dm-legend__notes">
             <h4 className="mono">Okuma</h4>
-            <p>Canlı renk: geliştirmede / açık beta. Soluk gri halka: fikir, henüz çizilecek hat yok.</p>
+            <p>Canlı renk: geliştirmede / açık beta. Soluk hat: rafa kalktı. Soluk gri halka: fikir, henüz çizilecek hat yok.</p>
             <p>Alttan üste zaman · 0 = 26 Eyl 2026. ≈ boş günler sıkıştırıldı.</p>
           </div>
           </div>

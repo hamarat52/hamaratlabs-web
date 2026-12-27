@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from '../nav';
 import { asset } from '../base';
-import { LINKS } from '../data';
 import { PAGE_META } from '../seo/routeMeta';
 import Titi from './Titi';
 import './titimer.css';
@@ -10,7 +9,7 @@ import './titimer.css';
 // Görsel dil uygulamanın bugünkü hâlinden alınır (titimer repo: lib/app_theme.dart, lib/design/*):
 // kâğıt zemin + suluboya lekeler, Kalam (el yazısı başlık) + Nunito (gövde), teal/mercan, halka sayaçlar, maskot Titi.
 // Ekran görüntüleri gerçek uygulama ağacından üretilen mağaza setidir (store/ortak/ekran, 2026-11-01).
-// Durum bilgisi pm-titimer'dan: iOS 0.1.0 (1) TestFlight'a yüklendi, yalnız iPhone, dahili test (titimer 341c7af). Tarih verilmez.
+// Durum: proje rafa kalktı (Yusuf, 2026-12-27). Sayfa yayında kalır; neden ve geri dönüş sözü yazılmaz (pm-titimer).
 
 // Başlık ve açıklama src/seo/routeMeta.js'te (ön-render edilen <head> ile aynı kalsın diye tek kaynak).
 const { title: TITLE, description: DESC } = PAGE_META['/titimer'];
@@ -45,31 +44,6 @@ function Phone({ src, alt, eager = false, className = '', children }) {
       <img src={src} alt={alt} width="720" height="1600" loading={eager ? 'eager' : 'lazy'} decoding="async" />
       {children}
     </figure>
-  );
-}
-
-function StoreButtons() {
-  return (
-    <div className="tt-stores" role="group" aria-label="Mağazalar">
-      <span className="tt-store" aria-disabled="true">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M4 2.8v18.4c0 .5.5.8.9.6L20.6 13a1.1 1.1 0 0 0 0-2L4.9 2.2c-.4-.2-.9.1-.9.6Z" />
-        </svg>
-        <span>
-          Google Play
-          <small>yakında</small>
-        </span>
-      </span>
-      <span className="tt-store" aria-disabled="true">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.4 1-1.4 1.4-2.7 1.4-2.8 0 0-2.7-1-2.7-4.3ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4Z" />
-        </svg>
-        <span>
-          App Store
-          <small>yakında</small>
-        </span>
-      </span>
-    </div>
   );
 }
 
@@ -191,9 +165,6 @@ const REPORT_NOTES = [
   { top: 75, side: 'r', title: 'Haftanın dağılımı', text: 'Bu hafta zamanın başlıklar arasında nasıl paylaştı.' }
 ];
 
-const STEPS = ['Fikir', 'Tasarım', 'Yapım', 'İç deneme', 'Açık beta', 'Yayın'];
-const CURRENT_STEP = 4; // data.js → tiTimer.devStep ile aynı
-
 export default function TiTimerSite() {
   useEffect(() => {
     const meta = document.querySelector('meta[name="description"]');
@@ -222,7 +193,6 @@ export default function TiTimerSite() {
           <a href="#sayac">Sayaç</a>
           <a href="#raporlar">Raporlar</a>
           <a href="#yerel">Gizlilik</a>
-          <a href="#durum">Ne zaman?</a>
         </nav>
         <Link to="/uretiyorum/titimer" className="tt-nav__lab">
           hamaratlabs
@@ -237,23 +207,15 @@ export default function TiTimerSite() {
           <i className="tt-blob tt-blob--blush tt-hero__b3" aria-hidden="true" />
           <div className="tt-wrap tt-hero__grid">
             <div className="tt-hero__copy">
-              <p className="tt-status">
-                <i aria-hidden="true" />
-                Geliştirmede · iPhone sürümü iç denemede
-              </p>
               <h1>
-                Odaklan.
+                tiTimer
                 <br />
-                <span className="tt-mark">Mola ver.</span>
-                <br />
-                Tekrarla.
+                <span className="tt-mark">rafa kalktı.</span>
               </h1>
               <p className="tt-hero__lead">
-                tiTimer, neye ne kadar zaman ayırdığını sakin biçimde gösteren bir odak sayacı. Hesap yok, internet yok; her şey
-                telefonunda kalır.
+                Neye ne kadar zaman ayırdığını sakin biçimde gösteren bir odak sayacıydı. Hiçbir mağazada yayımlanmadı, yeni
+                sürüm planı yok.
               </p>
-              <StoreButtons />
-              <p className="tt-hero__note">Henüz indirilemiyor. Mağazaya çıkınca bağlantılar burada olacak.</p>
             </div>
             <div className="tt-hero__art">
               <Sparkle className="tt-hero__s1" />
@@ -436,38 +398,6 @@ export default function TiTimerSite() {
                 <strong>Silmek senin elinde.</strong> Ayarlar'daki "Tüm verileri sıfırla" her şeyi kalıcı olarak siler.
               </li>
             </ul>
-          </div>
-        </section>
-
-        {/* 8. Durum */}
-        <section className="tt-when" id="durum" aria-labelledby="tt-when-h">
-          <i className="tt-blob tt-blob--mist tt-when__b1" aria-hidden="true" />
-          <div className="tt-wrap tt-when__inner">
-            <p className="tt-kicker">Ne zaman?</p>
-            <h2 id="tt-when-h">Henüz mağazada değil.</h2>
-            <p>
-              tiTimer geliştirme aşamasında. İlk sürüm (0.1.0) iPhone için TestFlight'ta iç denemede, Android sürümü mağaza hazırlığında. Tarih vermiyorum.
-            </p>
-            <ol className="tt-steps" aria-label={`Aşama ${CURRENT_STEP} / ${STEPS.length}: ${STEPS[CURRENT_STEP - 1]}`}>
-              {STEPS.map((s, i) => {
-                const state = i + 1 < CURRENT_STEP ? 'done' : i + 1 === CURRENT_STEP ? 'now' : 'next';
-                return (
-                  <li key={s} className={`is-${state}`} aria-current={state === 'now' ? 'step' : undefined}>
-                    <i aria-hidden="true" />
-                    {s}
-                  </li>
-                );
-              })}
-            </ol>
-            <StoreButtons />
-            <div className="tt-when__links">
-              <a className="tt-link" href={LINKS.contact} target="_blank" rel="noopener noreferrer">
-                Erken denemek istersen yaz
-              </a>
-              <a className="tt-link tt-link--soft" href={LINKS.instagram} target="_blank" rel="noopener noreferrer">
-                Gelişmeler Instagram'da: {LINKS.instagramHandle}
-              </a>
-            </div>
           </div>
         </section>
       </main>

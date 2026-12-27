@@ -45,6 +45,7 @@ function VisitCta({ app }) {
 export default function AppPage({ app }) {
   const slug = slugOf(app.name);
   const available = (app.stage === 'live' || app.stage === 'beta') && app.download;
+  const shelved = app.stage === 'shelved';
   const points = (app.points || []).filter(p => !isPlaceholder(p));
   const repo = githubRepo(app.download);
   // Gerçek ekran görüntüleri (app.screenshots) varsa "Neler yapar"ın altında gösterilir.
@@ -61,8 +62,9 @@ export default function AppPage({ app }) {
             <span className={`card__stage card__stage--${app.stage}`}>{STAGE[app.stage]}</span>
             <h1>{app.name}</h1>
             {!isPlaceholder(app.lead) && <p>{app.lead}</p>}
+            {shelved && app.devNote && <p className="apppage__internal">{app.devNote}</p>}
             <div className="apppage__actions">
-              {app.internal || app.playable ? null : available ? (
+              {app.internal || app.playable || shelved ? null : available ? (
                 <a className="apppage__dl" href={app.download} target="_blank" rel="noopener noreferrer">
                   {app.downloadLabel || 'İndir'}
                 </a>

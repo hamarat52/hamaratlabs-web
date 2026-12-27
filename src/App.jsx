@@ -221,7 +221,7 @@ export default function App() {
             // visitUrl'li ürünün mağaza sayfası, aşaması ne olursa olsun ortak AppPage'dir ("uygulama detay sayfası");
             // ürünün kendi tasarımı visitUrl'deki sitededir.
             const Custom = CUSTOM_PAGES[slugOf(appMatch.name)];
-            // stageTemplate: true → kendi sitesi olsa da aşama şablonunu kullan (ör. tiTimer: Kitabe gibi geliştirme sayfası,
+            // stageTemplate: true → kendi sitesi olsa da aşama şablonunu kullan (geliştirme sayfası,
             // DevStagePage visitUrl'e ayrıca bağlantı verir).
             const Page =
               Custom || (appMatch.visitUrl && !appMatch.stageTemplate ? AppPage : STAGE_PAGES[appMatch.stage]) || AppPage;
@@ -479,7 +479,7 @@ function AppCard({ app, big = false }) {
             ) : app.playable ? (
               // Tarayıcıda oynanan oyun: indirilecek bir şey yok, "Yakında" yanlış olur.
               <span className="card__get">Oyna →</span>
-            ) : (
+            ) : app.stage === 'shelved' ? null : (
               <span className={available ? 'card__get' : 'card__soon'}>{available ? (app.stage === 'beta' ? 'Açık betada →' : 'İndir →') : 'Yakında'}</span>
             )}
           </div>
@@ -499,7 +499,8 @@ function Apps({ page = false }) {
     ['idea', 'Fikir', count('idea')],
     ['beta', 'Açık beta', count('beta')],
     ['live', 'Yayında', count('live')],
-    ['internal', STAGE.internal, count('internal')]
+    ['internal', STAGE.internal, count('internal')],
+    ['shelved', STAGE.shelved, count('shelved')]
   ];
   const show = a => filter === 'all' || a.stage === filter;
   const featured = FEATURED.filter(show);

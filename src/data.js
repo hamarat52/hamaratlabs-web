@@ -26,7 +26,8 @@ export const MENU = [
 
 // Aşama etiketleri (kartlar, ürün sayfası, tiTimer sayfası ortak kullanır).
 // internal: yalnız iç kullanım için geliştirilen, indirilemeyen ve kaynağı yayımlanmayacak araç.
-export const STAGE_LABELS = { beta: 'Açık beta', dev: 'Geliştirmede', idea: 'Fikir', live: 'Yayında', internal: 'İç kullanım' };
+// shelved: durdurulan proje; sayfası kalır, indirme ya da "yakında" vaadi gösterilmez.
+export const STAGE_LABELS = { beta: 'Açık beta', dev: 'Geliştirmede', idea: 'Fikir', live: 'Yayında', internal: 'İç kullanım', shelved: 'Rafa kalktı' };
 
 // Öne çıkanlar: şu an en önde olan uygulamalar.
 export const FEATURED = [
@@ -111,10 +112,10 @@ export const APPS = [
     visitAccent: 'linear-gradient(135deg, #C2451F 0%, #962D12 100%)'
   },
   {
-    // Durum ve özellikler pm-titimer'dan (2026-11-01): sürüm 0.1.0+1, release yapılandırması hazır; 2026-11-08'de iOS TestFlight (dahili).
+    // Rafa kalktı (Yusuf, 2026-12-27; pm-titimer). Hiçbir mağazada yayımlanmadı; iOS 0.1.0 (1) yalnız dahili TestFlight'ta kaldı (titimer 341c7af).
     // "Aynı anda birden çok sayaç" ve ayrı "ters sayaç" iddiaları yanlıştı (README: aynı anda tek sayaç); kaldırıldı.
     name: 'tiTimer',
-    stage: 'dev',
+    stage: 'shelved',
     short: 'Odak ve mola sayacı',
     lead: 'Neye ne kadar zaman ayırdığını sakin biçimde gösteren, tamamen telefonunda çalışan odak ve mola sayacı.',
     points: [
@@ -125,20 +126,17 @@ export const APPS = [
       'Günlük rapor ve haftalık başlık dağılımı'
     ],
     platform: 'ANDROID · iOS',
-    // iOS 0.1.0 (1) TestFlight'a yüklendi, yalnız iPhone, dahili test: titimer 341c7af (2026-11-08), ios/yuklenen-yapilar.txt.
-    devStep: 4,
-    devNote: "İlk sürüm (0.1.0) iPhone için TestFlight'a yüklendi, şimdilik yalnız iç denemede. Android sürümü mağaza hazırlığında. Henüz indirilemiyor.",
+    devNote: 'Rafa kalktı. Hiçbir mağazada yayımlanmadı, yeni sürüm planı yok.',
     // Gerçek uygulama ağacından üretilen mağaza ekranları (titimer repo: store/ortak/ekran, Android 1080x2400).
     screenshots: [
-      { src: asset('/titimer-screens/ana-sayfa.webp'), alt: 'tiTimer ana sayfa: Odak alanların halkaları' },
-      { src: asset('/titimer-screens/odak-modu.webp'), alt: 'tiTimer Sayaç: Odaklanıyor · Blok 1, 17:37 kaldı' },
-      { src: asset('/titimer-screens/raporlar.webp'), alt: 'tiTimer Raporlar: odak süresi, plansız mola, haftalık dağılım' }
+      { portrait: true, src: asset('/titimer-screens/ana-sayfa.webp'), alt: 'tiTimer ana sayfa: Odak alanların halkaları' },
+      { portrait: true, src: asset('/titimer-screens/odak-modu.webp'), alt: 'tiTimer Sayaç: Odaklanıyor · Blok 1, 17:37 kaldı' },
+      { portrait: true, src: asset('/titimer-screens/raporlar.webp'), alt: 'tiTimer Raporlar: odak süresi, plansız mola, haftalık dağılım' }
     ],
-    // Kendi tanıtım sayfası. stageTemplate: mağaza sayfası yine Kitabe gibi geliştirme şablonunda (DevStagePage) kalır.
+    // Kendi tanıtım sayfası.
     visitUrl: '/titimer',
     visitLabel: 'Tanıtım sayfası',
-    visitAccent: '#2F6D7C',
-    stageTemplate: true
+    visitAccent: '#2F6D7C'
   },
   {
     name: 'Kitabe',

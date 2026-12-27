@@ -100,6 +100,7 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+.dm-line--shelved .dm-rail { stroke-opacity: 0.4; }
 
 .dm-cap {
   stroke-width: 9;

@@ -55,13 +55,16 @@ function gitDate(root, file, first = false) {
 }
 
 export function softwareApp(site, app, data, meta) {
-  const os = osOf(app.platform);
+  // Rafa kalkan ürün: işletim sistemi yazılmaz (indirilebilir gibi görünmesin), durum açıkça belirtilir.
+  const shelved = app.stage === 'shelved';
+  const os = shelved ? '' : osOf(app.platform);
   const shots = (app.screenshots || []).map(s => (s.src.startsWith('http') ? s.src : `${site}${s.src}`));
   const node = {
     '@type': CATEGORY[app.name] === 'GameApplication' ? ['VideoGame', 'SoftwareApplication'] : 'SoftwareApplication',
     '@id': appId(site, app, data),
     name: app.name,
-    description: app.lead || meta.description,
+    description: shelved ? meta.description : app.lead || meta.description,
+    ...(shelved ? { creativeWorkStatus: data.STAGE_LABELS.shelved } : {}),
     url: appId(site, app, data).replace(/#app$/, ''),
     applicationCategory: CATEGORY[app.name],
     ...(os ? { operatingSystem: os } : {}),
