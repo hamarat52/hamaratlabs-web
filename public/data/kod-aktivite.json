@@ -61547,6 +61547,24 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "sesver",
+    "hash": "58bca9cd32",
+    "date": "2026-12-25T01:40:51+03:00",
+    "subject": "Bozuk PyTorch'u tanı ve onar: onarim.py, uygulama içi Onar şeridi, başlatıcıda yer denetimi ve PyTorch sınaması; doğru hata iletileri; ana ekrandan TXT/CSV; Ses Oluştur boş durumu",
+    "score": 60,
+    "is_merge": false,
+    "lines": 2014
+  },
+  {
+    "repo": "sesver",
+    "hash": "31cf69798a",
+    "date": "2026-12-25T01:46:27+03:00",
+    "subject": "1.4.6: onarım duman testi (Windows CI işi), arayüz ve başlatıcı testleri, README/gizlilik/CHANGELOG, VERSION 1.4.6",
+    "score": 57,
+    "is_merge": false,
+    "lines": 593
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "5e5bbaa013",
     "date": "2026-12-25T01:52:09+03:00",
@@ -61617,6 +61635,15 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "sesver",
+    "hash": "3530622ea7",
+    "date": "2026-12-25T01:59:38+03:00",
+    "subject": "Onarım: Yeniden tara bozuk durumu yeniden sınar, Ayarlar iletisi anında, alt süreçler yalıtılmış",
+    "score": 47,
+    "is_merge": false,
+    "lines": 32
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "84fbc9ef0e",
     "date": "2026-12-25T02:00:17+03:00",
@@ -61647,6 +61674,15 @@
     "ozet": "Hata düzeltildi"
   },
   {
+    "repo": "sesver",
+    "hash": "5c17eb3e1c",
+    "date": "2026-12-25T02:27:38+03:00",
+    "subject": "Ses Oluştur: Durdur'la aynı anda gelen son çıktı Durduruldu iletisini ezmesin",
+    "score": 46,
+    "is_merge": false,
+    "lines": 21
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "c8aca0db7c",
     "date": "2026-12-25T02:27:51+03:00",
@@ -61665,6 +61701,15 @@
     "is_merge": false,
     "lines": 139,
     "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "sesver",
+    "hash": "a12dcfe025",
+    "date": "2026-12-25T02:40:56+03:00",
+    "subject": "Başlatıcı: ekran kartı derlemesi zaten kuruluysa yer aranmaz (yarıda kalan kurulum işlemci sürümüne düşmesin)",
+    "score": 46,
+    "is_merge": false,
+    "lines": 22
   },
   {
     "repo": "wingwire-app-web",
@@ -61695,6 +61740,15 @@
     "is_merge": false,
     "lines": 0,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "sesver",
+    "hash": "ed6ff457f7",
+    "date": "2026-12-25T02:43:47+03:00",
+    "subject": "Kurulum sihirbazı: disk yetmeyince gereken ve olan GB yazılır, internet suçlanmaz",
+    "score": 48,
+    "is_merge": false,
+    "lines": 45
   },
   {
     "repo": "wingwire-app-web",
@@ -61775,6 +61829,15 @@
     "is_merge": false,
     "lines": 106,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "sesver",
+    "hash": "d9c9a00c86",
+    "date": "2026-12-25T02:56:53+03:00",
+    "subject": "Testler: başlatıcı bayrakları ve CI iş listesi 1.4.6'ya göre",
+    "score": 43,
+    "is_merge": false,
+    "lines": 9
   },
   {
     "repo": "wingwire-android",
@@ -61915,6 +61978,15 @@
     "is_merge": false,
     "lines": 85,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "sesver",
+    "hash": "95ed838641",
+    "date": "2026-12-25T03:46:46+03:00",
+    "subject": "Onarım: geri konamayan eski PyTorch'un yedeği silinmez; disk indirirken dolarsa başarısız deneme sayılır",
+    "score": 54,
+    "is_merge": false,
+    "lines": 259
   },
   {
     "repo": "wingwire-app-web",
@@ -67978,6 +68050,16 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "c923b9d201",
+    "date": "2026-12-27T17:02:55+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2005,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "31e47203a0",
     "date": "2026-12-27T17:06:09+03:00",
     "subject": "",
@@ -67998,6 +68080,16 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "b23c2e057e",
+    "date": "2026-12-27T17:22:25+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1503,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "1094cef028",
     "date": "2026-12-27T17:42:30+03:00",
     "subject": "",
@@ -68005,6 +68097,16 @@
     "is_merge": false,
     "lines": 4626,
     "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "66ab5ad08b",
+    "date": "2026-12-27T17:47:14+03:00",
+    "subject": "",
+    "score": 40,
+    "is_merge": false,
+    "lines": 281,
+    "ozet": "Belgeler güncellendi"
   },
   {
     "repo": "wingwire-app-web",
@@ -68020,6 +68122,66 @@
     "repo": "wingwire-app-web",
     "hash": "0c3184c3fc",
     "date": "2026-12-27T17:48:27+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e699eac0c6",
+    "date": "2026-12-27T17:55:29+03:00",
+    "subject": "",
+    "score": 45,
+    "is_merge": false,
+    "lines": 16,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9555cc371d",
+    "date": "2026-12-27T18:04:38+03:00",
+    "subject": "",
+    "score": 33,
+    "is_merge": false,
+    "lines": 200,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "be808364a4",
+    "date": "2026-12-27T18:11:02+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 2274,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a87b5833cd",
+    "date": "2026-12-27T18:16:05+03:00",
+    "subject": "",
+    "score": 92,
+    "is_merge": false,
+    "lines": 529,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "665cddf902",
+    "date": "2026-12-27T18:17:22+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 125,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "988acc6c6f",
+    "date": "2026-12-27T18:18:07+03:00",
     "subject": "",
     "score": 15,
     "is_merge": false,
@@ -68048,6 +68210,16 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "1ab35125d6",
+    "date": "2026-12-27T18:33:02+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 155,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "882c136a1f",
     "date": "2026-12-27T18:34:08+03:00",
     "subject": "",
@@ -68055,6 +68227,36 @@
     "is_merge": false,
     "lines": 38,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "34655981e9",
+    "date": "2026-12-27T18:50:42+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 63,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5f9a0dea9b",
+    "date": "2026-12-27T18:57:28+03:00",
+    "subject": "",
+    "score": 23,
+    "is_merge": false,
+    "lines": 10,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "903017b2c7",
+    "date": "2026-12-27T19:01:39+03:00",
+    "subject": "",
+    "score": 69,
+    "is_merge": false,
+    "lines": 1005,
+    "ozet": "Hata düzeltildi"
   },
   {
     "repo": "wingwire-app-web",
@@ -68097,6 +68299,66 @@
     "ozet": "Tamamlanan iş birleştirildi"
   },
   {
+    "repo": "wingwire-android",
+    "hash": "5f4c33982f",
+    "date": "2026-12-27T19:08:51+03:00",
+    "subject": "",
+    "score": 87,
+    "is_merge": false,
+    "lines": 142,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "c825562dd8",
+    "date": "2026-12-27T19:08:52+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 116,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "14ad43a4e4",
+    "date": "2026-12-27T19:18:23+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 139,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "316a6f9af9",
+    "date": "2026-12-27T19:19:08+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "caf569b664",
+    "date": "2026-12-27T19:24:35+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 107,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "02ebe05b87",
+    "date": "2026-12-27T19:25:08+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
     "repo": "wingwire-app-web",
     "hash": "e4f861b34f",
     "date": "2026-12-27T19:33:46+03:00",
@@ -68115,6 +68377,56 @@
     "is_merge": false,
     "lines": 0,
     "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ab2ae77553",
+    "date": "2026-12-27T19:38:12+03:00",
+    "subject": "",
+    "score": 69,
+    "is_merge": false,
+    "lines": 913,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8f2aef6589",
+    "date": "2026-12-27T19:50:42+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 121,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3115f7143a",
+    "date": "2026-12-27T19:51:31+03:00",
+    "subject": "",
+    "score": 33,
+    "is_merge": false,
+    "lines": 36,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "129c3247fb",
+    "date": "2026-12-27T19:51:34+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c4568e90c2",
+    "date": "2026-12-27T19:51:55+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
   },
   {
     "repo": "wingwire-app-web",
@@ -68138,6 +68450,46 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "f16b76c39c",
+    "date": "2026-12-27T20:22:42+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 4552,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cd17acde3a",
+    "date": "2026-12-27T20:23:19+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 120,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ccce509339",
+    "date": "2026-12-27T20:30:50+03:00",
+    "subject": "",
+    "score": 70,
+    "is_merge": false,
+    "lines": 1593,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "14364dabe3",
+    "date": "2026-12-27T20:46:36+03:00",
+    "subject": "",
+    "score": 55,
+    "is_merge": false,
+    "lines": 277,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "dfb38ac1ac",
     "date": "2026-12-27T20:59:53+03:00",
     "subject": "",
@@ -68152,6 +68504,666 @@
     "date": "2026-12-27T21:00:06+03:00",
     "subject": "",
     "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8df23138c9",
+    "date": "2026-12-27T21:19:30+03:00",
+    "subject": "",
+    "score": 57,
+    "is_merge": false,
+    "lines": 33,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4bb74c527a",
+    "date": "2026-12-27T21:24:37+03:00",
+    "subject": "",
+    "score": 36,
+    "is_merge": false,
+    "lines": 95,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "7da412d4ea",
+    "date": "2026-12-27T21:34:16+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1691,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3a359d15d2",
+    "date": "2026-12-28T00:58:23+03:00",
+    "subject": "",
+    "score": 51,
+    "is_merge": false,
+    "lines": 112,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c2e6beccaf",
+    "date": "2026-12-28T01:17:33+03:00",
+    "subject": "",
+    "score": 56,
+    "is_merge": false,
+    "lines": 398,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c7f0e9c6aa",
+    "date": "2026-12-28T01:25:57+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 505,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "abb4b6e4fc",
+    "date": "2026-12-28T01:29:37+03:00",
+    "subject": "",
+    "score": 24,
+    "is_merge": false,
+    "lines": 11,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d2fbe14e93",
+    "date": "2026-12-28T01:29:51+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0ca6c21721",
+    "date": "2026-12-28T01:34:44+03:00",
+    "subject": "",
+    "score": 21,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f7cf30d291",
+    "date": "2026-12-28T01:34:45+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c9c9a2afba",
+    "date": "2026-12-28T01:48:50+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 113,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a15caeed5c",
+    "date": "2026-12-28T01:54:01+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 42,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f463a698bb",
+    "date": "2026-12-28T01:54:19+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d4cf99d22d",
+    "date": "2026-12-28T01:58:18+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 598,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "168b2342b0",
+    "date": "2026-12-28T02:04:40+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 67,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2894164b23",
+    "date": "2026-12-28T02:04:50+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d858d96668",
+    "date": "2026-12-28T02:07:34+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5f74835361",
+    "date": "2026-12-28T02:22:00+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 65,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "890bd0cb4a",
+    "date": "2026-12-28T02:22:16+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "50215720d6",
+    "date": "2026-12-28T02:25:54+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "030b6ab760",
+    "date": "2026-12-28T03:11:30+03:00",
+    "subject": "",
+    "score": 59,
+    "is_merge": false,
+    "lines": 49,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "baddd2623c",
+    "date": "2026-12-28T03:12:22+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 13,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "30b7da3433",
+    "date": "2026-12-28T03:18:00+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 89,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "37009916dd",
+    "date": "2026-12-28T03:18:09+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "4b208a104f",
+    "date": "2026-12-28T03:19:28+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "2e7ecbce37",
+    "date": "2026-12-28T03:31:06+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 114,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5ee83f3198",
+    "date": "2026-12-28T03:31:15+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "98684d34f5",
+    "date": "2026-12-28T03:47:27+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 138,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0c4a902cd1",
+    "date": "2026-12-28T03:48:19+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7057aa404e",
+    "date": "2026-12-28T03:51:17+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "95b6506710",
+    "date": "2026-12-28T04:13:32+03:00",
+    "subject": "",
+    "score": 88,
+    "is_merge": false,
+    "lines": 194,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "385d12c52f",
+    "date": "2026-12-28T04:14:51+03:00",
+    "subject": "",
+    "score": 68,
+    "is_merge": false,
+    "lines": 785,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "003be2abfb",
+    "date": "2026-12-28T04:31:40+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 122,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "12ef860dd9",
+    "date": "2026-12-28T04:56:53+03:00",
+    "subject": "",
+    "score": 54,
+    "is_merge": false,
+    "lines": 14,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "d4a84cba17",
+    "date": "2026-12-28T04:59:49+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 100,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "bd17ddc8d7",
+    "date": "2026-12-28T05:00:01+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "db69048750",
+    "date": "2026-12-28T05:11:08+03:00",
+    "subject": "",
+    "score": 89,
+    "is_merge": false,
+    "lines": 250,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "96a31e8eaa",
+    "date": "2026-12-28T05:16:39+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 79,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5b903aceff",
+    "date": "2026-12-28T05:16:48+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "b98226f44b",
+    "date": "2026-12-28T05:21:22+03:00",
+    "subject": "",
+    "score": 35,
+    "is_merge": false,
+    "lines": 330,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "98fb899aff",
+    "date": "2026-12-28T05:28:40+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 96,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "48ceba4e9a",
+    "date": "2026-12-28T05:29:49+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5e909c9c79",
+    "date": "2026-12-28T05:47:22+03:00",
+    "subject": "",
+    "score": 94,
+    "is_merge": false,
+    "lines": 998,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f5cf32b2ef",
+    "date": "2026-12-28T06:20:11+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1699,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "6319e6c28f",
+    "date": "2026-12-28T06:34:20+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1403,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "f8267f1a49",
+    "date": "2026-12-28T06:34:20+03:00",
+    "subject": "",
+    "score": 63,
+    "is_merge": false,
+    "lines": 172,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "a343828a92",
+    "date": "2026-12-28T06:34:20+03:00",
+    "subject": "",
+    "score": 61,
+    "is_merge": false,
+    "lines": 106,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "d6dfdb381b",
+    "date": "2026-12-28T06:42:36+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 65,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "43667cd7c3",
+    "date": "2026-12-28T06:42:52+03:00",
+    "subject": "",
+    "score": 22,
+    "is_merge": false,
+    "lines": 6,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "c21c14aecd",
+    "date": "2026-12-28T06:45:16+03:00",
+    "subject": "",
+    "score": 62,
+    "is_merge": false,
+    "lines": 120,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "755c221fcc",
+    "date": "2026-12-28T06:46:54+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 54,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-android",
+    "hash": "40a62cee05",
+    "date": "2026-12-28T06:47:58+03:00",
+    "subject": "",
+    "score": 41,
+    "is_merge": false,
+    "lines": 4,
+    "ozet": "Bakım yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a6e72193ee",
+    "date": "2026-12-28T06:56:13+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 86,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e61dbf97ee",
+    "date": "2026-12-28T07:12:17+03:00",
+    "subject": "",
+    "score": 32,
+    "is_merge": false,
+    "lines": 125,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "cd9356d59e",
+    "date": "2026-12-28T07:13:11+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "3e5f0fd4f7",
+    "date": "2026-12-28T07:25:48+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 372,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0a93c2f9f4",
+    "date": "2026-12-28T07:38:13+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 93,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b4ff6bd413",
+    "date": "2026-12-28T07:38:22+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "0cd685057c",
+    "date": "2026-12-28T21:07:51+03:00",
+    "subject": "",
+    "score": 93,
+    "is_merge": false,
+    "lines": 693,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "18b6e88fc8",
+    "date": "2026-12-28T21:10:49+03:00",
+    "subject": "",
+    "score": 52,
+    "is_merge": false,
+    "lines": 146,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "b6a07f7e8f",
+    "date": "2026-12-28T21:13:59+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 47,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "9295db126e",
+    "date": "2026-12-28T21:21:46+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 70,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8cd360a9e3",
+    "date": "2026-12-28T21:21:56+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "13011c3253",
+    "date": "2026-12-28T21:39:13+03:00",
+    "subject": "",
+    "score": 90,
+    "is_merge": false,
+    "lines": 310,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ff73925486",
+    "date": "2026-12-28T21:48:42+03:00",
+    "subject": "",
+    "score": 26,
+    "is_merge": false,
+    "lines": 22,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f6efb64ef8",
+    "date": "2026-12-28T21:48:57+03:00",
+    "subject": "",
+    "score": 60,
     "is_merge": true,
     "lines": 0,
     "ozet": "Tamamlanan iş birleştirildi"
