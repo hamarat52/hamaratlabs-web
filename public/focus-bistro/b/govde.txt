@@ -14,6 +14,7 @@
           <div class="dukkan" aria-hidden="true">
             <div class="kamera">
               <img src="varlik/restoran/kapali.webp" alt="" width="1440" height="1440" />
+              <img class="kutlama-son-dukkan" src="varlik/restoran/ilk.webp" alt="" width="1440" height="1440" />
               <video id="ilk" data-sahne loop muted playsinline preload="none" src="varlik/restoran/ilk.mp4"></video>
             </div>
           </div>
@@ -48,6 +49,7 @@
               <p>Bir paragraf, bir soru, yarım sayfa. Ne çıktıysa senin.</p>
             </li>
             <li class="an" data-dk="0.3">
+              <span class="sayac sayac-son" aria-hidden="true">00:00</span>
               <h2>Bitti. Eline sağlık.</h2>
               <p>Bir derin nefes al. Fişin geliyor.</p>
             </li>
