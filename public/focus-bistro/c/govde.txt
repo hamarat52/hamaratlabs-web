@@ -1,0 +1,137 @@
+    <a class="atla" href="#haber">E-posta alanına geç</a>
+
+    <header class="ust">
+      <a class="ad" href="#bas"><img src="varlik/resim/logo.webp" alt="" width="30" height="30" />Focus Bistro</a>
+      <a class="dugme kucuk" href="#haber">Haber ver</a>
+    </header>
+
+    <main>
+      <section class="karsilama" id="bas">
+        <div class="sokak">
+          <div class="balon"><h1>Bugün nasıl geçti?</h1></div>
+          <div class="dukkan">
+            <img src="varlik/resim/dukkan.webp" alt="Focus Bistro'nun kapalı vitrini" width="1030" height="1017" />
+            <button type="button" class="klip" data-oksa="mest" aria-label="Kapıda oturan kediyi okşa"><canvas data-klip="otur"></canvas></button>
+          </div>
+        </div>
+        <div class="soru">
+          <p>Ben Marmalade. Burası Focus Bistro, sen odaklandıkça işleyen bir restoran oyunu.</p>
+          <div class="cevaplar" role="group" aria-label="Bugün nasıl geçti?">
+            <button type="button" data-cevap="telefon" aria-pressed="false">Elim hep telefona gitti</button>
+            <button type="button" data-cevap="basla" aria-pressed="false">Bir türlü başlayamadım</button>
+            <button type="button" data-cevap="yorgun" aria-pressed="false">Çok yoruldum</button>
+            <button type="button" data-cevap="iyi" aria-pressed="false">Aslında fena değildi</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="oda" id="oda" aria-live="polite">
+        <picture class="duvar">
+          <source media="(min-width: 700px)" srcset="varlik/resim/oda-genis.webp" />
+          <img src="varlik/resim/oda.webp" alt="" />
+        </picture>
+        <div class="sohbet">
+          <p class="senin" id="senin" hidden></p>
+          <div class="balon kuyruklu" id="cevap" tabindex="-1">
+            <h2>Anlatmak istemezsen de olur.</h2>
+            <p>Otur yanıma, sana dükkânı göstereyim.</p>
+          </div>
+        </div>
+        <div class="klip" id="odadaki"><canvas width="330" height="418"></canvas></div>
+        <a class="degistir" href="#bas" hidden>Başka türlü de geçti</a>
+      </section>
+
+      <div class="bolumler" id="bolumler">
+        <section class="bolum dukkanda" data-bolum="dukkan">
+          <div class="yazi">
+            <h2>Sen otur, dükkânı biz açarız.</h2>
+            <p>25 ya da 50 dakikalık odağını başlat, dükkân açılsın. Sen çalışırken biz müşteri ağırlarız. Bize bakman gerekmez.</p>
+          </div>
+          <div class="ac-kapa">
+            <div class="pencere">
+              <img src="varlik/restoran/yakin-kapali.webp" alt="Oyundan kare: masaları boş, kapalı dükkân" width="1440" height="1440" loading="lazy" />
+              <video loop muted playsinline preload="none" src="varlik/restoran/yakin.mp4" data-poster="varlik/restoran/yakin.webp" aria-label="Oyundan kayıt: dükkân açık, müşteriler masalarda"></video>
+            </div>
+            <button type="button" class="tabela" id="tabela" aria-pressed="false" aria-label="Tabelayı çevir, dükkânı aç">
+              <img class="kapali" src="varlik/resim/tabela-kapali.webp" alt="" width="304" height="190" />
+              <img class="acik" src="varlik/resim/tabela-acik.webp" alt="" width="304" height="190" />
+            </button>
+            <p class="ipucu" aria-hidden="true">Tabelaya dokun</p>
+          </div>
+        </section>
+
+        <section class="bolum telefonda" data-bolum="telefon">
+          <div class="yazi">
+            <h2>Elin telefona giderse ben gelirim.</h2>
+            <p>Android'de, sen açarsan. Odak sırasında sosyal medyaya girince akışın üstüne yatarım ya da unlu patilerimle üstünde gezerim.</p>
+          </div>
+          <div class="ikili">
+            <figure class="telefon"><video loop muted playsinline preload="none" data-poster="varlik/video/yatar.webp" src="varlik/video/yatar.mp4" aria-label="Oyundan kayıt: kedi akışın üstüne yatıyor"></video></figure>
+            <figure class="telefon"><video loop muted playsinline preload="none" data-poster="varlik/video/un.webp" src="varlik/video/un.mp4" aria-label="Oyundan kayıt: kedi akışta unlu pati izleri bırakıyor"></video></figure>
+          </div>
+        </section>
+
+        <section class="bolum kasada" data-bolum="fis">
+          <div class="yazi">
+            <h2>Kapanışta fişini ben keserim.</h2>
+            <p>Kazancınla masa, personel, tarif, bahçe ve arazi alırsın. Dükkân böyle büyür.</p>
+          </div>
+          <div class="fis">
+            <h3>İlk vardiyan</h3>
+            <p class="ne-zaman">25 dakika odak</p>
+            <dl>
+              <div><dt>Gelir</dt><dd>$288</dd></div>
+              <div><dt>Yemek</dt><dd>−$96</dd></div>
+              <div><dt>Personel</dt><dd>−$29</dd></div>
+              <div><dt>Kira</dt><dd>−$50</dd></div>
+              <div class="kar"><dt>Kâr</dt><dd>$113</dd></div>
+            </dl>
+          </div>
+          <video class="ada" loop muted playsinline preload="none" data-poster="varlik/restoran/buyuk.webp" src="varlik/restoran/buyuk.mp4" aria-label="Oyundan kayıt: büyümüş restoran, bahçesi ve dolu salonu"></video>
+        </section>
+
+        <section class="bolum arkadasta" data-bolum="arkadas">
+          <div class="yazi">
+            <h2>Ben böyleyim. Seninki nasıl olsun?</h2>
+            <p>Kedi ya da köpek, arkadaşını kendin tasarlarsın. Bilgisayarda masaüstünde gezer, topuyla oynar.</p>
+          </div>
+          <div class="secici">
+            <img id="secilen" src="varlik/resim/gorunus-marmalade.webp" alt="Turuncu kedi" width="1092" height="1196" loading="lazy" />
+            <div class="tipler" role="group" aria-label="Örnek arkadaşlar">
+              <button type="button" data-tip="marmalade" aria-pressed="true"><img src="varlik/resim/gorunus-marmalade.webp" alt="Turuncu kedi" width="1092" height="1196" loading="lazy" /></button>
+              <button type="button" data-tip="biscuit" aria-pressed="false"><img src="varlik/resim/gorunus-biscuit.webp" alt="Kahverengi köpek" width="1092" height="1196" loading="lazy" /></button>
+              <button type="button" data-tip="smokin" aria-pressed="false"><img src="varlik/resim/gorunus-smokin.webp" alt="Siyah beyaz kedi" width="1092" height="1196" loading="lazy" /></button>
+              <button type="button" data-tip="benek" aria-pressed="false"><img src="varlik/resim/gorunus-benek.webp" alt="Benekli köpek" width="1092" height="1196" loading="lazy" /></button>
+              <button type="button" data-tip="uc" aria-pressed="false"><img src="varlik/resim/gorunus-uc.webp" alt="Üç renkli kedi" width="1092" height="1196" loading="lazy" /></button>
+              <button type="button" data-tip="gri" aria-pressed="false"><img src="varlik/resim/gorunus-gri.webp" alt="Kıvrık kulaklı gri kedi" width="1092" height="1196" loading="lazy" /></button>
+            </div>
+          </div>
+          <div class="bilgisayar">
+            <img src="varlik/resim/bilgisayar.webp" alt="" width="1250" height="826" loading="lazy" />
+            <div class="ekran">
+              <div class="belge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="klip"><canvas data-klip="yumak" role="img" aria-label="Kedi masaüstünde yumağıyla oynuyor"></canvas></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="gece">
+        <div class="sokak">
+          <div class="dukkan" aria-hidden="true">
+            <img src="varlik/resim/dukkan.webp" alt="" width="1030" height="1017" loading="lazy" />
+            <div class="klip"><canvas data-klip="otur" id="bekleyen"></canvas></div>
+          </div>
+        </div>
+        <div class="not">
+          <form class="haber" id="haber">
+            <h2>Kapı daha kapalı. Açılınca sana haber vereyim mi?</h2>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="son">
+      <p>Focus Bistro şu an Android, Windows ve Mac'te kapalı denemede, iPhone hazırlanıyor. Oyunun dili İngilizce.</p>
+      <p><a href="gizlilik/">Aydınlatma metni</a> · <a href="/">hamaratlabs.com</a></p>
+    </footer>

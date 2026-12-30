@@ -170,11 +170,25 @@ export const APPS = [
     ]
   },
   {
-    name: 'Pomodoro Restoran',
-    stage: 'idea',
-    short: '[Kısa açıklama]',
-    lead: '[Bir cümlelik tanım]',
-    platform: '[PLATFORM]'
+    name: 'Focus Bistro',
+    stage: 'dev',
+    short: 'Sen odaklandıkça işleyen restoran oyunu',
+    lead: 'Odak sayacını başlatınca açılan, sen çalıştıkça kazanan küçük bir restoran. Kedi ya da köpek arkadaşın da yanında.',
+    points: [
+      '25 ya da 50 dakikalık odağı başlat, dükkân açılsın',
+      'Süre bitince fişin çıkar: gelir, yemek, personel, kira ve kâr',
+      'Kazancınla masa, personel, tarif, bahçe ve arazi al',
+      'Kedi ya da köpek arkadaşını kendin tasarla; bilgisayarda masaüstünde gezer',
+      "Android'de, sen açarsan, odak sırasında sosyal medyaya girince arkadaşın gelip akışı tatlı tatlı bozar",
+      'Oyunun dili İngilizce'
+    ],
+    platform: 'ANDROID · WINDOWS · macOS',
+    devNote: "Android, Windows ve Mac'te kapalı denemede, iPhone sürümü hazırlanıyor. Henüz indirilemiyor.",
+    // Kendi tanıtım sayfası: public/focus-bistro/ altında düz HTML. cardHref: mağaza kartı ürün detayı yerine doğrudan oraya gider.
+    cardHref: asset('/focus-bistro/'),
+    visitUrl: 'https://hamaratlabs.com/focus-bistro/',
+    visitLabel: 'Tanıtım sayfası',
+    visitAccent: '#4f6a33'
   },
   {
     name: 'Duo for X',

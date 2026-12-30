@@ -42,7 +42,7 @@ function sourcesFor(u) {
   if (u === '/ogretici') return ['src/ogretici'];
   if (u.startsWith('/ogretici/')) return [`src/ogretici/yazilar/${u.slice('/ogretici/'.length)}.md`, 'src/ogretici/posts.js'];
   if (u.startsWith('/uretiyorum/')) return [...COMMON, 'src/AppPage.jsx', 'src/DevStagePage.jsx'];
-  if (u.startsWith('/okul-projeleri/') || u.startsWith('/income-vs-desires/')) {
+  if (u.startsWith('/okul-projeleri/') || u.startsWith('/income-vs-desires/') || u === '/focus-bistro/') {
     const rel = u.endsWith('/') ? `public${u}index.html` : `public${u}.html`;
     return existsSync(path.join(ROOT, rel)) ? [rel] : [];
   }

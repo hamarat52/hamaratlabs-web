@@ -1,0 +1,138 @@
+    <a class="atla" href="#haber">E-posta alanına geç</a>
+
+    <header class="ust">
+      <a class="ad" href="#bas"><img src="varlik/resim/logo.webp" alt="" width="30" height="30" />Focus Bistro</a>
+      <a class="dugme kucuk" href="#haber">Haber ver</a>
+    </header>
+
+    <main id="bas">
+      <!-- Bir odak seansı: sayfa indikçe sayaç 25:00'dan 00:00'a iner -->
+      <section class="seans" id="seans" aria-label="Bir odak seansı">
+        <div class="masa">
+          <p class="sayac" aria-hidden="true"><span id="sayac">25:00</span></p>
+
+          <div class="dukkan" aria-hidden="true">
+            <div class="kamera">
+              <img src="varlik/restoran/kapali.webp" alt="" width="1440" height="1440" />
+              <video id="ilk" data-sahne loop muted playsinline preload="none" src="varlik/restoran/ilk.mp4"></video>
+            </div>
+          </div>
+
+          <ol class="anlar">
+            <li class="an ilk" data-dk="25">
+              <h1>Başlamak zor. Beraber başlayalım.</h1>
+              <p>Focus Bistro, sen odaklandıkça işleyen bir restoran oyunu.</p>
+              <div class="eylem">
+                <a class="dugme" href="#haber">Çıkınca haber ver</a>
+                <a class="dugme sade" href="#ilk-dakika" id="ac">Dükkânı aç</a>
+              </div>
+            </li>
+            <li class="an" data-dk="23.6" id="ilk-dakika">
+              <h2>İlk dakika en uzunu.</h2>
+              <p>Kapı açıldı, ocak yandı. Biz de yeni ısınıyoruz.</p>
+            </li>
+            <li class="an" data-dk="19">
+              <h2>Elin telefona mı gitti?</h2>
+              <p>Olur öyle. Fark ettin ya, gerisi kolay.</p>
+            </li>
+            <li class="an" data-dk="14">
+              <h2>Aklına yirmi iş birden geldi.</h2>
+              <p>Hiçbiri kaçmıyor. Şimdilik bir tanesi yeter.</p>
+            </li>
+            <li class="an" data-dk="8.5">
+              <h2>Bir ara ses kesildi, duydun mu?</h2>
+              <p>Sen çalışıyorsun, mutfak çalışıyor. Kimse senden bir şey istemiyor.</p>
+            </li>
+            <li class="an" data-dk="3.4">
+              <h2>Az kaldı.</h2>
+              <p>Bir paragraf, bir soru, yarım sayfa. Ne çıktıysa senin.</p>
+            </li>
+            <li class="an" data-dk="0.3">
+              <h2>Bitti. Eline sağlık.</h2>
+              <p>Bir derin nefes al. Fişin geliyor.</p>
+            </li>
+          </ol>
+
+          <div class="tezgah" aria-hidden="true">
+            <img class="defter" src="varlik/resim/defter.webp" alt="" />
+            <img class="fincan" src="varlik/resim/fincan.webp" alt="" />
+            <img class="ters" src="varlik/resim/telefon-ters.webp" alt="" />
+            <div class="yuruyen"><canvas id="yuruyen" width="420" height="380"></canvas></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bitis" id="bitis">
+        <h2>Bu 25 dakika senin.</h2>
+        <div class="yazici">
+          <div class="agiz" aria-hidden="true"></div>
+          <div class="kagit">
+            <div class="fis">
+              <h3>İlk vardiyan</h3>
+              <p class="ne-zaman">25 dakika odak</p>
+              <dl>
+                <div><dt>Gelir</dt><dd>$288</dd></div>
+                <div><dt>Yemek</dt><dd>−$96</dd></div>
+                <div><dt>Personel</dt><dd>−$29</dd></div>
+                <div><dt>Kira</dt><dd>−$50</dd></div>
+                <div class="kar"><dt>Kâr</dt><dd>$113</dd></div>
+              </dl>
+              <div class="kesik" aria-hidden="true"></div>
+              <form class="haber" id="haber">
+                <h3>Gerçek dükkân açılınca haber verelim mi?</h3>
+              </form>
+            </div>
+          </div>
+          <button type="button" class="klip bekler" data-oksa="mest" aria-label="Fişin yanında oturan kediyi okşa"><canvas data-klip="otur" id="bekleyen"></canvas></button>
+        </div>
+      </section>
+
+      <section class="buyume">
+        <div class="yazi">
+          <h2>Bir fiş, bir fiş daha.</h2>
+          <p>Kazancınla masa, personel, tarif, bahçe ve arazi alırsın. Dükkân yalnız sen odaklanırken kazanır, o yüzden her masası senin emeğin.</p>
+        </div>
+        <div class="once-sonra">
+          <div class="resimler">
+            <video loop muted playsinline preload="none" data-poster="varlik/restoran/buyuk.webp" src="varlik/restoran/buyuk.mp4" aria-label="Oyundan kayıt: büyümüş restoran, bahçesi ve dolu salonu"></video>
+            <img src="varlik/restoran/ilk.webp" alt="Oyundan kare: ilk günkü küçük restoran" width="1440" height="1440" loading="lazy" />
+          </div>
+          <label for="buyut">Sürükle, büyüsün</label>
+          <input type="range" id="buyut" min="0" max="100" value="0" aria-valuetext="İlk gün" />
+          <div class="uclar" aria-hidden="true"><span>İlk gün</span><span>Epey odak sonra</span></div>
+        </div>
+      </section>
+
+      <section class="yanindaki">
+        <div class="yazi">
+          <h2>Yanında biri var.</h2>
+          <p>Kendi kedini ya da köpeğini tasarlarsın. Bilgisayarda masaüstünde gezer, topuyla oynar.</p>
+        </div>
+        <div class="bilgisayar">
+          <img src="varlik/resim/bilgisayar.webp" alt="" width="1250" height="826" loading="lazy" />
+          <div class="ekran">
+            <div class="belge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="klip"><canvas data-klip="yumak" role="img" aria-label="Kedi masaüstünde yumağıyla oynuyor"></canvas></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="akis">
+        <figure class="telefon"><video loop muted playsinline preload="none" data-poster="varlik/video/yatar.webp" src="varlik/video/yatar.mp4" aria-label="Oyundan kayıt: kedi akışın üstüne yatıyor"></video></figure>
+        <div class="yazi">
+          <h2>Akışa dalarsan gelip üstüne yatar.</h2>
+          <p>Android'de, sen açarsan. Odak sırasında sosyal medyaya girince arkadaşın gelir, akışı tatlı tatlı bozar.</p>
+        </div>
+      </section>
+
+      <section class="kapanis">
+        <div class="klip"><canvas data-klip="uyu" role="img" aria-label="Kıvrılmış uyuyan kedi"></canvas></div>
+        <h2>Bugünlük bu kadar. Sen de dinlen.</h2>
+        <a class="dugme" href="#haber">Çıkınca haber ver</a>
+      </section>
+    </main>
+
+    <footer class="son">
+      <p>Focus Bistro şu an Android, Windows ve Mac'te kapalı denemede, iPhone hazırlanıyor. Oyunun dili İngilizce.</p>
+      <p><a href="gizlilik/">Aydınlatma metni</a> · <a href="/">hamaratlabs.com</a></p>
+    </footer>

@@ -25,6 +25,7 @@ const CATEGORY = {
   'Income vs Desires': 'BrowserApplication', // tarayıcı eklentisi (kendi sitesindeki JSON-LD ile aynı)
   tiTimer: 'UtilitiesApplication', // odak ve mola sayacı
   Kitabe: 'TravelApplication', // şehri okuyarak gezdiren rehber
+  'Focus Bistro': 'GameApplication', // odaklandıkça işleyen restoran oyunu
   'Düşen Top': 'GameApplication' // tarayıcı oyunu
 };
 

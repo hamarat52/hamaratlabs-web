@@ -59,7 +59,7 @@ export const GLYPHS = {
   'Income vs Desires': { d: 'M13 8h22M13 40h22M16 8c0 9 8 12 8 16s-8 7-8 16M32 8c0 9-8 12-8 16s8 7 8 16' },
   tiTimer: { circles: [[24, 27, 14]], d: 'M24 27v-8M19 7h10M24 7v6' },
   Kitabe: { d: 'M12 40V23c0-8 6-13 12-17 6 4 12 9 12 17v17zM18 27h12M18 33h12' },
-  'Pomodoro Restoran': { circles: [[24, 28, 13]], d: 'M24 15V9M24 15c-2-3-6-4-9-3M24 15c2-3 6-4 9-3' },
+  'Focus Bistro': { circles: [[24, 28, 13]], d: 'M24 15V9M24 15c-2-3-6-4-9-3M24 15c2-3 6-4 9-3' },
   'Duo for X': { circles: [[19, 24, 10], [29, 24, 10]] },
   SesVer: { d: 'M8 24v0M15 18v12M22 10v28M29 16v16M36 20v8M42 24v0' },
   WingWire: { d: 'M6 30c8-14 18-18 30-16M10 36c8-10 18-13 28-12M24 14l18-6M30 22l12-2' }
@@ -450,6 +450,9 @@ const isPlaceholder = v => !v || v.startsWith('[');
 // Uygulama kartı: tek sakin yüzey, büyük logo, kısa bilgi. Kenarında imleci izleyen ışık (Border Glow).
 function AppCard({ app, big = false }) {
   const available = (app.stage === 'live' || app.stage === 'beta') && app.download;
+  // cardHref: düz HTML tanıtım sayfası olan ürün (Focus Bistro); SPA yönlendiricisi değil, normal sayfa geçişi.
+  const Body = app.cardHref ? 'a' : Link;
+  const target = app.cardHref ? { href: app.cardHref } : { to: `/uretiyorum/${slugOf(app.name)}` };
   return (
     <BorderGlow
       className={`card${big ? ' card--big' : ''}`}
@@ -460,7 +463,7 @@ function AppCard({ app, big = false }) {
       glowRadius={30}
       edgeSensitivity={26}
     >
-      <Link to={`/uretiyorum/${slugOf(app.name)}`} className="card__body" aria-label={`${app.name} sayfası`}>
+      <Body {...target} className="card__body" aria-label={`${app.name} sayfası`}>
         <div className="card__logo">
           <AppIcon name={app.name} size={big ? 132 : 92} />
         </div>
@@ -481,7 +484,7 @@ function AppCard({ app, big = false }) {
             )}
           </div>
         </div>
-      </Link>
+      </Body>
     </BorderGlow>
   );
 }

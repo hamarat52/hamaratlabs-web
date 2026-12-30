@@ -97,6 +97,8 @@ export function siteUrls({ data, seo }) {
           : []
     );
   if (existsSync(ivdDir)) files.push(...ivdPages(ivdDir).sort());
+  // Focus Bistro'nun düz HTML tanıtım sayfası (public/focus-bistro/).
+  files.push('/focus-bistro/');
   // RICAMBIO (/okul-projeleri/ricambio/, CI'da dış repodan derlenir) bilerek sitemap'te YOK: arama motorlarına
   // kapalı (Yusuf kararı 2026-12-16; public/_headers X-Robots-Tag + scripts/seo-ricambio.mjs robots meta).
   // Okul Projeleri sayfasındaki kartı ve bağlantıları durur.

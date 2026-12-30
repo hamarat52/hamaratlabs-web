@@ -1,3 +1,5 @@
+import { asset } from './base';
+
 // HamaratLabs "liquid glass" uygulama ikonu.
 // Apple'ın cam ikon dili (tek renk ailesi zemin, buzlu cam sembol, iç gölge, üstte ışık)
 // Tamamı SVG: cam hissi feSpecularLighting + iç gölge filtreleriyle yaklaşık olarak kurulur.
@@ -37,7 +39,6 @@ function squirclePath(w, h, r) {
 const SQUIRCLE = squirclePath(100, 100, 26.1);
 
 const INK = '#101317';
-const LIME = '#d0ff63';
 const IVORY = '#fffdf8';
 
 // İki hex rengi t oranında karıştırır (0 = a, 1 = b).
@@ -159,28 +160,10 @@ export const ICONS = {
       </>
     )
   },
-  'Pomodoro Restoran': {
-    colors: ['#ff6b5c', '#d0262a'],
-    glyph: () => (
-      <>
-        <ellipse cx="21" cy="29" rx="16" ry="14.5" />
-        <path
-          d="M37.5 27v7.5M41.5 26.5v8.5M45.5 27v7.5M37.5 35h8M41.5 35v10"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="3"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </>
-    ),
-    inset: () => (
-      <>
-        <path d="M21 16.5C16.5 11.5 10.5 12 7.5 16.5 13.5 18.5 18 18 21 16.5Z" fill={LIME} />
-        <path d="M21 16.5C25.5 11.5 31.5 12 34.5 16.5 28.5 18.5 24 18 21 16.5Z" fill={LIME} />
-        <rect x="19.5" y="10.5" width="3" height="7.5" rx="1.5" fill={LIME} />
-      </>
-    )
+  'Focus Bistro': {
+    // Oyunun kendi logosu (turuncu kedi): cam filtresinden geçmez, olduğu gibi durur.
+    colors: ['#fbeebf', '#8fb06a'],
+    image: asset('/focus-bistro/varlik/resim/logo.webp')
   },
   'Duo for X': {
     colors: ['#c06bff', '#6236f0'],
@@ -350,18 +333,22 @@ export default function AppIcon({ name, size = 88 }) {
         <path d={SQUIRCLE} fill="none" stroke={u('rim')} strokeWidth="2.2" />
       </g>
 
-      {/* İmza kaldırıldı: sembol alanı (48x48 → 60x60) dikeyde ortalandı; cam gölgesi aşağı
-          düştüğü için 2 birim yukarıda optik merkez */}
-      <g transform="translate(20 18) scale(1.25)">
-        <g filter={u('glass')} fill={u('body')} color={IVORY} stroke="none">
-          {icon.glyph(p)}
-        </g>
-        {icon.inset && (
-          <g filter={u('inset')} fill={u('well')}>
-            {icon.inset(p)}
+      {icon.image ? (
+        <image href={icon.image} x="12" y="12" width="76" height="76" />
+      ) : (
+        /* İmza kaldırıldı: sembol alanı (48x48 → 60x60) dikeyde ortalandı; cam gölgesi aşağı
+           düştüğü için 2 birim yukarıda optik merkez */
+        <g transform="translate(20 18) scale(1.25)">
+          <g filter={u('glass')} fill={u('body')} color={IVORY} stroke="none">
+            {icon.glyph(p)}
           </g>
-        )}
-      </g>
+          {icon.inset && (
+            <g filter={u('inset')} fill={u('well')}>
+              {icon.inset(p)}
+            </g>
+          )}
+        </g>
+      )}
     </svg>
   );
 }

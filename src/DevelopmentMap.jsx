@@ -147,7 +147,7 @@ const LINES = [
 
 // Fikir aşamasındaki ürünler: tek, soluk halka; hat çizilmez (sitedeki "fikir" rozetiyle tutarlı).
 const IDEAS = [
-  { name: 'Pomodoro Restoran', date: '2026-10-19', hash: 'e5e3a96', note: 'hamaratlabs.com ilk sürümünde listeye eklendi.' },
+  { name: 'Focus Bistro', date: '2026-10-19', hash: 'e5e3a96', note: 'hamaratlabs.com ilk sürümünde listeye eklendi.' },
   { name: 'Duo for X', date: '2026-10-19', hash: 'e5e3a96', note: 'hamaratlabs.com ilk sürümünde listeye eklendi.' }
 ];
 
@@ -429,7 +429,7 @@ export default function DevelopmentMap() {
             <g className="dm-ideas">
               {ideas.map(idea => (
                 <g key={idea.name} className="dm-stop dm-stop--idea" style={{ '--i': 0 }}>
-                  <title>{`${fmt(idea.date)} 2026 · ${idea.name} · fikir\n${idea.note}`}</title>
+                  <title>{`${fmt(idea.date)} 2026 · ${idea.name} · ${STAGE_LABEL[idea.stage] || idea.stage}\n${idea.note}`}</title>
                   <Shape type="idea" x={idea.x} y={idea.y} />
                   <text className="dm-label dm-label--idea" x={idea.x + 14} y={idea.y + 4.5}>
                     {idea.name}
@@ -506,7 +506,7 @@ export default function DevelopmentMap() {
         ))}
         {ideas.map(idea => (
           <li key={idea.name}>
-            {idea.name}: fikir aşamasında, {fmt(idea.date)}. {idea.note}
+            {idea.name}: {STAGE_LABEL[idea.stage] || idea.stage}, {fmt(idea.date)}. {idea.note}
           </li>
         ))}
       </ol>

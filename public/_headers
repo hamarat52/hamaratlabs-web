@@ -36,6 +36,22 @@
 /okul-projeleri/kader/kader.dsk
   Cache-Control: no-cache
 
+# Focus Bistro tanıtımı (2026-12-30): HTML, CSS ve JS her açılışta sorulsun (değişmediyse 304); resim, video ve yazı tipleri
+# bir hafta saklanır (değişen dosyaya yeni ad ver). CSP'deki iki Cloudflare adresi, Cloudflare'in sayfaya kendisinin eklediği
+# çerezsiz ziyaret ölçümü (Web Analytics) içindir. Kayıt ucu: functions/api/focus-bistro/haber.js.
+/focus-bistro/*
+  Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+/focus-bistro/varlik/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+# Hikâye gövdeleri tek başına sayfa değildir.
+/focus-bistro/:hikaye/govde.txt
+  X-Robots-Tag: noindex
+
 # Ma'shuk taslak sayfaları (v1/v2/v3): listelenmemiş önizleme, arama sonuçlarına girmez.
 /mashuk/*
   X-Robots-Tag: noindex

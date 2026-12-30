@@ -1,0 +1,210 @@
+    <a class="atla" href="#haber">E-posta alanına geç</a>
+
+    <header class="ust">
+      <a class="ad" href="#bas"><img src="varlik/resim/logo.webp" alt="" width="30" height="30" />Focus Bistro</a>
+      <time id="saat" aria-hidden="true">23.10</time>
+      <a class="dugme kucuk" href="#haber">Haber ver</a>
+    </header>
+
+    <main>
+      <div class="akis" id="bas">
+        <section class="giris">
+          <h1>Telefonu ne için açmıştın?</h1>
+          <p>Boş ver, biz de hatırlamıyoruz. Focus Bistro, sen odaklandıkça işleyen bir restoran oyunu.</p>
+          <div class="eylem">
+            <a class="dugme" href="#haber">Çıkınca haber ver</a>
+            <a class="kaydir" href="#akis">Kaydır, bu seferlik serbest</a>
+          </div>
+        </section>
+
+        <div class="sutun" id="akis">
+          <div class="tepede">
+            <figure class="oyun-karesi">
+              <img src="varlik/restoran/yakin.webp" alt="Focus Bistro oyunundan: çizim restoran, çalışan mutfak ve masalarda müşteriler" width="1440" height="1440" />
+              <figcaption>Oyundan bir kare</figcaption>
+            </figure>
+            <button type="button" class="klip" data-oksa="mest" aria-label="Kediyi okşa"><canvas data-klip="otur"></canvas></button>
+          </div>
+
+          <article class="gonderi" data-saat="23.10">
+            <h2 class="kim"><i style="--r: #ffcf70"></i>makarna.siralamasi</h2>
+            <svg viewBox="0 0 360 270" role="img" aria-label="Turuncu zeminde sıra sıra makarna"><use href="#r-makarna" /></svg>
+            <p>Bütün makarna şekillerini sıraladım. Bölüm 47.</p>
+          </article>
+
+          <article class="ic-ses" data-saat="23.24">
+            <h2 class="kim"><i class="sen"></i>iç sesin</h2>
+            <p>Bir tane daha, sonra bırakıyorum.</p>
+          </article>
+
+          <article class="gonderi" data-saat="23.31">
+            <h2 class="kim"><i style="--r: #9fd07f"></i>tek.yaprak.haber</h2>
+            <svg viewBox="0 0 360 270" role="img" aria-label="Saksıda tek yapraklı bir bitki"><use href="#r-yaprak" /></svg>
+            <p>SON DAKİKA: Yeni bir yaprak çıktı. Ayrıntılar gece yarısı.</p>
+          </article>
+
+          <article class="ic-ses" data-saat="23.46">
+            <h2 class="kim"><i class="sen"></i>iç sesin</h2>
+            <p>Tamam, bu sondu.</p>
+          </article>
+
+          <article class="gonderi" data-saat="23.52">
+            <h2 class="kim"><i style="--r: #ffe9c9"></i>gunluk.sandalye</h2>
+            <svg viewBox="0 0 360 270" role="img" aria-label="Yeşil bir odada boş sandalye"><use href="#r-sandalye" /></svg>
+            <p>212. gün. Hâlâ sandalye.</p>
+          </article>
+
+          <article class="ic-ses" data-saat="23.58">
+            <h2 class="kim"><i class="sen"></i>iç sesin</h2>
+            <p>Neyse, yarın erken başlarım.</p>
+            <p class="cevap">Bunu hepimiz söyledik. Kendine kızma.</p>
+          </article>
+        </div>
+      </div>
+
+      <section class="sahne" id="sahne" aria-labelledby="sahne-baslik">
+        <div class="cam">
+          <div class="zemin" aria-hidden="true">
+            <div class="sutun">
+              <div class="gonderi">
+                <p class="kim"><i style="--r: #c4a8ff"></i>corap.yorumlari</p>
+                <svg viewBox="0 0 360 270"><use href="#r-corap" /></svg>
+                <p>Sol çorap: dört yıldız. Sağ çorap: kayıp.</p>
+              </div>
+              <div class="gonderi">
+                <p class="kim"><i style="--r: #8cc6ff"></i>bulut.masasi</p>
+                <svg viewBox="0 0 360 270"><use href="#r-bulut" /></svg>
+              </div>
+            </div>
+          </div>
+          <div class="gezen" aria-hidden="true"><canvas id="yuruyen" width="420" height="380"></canvas></div>
+          <button type="button" class="klip yatan" id="yatan" aria-label="Akışın üstüne yatan kediyi okşa"><canvas width="704" height="682"></canvas></button>
+          <div class="kart">
+            <h2 id="sahne-baslik">Marmalade buraya yattı.</h2>
+            <p>Sana kızmadı, yalnız akışı beğenmedi. Okşayabilirsin.</p>
+          </div>
+          <div class="kepenk">
+            <picture>
+              <source media="(min-width: 700px)" srcset="varlik/resim/kepenk-genis.webp" />
+              <img src="varlik/resim/kepenk.webp" alt="" />
+            </picture>
+            <p>Akış kapandı<small>Mutfak açık</small></p>
+          </div>
+          <picture class="tente">
+            <source media="(min-width: 700px)" srcset="varlik/resim/tente-genis.webp" />
+            <img src="varlik/resim/tente.webp" alt="" />
+          </picture>
+        </div>
+      </section>
+
+      <div class="gunduz">
+        <section class="acilis">
+          <h2>Burası daha ferah.</h2>
+          <p>25 ya da 50 dakikalık odağını başlat, dükkân açılsın. Sen işine bakarken müşteriler gelir, mutfak çalışır. Senden başka bir şey istemez.</p>
+          <video data-restoran loop muted playsinline preload="none" data-poster="varlik/restoran/yakin.webp" src="varlik/restoran/yakin.mp4" aria-label="Oyundan kayıt: küçük restoranda müşteriler oturuyor, aşçı tezgâhta çalışıyor"></video>
+        </section>
+
+        <section class="kasa">
+          <div class="fis">
+            <h3>İlk vardiyan</h3>
+            <p class="ne-zaman">25 dakika odak</p>
+            <dl>
+              <div><dt>Gelir</dt><dd>$288</dd></div>
+              <div><dt>Yemek</dt><dd>−$96</dd></div>
+              <div><dt>Personel</dt><dd>−$29</dd></div>
+              <div><dt>Kira</dt><dd>−$50</dd></div>
+              <div class="kar"><dt>Kâr</dt><dd>$113</dd></div>
+            </dl>
+          </div>
+          <div class="yazi">
+            <h2>Süre bitince fişin çıkar.</h2>
+            <p>O 25 dakika elinde kalır. Kazancınla masa, personel, tarif, bahçe ve arazi alırsın.</p>
+          </div>
+        </section>
+
+        <section class="buyume">
+          <video loop muted playsinline preload="none" data-poster="varlik/restoran/buyuk.webp" src="varlik/restoran/buyuk.mp4" aria-label="Oyundan kayıt: büyümüş restoran, bahçesi ve dolu salonu"></video>
+          <h2>Dakikalar birikince böyle bir yer oluyor.</h2>
+        </section>
+
+        <section class="arkadas">
+          <div class="yazi">
+            <h2>Akışa yatan kedi gerçek.</h2>
+            <p>Android'de, sen açarsan, odak sırasında sosyal medyaya girince gelir. Üstüne yatar, unlu pati izi bırakır, kepenk indirir.</p>
+          </div>
+          <div class="telefonlar">
+            <figure class="telefon"><video loop muted playsinline preload="none" data-poster="varlik/video/yatar.webp" src="varlik/video/yatar.mp4" aria-label="Oyundan kayıt: kedi akışın üstüne yatıyor"></video></figure>
+            <figure class="telefon"><video loop muted playsinline preload="none" data-poster="varlik/video/un.webp" src="varlik/video/un.mp4" aria-label="Oyundan kayıt: kedi akışta unlu pati izleri bırakıyor"></video></figure>
+            <figure class="telefon"><video loop muted playsinline preload="none" data-poster="varlik/video/kepenk.webp" src="varlik/video/kepenk.mp4" aria-label="Oyundan kayıt: kedi akışın kepengini indiriyor"></video></figure>
+          </div>
+        </section>
+
+        <section class="masaustu">
+          <div class="bilgisayar">
+            <img src="varlik/resim/bilgisayar.webp" alt="" width="1250" height="826" loading="lazy" />
+            <div class="ekran">
+              <div class="belge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="klip"><canvas data-klip="yumak" role="img" aria-label="Kedi masaüstünde yumağıyla oynuyor"></canvas></div>
+            </div>
+          </div>
+          <div class="yazi">
+            <h2>Bilgisayarda topuyla oynar.</h2>
+            <p>Masaüstünde gezer, sen çalışırken yanındadır. Kedi mi köpek mi, rengi ne, sen tasarlarsın.</p>
+            <ul class="tipler">
+              <li><img src="varlik/resim/gorunus-smokin.webp" alt="Siyah beyaz kedi" width="1092" height="1196" loading="lazy" /></li>
+              <li><img src="varlik/resim/gorunus-biscuit.webp" alt="Kahverengi köpek" width="1092" height="1196" loading="lazy" /></li>
+              <li><img src="varlik/resim/gorunus-uc.webp" alt="Üç renkli kedi" width="1092" height="1196" loading="lazy" /></li>
+              <li><img src="varlik/resim/gorunus-benek.webp" alt="Benekli köpek" width="1092" height="1196" loading="lazy" /></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="kapi">
+          <div class="dukkan" aria-hidden="true">
+            <img src="varlik/resim/dukkan.webp" alt="" width="1030" height="1017" loading="lazy" />
+            <div class="klip"><canvas data-klip="otur" id="bekleyen"></canvas></div>
+          </div>
+          <div class="not">
+            <h2>Kapı daha kapalı. Açılınca haber verelim mi?</h2>
+            <form class="haber" id="haber"></form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="son">
+      <p>Focus Bistro şu an Android, Windows ve Mac'te kapalı denemede, iPhone hazırlanıyor. Oyunun dili İngilizce.</p>
+      <p><a href="gizlilik/">Aydınlatma metni</a> · <a href="/">hamaratlabs.com</a></p>
+    </footer>
+
+    <!-- Uydurma akışın resimleri; gerçek uygulama, marka ya da kişi yoktur -->
+    <svg width="0" height="0" class="gizli" aria-hidden="true">
+      <defs>
+        <g id="m1"><path d="M-26-15L0-5 26-15V15L0 5-26 15z" fill="#ffd98a" /><path d="M0-5V5" stroke="#d99a3c" stroke-width="5" /></g>
+        <g id="m2"><rect x="-28" y="-9" width="56" height="18" rx="3" fill="#ffcf70" /><path d="M-26-3H26M-26 3H26" stroke="#d99a3c" stroke-width="2" /></g>
+        <g id="m3"><path d="M-22 12A24 24 0 0 1 22 12" fill="none" stroke="#ffd98a" stroke-width="16" /></g>
+        <g id="r-makarna">
+          <rect width="360" height="270" fill="#e5604d" />
+          <use href="#m1" transform="translate(48 50)" /><use href="#m2" transform="translate(136 50) rotate(37)" /><use href="#m3" transform="translate(224 50) rotate(74)" /><use href="#m1" transform="translate(312 50) rotate(111)" />
+          <use href="#m2" transform="translate(48 135) rotate(148)" /><use href="#m3" transform="translate(136 135) rotate(185)" /><use href="#m1" transform="translate(224 135) rotate(222)" /><use href="#m2" transform="translate(312 135) rotate(259)" />
+          <use href="#m3" transform="translate(48 220) rotate(296)" /><use href="#m1" transform="translate(136 220) rotate(333)" /><use href="#m2" transform="translate(224 220) rotate(10)" /><use href="#m3" transform="translate(312 220) rotate(47)" />
+        </g>
+        <g id="r-yaprak">
+          <rect width="360" height="270" fill="#f3c6a5" /><path d="M130 176H230L216 250H144z" fill="#c2583c" /><rect x="122" y="162" width="116" height="22" fill="#d96d4c" />
+          <path d="M180 164C180 120 178 100 182 74" stroke="#4d7a3a" stroke-width="7" fill="none" /><path d="M182 100C196 58 246 52 262 66 250 100 214 112 182 100z" fill="#68a14c" />
+        </g>
+        <g id="r-sandalye">
+          <rect width="360" height="270" fill="#2fa08e" /><rect y="206" width="360" height="64" fill="#23806f" />
+          <g stroke="#ffe9c9" stroke-width="13" stroke-linecap="round" fill="none"><path d="M128 44V236M128 148H232V236M128 52H140M150 148V232M212 148V232" /></g>
+          <rect x="122" y="52" width="16" height="70" fill="#ffe9c9" />
+        </g>
+        <g id="r-corap">
+          <rect width="360" height="270" fill="#7a5bd0" />
+          <g transform="translate(120 30) rotate(8)"><path d="M10 0H84V112L150 160A32 32 0 0 1 116 208L22 160Q10 150 10 134z" fill="#ffd34d" /><path d="M10 0H84V26H10zM10 52H84V72H10zM10 98H84V112L88 116H10z" fill="#f0648c" /></g>
+        </g>
+        <g id="r-bulut">
+          <rect width="360" height="270" fill="#4f9be0" /><rect y="190" width="360" height="80" fill="#7cc06a" /><circle cx="300" cy="55" r="26" fill="#ffe08a" />
+          <g fill="#fff"><ellipse cx="170" cy="112" rx="98" ry="46" /><ellipse cx="122" cy="88" rx="44" ry="34" /><ellipse cx="206" cy="80" rx="50" ry="38" /></g>
+        </g>
+      </defs>
+    </svg>
