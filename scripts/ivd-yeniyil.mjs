@@ -7,6 +7,7 @@
 // Sayfadaki araçların ilk sonucu burada hesaplanıp HTML'e yazılır; public/income-vs-desires/araclar.js aynı
 // hesabı tarayıcıda tekrarlar. İkisi aynı metni vermeli.
 // Süre biçimi eklentiyle aynı: 1 gün = 8 saatlik mesai, 1 ay = 22 gün = 176 saat, 10'un altında tek ondalık.
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,6 +18,11 @@ const V = JSON.parse(oku('scripts', 'ivd-yeniyil', 'veri.json'));
 const A = JSON.parse(oku('scripts', 'ivd-asgari', 'veri.json')).asgari;
 const BLOG = path.join(ROOT, 'public', 'income-vs-desires', 'blog');
 const SITE = 'https://hamaratlabs.com';
+// Script adresindeki sürüm eki: dosyanın sha256 ilk 8 hanesi. JS canlıda 4 saat tarayıcı önbelleğinde kalır;
+// calc.js ya da araclar.js değişince ek de değişir, yeni HTML eski kopyayı kullanmaz (--kontrol farkı yakalar).
+const surum = (dosya) => createHash('sha256').update(readFileSync(path.join(BLOG, '..', dosya))).digest('hex').slice(0, 8);
+const CALC_V = surum('calc.js');
+const ARACLAR_V = surum('araclar.js');
 
 const SAAT_GUN = 8;
 const GUN_AY = 22;
@@ -218,8 +224,8 @@ ${icerik.replace('__DAKIKA__', String(dakika))}
       </div>
     </footer>
 
-    <script src="../calc.js"></script>
-    <script src="../araclar.js"></script>
+    <script src="../calc.js?v=${CALC_V}"></script>
+    <script src="../araclar.js?v=${ARACLAR_V}"></script>
   </body>
 </html>
 `;
