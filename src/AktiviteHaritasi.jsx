@@ -1,159 +1,35 @@
 // /aktivite: kod aktivitesi, harita gibi.
 // Obsidian grafik görünümü estetiği (koyu zemin, organik force-directed düğümler, ince gri bağlar)
 // + Google Maps davranışı (uzaktan yalnızca büyük işler; yakınlaştıkça küçük işler açılır).
-// Veri: public/data/kod-aktivite.json — cron her gün günceller, bu yüzden build'e gömülmez, çalışırken çekilir.
+// Veri: public/data/kod-aktivite.json (cron her gün günceller), çalışırken çekilir. Yayına giden kopyada kayıtlar ayıklanmış,
+// düğüm yerleri derlemede hesaplanmıştır (scripts/aktivite-duzen.mjs): ziyaretçinin cihazında fizik çalışmaz.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { forceSimulation, forceLink, forceManyBody, forceCollide, forceX, forceY } from 'd3-force';
 import { Link } from './nav';
 import { asset } from './base';
+import { LEVELS, buildGraph, clamp, colorOf, radiusOf } from './aktiviteDuzen';
 import './AktiviteHaritasi.css';
 
-// Zoom basamakları: `at` = sığdırılmış görünüme göre göreli yakınlık, `min` = görünür olmak için gereken puan.
-const LEVELS = [
-  { at: 1, min: 80 },
-  { at: 1.7, min: 60 },
-  { at: 2.8, min: 40 },
-  { at: 4.2, min: 0 }
-];
 const ZOOM_MIN = 0.5;
 const ZOOM_MAX = 14;
 const MAX_LABELS = 40;
 const BG = '#0d1014';
 const MONO = "'JetBrains Mono', 'Courier New', monospace";
 
-// Renkler: ürünlerin data.js'teki visitAccent renkleri + diğer repolar için ayrışan bir palet.
-const REPO_COLORS = {
-  'wingwire-android': '#5A86FF',
-  'wingwire-ios': '#22D3EE',
-  'wingwire-web': '#A78BFA',
-  sesver: '#ff5c86',
-  'sesver-elevenlabs': '#ff8f1f',
-  'sesver-docs': '#FACC15',
-  'sesver-logo-wt': '#E879F9',
-  'income-vs-desires': '#C2451F',
-  'hamaratlabs-web': '#d0ff63',
-  'hamaratlabs-logo-lab': '#34D399',
-  titimer: '#F2EFE6',
-  kitabe: '#B08968'
-};
-// Cron yeni bir repo eklerse: adından türetilen, her yüklemede aynı kalan bir renk.
-const colorOf = repo => {
-  if (REPO_COLORS[repo]) return REPO_COLORS[repo];
-  let h = 0;
-  for (const ch of repo) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  return `hsl(${(h * 137.508) % 360}, 72%, 64%)`;
-};
-
-const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
-const radiusOf = score => 1.6 + Math.pow(score / 100, 2.2) * 13;
 const levelOf = rel => {
   let lv = 0;
   for (let i = 0; i < LEVELS.length; i++) if (rel >= LEVELS[i].at * 0.999) lv = i;
   return lv;
 };
 const shorten = (s, n) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
-// Düzen her yüklemede aynı çıksın diye tohumlu rastgelelik.
-const seeded = seed => () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
-
 const DATE_FMT = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
 const DAY_FMT = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long' });
 const fmtDate = t => (Number.isFinite(t) && t > 0 ? DATE_FMT.format(new Date(t)) : '—');
 const fmtInt = n => new Intl.NumberFormat('tr-TR').format(n);
 
-function buildGraph(raw) {
-  const rows = (Array.isArray(raw) ? raw : []).filter(c => c && typeof c.repo === 'string' && Number.isFinite(Number(c.score)));
-  const nodes = rows.map((c, i) => {
-    const score = clamp(Number(c.score), 0, 100);
-    return {
-      i,
-      repo: c.repo,
-      hash: String(c.hash || ''),
-      subject: String(c.subject || ''), // özel projelerde boş gelir, yerine sabit ozet yazısı gösterilir
-      ozet: String(c.ozet || ''),
-      t: Date.parse(c.date) || 0,
-      score,
-      merge: Boolean(c.is_merge),
-      lines: Number.isFinite(Number(c.lines)) ? Number(c.lines) : null,
-      r: radiusOf(score),
-      color: colorOf(c.repo)
-    };
-  });
-
-  const byRepo = new Map();
-  for (const n of nodes) {
-    if (!byRepo.has(n.repo)) byRepo.set(n.repo, []);
-    byRepo.get(n.repo).push(n);
-  }
-  const repos = [...byRepo.entries()]
-    .map(([name, list]) => ({ name, color: colorOf(name), nodes: list.sort((a, b) => a.t - b.t) }))
-    .sort((a, b) => b.nodes.length - a.nodes.length || a.name.localeCompare(b.name));
-
-  // Repo çapaları: büyük repolar ortada ayçiçeği (phyllotaxis) düzeninde, 1-2 commit'lik
-  // "tek seferlik" repolar Obsidian'daki gibi dış halkada.
-  const big = repos.filter(r => r.nodes.length > 2);
-  const lone = repos.filter(r => r.nodes.length <= 2);
-  const step = 40 + 3 * Math.sqrt(nodes.length);
-  big.forEach((rp, i) => {
-    const a = i * 2.39996;
-    const d = Math.sqrt(i) * step;
-    rp.ax = Math.cos(a) * d;
-    rp.ay = Math.sin(a) * d;
-  });
-  const outer = (Math.sqrt(Math.max(big.length, 1)) + 1.1) * step;
-  lone.forEach((rp, i) => {
-    const a = (i / Math.max(lone.length, 1)) * Math.PI * 2 + 0.4;
-    rp.ax = Math.cos(a) * outer;
-    rp.ay = Math.sin(a) * outer;
-  });
-
-  const rand = seeded(nodes.length * 7919 + repos.length);
-  const links = [];
-  for (const rp of repos) {
-    rp.nodes.forEach((n, j) => {
-      const a = j * 0.9 + rand() * 0.5;
-      const d = 3 * Math.sqrt(j + 1) * 3;
-      n.ax = rp.ax;
-      n.ay = rp.ay;
-      n.x = rp.ax + Math.cos(a) * d;
-      n.y = rp.ay + Math.sin(a) * d;
-      if (j > 0) links.push({ source: rp.nodes[j - 1], target: n });
-    });
-  }
-  // Her zoom basamağı için ayrı "hat": aynı repoda, o basamakta görünen ART ARDA commit'leri bağlar.
-  const levelLinks = LEVELS.map(L => {
-    const out = [];
-    for (const rp of repos) {
-      let prev = null;
-      for (const n of rp.nodes) {
-        if (n.score < L.min) continue;
-        if (prev) out.push([prev, n]);
-        prev = n;
-      }
-    }
-    return out;
-  });
-  const visibleCounts = LEVELS.map(L => nodes.filter(n => n.score >= L.min).length);
-  const asc = [...nodes].sort((a, b) => a.score - b.score);
-  const desc = [...asc].reverse();
-  const times = nodes.map(n => n.t).filter(t => t > 0);
-  return {
-    nodes,
-    repos,
-    links,
-    levelLinks,
-    visibleCounts,
-    asc,
-    desc,
-    from: times.length ? Math.min(...times) : 0,
-    to: times.length ? Math.max(...times) : 0,
-    seed: rand
-  };
-}
-
 // Çizim + fizik + etkileşim motoru. React her karede yeniden çizim yapmaz; durum ref'lerde tutulur.
 function createEngine(canvas, graph, { reduced, onLevel, onSelect }) {
   const ctx = canvas.getContext('2d');
-  const { nodes, links, levelLinks, asc, desc, repos } = graph;
+  const { nodes, links, levelLinks, asc, desc, repos, sim } = graph;
   let w = 0;
   let h = 0;
   let dpr = 1;
@@ -170,22 +46,16 @@ function createEngine(canvas, graph, { reduced, onLevel, onSelect }) {
   let lastLevel = -1;
   let running = false;
 
-  const sim = forceSimulation(nodes)
-    .randomSource(graph.seed)
-    .force('link', forceLink(links).distance(l => 12 + (l.source.r + l.target.r) * 0.6).strength(0.55))
-    .force('charge', forceManyBody().strength(n => -16 - n.r * 4).distanceMax(280).theta(0.9))
-    .force('collide', forceCollide(n => n.r + 2).iterations(1))
-    .force('x', forceX(n => n.ax).strength(0.05))
-    .force('y', forceY(n => n.ay).strength(0.05))
-    .stop();
-
-  if (reduced) {
-    // Hareket azaltma tercihi: düzen bir kerede hesaplanır, animasyon yok.
-    const ticks = Math.ceil(Math.log(sim.alphaMin()) / Math.log(1 - sim.alphaDecay()));
-    sim.tick(ticks);
-  } else {
-    sim.tick(60);
-    running = true;
+  // Yerler derlemede hesaplanmışsa sim yoktur: harita tek karede, yerleşik gelir. Yoksa (npm run dev) düzen burada kurulur.
+  if (sim) {
+    if (reduced) {
+      // Hareket azaltma tercihi: düzen bir kerede hesaplanır, animasyon yok.
+      const ticks = Math.ceil(Math.log(sim.alphaMin()) / Math.log(1 - sim.alphaDecay()));
+      sim.tick(ticks);
+    } else {
+      sim.tick(60);
+      running = true;
+    }
   }
 
   const bounds = () => {
@@ -631,7 +501,7 @@ function createEngine(canvas, graph, { reduced, onLevel, onSelect }) {
     },
     destroy: () => {
       cancelAnimationFrame(raf);
-      sim.stop();
+      sim?.stop();
       ro.disconnect();
       canvas.removeEventListener('wheel', onWheel);
       canvas.removeEventListener('pointerdown', onDown);
@@ -790,7 +660,11 @@ export default function AktiviteHaritasi() {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
       })
-      .then(data => alive && setState({ status: 'ready', graph: buildGraph(data) }))
+      .then(async data => {
+        const graph = buildGraph(data);
+        if (!graph.placed && graph.nodes.length > 0) graph.sim = (await import('./aktiviteFizik')).kurSim(graph);
+        if (alive) setState({ status: 'ready', graph });
+      })
       .catch(() => alive && setState({ status: 'error' }));
     return () => {
       alive = false;
@@ -808,7 +682,7 @@ export default function AktiviteHaritasi() {
         </Link>
         <h1>Aktivite Haritası</h1>
         <p className="lead">
-          Yazdığım kodun haritası. Uzaktan yalnızca büyük işler görünür; yakınlaştıkça küçük adımlar da ortaya çıkar.
+          Projelerimin kod haritası. Uzaktan yalnızca büyük işler görünür; yakınlaştıkça küçük adımlar da ortaya çıkar.
         </p>
         {graph && graph.nodes.length > 0 && (
           <p className="mono akh__stats">

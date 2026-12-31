@@ -38,7 +38,7 @@ function sourcesFor(u) {
   if (u === '/sesver') return ['src/sesver-site'];
   if (u === '/wingwire') return ['src/wingwire-site'];
   if (u === '/titimer') return ['src/titimer-site'];
-  if (u === '/aktivite') return ['src/AktiviteHaritasi.jsx'];
+  if (u === '/aktivite') return ['src/AktiviteHaritasi.jsx', 'src/aktiviteDuzen.js'];
   if (u === '/ogretici') return ['src/ogretici'];
   if (u.startsWith('/ogretici/')) return [`src/ogretici/yazilar/${u.slice('/ogretici/'.length)}.md`, 'src/ogretici/posts.js'];
   if (u.startsWith('/uretiyorum/')) return [...COMMON, 'src/AppPage.jsx', 'src/DevStagePage.jsx'];

@@ -37,7 +37,7 @@ export const PAGE_META = {
   // src/wingwire-site/WingWireSite.jsx
   '/wingwire': {
     title: 'WingWire · Masadan kalk',
-    description: 'Bilgisayarındaki Hermes Agent için Android uygulaması.'
+    description: 'Bilgisayarındaki Hermes Agent için Android uygulaması: sohbet et, işlemleri telefondan onayla, gerekince ajan seni arasın.'
   },
   // src/titimer-site/TiTimerSite.jsx
   '/titimer': {
@@ -277,7 +277,7 @@ export function metaForPath(path, data) {
   }
   if (path === '/aktivite') {
     // Metinler: AktiviteHaritasi.jsx → akh__head. Sayfa kendi başlığını koymaz; App.jsx useHeadSync bunu kullanır.
-    const lead = 'Yazdığım kodun haritası. Uzaktan yalnızca büyük işler görünür; yakınlaştıkça küçük adımlar da ortaya çıkar.';
+    const lead = 'Projelerimin kod haritası. Uzaktan yalnızca büyük işler görünür; yakınlaştıkça küçük adımlar da ortaya çıkar.';
     return base(path, {
       title: seoTitle('Aktivite Haritası: yazdığım kodun haritası'),
       description: clipText(lead),

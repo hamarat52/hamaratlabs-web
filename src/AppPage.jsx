@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import AppIcon from './AppIcon';
 import { Link } from './nav';
 import Comments from './Comments';
@@ -41,12 +42,17 @@ function VisitCta({ app }) {
   );
 }
 
+// Uzun özellik listesinde ilk bu kadarı görünür, kalanı düğmeyle açılır (HTML'de hepsi durur). Bir iki madde için düğme çıkmaz.
+const ILK_MADDE = 8;
+
 // Tek bir uygulamanın sayfası: büyük ikon, ad, kısa tanım, indirme ve özellikler.
 export default function AppPage({ app }) {
   const slug = slugOf(app.name);
   const available = (app.stage === 'live' || app.stage === 'beta') && app.download;
   const shelved = app.stage === 'shelved';
   const points = (app.points || []).filter(p => !isPlaceholder(p));
+  const [acik, setAcik] = useState(false);
+  const kisa = !acik && points.length > ILK_MADDE + 2;
   const repo = githubRepo(app.download);
   // Gerçek ekran görüntüleri (app.screenshots) varsa "Neler yapar"ın altında gösterilir.
   const shots = Array.isArray(app.screenshots) ? app.screenshots.filter(s => s && s.src) : [];
@@ -107,10 +113,15 @@ export default function AppPage({ app }) {
         <section className="wrap apppage__points" aria-label="Neler yapar">
           <h2>Neler yapar</h2>
           <ul>
-            {points.map(p => (
-              <li key={p}>{p}</li>
+            {points.map((p, i) => (
+              <li key={p} hidden={kisa && i >= ILK_MADDE}>{p}</li>
             ))}
           </ul>
+          {kisa && (
+            <button type="button" className="apppage__more" onClick={() => setAcik(true)}>
+              {points.length - ILK_MADDE} özellik daha
+            </button>
+          )}
         </section>
       )}
 

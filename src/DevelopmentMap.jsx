@@ -8,7 +8,7 @@ import './DevelopmentMap.css';
 // Boş günler eksende sıkıştırılır (≈ işaretiyle gösterilir), sıra ve tarihler korunur.
 
 const ORIGIN = '2026-09-26'; // 0: ilk ürünün (tiTimer) ilk commit'i
-const LAST = '2026-12-23'; // haritadaki en son istasyon (WingWire 0.3.56); 2026-12-24'te repolardan güncellendi
+const LAST = '2026-12-28'; // haritadaki en son istasyon (WingWire 0.4.8); 2026-12-31'de repolardan güncellendi
 const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 const dayOf = d => Math.round((Date.parse(`${d}T00:00:00Z`) - Date.parse(`${ORIGIN}T00:00:00Z`)) / 86400000);
 const fmt = d => {
@@ -110,7 +110,10 @@ const LINES = [
       s('2026-12-09', '12a7bc8', 'İzle ekranı', 'major', 1),
       s('2026-12-16', 'b27c8b1', 'Ajanın ana sohbeti', 'feature', 0),
       s('2026-12-18', '74abca4', 'Çoklu video gönderme', 'feature', 0),
-      s('2026-12-23', 'a0865c5', '0.3.56: az mobil veri', 'release', 1)
+      s('2026-12-23', 'a0865c5', '0.3.56: az mobil veri', 'release', 1),
+      s('2026-12-24', 'a032f06', '0.4.0: mesajlarda arama', 'release', 0),
+      s('2026-12-27', 'a5e13a5', 'Telegram botu telefondan', 'feature', 0),
+      s('2026-12-28', '40a62ce', '0.4.8: sade Ajanlar', 'design', 1)
     ]
   },
   {
@@ -318,7 +321,7 @@ export default function DevelopmentMap() {
         <span className="mono muted">GELİŞİM HARİTASI</span>
         <h3>Her ürün bir hat</h3>
         <p className="muted">
-          26 Eylül 2026’daki ilk koddan 23 Aralık 2026’ya. Zaman alttan üste akar; istasyonlar repolardaki gerçek commit tarihleri.
+          26 Eylül 2026’daki ilk koddan 28 Aralık 2026’ya. Zaman alttan üste akar; istasyonlar repolardaki gerçek commit tarihleri.
           Boş günler sıkıştırıldı.
         </p>
       </div>
@@ -326,7 +329,7 @@ export default function DevelopmentMap() {
       <div className="dm__grid">
         <div className="dm__scroll" tabIndex={0} aria-label="Gelişim haritası, yana kaydırılabilir">
           <svg className="dm__svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="dm-title">
-            <title id="dm-title">Ürünlerin 26 Eylül - 23 Aralık 2026 gelişim haritası</title>
+            <title id="dm-title">Ürünlerin 26 Eylül - 28 Aralık 2026 gelişim haritası</title>
             <defs>
               {lines.map((line, i) => (
                 <linearGradient

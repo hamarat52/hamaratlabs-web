@@ -108,10 +108,18 @@ function copyText(text) {
 }
 
 // ---------- Parçalar ----------
-function Img({ item, eager = false }) {
+// scripts/optimize-images.mjs her jpg/png için iki webp üretir: /ogretici-opt/<yazı>/<ad>-640.webp ve -1080.webp
+// (kaynak daha darsa kendi genişliğinde). Asıl dosya "tam boyutta aç" bağlantısında ve paylaşım görsellerinde kalır.
+const kucuk = (src, w) => asset(src.replace(/^\/ogretici\//, '/ogretici-opt/').replace(/\.(jpe?g|png)$/, `-${w}.webp`));
+const kucukSet = item =>
+  item.width > 640 ? `${kucuk(item.src, 640)} 640w, ${kucuk(item.src, 1080)} ${Math.min(1080, item.width)}w` : undefined;
+
+function Img({ item, eager = false, sizes = '(max-width: 1080px) 92vw, 1040px', tam = false }) {
   return (
     <img
-      src={asset(item.src)}
+      src={tam ? asset(item.src) : kucuk(item.src, 1080)}
+      srcSet={tam ? undefined : kucukSet(item)}
+      sizes={tam ? undefined : sizes}
       alt={item.alt}
       width={item.width}
       height={item.height}
@@ -138,14 +146,13 @@ function Figure({ fig, first }) {
           }}
           className="ogr__video"
           src={asset(fig.src)}
-          poster={fig.poster ? asset(fig.poster) : undefined}
+          poster={fig.poster ? kucuk(fig.poster, 1080) : undefined}
           width={fig.width}
           height={fig.height}
-          autoPlay
           muted
           loop
           playsInline
-          preload="metadata"
+          preload="none"
           aria-label={fig.alt}
         />
         {fig.caption && <figcaption>{fig.caption}</figcaption>}
@@ -157,7 +164,7 @@ function Figure({ fig, first }) {
         <div className="ogr__demos">
           {fig.items.map(it => (
             <a key={it.href} className="ogr__demo" href={/^https?:/.test(it.href) ? it.href : asset(it.href)} target="_blank" rel="noopener">
-              <img src={asset(it.img)} alt={it.alt} width={it.width} height={it.height} loading="lazy" decoding="async" />
+              <img src={kucuk(it.img, 640)} alt={it.alt} width={it.width} height={it.height} loading="lazy" decoding="async" />
               <span className="ogr__demo-text">
                 <strong>{it.title}</strong>
                 <span className="muted">{it.desc}</span>
@@ -175,7 +182,7 @@ function Figure({ fig, first }) {
         <div className="ogr__compare">
           {fig.items.map(it => (
             <div key={it.src} className="ogr__compare-item">
-              <Img item={it} />
+              <Img item={it} sizes="(max-width: 760px) 46vw, 370px" />
               <span className="mono muted">{it.caption}</span>
             </div>
           ))}
@@ -190,7 +197,7 @@ function Figure({ fig, first }) {
           <div key={it.src} className="ogr__strip">
             <span className="mono muted">{it.caption}</span>
             <div className="ogr__strip-scroll" tabIndex={0} aria-label={`${it.caption}, yatay kaydırılabilir`}>
-              <Img item={it} />
+              <Img item={it} tam />
             </div>
           </div>
         ))}

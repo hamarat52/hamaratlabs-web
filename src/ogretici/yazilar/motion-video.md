@@ -6,9 +6,9 @@
 
 **Adım adım gerçek hat:**
 
-1. **Animasyon, kod olarak yazılır.** Claude (Opus 5.5), istenen görseli (bu videoda: "MOTION" yazısı, dönen şekiller, kod editörü, tarayıcı penceresi) düz JavaScript/Canvas koduyla "sahne" olarak yazar — hazır bir video şablonu değil, sıfırdan çizim talimatı.
+1. **Animasyon, kod olarak yazılır.** Claude (Opus 5.5), istenen görseli (bu videoda: "MOTION" yazısı, dönen şekiller, kod editörü, tarayıcı penceresi) düz JavaScript/Canvas koduyla "sahne" olarak yazar. Hazır bir video şablonu değil, sıfırdan çizim talimatı.
 2. **Görünmez bir tarayıcı bu sayfayı açar.** "Headless Chrome" denen, ekranda görünmeyen bir Chrome kopyası bu kodu bir web sayfası gibi çalıştırır.
-3. **Her kare, ayrı ayrı fotoğraflanır.** Bu videoda tam **683 kare** — saniyede 25 kare × 27,32 saniye — tek tek "ekran görüntüsü" olarak kaydedildi.
+3. **Her kare, ayrı ayrı fotoğraflanır.** Bu videoda tam **683 kare** (saniyede 25 kare × 27,32 saniye) tek tek "ekran görüntüsü" olarak kaydedildi.
 4. **Gerçek çekim üstüne bindirilir.** Yusuf'un kendi konuştuğu görüntü, arka planı yapay zekâ ile (alfa kanal/"matte" tekniğiyle) temizlenip bu kare dizisinin üstüne yerleştirildi.
 5. **Hepsi birleştirilir.** ffmpeg, 683 kareyi + sesi + senkronize altyazıyı tek bir MP4'e kaynaştırır.
 
@@ -17,7 +17,7 @@
 **Kalite kontrolü (atlanmadı):**
 - Video tamamen baştan sona tekrar "decode" edilip 0 hata olduğu doğrulandı.
 - Ses seviyesi ölçüldü (yayın standardı −14 LUFS).
-- Konuşmanın metne birebir uyduğu, yerel bir konuşma-tanıma modeliyle (Whisper) ayrıca kontrol edildi — AI'ın kendi raporuna güvenilmedi, bağımsız doğrulandı.
+- Konuşmanın metne birebir uyduğu, yerel bir konuşma-tanıma modeliyle (Whisper) ayrıca kontrol edildi. AI'ın kendi raporuna güvenilmedi, bağımsız doğrulandı.
 - Her 0,5 saniyede görüntü tek tek kontrol edilip araya yanlış/boş kare girmediği teyit edildi.
 
 ::figure seritler

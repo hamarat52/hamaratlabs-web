@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import './App.css';
 import { FEATURED, APPS, SERIES, TOOLS, INSPIRATION, LINKS, SCHOOL_PROJECTS, STAGE_LABELS as STAGE, slugOf } from './data';
 import PrivacyPage from './PrivacyPage';
@@ -13,6 +13,7 @@ import Lanyard from './components/rb/Lanyard/Lanyard';
 import FadeContent from './components/rb/FadeContent/FadeContent';
 import CrystalizedBallButton from './components/rb/CrystalizedBall/CrystalizedBallButton';
 import WhenNear from './components/WhenNear';
+import { sayfa as lazy } from './sayfa';
 import DevelopmentMap from './DevelopmentMap';
 import ErrorBoundary from './components/ErrorBoundary';
 // WebGL'siz yedek galeri ogl içermez (küçük); error boundary'nin chunk yüklenemese de gösterebilmesi için ana pakette.
@@ -179,6 +180,22 @@ function useHeadSync(path, notFound) {
 }
 
 
+// Öncelik: özel sayfa → kendi sitesi olan ürün (visitUrl) → fikir panosu (idea) → geliştirme şablonu (dev) → genel AppPage.
+// visitUrl'li ürünün mağaza sayfası, aşaması ne olursa olsun ortak AppPage'dir; ürünün kendi tasarımı visitUrl'deki sitededir.
+// stageTemplate: true → kendi sitesi olsa da aşama şablonunu kullan (DevStagePage visitUrl'e ayrıca bağlantı verir).
+const appPageOf = app =>
+  CUSTOM_PAGES[slugOf(app.name)] || (app.visitUrl && !app.stageTemplate ? AppPage : STAGE_PAGES[app.stage]) || AppPage;
+
+// İlk açılışta bu yolun sayfa parçasını önceden indirir (main.jsx, ilk çizimden önce). Böylece ön-render edilmiş içerik,
+// parça inerken boş yedekle değişmez; React hazır olunca tek seferde yerine geçer.
+export function yolunSayfasiniHazirla() {
+  const path = currentPath();
+  if (STATIC_PAGES[path]) return STATIC_PAGES[path].hazirla();
+  if (path === '/ogretici' || path.startsWith('/ogretici/')) return OgreticiPage.hazirla();
+  const app = path.startsWith('/uretiyorum/') && [...FEATURED, ...APPS].find(a => `/uretiyorum/${slugOf(a.name)}` === path);
+  return app ? appPageOf(app).hazirla?.() : null;
+}
+
 export default function App() {
   const [path, navigate] = usePath();
   const page = PAGES[path];
@@ -208,25 +225,19 @@ export default function App() {
       <Header path={path} />
       <main>
         {StaticPage ? (
-          <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
+          <Suspense fallback={<div style={{ minHeight: '200vh' }} />}>
             <StaticPage />
           </Suspense>
         ) : ogretici ? (
-          <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
+          <Suspense fallback={<div style={{ minHeight: '200vh' }} />}>
             <OgreticiPage key={ogretici.slug || 'liste'} slug={ogretici.slug} />
           </Suspense>
         ) : appMatch ? (
           (() => {
-            // Öncelik: özel sayfa → kendi sitesi olan ürün (visitUrl) → fikir panosu (idea) → geliştirme şablonu (dev) → genel AppPage.
-            // visitUrl'li ürünün mağaza sayfası, aşaması ne olursa olsun ortak AppPage'dir ("uygulama detay sayfası");
-            // ürünün kendi tasarımı visitUrl'deki sitededir.
             const Custom = CUSTOM_PAGES[slugOf(appMatch.name)];
-            // stageTemplate: true → kendi sitesi olsa da aşama şablonunu kullan (geliştirme sayfası,
-            // DevStagePage visitUrl'e ayrıca bağlantı verir).
-            const Page =
-              Custom || (appMatch.visitUrl && !appMatch.stageTemplate ? AppPage : STAGE_PAGES[appMatch.stage]) || AppPage;
+            const Page = appPageOf(appMatch);
             return (
-              <Suspense fallback={<div style={{ minHeight: '100vh', background: Custom ? '#0b0f14' : undefined }} />}>
+              <Suspense fallback={<div style={{ minHeight: '200vh', background: Custom ? '#0b0f14' : undefined }} />}>
                 <Page app={appMatch} />
               </Suspense>
             );
@@ -463,7 +474,7 @@ function AppCard({ app, big = false }) {
       glowRadius={30}
       edgeSensitivity={26}
     >
-      <Body {...target} className="card__body" aria-label={`${app.name} sayfası`}>
+      <Body {...target} className="card__body">
         <div className="card__logo">
           <AppIcon name={app.name} size={big ? 132 : 92} />
         </div>
@@ -704,7 +715,7 @@ function Footer() {
   return (
     <footer className="footer">
       <div id="ilham" className="footer__shelf">
-        <WhenNear className="footer__carousel">
+        <WhenNear className="footer__carousel" rootMargin="400px 0px">
           {/* Karusel (ya da chunk'ı) çökerse yalnızca bu şerit WebGL'siz yedek galeriye döner. */}
           <ErrorBoundary name="FlexCarousel" fallback={<FlexCarouselFallback items={INSPIRATION} gap={16} radius={18} reason="error" />}>
             <Suspense fallback={null}>
@@ -742,7 +753,7 @@ function Footer() {
         </nav>
       </div>
       <div className="wrap footer__bottom">
-        <span>© 2026 hamaratlabs</span>
+        <span>© {new Date().getFullYear()} hamaratlabs</span>
       </div>
     </footer>
   );

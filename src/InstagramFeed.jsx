@@ -35,7 +35,11 @@ export default function InstagramFeed() {
       listRef.current?.querySelectorAll('.insta__crop').forEach(crop => {
         const frame = crop.querySelector('iframe');
         const h = frame?.offsetHeight || 0;
-        if (h > TOP + BOTTOM + 60) crop.style.height = `${Math.min(404, h - TOP - BOTTOM)}px`;
+        if (h <= TOP + BOTTOM + 60) return;
+        // Kutu 404 px kalır; kısa medya alttan kırpılıp ortaya kaydırılır. clip-path ve transform yerleşimi kaydırmaz (CLS).
+        const bos = 404 - Math.min(404, h - TOP - BOTTOM);
+        crop.style.clipPath = bos ? `inset(0 0 ${bos}px 0)` : '';
+        crop.style.transform = bos ? `translateY(${bos / 2}px)` : '';
       });
     };
     const begin = () => {

@@ -110,7 +110,7 @@ html:has(.akh) { scrollbar-color: #3a434d #0d1014; }
   right: 14px;
   top: 14px;
   width: min(270px, calc(100% - 28px));
-  max-height: calc(100% - 140px);
+  max-height: calc(100% - 176px); /* sağ alttaki yakınlaştırma düğmelerinin üstünde biter */
   /* Yalnız dikey kaydırma; ince ve koyu çubuk (Windows'taki kalın beyaz çubuk yerine). */
   overflow-x: hidden;
   overflow-y: auto;

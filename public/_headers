@@ -1,4 +1,15 @@
 # Cloudflare Pages başlık kuralları
+# Vite çıktısı: dosya adında içerik kodu var, içerik değişince ad değişir. Bir yıl saklanır, geri gelen ziyaretçi yeniden indirmez.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+# Yazı tipleri ve üretilen küçük görseller: ad sabit, nadiren değişir. Değiştirirsen dosyaya yeni ad ver.
+/fonts/*
+  Cache-Control: public, max-age=2592000
+/ogretici-opt/*
+  Cache-Control: public, max-age=604800
+/ilham/*
+  Cache-Control: public, max-age=604800
+
 # Oyunlar sık güncelleniyor: tarayıcı her açılışta sunucuya sorsun, değişmediyse 304 ile hızlı döner.
 # (Alan adındaki 4 saatlik Browser Cache TTL eski sketch.js'in telefonda kalmasına yol açıyordu, 2026-11-05.)
 /oyunlar/*

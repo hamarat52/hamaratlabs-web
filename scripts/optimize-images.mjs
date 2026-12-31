@@ -3,6 +3,8 @@
 // Kaynak JPG'lere dokunulmaz; onlar yedek (fallback) olarak yayında kalır.
 // FlexCarousel, kartın ekranda gerçekten çizileceği piksel yüksekliğine göre en küçük
 // yeterli varyantı seçer (bkz. data.js → ilhamVariants, FlexCarousel → pickSource).
+// public/ogretici/<yazı>/ ve klip/ altındaki jpg/png → public/ogretici-opt/ altında 640 ve 1080 px genişlikte webp
+// (OgreticiPage.jsx → kucuk). Kaynaklar durur; tam boy bağlantısı ve paylaşım görselleri onları kullanır.
 // Çıktı git'e girmez (.gitignore); kaynaktan daha yeni ise yeniden üretilmez.
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
@@ -55,3 +57,27 @@ console.log(
   `[optimize-images] ${sources.length} kaynak, ${made} varyant üretildi, ${skipped} güncel olduğu için atlandı` +
     (made ? ` (üretilenler: ${(after / 1024).toFixed(0)} KB)` : '')
 );
+
+// Öğretici görselleri. Bu dosyalar olmadan yazı görselleri kırılır; sharp yoksa yukarıda çıkılır, build'i seo-kontrol durdurur.
+const OGR_WIDTHS = [640, 1080];
+const ogrDir = path.join(root, 'public', 'ogretici');
+const ogrOut = path.join(root, 'public', 'ogretici-opt');
+let ogrMade = 0;
+for (const post of readdirSync(ogrDir, { withFileTypes: true }).filter(d => d.isDirectory())) {
+  for (const sub of ['', 'klip']) {
+    const dir = path.join(ogrDir, post.name, sub);
+    if (!existsSync(dir)) continue;
+    const out = path.join(ogrOut, post.name, sub);
+    mkdirSync(out, { recursive: true });
+    for (const file of readdirSync(dir).filter(f => /\.(jpe?g|png)$/i.test(f))) {
+      const input = path.join(dir, file);
+      for (const w of OGR_WIDTHS) {
+        const output = path.join(out, `${file.replace(/\.[^.]+$/, '')}-${w}.webp`);
+        if (existsSync(output) && statSync(output).mtimeMs >= statSync(input).mtimeMs) continue;
+        await sharp(input).rotate().resize({ width: w, withoutEnlargement: true }).webp({ quality: QUALITY, effort: 5 }).toFile(output);
+        ogrMade++;
+      }
+    }
+  }
+}
+console.log(`[optimize-images] öğretici: ${ogrMade} varyant üretildi`);
