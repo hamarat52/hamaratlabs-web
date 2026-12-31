@@ -35,16 +35,20 @@
   calc.attachThousandSeparator(ui.salary);
   calc.attachThousandSeparator(ui.price);
 
+  // calc.js tarayıcıda 4 saat önbellekte kalıyor. Yayından hemen sonra eski
+  // kopyası gelirse `amount` yok; o sürüm alana yalnız binlik ayraç yazar.
+  const amount = calc.amount || ((text) => calc.positive(text.replace(/\D/g, '')));
+
   form.addEventListener('input', render);
   form.addEventListener('submit', (event) => event.preventDefault());
   render();
 
   function render() {
-    const salary = calc.amount(ui.salary.value);
+    const salary = amount(ui.salary.value);
     const weeklyHours = calc.positive(ui.weeklyHours.value);
     const commuteMinutes = calc.positive(ui.commuteMinutes.value);
     const daysPerWeek = calc.positive(ui.daysPerWeek.value) || 5;
-    const price = calc.amount(ui.price.value);
+    const price = amount(ui.price.value);
 
     if (!salary || !weeklyHours) {
       ui.hourly.textContent = '·';
