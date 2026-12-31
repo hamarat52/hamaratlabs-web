@@ -73,7 +73,7 @@ function sure(saat, aylik = AY_MESAI) {
 const magaza = (y) => `${V.magaza}?utm_source=site&amp;utm_medium=blog&amp;utm_campaign=${y.kampanya}`;
 const ORTAK_CSS = `
       .arac { border: 1px solid var(--rule); background: var(--surface); padding: 20px 20px 22px; margin: 28px 0; }
-      .arac .field-row { flex-wrap: wrap; }
+      .arac .field-row { flex-wrap: wrap; align-items: flex-end; }
       .arac .field-row .field { flex: 1 1 150px; }
       .arac .result-label { margin-top: 6px; }
       .arac .satir { font-family: var(--mono); font-size: 14px; color: var(--ink-2); margin: 14px 0 0; max-width: none; }
@@ -593,7 +593,7 @@ ${modeller
   .map((m) => {
     const g = isGunu(m.fiyat, net27);
     return (
-      `            <tr><th scope="row">${esc(m.ad)}<small>${m.gb} GB · ${tl(m.fiyat)}</small></th>` +
+      `            <tr><th scope="row">${esc(m.ad)}<small>${m.gb} GB · ${tl(m.fiyat).replace(' ', '&nbsp;')}</small></th>` +
       `<td>${sade(g)} gün<i style="width: ${Math.round((g / enUzunGun) * 100)}%"></i></td><td>${bir(m.fiyat / net27)}</td><td>${sade(isGunu(m.fiyat, net26))} gün</td></tr>`
     );
   })
