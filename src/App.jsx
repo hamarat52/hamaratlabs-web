@@ -190,7 +190,7 @@ const appPageOf = app =>
 // parça inerken boş yedekle değişmez; React hazır olunca tek seferde yerine geçer.
 export function yolunSayfasiniHazirla() {
   const path = currentPath();
-  if (STATIC_PAGES[path]) return STATIC_PAGES[path].hazirla();
+  if (STATIC_PAGES[path]) return STATIC_PAGES[path].hazirla?.();
   if (path === '/ogretici' || path.startsWith('/ogretici/')) return OgreticiPage.hazirla();
   const app = path.startsWith('/uretiyorum/') && [...FEATURED, ...APPS].find(a => `/uretiyorum/${slugOf(a.name)}` === path);
   return app ? appPageOf(app).hazirla?.() : null;

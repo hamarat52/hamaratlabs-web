@@ -279,7 +279,7 @@ export function metaForPath(path, data) {
     // Metinler: AktiviteHaritasi.jsx → akh__head. Sayfa kendi başlığını koymaz; App.jsx useHeadSync bunu kullanır.
     const lead = 'Projelerimin kod haritası. Uzaktan yalnızca büyük işler görünür; yakınlaştıkça küçük adımlar da ortaya çıkar.';
     return base(path, {
-      title: seoTitle('Aktivite Haritası: yazdığım kodun haritası'),
+      title: seoTitle('Aktivite Haritası: projelerimin kod haritası'),
       description: clipText(lead),
       h1: 'Aktivite Haritası',
       lead,
