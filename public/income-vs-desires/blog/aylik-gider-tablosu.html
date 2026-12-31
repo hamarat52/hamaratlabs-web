@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <!-- Bu dosya üretilir: scripts/ivd-yeniyil.mjs (veri: scripts/ivd-yeniyil/veri.json). Elle düzenleme; node scripts/ivd-yeniyil.mjs -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Aylık gider tablosu: ayın kaç günü giderlerine gidiyor? (Excel)</title>
+    <meta name="description" content="Doldurulabilir aylık gider tablosu: kira, fatura, market ve abonelikler ayın kaç iş gününe denk geliyor, sana kaç gün kalıyor? Excel için indir, ücretsiz." />
+    <link rel="canonical" href="https://hamaratlabs.com/income-vs-desires/blog/aylik-gider-tablosu" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:url" content="https://hamaratlabs.com/income-vs-desires/blog/aylik-gider-tablosu" />
+    <meta property="og:title" content="Aylık gider tablosu: ayın kaç günü giderlerine gidiyor? (Excel)" />
+    <meta property="og:description" content="Doldurulabilir aylık gider tablosu: kira, fatura, market ve abonelikler ayın kaç iş gününe denk geliyor, sana kaç gün kalıyor? Excel için indir, ücretsiz." />
+    <meta property="og:site_name" content="Income vs Desires" />
+    <meta property="og:image" content="https://hamaratlabs.com/og/income-vs-desires-aylik-gider-tablosu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Income vs Desires yazısı: Ayın kaç günü giderlerine çalışıyorsun?" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="../style.css" />
+    <style>
+      .arac { border: 1px solid var(--rule); background: var(--surface); padding: 20px 20px 22px; margin: 28px 0; }
+      .arac .field-row { flex-wrap: wrap; }
+      .arac .field-row .field { flex: 1 1 150px; }
+      .arac .result-label { margin-top: 6px; }
+      .arac .satir { font-family: var(--mono); font-size: 14px; color: var(--ink-2); margin: 14px 0 0; max-width: none; }
+      .arac .field.urun { margin: 22px 0 0; max-width: 220px; }
+      .article .sayilar tbody th { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--ink); border-bottom-color: var(--rule-soft); }
+      .article .sayilar small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--muted); }
+      .sayilar td { white-space: nowrap; }
+      .not { font-size: 14px; color: var(--muted); }
+      @media (max-width: 480px) {
+        .arac { padding: 16px 14px 18px; }
+        .article .sayilar { font-size: 13px; }
+        .article .sayilar th, .article .sayilar td { padding: 10px 5px; }
+        .article .sayilar th:first-child { padding-left: 0; }
+      }
+      .article .gider { margin: 8px 0 0; }
+      .gider input { padding: 8px 10px; text-align: right; font-size: 16px; }
+      .gider td:nth-child(2) { width: 38%; }
+      .gider td:last-child, .gider th:last-child { text-align: right; }
+      .gider tfoot th, .gider tfoot td { border-bottom: 0; border-top: 2px solid var(--ink); color: var(--ink); font-size: 14px; font-weight: 700; letter-spacing: 0; text-transform: none; }
+      .gider tfoot td:nth-child(2) { text-align: right; padding-right: 11px; }
+      .takvim { display: grid; grid-template-columns: repeat(11, 1fr); gap: 4px; margin-top: 18px; }
+      .takvim span {
+        aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--rule);
+        font-family: var(--mono); font-size: 12px; color: var(--ink);
+        background: linear-gradient(to right, var(--kira) var(--k), var(--diger) var(--k) var(--g), transparent var(--g));
+      }
+      .arac { --kira: color-mix(in srgb, var(--stamp) 55%, var(--surface)); --diger: color-mix(in srgb, var(--stamp) 22%, var(--surface)); }
+      .lejant { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0 0; font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+      .lejant i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border: 1px solid var(--rule); vertical-align: -1px; }
+      #giderIndir { margin-top: 20px; background: transparent; cursor: pointer; }
+    </style>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Aylık gider tablosu: ayın kaç günü giderlerine gidiyor? (Excel)",
+        "description": "Doldurulabilir aylık gider tablosu: kira, fatura, market ve abonelikler ayın kaç iş gününe denk geliyor, sana kaç gün kalıyor? Excel için indir, ücretsiz.",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "inLanguage": "tr",
+        "image": "https://hamaratlabs.com/og/income-vs-desires-aylik-gider-tablosu.png",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammed Yusuf Hamarat",
+          "alternateName": "Yusuf Hamarat",
+          "url": "https://hamaratlabs.com/",
+          "sameAs": [
+            "https://www.instagram.com/m.yusuf_hamarat/"
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://hamaratlabs.com/#organization",
+          "name": "hamaratlabs",
+          "url": "https://hamaratlabs.com/"
+        },
+        "mainEntityOfPage": "https://hamaratlabs.com/income-vs-desires/blog/aylik-gider-tablosu"
+      }
+    </script>
+    <script src="../theme.js"></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">İçeriğe geç</a>
+
+    <header class="wrap topbar">
+      <a class="brand" href="../">income<span>vs</span>desires</a>
+      <nav class="topnav">
+        <a href="../blog/">Yazılar</a>
+        <a href="../saatlik-ucret-hesaplama">Hesapla</a>
+        <a href="../#kur" style="color: var(--stamp)">Kur →</a>
+        <button type="button" class="theme-toggle" aria-label="Karanlık görünüme geç" aria-pressed="false">☾</button>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap article">
+      <header>
+        <p class="meta">
+          <time datetime="2026-12-31">31 Aralık 2026</time> · 3 dakika
+        </p>
+        <h1 style="font-size: clamp(28px, 4.5vw, 44px)">Ayın kaç günü giderlerine çalışıyorsun?</h1>
+        <p class="lede">
+          Aylık gider tablosuna üç sütun yeter: gider, tutar, kaç iş günü. Tutarı günlük net kazancına böl: 50.000 TL maaş ve ayda 22 iş gününde 20.000 TL kira <strong>8,8 iş günü</strong> eder. Aşağıdakini kendi rakamlarınla doldur.
+        </p>
+      </header>
+
+      <form id="giderForm" class="arac" novalidate aria-label="Aylık gider tablosu">
+        <div class="field-row">
+          <label class="field">
+            <span>Aylık net maaş (TL)</span>
+            <input type="text" id="giderMaas" data-para inputmode="decimal" autocomplete="off" value="50.000" />
+          </label>
+          <label class="field">
+            <span>Ayda kaç gün çalışıyorsun</span>
+            <input type="number" id="giderGun" min="1" max="31" step="any" inputmode="decimal" autocomplete="off" value="22" />
+          </label>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="result-figure" id="giderSonuc">18 gün</div>
+          <div class="result-label" id="giderEtiket">giderlerine · 4 gün sana (9.000 TL)</div>
+        </div>
+        <div class="takvim" id="giderTakvim" aria-hidden="true"><span style="--k: 100%; --g: 100%">1</span><span style="--k: 100%; --g: 100%">2</span><span style="--k: 100%; --g: 100%">3</span><span style="--k: 100%; --g: 100%">4</span><span style="--k: 100%; --g: 100%">5</span><span style="--k: 100%; --g: 100%">6</span><span style="--k: 100%; --g: 100%">7</span><span style="--k: 100%; --g: 100%">8</span><span style="--k: 80%; --g: 100%">9</span><span style="--k: 0%; --g: 100%">10</span><span style="--k: 0%; --g: 100%">11</span><span style="--k: 0%; --g: 100%">12</span><span style="--k: 0%; --g: 100%">13</span><span style="--k: 0%; --g: 100%">14</span><span style="--k: 0%; --g: 100%">15</span><span style="--k: 0%; --g: 100%">16</span><span style="--k: 0%; --g: 100%">17</span><span style="--k: 0%; --g: 100%">18</span><span style="--k: 0%; --g: 4%">19</span><span style="--k: 0%; --g: 0%">20</span><span style="--k: 0%; --g: 0%">21</span><span style="--k: 0%; --g: 0%">22</span></div>
+        <p class="lejant" aria-hidden="true"><span><i style="background: var(--kira)"></i>kira</span><span><i style="background: var(--diger)"></i>öteki giderler</span><span><i></i>sana kalan</span></p>
+        <table class="sayilar gider">
+          <thead>
+            <tr><th scope="col">Gider</th><th scope="col">Aylık (TL)</th><th scope="col">İş günü</th></tr>
+          </thead>
+          <tbody>
+            <tr data-kalem="Kira"><th scope="row">Kira</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Kira, aylık TL" value="20.000" /></td><td><output>8,8</output></td></tr>
+            <tr data-kalem="Aidat"><th scope="row">Aidat</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Aidat, aylık TL" value="1.500" /></td><td><output>0,7</output></td></tr>
+            <tr data-kalem="Elektrik, su, doğal gaz"><th scope="row">Elektrik, su, doğal gaz</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Elektrik, su, doğal gaz, aylık TL" value="2.500" /></td><td><output>1,1</output></td></tr>
+            <tr data-kalem="İnternet ve telefon"><th scope="row">İnternet ve telefon</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="İnternet ve telefon, aylık TL" value="1.000" /></td><td><output>0,4</output></td></tr>
+            <tr data-kalem="Market"><th scope="row">Market</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Market, aylık TL" value="9.000" /></td><td><output>4</output></td></tr>
+            <tr data-kalem="Ulaşım"><th scope="row">Ulaşım</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Ulaşım, aylık TL" value="2.500" /></td><td><output>1,1</output></td></tr>
+            <tr data-kalem="Taksitler ve krediler"><th scope="row">Taksitler ve krediler</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Taksitler ve krediler, aylık TL" value="3.000" /></td><td><output>1,3</output></td></tr>
+            <tr data-kalem="Abonelikler"><th scope="row">Abonelikler</th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Abonelikler, aylık TL" value="500" /></td><td><output>0,2</output></td></tr>
+            <tr data-kalem="Yıllık ödemeler" data-yillik><th scope="row">Yıllık ödemeler<small>sigorta, vergi, okul; yılda bir ödenenlerin toplamı</small></th><td><input type="text" data-para inputmode="decimal" autocomplete="off" aria-label="Yıllık ödemeler, yıllık toplam TL" value="12.000" /></td><td><output>0,4</output></td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">Toplam, aylık</th><td id="giderToplam">41.000 TL</td><td id="giderToplamGun">18</td></tr>
+          </tfoot>
+        </table>
+        <label class="field urun">
+          <span>Almak istediğinin fiyatı (TL)</span>
+          <input type="text" id="giderFiyat" data-para inputmode="decimal" autocomplete="off" value="2.499" />
+        </label>
+        <p class="satir" id="giderUrun" aria-live="polite">maaşına göre 1,1 gün, giderlerden sonra 6,1 gün</p>
+        <button type="button" class="btn ghost" id="giderIndir" hidden>Excel için indir (CSV)</button>
+      </form>
+      <p class="not">
+        Açılıştaki rakamlar örnek, ortalama değil. Hesap tarayıcında yapılır ve kaydedilmez; saklamak için indir.
+        Dosyada boş bir "Gerçekleşen" sütunu da var.
+      </p>
+
+      <h2>Aynı ayakkabı neden 6,1 gün?</h2>
+
+      <p>
+        Örnekteki kişi 2.499 TL'lik ayakkabıyı maaşına bölerse 1,1 gün çıkar. Ama maaşın 41.000 TL'si zaten yola çıkmış.
+        Kalan 9.000 TL bütün ayın emeği; ayakkabı o paranın <strong>6,1 günlük</strong> kısmı.
+        İki sayı da doğru, ikincisi cebindekini anlatıyor.
+      </p>
+
+      <h2>50/30/20 kuralı kaç gün?</h2>
+
+      <p>
+        <a href="https://www.britannica.com/money/what-is-the-50-30-20-rule">Yaygın bütçe kuralı</a> net gelirin yarısını ihtiyaca, yüzde 30'unu isteklere,
+        yüzde 20'sini birikim ve borca ayırır. Takvimde karşılığı:
+      </p>
+
+      <div class="scroll-x">
+        <table class="sayilar">
+          <thead>
+            <tr><th scope="col">Pay</th><th scope="col">Ayda</th><th scope="col">50.000 TL maaş</th><th scope="col">2027 asgari ücret</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">İhtiyaç<small>%50</small></th><td>11 gün</td><td>25.000 TL</td><td>18.261 TL</td></tr>
+            <tr><th scope="row">İstek<small>%30</small></th><td>6,6 gün</td><td>15.000 TL</td><td>10.956 TL</td></tr>
+            <tr><th scope="row">Birikim, borç<small>%20</small></th><td>4,4 gün</td><td>10.000 TL</td><td>7.304 TL</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Kiran tek başına 11 günü geçiyorsa bu bölüşüm tutmaz.
+        <a href="../blog/kira-maasin-yuzde-kaci-olmali">Kirayı ayın kaç günü diye ölçmek</a> daha çok işe yarar.
+      </p>
+
+      <h2>2027 için üç satır</h2>
+
+      <ul>
+        <li><strong>Maaş:</strong> zamlı tutarı, hesabına yattığında yaz. <a href="../blog/maas-zammi-hesaplama">Zammın kaç saat ettiğine</a> ayrıca bak.</li>
+        <li><strong>Abonelikler:</strong> kart ekstrende her ay tekrar eden satırları topla. Yılda kaç gün ettiğini görmek için çıkan günü 12 ile çarp.</li>
+        <li><strong>Yıllık ödemeler:</strong> sigorta, vergi, okul. Tablo toplamı 12'ye böler; ödeme ayı sürpriz olmaz.</li>
+      </ul>
+
+      <p>
+        Kenara ayırdığın para da emek: bu örnekte her 1.000 TL 3,5 saatlik çalışma.
+        Onu nerede tutacağın bu sayfanın konusu değil; burada yatırım tavsiyesi yok.
+      </p>
+
+      <p class="not">2027 net asgari ücret 36.521,10 TL: <a href="https://www.csgb.gov.tr/Media/5o0gwuqm/asgari-%C3%BCcret-2027.pdf">Çalışma ve Sosyal Güvenlik Bakanlığı</a> (PDF).</p>
+
+      <div class="callout">
+        <p>
+          Tabloyu ayda bir açarsın, fiyatları her gün görürsün. <strong>Income vs Desires</strong> eklentisine giderlerini bir kez yaz;
+          alışveriş sitelerindeki fiyatları istersen giderlerden sonra kalan parana göre çevirir. Rakamların bize gelmez.
+        </p>
+        <p>
+          <a class="btn" href="https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?utm_source=site&amp;utm_medium=blog&amp;utm_campaign=gider-2027">Chrome'a ücretsiz ekle</a>
+        </p>
+        <p class="not">
+          Telefonda eklenti kurulmuyor; <a href="../saatlik-ucret-hesaplama">saatlik ücret hesaplama</a> sayfası orada da çalışır.
+        </p>
+      </div>
+
+      <hr style="border: 0; border-top: 1px solid var(--rule); margin: 48px 0 24px" />
+
+      <p class="meta">Devamı</p>
+      <ul>
+        <li><a href="../blog/kira-maasin-yuzde-kaci-olmali">Kira maaşın yüzde kaçı olmalı? Yüzdeyi bırak, güne bak</a></li>
+        <li><a href="../blog/maas-zammi-hesaplama">Maaş zammı hesaplama: zammın kaç saat ediyor?</a></li>
+      </ul>
+    </main>
+
+    <footer class="section foot">
+      <div class="wrap foot-grid">
+        <div>
+          <strong>Income vs Desires</strong>
+          Fiyatları mesaine çevirir.
+        </div>
+        <div>
+          <strong>Site</strong>
+          <a href="../">Ana sayfa</a>
+          <a href="../blog/">Yazılar</a>
+          <a href="../gizlilik">Gizlilik</a>
+        </div>
+        <div>
+          <strong>hamaratlabs</strong>
+          <a href="/">hamaratlabs.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../calc.js"></script>
+    <script src="../araclar.js"></script>
+  </body>
+</html>
