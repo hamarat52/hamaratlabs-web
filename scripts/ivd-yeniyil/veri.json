@@ -1,0 +1,56 @@
+{
+  "_aciklama": "Yeni yıl yazılarının (zam, gider tablosu, iPhone) TEK veri kaynağı. Değişince: node scripts/ivd-yeniyil.mjs. Asgari ücret buradan değil scripts/ivd-asgari/veri.json'dan okunur. tufe: TCMB sayfasındaki TÜİK aylık yüzde değişimleri; yeni ay açıklanınca listenin sonuna eklenir, tufeResmi o ayın bülteninden güncellenir.",
+  "yazilar": {
+    "zam": { "slug": "maas-zammi-hesaplama", "yayin": "2026-12-31", "guncelleme": null, "kampanya": "zam-2027" },
+    "gider": { "slug": "aylik-gider-tablosu", "yayin": "2026-12-31", "guncelleme": null, "kampanya": "gider-2027" },
+    "iphone": { "slug": "iphone-almak-icin-kac-gun-calismak-gerekir", "yayin": "2026-12-31", "guncelleme": null, "kampanya": "iphone-2027" }
+  },
+  "magaza": "https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf",
+  "tufe": [
+    ["2025-01", 5.03], ["2025-02", 2.27], ["2025-03", 2.46], ["2025-04", 3.00], ["2025-05", 1.53], ["2025-06", 1.37],
+    ["2025-07", 2.06], ["2025-08", 2.04], ["2025-09", 3.23], ["2025-10", 2.55], ["2025-11", 0.87], ["2025-12", 0.89],
+    ["2026-01", 4.84], ["2026-02", 2.96], ["2026-03", 1.94], ["2026-04", 4.18], ["2026-05", 1.71], ["2026-06", 0.99],
+    ["2026-07", 1.78], ["2026-08", 1.84], ["2026-09", 1.84], ["2026-10", 2.58], ["2026-11", 1.11]
+  ],
+  "tufeKaynak": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari",
+  "tufeResmi": {
+    "ay": "2026-11",
+    "aralikaGore": 28.94,
+    "yillik": 30.08,
+    "bulten": "https://veriportali.tuik.gov.tr/tr/press/58299",
+    "sonrakiAy": "2026-12",
+    "sonrakiTarih": "2027-01-04"
+  },
+  "zamOrnek": { "eski": 40000, "yeni": 50000, "ay": "2026-01", "fiyat": 2499 },
+  "zamOranlari": [15, 20, 25, 30, 35, 40],
+  "giderOrnek": {
+    "maas": 50000,
+    "fiyat": 2499,
+    "kalemler": [
+      { "ad": "Kira", "tutar": 20000 },
+      { "ad": "Aidat", "tutar": 1500 },
+      { "ad": "Elektrik, su, doğal gaz", "tutar": 2500 },
+      { "ad": "İnternet ve telefon", "tutar": 1000 },
+      { "ad": "Market", "tutar": 9000 },
+      { "ad": "Ulaşım", "tutar": 2500 },
+      { "ad": "Taksitler ve krediler", "tutar": 3000 },
+      { "ad": "Abonelikler", "tutar": 500 },
+      { "ad": "Yıllık ödemeler", "tutar": 12000, "yillik": true, "not": "sigorta, vergi, okul; yılda bir ödenenlerin toplamı" }
+    ]
+  },
+  "kural503020Kaynak": "https://www.britannica.com/money/what-is-the-50-30-20-rule",
+  "iphone": {
+    "fiyatTarihi": "2026-12-31",
+    "magaza": "https://www.apple.com/tr/shop/buy-iphone",
+    "ornek": { "maas": 50000, "ayda": 10000, "model": "iPhone 17" },
+    "modeller": [
+      { "ad": "iPhone 17e", "gb": 256, "fiyat": 72999 },
+      { "ad": "iPhone 16", "gb": 128, "fiyat": 85999 },
+      { "ad": "iPhone 17", "gb": 256, "fiyat": 99999 },
+      { "ad": "iPhone Air", "gb": 256, "fiyat": 122999 },
+      { "ad": "iPhone 18 Pro", "gb": 256, "fiyat": 137999 },
+      { "ad": "iPhone 18 Pro Max", "gb": 256, "fiyat": 149999 },
+      { "ad": "iPhone Duo", "gb": 256, "fiyat": 229999 }
+    ]
+  }
+}

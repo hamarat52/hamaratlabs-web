@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <!-- Bu dosya üretilir: scripts/ivd-yeniyil.mjs (veri: scripts/ivd-yeniyil/veri.json). Elle düzenleme; node scripts/ivd-yeniyil.mjs -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Maaş zammı hesaplama 2027: zammın enflasyonu karşılıyor mu?</title>
+    <meta name="description" content="Eski ve yeni maaşını yaz: zam oranın, TÜFE ve aynı sepet için ayda kaç saat fazla ya da az çalıştığın. Ocak 2026'dan Kasım 2026 sonuna fiyatlar yüzde 28,9 arttı." />
+    <link rel="canonical" href="https://hamaratlabs.com/income-vs-desires/blog/maas-zammi-hesaplama" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:url" content="https://hamaratlabs.com/income-vs-desires/blog/maas-zammi-hesaplama" />
+    <meta property="og:title" content="Maaş zammı hesaplama 2027: zammın enflasyonu karşılıyor mu?" />
+    <meta property="og:description" content="Eski ve yeni maaşını yaz: zam oranın, TÜFE ve aynı sepet için ayda kaç saat fazla ya da az çalıştığın. Ocak 2026'dan Kasım 2026 sonuna fiyatlar yüzde 28,9 arttı." />
+    <meta property="og:site_name" content="Income vs Desires" />
+    <meta property="og:image" content="https://hamaratlabs.com/og/income-vs-desires-maas-zammi-hesaplama.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Income vs Desires yazısı: Maaş zammı hesaplama: zammın kaç saat ediyor?" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="../style.css" />
+    <style>
+      .arac { border: 1px solid var(--rule); background: var(--surface); padding: 20px 20px 22px; margin: 28px 0; }
+      .arac .field-row { flex-wrap: wrap; }
+      .arac .field-row .field { flex: 1 1 150px; }
+      .arac .result-label { margin-top: 6px; }
+      .arac .satir { font-family: var(--mono); font-size: 14px; color: var(--ink-2); margin: 14px 0 0; max-width: none; }
+      .arac .field.urun { margin: 22px 0 0; max-width: 220px; }
+      .article .sayilar tbody th { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--ink); border-bottom-color: var(--rule-soft); }
+      .article .sayilar small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--muted); }
+      .sayilar td { white-space: nowrap; }
+      .not { font-size: 14px; color: var(--muted); }
+      @media (max-width: 480px) {
+        .arac { padding: 16px 14px 18px; }
+        .article .sayilar { font-size: 13px; }
+        .article .sayilar th, .article .sayilar td { padding: 10px 5px; }
+        .article .sayilar th:first-child { padding-left: 0; }
+      }
+      .cubuklar { margin-top: 18px; font-family: var(--mono); font-size: 13px; }
+      .cubuklar div { display: flex; justify-content: space-between; gap: 12px; color: var(--ink-2); }
+      .cubuklar i { display: block; height: 14px; margin: 4px 0 12px; background: var(--ink); }
+      .cubuklar i.yeni { background: var(--stamp); margin-bottom: 0; }
+    </style>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Maaş zammı hesaplama 2027: zammın enflasyonu karşılıyor mu?",
+        "description": "Eski ve yeni maaşını yaz: zam oranın, TÜFE ve aynı sepet için ayda kaç saat fazla ya da az çalıştığın. Ocak 2026'dan Kasım 2026 sonuna fiyatlar yüzde 28,9 arttı.",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "inLanguage": "tr",
+        "image": "https://hamaratlabs.com/og/income-vs-desires-maas-zammi-hesaplama.png",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammed Yusuf Hamarat",
+          "alternateName": "Yusuf Hamarat",
+          "url": "https://hamaratlabs.com/",
+          "sameAs": [
+            "https://www.instagram.com/m.yusuf_hamarat/"
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://hamaratlabs.com/#organization",
+          "name": "hamaratlabs",
+          "url": "https://hamaratlabs.com/"
+        },
+        "mainEntityOfPage": "https://hamaratlabs.com/income-vs-desires/blog/maas-zammi-hesaplama"
+      }
+    </script>
+    <script src="../theme.js"></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">İçeriğe geç</a>
+
+    <header class="wrap topbar">
+      <a class="brand" href="../">income<span>vs</span>desires</a>
+      <nav class="topnav">
+        <a href="../blog/">Yazılar</a>
+        <a href="../saatlik-ucret-hesaplama">Hesapla</a>
+        <a href="../#kur" style="color: var(--stamp)">Kur →</a>
+        <button type="button" class="theme-toggle" aria-label="Karanlık görünüme geç" aria-pressed="false">☾</button>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap article">
+      <header>
+        <p class="meta">
+          <time datetime="2026-12-31">31 Aralık 2026</time> · 3 dakika
+        </p>
+        <h1 style="font-size: clamp(28px, 4.5vw, 44px)">Maaş zammı hesaplama: zammın kaç saat ediyor?</h1>
+        <p class="lede">
+          Zammının enflasyonu karşılaması için, maaşın en son değiştiğinden beri fiyatların arttığı oranı geçmesi gerekir. Ocak 2026'dan beri aynı maaşı alıyorsan bu oran Kasım 2026 verisiyle <strong>yüzde 28,9</strong>. Yüzde 25 zamla aynı sepet için ayda <strong>5,5 saat</strong> fazla çalışırsın.
+        </p>
+      </header>
+
+      <form id="zamForm" class="arac" novalidate aria-label="Zam hesabı">
+        <div class="field-row">
+          <label class="field">
+            <span>Eski net maaş (TL)</span>
+            <input type="text" id="zamEski" data-para inputmode="decimal" autocomplete="off" value="40.000" />
+          </label>
+          <label class="field">
+            <span>Yeni net maaş (TL)</span>
+            <input type="text" id="zamYeni" data-para inputmode="decimal" autocomplete="off" value="50.000" />
+          </label>
+          <label class="field">
+            <span>Eski maaş ne zaman başladı</span>
+            <select id="zamAy" autocomplete="off">
+              <option value="2026-11">Kasım 2026</option>
+              <option value="2026-10">Ekim 2026</option>
+              <option value="2026-09">Eylül 2026</option>
+              <option value="2026-08">Ağustos 2026</option>
+              <option value="2026-07">Temmuz 2026</option>
+              <option value="2026-06">Haziran 2026</option>
+              <option value="2026-05">Mayıs 2026</option>
+              <option value="2026-04">Nisan 2026</option>
+              <option value="2026-03">Mart 2026</option>
+              <option value="2026-02">Şubat 2026</option>
+              <option value="2026-01" selected>Ocak 2026</option>
+              <option value="2025-12">Aralık 2025</option>
+              <option value="2025-11">Kasım 2025</option>
+              <option value="2025-10">Ekim 2025</option>
+              <option value="2025-09">Eylül 2025</option>
+              <option value="2025-08">Ağustos 2025</option>
+              <option value="2025-07">Temmuz 2025</option>
+              <option value="2025-06">Haziran 2025</option>
+              <option value="2025-05">Mayıs 2025</option>
+              <option value="2025-04">Nisan 2025</option>
+              <option value="2025-03">Mart 2025</option>
+              <option value="2025-02">Şubat 2025</option>
+              <option value="2025-01">Ocak 2025</option>
+            </select>
+          </label>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="result-figure" id="zamSonuc">5,5 saat fazla</div>
+          <div class="result-label" id="zamEtiket">aynı sepet için her ay çalıştığın süre</div>
+          <div class="cubuklar" id="zamCubuk">
+            <div><span>eski maaş başlarken</span><span>176 saat</span></div>
+            <i id="zamCubukEski" style="width: 96.95884312661524%"></i>
+            <div><span>yeni maaşla bugün</span><span id="zamSaatYeni">181,5 saat</span></div>
+            <i class="yeni" id="zamCubukYeni" style="width: 100%"></i>
+          </div>
+          <p class="satir" id="zamOran">maaşın %25 · fiyatlar %28,9 · başa baş maaş 51.568 TL</p>
+        </div>
+        <label class="field urun">
+          <span>Almak istediğinin fiyatı (TL)</span>
+          <input type="text" id="zamFiyat" data-para inputmode="decimal" autocomplete="off" value="2.499" />
+        </label>
+        <p class="satir" id="zamUrun" aria-live="polite">eski maaşla 1,4 gün, yeni maaşla 1,1 gün</p>
+        <script type="application/json" id="tufeVeri">[["2025-01",5.03],["2025-02",2.27],["2025-03",2.46],["2025-04",3],["2025-05",1.53],["2025-06",1.37],["2025-07",2.06],["2025-08",2.04],["2025-09",3.23],["2025-10",2.55],["2025-11",0.87],["2025-12",0.89],["2026-01",4.84],["2026-02",2.96],["2026-03",1.94],["2026-04",4.18],["2026-05",1.71],["2026-06",0.99],["2026-07",1.78],["2026-08",1.84],["2026-09",1.84],["2026-10",2.58],["2026-11",1.11]]</script>
+      </form>
+      <p class="not">Açılıştaki rakamlar örnek. Hesap tarayıcında yapılır, maaşın bir yere gönderilmez.</p>
+
+      <p>
+        TÜİK aralık enflasyonunu <strong>4 Ocak 2027</strong> günü açıklıyor. 2026'nın tamamı için eşik o gün belli olur;
+        buradaki hesap Kasım 2026 sonuna kadar.
+      </p>
+
+      <h2>Zam oranın kaç saat ediyor?</h2>
+
+      <div class="scroll-x">
+        <table class="sayilar">
+          <thead>
+            <tr><th scope="col">Zam</th><th scope="col">Aynı sepet, ayda</th><th scope="col">Yılda</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">%15</th><td>21,3 saat fazla</td><td>32 iş günü fazla</td></tr>
+            <tr><th scope="row">%20</th><td>13,1 saat fazla</td><td>19,6 iş günü fazla</td></tr>
+            <tr><th scope="row">%25</th><td>5,5 saat fazla</td><td>8,3 iş günü fazla</td></tr>
+            <tr><th scope="row">%30</th><td>1,5 saat az</td><td>2,2 iş günü az</td></tr>
+            <tr><th scope="row">%35</th><td>7,9 saat az</td><td>11,9 iş günü az</td></tr>
+            <tr><th scope="row">%40</th><td>13,9 saat az</td><td>20,9 iş günü az</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="not">
+        Eski maaş Ocak 2026'da başladı, fiyatlar Kasım 2026 sonuna kadar yüzde 28,9 arttı. Ayda 22 gün, günde 8 saat.
+      </p>
+
+      <h2>Asgari ücret zammı kaç saat?</h2>
+
+      <p>
+        Net asgari ücret 28.075,50 TL'den 36.521,10 TL'ye çıktı, yüzde 30,1.
+        Kasım 2026 verisiyle aynı sepet ayda <strong>1,6 saat az</strong> çalışma demek. Aralık
+        enflasyonu yüzde 0,9 çıkarsa fark sıfırlanır, üstüne çıkarsa tersine döner.
+        Tek tek ürünler: <a href="../blog/asgari-ucretle-kac-saat">yeni asgari ücretle bir mont kaç saat</a>.
+      </p>
+
+      <h2>Nasıl hesapladık?</h2>
+
+      <blockquote>Gereken saat = 176 × (1 + enflasyon) ÷ (1 + zam)</blockquote>
+
+      <p>
+        176 saat, eski maaşının bir aylık mesaisi. Fiyatlar artınca aynı sepet daha çok saat ister, zam bunu geri çeker.
+        Enflasyon, eski maaşın başladığı aydan Kasım 2026 sonuna kadarki aylık TÜFE oranlarının birikimi:
+        <a href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari">TCMB tablosu</a>, <a href="https://veriportali.tuik.gov.tr/tr/press/58299">TÜİK bülteni</a>.
+        Aylık oranlar yuvarlanmış yayımlandığı için birikim, resmî orandan 0,1 puana kadar sapabilir.
+      </p>
+
+      <ul>
+        <li><strong>Neti netle karşılaştır.</strong> Net maaş yıl içinde vergi dilimiyle değişebilir; ocak maaşını ocak maaşıyla yan yana koy.</li>
+        <li><strong>TÜFE ortalama bir sepet.</strong> Kiran ya da yol masrafın ortalamadan hızlı arttıysa senin eşiğin daha yüksek olur.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          Zam yattığında fiyatlar ekranda hâlâ TL yazar. <strong>Income vs Desires</strong> eklentisine yeni maaşını yaz;
+          alışveriş sitelerindeki her fiyat kaç saatine denk geliyorsa onu göstersin. Maaşın bize gelmez.
+        </p>
+        <p>
+          <a class="btn" href="https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf?utm_source=site&amp;utm_medium=blog&amp;utm_campaign=zam-2027">Chrome'a ücretsiz ekle</a>
+        </p>
+        <p class="not">
+          Telefonda eklenti kurulmuyor; <a href="../saatlik-ucret-hesaplama">saatlik ücret hesaplama</a> sayfası orada da çalışır.
+        </p>
+      </div>
+
+      <hr style="border: 0; border-top: 1px solid var(--rule); margin: 48px 0 24px" />
+
+      <p class="meta">Devamı</p>
+      <ul>
+        <li><a href="../blog/asgari-ucretle-kac-saat">Yeni asgari ücretle bir mont kaç saat?</a></li>
+        <li><a href="../blog/aylik-gider-tablosu">Ayın kaç günü giderlerine çalışıyorsun?</a></li>
+      </ul>
+    </main>
+
+    <footer class="section foot">
+      <div class="wrap foot-grid">
+        <div>
+          <strong>Income vs Desires</strong>
+          Fiyatları mesaine çevirir.
+        </div>
+        <div>
+          <strong>Site</strong>
+          <a href="../">Ana sayfa</a>
+          <a href="../blog/">Yazılar</a>
+          <a href="../gizlilik">Gizlilik</a>
+        </div>
+        <div>
+          <strong>hamaratlabs</strong>
+          <a href="/">hamaratlabs.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../calc.js"></script>
+    <script src="../araclar.js"></script>
+  </body>
+</html>
