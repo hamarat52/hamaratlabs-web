@@ -40,12 +40,11 @@
   render();
 
   function render() {
-    // Para alanları "50.000" biçiminde (binlik ayraç); rakam dışını at.
-    const salary = calc.positive(ui.salary.value.replace(/\D/g, ''));
+    const salary = calc.amount(ui.salary.value);
     const weeklyHours = calc.positive(ui.weeklyHours.value);
     const commuteMinutes = calc.positive(ui.commuteMinutes.value);
     const daysPerWeek = calc.positive(ui.daysPerWeek.value) || 5;
-    const price = calc.positive(ui.price.value.replace(/\D/g, ''));
+    const price = calc.amount(ui.price.value);
 
     if (!salary || !weeklyHours) {
       ui.hourly.textContent = '·';
