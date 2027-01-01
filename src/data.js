@@ -36,7 +36,8 @@ export const FEATURED = [
     stage: 'beta',
     lead: 'Ücretsiz, yerel ve açık kaynak Türkçe ses üretimi ve klonlama. Yazdığını kendi bilgisayarında sese çevirir.',
     points: ['Hazır Türkçe sesler', 'Tarif ederek yeni ses tasarla', 'Kendi sesini klonla, referansı mikrofonla kaydet', "Klonladığın referansı ad verip Ses Kütüphanesi'ne ekle", "Windows'ta uygulamanın içinden tek tıkla güncelle", 'Uzun metinler için üretim kuyruğu, TXT/CSV ile toplu aktarma', 'Bilgisayarında çalışır, buluta gönderilmez', 'NVIDIA ve AMD ekran kartıyla hızlanır', 'Arayüz Türkçe dahil 11 dilde', 'Ücretsiz ve açık kaynak',
-      "Hazırlanan 1.4.6'da Windows'ta ses üretimi için gereken bileşen bozulursa uygulama içinden onarılabiliyor. TXT/CSV dosyası da üst çubuktan doğrudan kuyruğa eklenebiliyor. Sürüm henüz yayında değil."],
+      "Hazırlanan 1.4.6'da Windows'ta ses üretimi için gereken bileşen bozulursa uygulama içinden onarılabiliyor. TXT/CSV dosyası da üst çubuktan doğrudan kuyruğa eklenebiliyor. Sürüm henüz yayında değil.",
+      "Henüz yayımlanmayan 1.4.7 açılışta yalnız seçili dilin ekranını hazırlıyor. Aynı referans sesle peş peşe üretimde kayıt yeniden işlenmiyor."],
     platform: 'macOS · WINDOWS',
     download: 'https://github.com/hamarat52/sesver',
     downloadLabel: "GitHub'dan indir",
@@ -79,6 +80,7 @@ export const APPS = [
     lead: "Hermes ajanlarımı tarayıcıdan yöneten panel: kendi Mac'imde çalışır, yalnız özel ağım (tailnet) üzerinden erişilir.",
     points: ['Ajanlarla sohbet ve gruplar', 'Ajana tıklayınca ana sohbeti açılır; öbür sohbetlerine geçiş ve «Ana sohbete dön»', 'Ajan akışı: hangi ajan hangisini başlattı, şu an ne çalışıyor', 'Ajanların soruları ve onayları bulunduğun sayfada cevaplanır; sohbette yazma alanının hemen üstünde durur', "Üst bardaki kutu WingWire'ın tamamında arar: ajanlar, sohbet içerikleri, medya, projeler", 'Ajanın gönderdiği görsel, ses ve video sohbette açılır; öbür dosyalar da oradan indirilir', 'Telefondaki gibi yüzen, düzenlenebilir alt menü', 'Bağlantı Merkezi: servisler kategori kategori, sağlık durumu, adım adım kurulum ve «Test et ve kaydet»', 'Yedek model zinciri: cevap veremeyen modelin yerine sıradaki geçer', 'İş ve görev takibi, cron takvimi', 'Yapılacaklar: ay ve hafta takvimi, sohbetten /me ile görev ekleme', "Ajanlar › «Yeni ajan»: yeni Hermes ajanını panelden oluştur", 'Galeriye birden çok dosyayı tek seferde yükle', 'Galeriden indirirken kalite seçimi (videoda 1080p, 720p, 480p)', 'Tek «Oluştur» ekranından görsel, video ve seslendirmeli video', 'Ses Stüdyosu: seslendirme, diyalog, ses efekti, müzik', 'Telefonu QR kodla eşle (telefon paneli şimdilik yalnız okur)', 'Projeler, paylaşımlar ve sağlık paneli', 'Sosyal hesapları panelden bağla ya da kaldır, paylaşımların gönderim günlüğünü gör', 'İzleyici: bütün ajanlar tek duvarda', 'Beyaz tahta: ajan ağacı ve sistem haritası; ajanların dokunduğu dosyalar, hizmetler ve GitHub son 7 güne kadar tek haritada', 'Aynı ajanın tekrar eden kartları tek kümede', 'Ajanı dürt: mesaja çift tıkla, ajan yarım işine devam etsin', 'Seçtiğin tarihten beri kullanılmayan alt sohbetleri gizle; ayar telefonla eşitlenir', 'Sunucu adresleri dokunana kadar gizli kalır', 'Sohbeti menüden yeniden adlandır, arşivle, sessize al ya da içinde ara', 'Son mesajını düzenle ve yeniden gönder', 'Dosyayı pencerenin neresine bırakırsan bırak, açık sohbete eklenir', 'Ajan ve sohbet listesinde okunmamış cevap sayısı; menüden «Okundu yap» ya da «Okunmadı yap»', 'Yarım kalan mesaj saklanır, telefonda da kaldığı yerden sürer',
       'Sohbette önce sağlayıcıyı, sonra modeli seç (Telegram sohbetleri dahil). Kotası dolduğu doğrulanan modeller geçici olarak gizlenir. Kota sayfasında bağlı GPT hesapları görünür.',
+      'Sohbette mesajlar önde; ajanın yaptığı işlemleri görmek için «Ayrıntılar»ı aç.',
       'Ajanın Telegram botunu panelden bağla, kapat, aç ya da kaldır; kapatırken etkilenecek işleri adıyla sorar', 'Önizlemeler: ajanların hazırladığı HTML ve görsel taslaklarına bak, iğneyle not bırak, seç', '«Ne durumda?» kartı: duran, senden bekleyen ve süren işler Ajanlar ekranında tek kartta'],
     // Model geçişi ve GPT hesapları 8cd360a9, Telegram sohbetinde model düğmesi f6efb64e, Telegram kapat/aç c50f0f6b ve 4c9caa91, Önizlemeler f01f8d10, Ne durumda kartı 5ee83f31 (Mac'te çalışan sürüm f6efb64e, 2026-12-29).
     // Sohbet menüsü ve düzenleme a0576e12, dosya bırakma 39b22312, okunmamış 3f6fa57b, taslak 49de501b (main, Mac'te çalışan sürüm d6cd32eb, 2026-12-26).
@@ -91,7 +93,8 @@ export const APPS = [
     stage: 'beta',
     short: 'Fiyatı çalışma saatine çevir',
     lead: 'Gezinirken gördüğün fiyatları, maaşına göre kaç saat çalışman gerektiğine çevirir.',
-    points: ['"500 TL" yerine "1,8 saat" yazar', 'Rakama tıklayınca orijinal fiyat geri gelir', 'Saatlik ücretini kendin girersin', 'Giderleri TL, dolar, euro veya sterlin olarak gir', 'İstersen fiyatı, giderlerden sonra kalan maaşına göre hesaplar', 'Banka, e-posta ve takvim sitelerinde hiç çalışmaz', 'Tanıtım sitesi Türkçe ve İngilizce; blogda 10 alışveriş sitesinde saha testi ve «Asgari ücretle bir mont kaç saat?» yazısı', "Safari sürümü (Mac, iPhone, iPad) App Store Connect'e yüklendi, henüz yayında değil"],
+    points: ['"500 TL" yerine "1,8 saat" yazar', 'Rakama tıklayınca orijinal fiyat geri gelir', 'Saatlik ücretini kendin girersin', 'Giderleri TL, dolar, euro veya sterlin olarak gir', 'İstersen fiyatı, giderlerden sonra kalan maaşına göre hesaplar', 'Banka, e-posta ve takvim sitelerinde hiç çalışmaz', 'Tanıtım sitesi Türkçe ve İngilizce. Blogda 10 alışveriş sitesinde saha testi ve 2027 asgari ücretiyle 10 ürün için çalışma süresi hesabı var.', "Safari sürümü (Mac, iPhone, iPad) App Store Connect'e yüklendi, henüz yayında değil",
+      "Chrome için hazırlanan 0.1.4, kuruşlu maaş ve gider girişlerini düzeltiyor. Yanlış kaydedilmiş olabilecek TL maaşını doğrulamanı istiyor. Henüz mağazada değil."],
     platform: 'CHROME · SAFARI · WEB',
     // Safari 0.1.0: income-vs-desires 287b21a (macOS yapı 1) ve 8f4320d (iOS yapı 2), 2026-11-08. İncelemeye gönderilmedi.
     // Banka dışlaması: income-vs-desires f48c883 (2026-12-01), manifest.json exclude_matches, BDDK/TKBB listesi; CWS listing.md 9989149'da da aynı cümle var.
@@ -181,11 +184,12 @@ export const APPS = [
       'Kazancınla masa, personel, tarif, bahçe ve arazi al',
       'Kedi ya da köpek arkadaşını kendin tasarla; bilgisayarda masaüstünde gezer',
       "Android'de, sen açarsan, odak sırasında sosyal medyaya girince arkadaşın gelip akışı tatlı tatlı bozar",
+      "Android 0.4.14'te menü sağda. Android 13 ve üstünde tarayıcı seçeneğini açarsan Chrome'da Instagram'a girdiğinde Focus Cat de uğrar.",
       'Oyunun dili İngilizce',
-      "iPhone 0.4.6 (yapı 3) App Store Connect'e yüklendi. Herkese açık indirme yok."
+      "iPhone 0.4.6 (yapı 3) TestFlight'ta dış beta onayı aldı. Test davetli, herkese açık indirme yok."
     ],
     platform: 'ANDROID · WINDOWS · macOS',
-    devNote: "Android, Windows ve Mac'te kapalı denemede. iPhone sürümü App Store Connect'e yüklendi, henüz yayımlanmadı.",
+    devNote: "Android, Windows ve Mac'te kapalı denemede. iPhone sürümü TestFlight'ta yalnız davetle denenebiliyor.",
     // Kendi tanıtım sayfası: public/focus-bistro/ altında düz HTML. cardHref: mağaza kartı ürün detayı yerine doğrudan oraya gider.
     cardHref: asset('/focus-bistro/'),
     visitUrl: 'https://hamaratlabs.com/focus-bistro/',
