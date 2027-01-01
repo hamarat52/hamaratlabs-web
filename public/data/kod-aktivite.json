@@ -69170,6 +69170,26 @@
   },
   {
     "repo": "wingwire-app-web",
+    "hash": "78bca4106c",
+    "date": "2026-12-28T22:45:43+03:00",
+    "subject": "",
+    "score": 67,
+    "is_merge": false,
+    "lines": 632,
+    "ozet": "Hata düzeltildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "5650b2b967",
+    "date": "2026-12-28T22:58:14+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 51,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
     "hash": "63844478b7",
     "date": "2026-12-28T22:59:09+03:00",
     "subject": "",
@@ -69879,6 +69899,16 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "wingwire-app-web",
+    "hash": "511de708a1",
+    "date": "2026-12-31T12:06:23+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
     "repo": "hskills",
     "hash": "4bac154ea2",
     "date": "2026-12-31T12:18:10+03:00",
@@ -69919,6 +69949,16 @@
     "ozet": "Geliştirme yapıldı"
   },
   {
+    "repo": "wingwire-app-web",
+    "hash": "7216cd411f",
+    "date": "2026-12-31T12:44:48+03:00",
+    "subject": "",
+    "score": 66,
+    "is_merge": false,
+    "lines": 476,
+    "ozet": "Hata düzeltildi"
+  },
+  {
     "repo": "hskills",
     "hash": "7f52af38bd",
     "date": "2026-12-31T12:47:25+03:00",
@@ -69947,6 +69987,16 @@
     "is_merge": false,
     "lines": 420,
     "ozet": "Geliştirme yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "f5a8946739",
+    "date": "2026-12-31T13:14:31+03:00",
+    "subject": "",
+    "score": 30,
+    "is_merge": false,
+    "lines": 81,
+    "ozet": "Belgeler güncellendi"
   },
   {
     "repo": "hskills",
@@ -70037,5 +70087,105 @@
     "is_merge": false,
     "lines": 43,
     "ozet": "Yeni sürüm hazırlandı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "953a00d1f2",
+    "date": "2027-01-01T16:13:45+03:00",
+    "subject": "",
+    "score": 44,
+    "is_merge": false,
+    "lines": 13,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "ab4e9fe9fe",
+    "date": "2027-01-01T17:23:59+03:00",
+    "subject": "",
+    "score": 95,
+    "is_merge": false,
+    "lines": 1667,
+    "ozet": "Yeni özellik eklendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "21cc6b1874",
+    "date": "2027-01-01T17:36:16+03:00",
+    "subject": "",
+    "score": 31,
+    "is_merge": false,
+    "lines": 96,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "a40ba2c635",
+    "date": "2027-01-01T20:31:36+03:00",
+    "subject": "",
+    "score": 39,
+    "is_merge": false,
+    "lines": 2,
+    "ozet": "Test ve kontrol yapıldı"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "285f53e9c7",
+    "date": "2027-01-01T20:42:22+03:00",
+    "subject": "",
+    "score": 60,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "8194fca0c5",
+    "date": "2027-01-01T20:42:22+03:00",
+    "subject": "",
+    "score": 29,
+    "is_merge": false,
+    "lines": 55,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "7ddf28aeea",
+    "date": "2027-01-01T21:06:41+03:00",
+    "subject": "",
+    "score": 50,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "e75215ffb6",
+    "date": "2027-01-01T21:29:41+03:00",
+    "subject": "",
+    "score": 15,
+    "is_merge": false,
+    "lines": 0,
+    "ozet": "Belgeler güncellendi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "6b10ab7a89",
+    "date": "2027-01-01T21:39:29+03:00",
+    "subject": "",
+    "score": 85,
+    "is_merge": true,
+    "lines": 0,
+    "ozet": "Tamamlanan iş birleştirildi"
+  },
+  {
+    "repo": "wingwire-app-web",
+    "hash": "08406a9f28",
+    "date": "2027-01-01T21:39:29+03:00",
+    "subject": "",
+    "score": 28,
+    "is_merge": false,
+    "lines": 47,
+    "ozet": "Belgeler güncellendi"
   }
 ]
