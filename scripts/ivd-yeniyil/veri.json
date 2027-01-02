@@ -1,9 +1,9 @@
 {
   "_aciklama": "Yeni yıl yazılarının (zam, gider tablosu, iPhone) TEK veri kaynağı. Değişince: node scripts/ivd-yeniyil.mjs. Asgari ücret buradan değil scripts/ivd-asgari/veri.json'dan okunur. tufe: TCMB sayfasındaki TÜİK aylık yüzde değişimleri; yeni ay açıklanınca listenin sonuna eklenir, tufeResmi o ayın bülteninden güncellenir.",
   "yazilar": {
-    "zam": { "slug": "maas-zammi-hesaplama", "yayin": "2026-12-31", "guncelleme": null, "kampanya": "zam-2027" },
-    "gider": { "slug": "aylik-gider-tablosu", "yayin": "2026-12-31", "guncelleme": null, "kampanya": "gider-2027" },
-    "iphone": { "slug": "iphone-almak-icin-kac-gun-calismak-gerekir", "yayin": "2026-12-31", "guncelleme": null, "kampanya": "iphone-2027" }
+    "zam": { "slug": "maas-zammi-hesaplama", "yayin": "2027-01-02", "guncelleme": null, "kampanya": "zam-2027" },
+    "gider": { "slug": "aylik-gider-tablosu", "yayin": "2027-01-02", "guncelleme": null, "kampanya": "gider-2027" },
+    "iphone": { "slug": "iphone-almak-icin-kac-gun-calismak-gerekir", "yayin": "2027-01-02", "guncelleme": null, "kampanya": "iphone-2027" }
   },
   "magaza": "https://chromewebstore.google.com/detail/aepcofkmmhpdcdcgbhcacpjngoppdblf",
   "tufe": [
