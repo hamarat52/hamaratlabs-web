@@ -11,6 +11,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { diziniSirala } from './ivd-blog-sira.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const oku = (...p) => readFileSync(path.join(ROOT, ...p), 'utf8');
@@ -646,7 +647,7 @@ ${modeller
   devam: devam('asgari', 'durtusel'),
 });
 
-// --- Blog dizini: işaretler arası, listenin başında ------------------------------
+// --- Blog dizini: işaretler arası, tarihe göre yerinde (diziniSirala) ---------------
 const BAS = '<!-- yeniyil:bas (scripts/ivd-yeniyil.mjs) -->';
 const SON = '<!-- yeniyil:son -->';
 const OZET = {
@@ -676,7 +677,7 @@ function dizinYaz(html) {
 
 // --- Yaz / kontrol ----------------------------------------------------------------
 const dosyalar = [zam, gider, iphone].map((s) => [path.join(BLOG, `${s.y.slug}.html`), s.html]);
-dosyalar.push([dizinYolu, dizinYaz(dizinEski)]);
+dosyalar.push([dizinYolu, diziniSirala(dizinYaz(dizinEski))]);
 for (const [yol, html] of dosyalar) {
   if (/NaN|undefined|Infinity|__DAKIKA__/.test(html)) throw new Error(`${path.basename(yol)}: hesaplanamayan değer var`);
 }

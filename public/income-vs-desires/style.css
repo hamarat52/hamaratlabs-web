@@ -660,7 +660,8 @@ select:focus {
 
 .post-list a {
   display: grid;
-  grid-template-columns: 10rem minmax(0, 1fr);
+  /* Tarih sütunu en uzun tarihi tek satırda tutar: "30 Ağustos 2026 · 12 dakika" 12px mono ≈ 215px. */
+  grid-template-columns: 14rem minmax(0, 1fr);
   gap: 24px;
   padding: 24px 0;
   text-decoration: none;
@@ -679,6 +680,7 @@ select:focus {
   font-size: 12px;
   color: var(--muted);
   letter-spacing: 0.06em;
+  white-space: nowrap;
 }
 
 .post-list h3 {

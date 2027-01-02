@@ -13,6 +13,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { diziniSirala } from './ivd-blog-sira.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (ad) => {
@@ -540,7 +541,8 @@ ${govdeSon}
 </html>
 `;
 
-// Blog dizinindeki kart: işaretler arasını yeniden yazar (ilk çalıştırmada listenin başına ekler).
+// Blog dizinindeki kart: işaretler arasını yeniden yazar (ilk çalıştırmada listenin başına ekler),
+// sonra diziniSirala listeyi tarihe göre dizer.
 const BAS = '<!-- saha:bas (scripts/ivd-saha.mjs) -->';
 const SON = '<!-- saha:son -->';
 const kart = `${BAS}
@@ -565,7 +567,7 @@ function dizinYaz(html) {
 const sayfaYolu = path.join(blogDir, `${YAZI.slug}.html`);
 const dizinYolu = path.join(blogDir, 'index.html');
 const dizinKaynak = arg('--cikti') ? path.join(ROOT, 'public', 'income-vs-desires', 'blog', 'index.html') : dizinYolu;
-const dizin = dizinYaz(readFileSync(dizinKaynak, 'utf8'));
+const dizin = diziniSirala(dizinYaz(readFileSync(dizinKaynak, 'utf8')));
 
 if (process.argv.includes('--kontrol')) {
   const farklar = [];

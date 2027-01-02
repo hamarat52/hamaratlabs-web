@@ -12,6 +12,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { diziniSirala } from './ivd-blog-sira.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (ad) => {
@@ -416,7 +417,8 @@ ${govdeSon}
 </html>
 `;
 
-// Blog dizinindeki kart: işaretler arasını yeniden yazar (ilk çalıştırmada listenin başına ekler).
+// Blog dizinindeki kart: işaretler arasını yeniden yazar (ilk çalıştırmada listenin başına ekler),
+// sonra diziniSirala listeyi tarihe göre dizer.
 const BAS = '<!-- asgari:bas (scripts/ivd-asgari.mjs) -->';
 const SON = '<!-- asgari:son -->';
 const kart = `${BAS}
@@ -501,7 +503,7 @@ function sosyal() {
 const sayfaYolu = path.join(blogDir, `${slug}.html`);
 const dizinYolu = path.join(blogDir, 'index.html');
 const dizinKaynak = arg('--cikti') ? path.join(ROOT, 'public', 'income-vs-desires', 'blog', 'index.html') : dizinYolu;
-const dizin = dizinYaz(readFileSync(dizinKaynak, 'utf8'));
+const dizin = diziniSirala(dizinYaz(readFileSync(dizinKaynak, 'utf8')));
 const SAATLIK = 'saatlik-ucret-nasil-hesaplanir.html';
 const saatlikYolu = path.join(blogDir, SAATLIK);
 const saatlikSayfa = saatlikYaz(readFileSync(path.join(path.dirname(dizinKaynak), SAATLIK), 'utf8'));
